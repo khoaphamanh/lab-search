@@ -21,13 +21,9 @@ package = false
 line-length = 120
 
 [tool.ruff.lint]
-# errors, pyflakes, import order, modern syntax, likely bugs, simplifications, pathlib, ruff's own rules
+# errors, pyflakes, import order, modern syntax, likely bugs, simplifications, pathlib, ruff's own checks
 select = ["E", "F", "I", "UP", "B", "C4", "SIM", "PTH", "RUF"]
 allowed-confusables = ["–"]  # the dash in quotes from websites
-
-[tool.ruff.lint.per-file-ignores]
-"pipeline/rules.py" = ["E501"]       # long regex patterns
-"pipeline/test_rules.py" = ["E501"]  # real sentences
 
 [tool.ty.environment]
 root = [".", "pipeline"]

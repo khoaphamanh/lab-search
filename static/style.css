@@ -57,7 +57,6 @@ h1, h2, h3, p { margin: 0; }
 header, #filters { padding: 16px 20px; background: var(--surface); }
 header { padding-bottom: 0; }
 h1 { flex: 1; font-size: 21px; line-height: 1.2; letter-spacing: -.01em; }
-header p { margin-top: 6px; color: var(--muted); font-size: 14px; }
 .top { display: flex; gap: 8px; align-items: center; }
 .logo { width: 32px; height: 32px; flex: none; fill: var(--dexa); }
 .logo .drop { fill: #fff; }

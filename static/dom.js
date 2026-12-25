@@ -14,3 +14,9 @@ export async function getJson(url) {
   if (!response.ok) throw new Error(`${url}: ${response.status}`);
   return response.json();
 }
+
+/** https://www.example.org/page -> example.org */
+export function hostOf(url) {
+  const host = new URL(url).hostname;
+  return host.startsWith("www.") ? host.slice(4) : host;
+}

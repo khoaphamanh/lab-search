@@ -1,18 +1,24 @@
 {
   "cities": [
-    {"id": "berlin", "country": "DE", "aliases": ["berlin"], "label": {"de": "Berlin", "en": "Berlin", "vi": "Berlin"}, "postcodes": "1[0-4]\\d{3}", "center": [52.51, 13.38], "zoom": 11, "bounds": {"lat": [52.3, 52.7], "lng": [12.9, 13.8]}},
-    {"id": "wien", "country": "AT", "aliases": ["wien", "vienna"], "label": {"de": "Wien", "en": "Vienna", "vi": "Viên"}, "postcodes": "1[0-2]\\d0|2[345]\\d\\d|34\\d\\d|30[0-2]\\d", "center": [48.21, 16.37], "zoom": 11, "bounds": {"lat": [47.95, 48.35], "lng": [16.0, 16.6]}, "search_box": {"lat": [48.05, 48.35], "lng": [16.15, 16.6]}},
-    {"id": "zuerich", "country": "CH", "aliases": ["zürich", "zuerich", "zurich"], "label": {"de": "Zürich", "en": "Zurich", "vi": "Zürich"}, "postcodes": "8[013469]\\d\\d|87[01]\\d|88[0-2]\\d", "center": [47.377, 8.54], "zoom": 11, "bounds": {"lat": [47.2, 47.55], "lng": [8.35, 8.85]}},
-    {"id": "bern", "country": "CH", "aliases": ["bern", "berne"], "label": {"de": "Bern", "en": "Bern", "vi": "Bern"}, "postcodes": "3[0-3]\\d\\d", "center": [46.948, 7.447], "zoom": 11, "bounds": {"lat": [46.82, 47.08], "lng": [7.18, 7.67]}, "search_box": {"lat": [46.87, 47.03], "lng": [7.3, 7.6]}},
-    {"id": "muenchen", "country": "DE", "aliases": ["münchen", "muenchen", "munich"], "label": {"de": "München", "en": "Munich", "vi": "München"}, "postcodes": "8[0-25]\\d{3}", "center": [48.137, 11.575], "zoom": 11, "bounds": {"lat": [47.95, 48.35], "lng": [11.25, 11.9]}, "search_box": {"lat": [48.02, 48.28], "lng": [11.35, 11.8]}},
-    {"id": "hannover", "country": "DE", "aliases": ["hannover", "hanover"], "label": {"de": "Hannover", "en": "Hanover", "vi": "Hannover"}, "postcodes": "3[01]\\d{3}", "center": [52.375, 9.735], "zoom": 11, "bounds": {"lat": [52.05, 52.55], "lng": [9.3, 10.05]}, "search_box": {"lat": [52.28, 52.48], "lng": [9.55, 9.95]}},
-    {"id": "salzburg", "country": "AT", "aliases": ["salzburg"], "label": {"de": "Salzburg", "en": "Salzburg", "vi": "Salzburg"}, "postcodes": "5[0-4]\\d\\d", "center": [47.8, 13.045], "zoom": 11, "bounds": {"lat": [47.65, 47.98], "lng": [12.9, 13.3]}, "search_box": {"lat": [47.7, 47.9], "lng": [12.95, 13.15]}}
+    {"id": "berlin", "country": "DE", "aliases": ["berlin"], "label": {"de": "Berlin", "en": "Berlin", "vi": "Berlin"}, "center": [52.51, 13.38], "zoom": 11, "bounds": {"lat": [52.3, 52.7], "lng": [12.9, 13.8]}},
+    {"id": "wien", "country": "AT", "aliases": ["wien", "vienna"], "label": {"de": "Wien", "en": "Vienna", "vi": "Viên"}, "center": [48.21, 16.37], "zoom": 11, "bounds": {"lat": [47.95, 48.35], "lng": [16.0, 16.6]}, "search_box": {"lat": [48.05, 48.35], "lng": [16.15, 16.6]}},
+    {"id": "zuerich", "country": "CH", "aliases": ["zürich", "zuerich", "zurich"], "label": {"de": "Zürich", "en": "Zurich", "vi": "Zürich"}, "center": [47.377, 8.54], "zoom": 11, "bounds": {"lat": [47.2, 47.55], "lng": [8.35, 8.85]}},
+    {"id": "bern", "country": "CH", "aliases": ["bern", "berne"], "label": {"de": "Bern", "en": "Bern", "vi": "Bern"}, "center": [46.948, 7.447], "zoom": 11, "bounds": {"lat": [46.82, 47.08], "lng": [7.18, 7.67]}, "search_box": {"lat": [46.87, 47.03], "lng": [7.3, 7.6]}},
+    {"id": "muenchen", "country": "DE", "aliases": ["münchen", "muenchen", "munich"], "label": {"de": "München", "en": "Munich", "vi": "München"}, "center": [48.137, 11.575], "zoom": 11, "bounds": {"lat": [47.95, 48.35], "lng": [11.25, 11.9]}, "search_box": {"lat": [48.02, 48.28], "lng": [11.35, 11.8]}},
+    {"id": "hannover", "country": "DE", "aliases": ["hannover", "hanover"], "label": {"de": "Hannover", "en": "Hanover", "vi": "Hannover"}, "center": [52.375, 9.735], "zoom": 11, "bounds": {"lat": [52.05, 52.55], "lng": [9.3, 10.05]}, "search_box": {"lat": [52.28, 52.48], "lng": [9.55, 9.95]}},
+    {"id": "salzburg", "country": "AT", "aliases": ["salzburg"], "label": {"de": "Salzburg", "en": "Salzburg", "vi": "Salzburg"}, "center": [47.8, 13.045], "zoom": 11, "bounds": {"lat": [47.65, 47.98], "lng": [12.9, 13.3]}, "search_box": {"lat": [47.7, 47.9], "lng": [12.95, 13.15]}}
   ],
   "categories": [
     {"id": "dexa", "service": "body_composition", "label": {"de": "DEXA", "en": "DEXA", "vi": "DEXA"},
-     "service_label": {"de": "DEXA Body Composition Scan", "en": "DEXA body composition scan", "vi": "Đo thành phần cơ thể bằng DEXA"}},
+     "service_label": {"de": "DEXA Body Composition Scan", "en": "DEXA body composition scan", "vi": "Đo thành phần cơ thể bằng DEXA"},
+     "description": {"de": "Suche: Ganzkörper-Scan, der Fett, Muskeln und Knochen misst. Nur Knochendichte reicht nicht.",
+                     "en": "Search: full-body scan that measures fat, muscle and bone. Bone density alone is not enough.",
+                     "vi": "Tìm: nơi quét toàn thân đo mỡ, cơ và xương. Chỉ đo mật độ xương thì chưa đủ."}},
     {"id": "blood", "service": "blood_test_self_pay", "label": {"de": "Blutlabor", "en": "Blood lab", "vi": "Xét nghiệm máu"},
-     "service_label": {"de": "Blutuntersuchung als Selbstzahler", "en": "Blood test for self-payers", "vi": "Xét nghiệm máu tự trả tiền"}}
+     "service_label": {"de": "Blutuntersuchung als Selbstzahler", "en": "Blood test for self-payers", "vi": "Xét nghiệm máu tự trả tiền"},
+     "description": {"de": "Suche: Bluttest, den man selbst bucht und bezahlt, mit Blutabnahme vor Ort.",
+                     "en": "Search: blood test to book and pay for directly, with the blood taken on site.",
+                     "vi": "Tìm: xét nghiệm máu tự đặt, tự trả tiền, lấy máu tại chỗ."}}
   ],
   "groups": [
     {"id": "measures", "category": "dexa", "label": {"de": "Messwerte", "en": "Measurements", "vi": "Chỉ số đo"}},

@@ -29,35 +29,37 @@ All data is in `data/`, no API key is needed. The map tiles come from OpenStreet
 
 ## Decisions
 
-- **Only the provider's own website counts.** "Confirmed" means that the offer is written there, saved with quote and link. Other websites are at most a tip for the search.
-- **DEXA does not always mean body composition.** Many practices only measure bone density. A DEXA provider is confirmed only if its website names DEXA together with body fat, muscle or body composition. The app shows that sentence, and the build script reports a quote in which one of the two is missing.
+- **Every "confirmed" has a proof with a link.** The provider's own website comes first. The profile of the practice on Doctolib, Jameda, OneDoc or DocFinder counts too, if it names exactly this service. A Google review counts only if a customer describes exactly what we look for, all other reviews are ignored. The app always shows where the proof comes from.
+- **DEXA does not always mean body composition.** Many practices only measure bone density. A DEXA provider is confirmed only if the source names DEXA together with body fat, muscle or body composition. The app shows that sentence and marks both words.
 - **Unknown stays unknown.** If a website says nothing about a referral or a price, the app says exactly that.
-- **Regex sorts, a reviewer decides.** Regex rules are free, repeatable and good at finding single services on a page. They say "yes" too early when the question is whether the service is really on offer, so a reviewer decided that for every provider. The reviewer was an AI (Claude Opus 5.6), not a person.
+- **An AI reads, a script checks.** The reviewer (Claude Opus 5.6, an AI, not a person) reads the texts, decides, and saves a quote, a link and the words to mark for each offer and each single service. A script then checks that every quote is word for word on the saved page. So the AI can misjudge a sentence, but it cannot invent one.
+- **Read once, save the result.** The AI is not part of the app. The app only shows the saved tables, so it needs no key and always gives the same answer.
 - **Search in advance, not live.** A search started by users would cost money and show unchecked results.
 - **JSON file, Flask and Leaflet.** That is enough for this amount of data and needs neither a database nor a build step.
 
 ## What I would do with more time
 
 - **Call the providers:** first the 13 confirmed DEXA addresses, then the unconfirmed ones. Questions: price, medical reason, referral. Nobody has been called so far.
+- **Add the 5 blood providers from the second reading:** Medbase Checkup Center and Invenimus (Zurich region), Checkpoint München, Trinicum and Marien Apotheke (Vienna). They are in `review.csv`, but not in the app yet.
 - **Find more DEXA:** there are only 3 addresses in Germany, and none in Munich and Bern. DEXA uses X-rays and needs a reason under radiation protection law, so few practices advertise it.
-- **Close gaps:** read PDF price lists and booking pages. 77 websites could not be read, and 92 places have no website of their own.
+- **Close gaps:** read PDF price lists and booking pages. 77 websites could not be read. For the 92 places without a website of their own, only Google reviews were read.
 - **Keep the data fresh:** check regularly whether each quote is still on the website.
 - **More cities:** the existing scripts can do that, see [Collect the data again](#collect-the-data-again). From a few thousand entries on, I would move to a database with radius search.
 
 ## The data
 
-Checked on 24 December 2026. **80 providers with 157 addresses**, of which 51 providers with 118 addresses are confirmed. The table shows providers / addresses. A chain counts as one provider.
+Checked on 24 and 25 December 2026. **81 providers with 158 addresses**, of which 54 providers with 121 addresses are confirmed. The table shows providers / addresses. A chain counts as one provider.
 
 | Region | DEXA confirmed | DEXA unconfirmed | Blood confirmed | Blood unconfirmed |
 |---|---|---|---|---|
-| Berlin with Potsdam | 2 / 2 | 4 / 4 | 14 / 35 | 7 / 10 |
+| Berlin with Potsdam | 2 / 2 | 4 / 4 | 15 / 36 | 6 / 9 |
 | Munich | 0 | 0 | 8 / 18 | 3 / 3 |
 | Hanover with Hameln | 1 / 1 | 0 | 3 / 3 | 2 / 2 |
 | Vienna with Baden and Tulln | 5 / 5 | 2 / 2 | 9 / 32 | 3 / 3 |
-| Salzburg with Hallein | 1 / 1 | 1 / 1 | 2 / 3 | 1 / 1 |
-| Zurich and surroundings | 4 / 4 | 6 / 6 | 10 / 11 | 3 / 5 |
+| Salzburg with Hallein | 1 / 1 | 1 / 1 | 3 / 4 | 0 |
+| Zurich and surroundings | 4 / 4 | 6 / 6 | 11 / 12 | 3 / 5 |
 | Bern | 0 | 1 / 1 | 3 / 3 | 1 / 1 |
-| **total** | **13 / 13** | **14 / 14** | **38 / 105** | **18 / 25** |
+| **total** | **13 / 13** | **14 / 14** | **41 / 108** | **16 / 23** |
 
 The provider numbers cannot be added up, because some providers are in several cities or columns.
 
@@ -65,57 +67,57 @@ The provider numbers cannot be added up, because some providers are in several c
 <summary>Names of all confirmed providers (number of addresses in brackets, if more than one)</summary>
 
 - **Berlin, DEXA:** Radiologie Eins, Praxis für Orthopädie & Unfallchirurgie am Schlachtensee
-- **Berlin, blood:** avi medical (12), Aware (6), Mein Direktlabor (4), Aniva (2), Mein Labor Berlin (2), ENEA HEALTH, IMD Berlin, IMD Labor Potsdam, MDI Limbach Berlin, meineLaborwerte, MVZ Zähringer, Out of Seven, VampireLab, vivatura
+- **Berlin, blood:** avi medical (12), Aware (6), Mein Direktlabor (4), Aniva (2), Mein Labor Berlin (2), ENEA HEALTH, Hauptstadtlabor Berlin, IMD Berlin, IMD Labor Potsdam, MDI Limbach Berlin, meineLaborwerte, MVZ Zähringer, Out of Seven, VampireLab, vivatura
 - **Munich, blood:** avi medical (7), Becker Care (3), Aware (2), Medicover Diagnostics (2), Aniva, Mein Direktlabor, Praxis Dr. Karl Ludwig Maier, vivatura
 - **Hanover, DEXA:** Radiologie-Zentrum Hameln
 - **Hanover, blood:** Aniva, Aware, MVZ Labor Limbach Lehrte
 - **Vienna, DEXA:** Diagnose Zentrum Baden, Diagnosezentrum Hietzing, Diagnosezentrum med22, Radiologie Dr. Rainer & Partner (Tulln), Radiologie Währing
 - **Vienna, blood:** IHR LABOR (9), labors.at (9), SYNLAB (8), Aware, Biogena, Labor Doz. DDr. Mustafa, Labor Dr. Dostal, Labor Vidotto, Zentral-Labor Favoriten
 - **Salzburg, DEXA:** Radiologie Doringer
-- **Salzburg, blood:** Biogena (2), Ordination Dr. Haas
+- **Salzburg, blood:** Biogena (2), medilab Salzburg, Ordination Dr. Haas
 - **Zurich, DEXA:** Ärztezentrum Limmatfeld, FitExpert, Training & Diagnostics, VAULT Personal Training
-- **Zurich, blood:** Walk-in Labor (2), A-Labs Switzerland, Aeon, HLTHY, Labology, Labor MEDICA, Labor sviz., LAB TO GO, Unilabs, Z-Point
+- **Zurich, blood:** Walk-in Labor (2), A-Labs Switzerland, Aeon, HLTHY, Labology, Labor MEDICA, Labor sviz., LAB TO GO, MEDISYN, Unilabs, Z-Point
 - **Bern, blood:** HLTHY, Medics Walk-In, Unilabs
 
 </details>
 
 ### How it was collected
 
-1. **Search:** Serper (Google Maps and Google Search) found almost all of the 1259 websites. 10 came only from tips.
+1. **Search:** Serper (Google Maps and Google Search) found almost all websites. 11 came only from tips.
 2. **Download:** a script saved up to 16 relevant pages per website. It respects robots.txt and does not get around blocks.
-3. **Sort:** regex rules answered yes, check or no for each website, with the sentence that led to the answer. They also find the single services, such as thyroid or iron.
-4. **Review:** the reviewer read the texts and set status, price, address and quote.
-5. **Build:** a script checks that every quote of the reviewer is really on the saved website, adds services and coordinates (Nominatim), and reports missing values and duplicates.
+3. **Other sources:** a second script saved 184 profiles from booking portals, and Google reviews of places that were unconfirmed or had no website of their own.
+4. **Read:** the reviewer read the texts and set status, price, address, single services and quotes.
+5. **Build:** a script checks every quote against the saved page, adds coordinates (Nominatim), and reports missing values and duplicates.
 
-The websites were not all read equally closely. 111 were read page by page, including every provider in the app. In 404, the reviewer read the passages that the rules pointed to. 667 were only searched for keywords, without a hit. 77 were not readable and count as "unknown", not as "no".
+`review.csv` has 1260 entries for 1071 different websites, because a chain is checked in each region. Not all of them were read equally closely:
+
+| How closely | Entries |
+|---|---|
+| Page by page, including every provider in the app | 122 |
+| Only the passages about blood, lab or body composition | 402 |
+| Only name, title and region, plus a search for words such as DXA | 659 |
+| Not readable, counts as "unknown", not as "no" | 77 |
 
 ### When is a provider confirmed?
 
-- **DEXA:** the website offers body composition with DEXA/DXA. Bone density alone, BIA, InBody, MRI or a 3D scan are not enough.
+- **DEXA:** the source offers body composition with DEXA/DXA. Bone density alone, BIA, InBody, MRI or a 3D scan are not enough.
 - **Blood:** self-payers can order or book the test themselves, and the blood is taken on site.
-- **Only another website says so:** unconfirmed at most. If the two disagree, the provider's website counts. Services and prices come only from there.
-- **Referral:** "yes" or "no" needs a sentence about this very test, otherwise the entry says `not_mentioned`. A sentence about a normal doctor's visit is not enough. Of the 105 confirmed blood addresses, 45 say that no referral is needed. At the other 60 you can book or pay for the test yourself, but the website does not mention a referral.
+- **Sources:** the own website, the profile of the practice on a booking portal, or a Google review that describes exactly this offer. If they disagree, the own website counts. Prices come only from there. Magazines and directories are at most a tip for the search.
+- **Referral:** "yes" or "no" needs a sentence about this very test, otherwise the entry says `not_mentioned`. A sentence about a normal doctor's visit is not enough. For 46 of the 108 confirmed blood addresses, the source says that no referral is needed. At the other 62 you can book or pay for the test yourself, but a referral is not mentioned.
 
 ### How reliable is it?
 
-All 1182 readable websites, answer of the rules against decision of the reviewer. "Elsewhere" means that the website names no address in the region.
-
-| Rules say | DEXA: yes | DEXA: unsure | DEXA: no | Blood: yes | Blood: unsure | Blood: no |
-|---|---|---|---|---|---|---|
-| yes | 13 | 7 | 21 | 49 | 7 | 18 |
-| check | 0 | 6 | 23 | 1 | 3 | 42 |
-| elsewhere | 0 | 0 | 91 | 2 | 0 | 58 |
-| no | 0 | 1 | 1020 | 1 | 8 | 993 |
-
-- **The rules look better here than they are,** because they were improved on the same websites. On four new cities, the first version said a wrong "yes" 49 times for DEXA and 30 times for blood. After the changes it was 5 and 8. The next city will be the honest test.
-- **The reviewer makes mistakes too.** Two DEXA providers were first rejected as "bone density only". Both were found because the rules and the reviewer disagreed.
-- **Services:** the reviewer read all 508 different quotes behind the services. Of 1420 entries, 29 were wrong and were removed, and 121 were missing and were added. Each correction became a test sentence in `pipeline/test_rules.py`.
+- **Quotes:** all 568 lines in `features.csv` and all quotes in `providers_base.csv` are word for word on the saved pages. This proves that the sentence exists, not that it was understood correctly.
+- **Services:** the pages of all providers were read once more for the single services, and each difference from the earlier list was checked again. The result is 1436 services at 158 addresses. For 10 addresses, no single service was found.
 - **DEXA was checked twice.** The pages of all 13 confirmed addresses were read again, 11 of them live in the browser and 2 as text saved on the same day. All 13 still name the offer.
+- **The reviewer makes mistakes.** Two DEXA providers were first rejected as "bone density only", and a second reading of the "no" websites corrected 10 decisions.
+- **The weakest part are the 659 entries that were only checked by name and title.** A blood test for self-payers that is mentioned somewhere on such a website can be missing here.
+- **Three blood labs are confirmed only by one Google review each:** Hauptstadtlabor Berlin (May 2026), medilab Salzburg (July 2026) and MEDISYN in Zurich (February 2024). The app says so and advises to ask first. No booking profile proved another provider.
 
 ### Limits
 
 - No person has checked the list. Prices, opening hours and offers can change, so call before a visit.
-- The search is not complete. In Berlin it missed 4 websites that were already known.
+- The search is not complete. In Berlin it missed 4 websites that were already known, and MEDISYN in Zurich was found only through its Google reviews.
 - 22 unreadable websites were opened one by one in a normal browser. 15 could be read, and one of them was a provider (Aware, 10 locations). MCL-Dr Risch (Bern) and Labor Toggweiler (near Zurich) stayed blocked. Both probably offer blood tests for self-payers, but they are not in the app.
 - Whether the three German DEXA addresses ask for a medical reason has to be clarified by phone. A practice in Munich writes that the scan may not be offered in Germany without one.
 - Chains usually describe the offer for all locations together, not for each one.
@@ -125,11 +127,11 @@ All 1182 readable websites, answer of the rules against decision of the reviewer
 
 ## Features
 
-**Filter by city, category, referral and single services.** The number on each category is the number of addresses. In this example, only blood labs in Zurich that test the thyroid are left. Unconfirmed providers are hidden at first. If you switch them on, their markers are striped.
+**Filter by city, category, referral and single services.** The number on each category is the number of addresses. In this example, only blood labs in Zurich that test the thyroid are left. Unconfirmed providers are hidden at first. If you switch them on, their markers are striped, also a number that contains one of them.
 
-![Filters for blood labs in Zurich, with the thyroid test selected and one striped marker on the map](docs/screenshots/filters.jpg)
+![Filters for blood labs in Zurich, with the thyroid test selected and unconfirmed providers shown as striped markers](docs/screenshots/filters.jpg)
 
-**See the details and the proof.** Click a marker or a list entry for phone, website, price and referral. For DEXA, the app shows the sentence that names both DEXA and body fat or muscle. The source link highlights the words on the website, if the browser supports it. Quotes stay in the language of the website.
+**See the details and the proof.** Click a marker or a list entry for phone, website, price and referral. For DEXA, the app shows the sentence that names both DEXA and body fat or muscle. Each single service opens its own quote. The source link highlights the words on the website, if the browser supports it and the text is not in a closed part of the page. Quotes stay in the original language.
 
 ![Details of a DEXA provider in Vienna, with the words DEXA and Körperfett marked in the quote](docs/screenshots/dexa-details.jpg)
 
@@ -155,13 +157,12 @@ One entry in `data/providers.json` is one location (shortened):
       "category": "dexa",
       "type": "body_composition",
       "status": "confirmed",
-      "rule_answer": "yes",
       "self_pay": "yes",
       "referral_needed": "not_mentioned",
       "referral_quote": null,
       "price": {"text": {"de": "90 €", "en": "90 €", "vi": "90 €"}, "from": 90.0, "currency": "EUR"},
-      "features": [{"id": "bone_density", "quote": "…", "url": "…", "words": ["Knochendichte"]}],
-      "evidence": {"quote": "Ganzkörper DEXA Messung zur Bestimmung des Körperfettes …", "url": "…", "words": ["DEXA", "Körperfett"]}
+      "features": [{"id": "bone_density", "quote": "…", "url": "…", "words": ["Knochendichtemessung"], "source": "website"}],
+      "evidence": {"quote": "Ganzkörper DEXA Messung zur Bestimmung des Körperfettes …", "url": "…", "words": ["DEXA", "Körperfettes"], "source": "website"}
     }
   ],
   "hint": {"de": "…", "en": "…", "vi": "…"},
@@ -171,7 +172,8 @@ One entry in `data/providers.json` is one location (shortened):
 
 - `provider` is the same for all addresses of a chain, so providers and addresses can be counted separately.
 - `services` is a list, so one address can have several categories. Today each entry has exactly one.
-- `status` is set by the reviewer, `rule_answer` by the regex rules. This shows where they disagree.
+- `evidence` proves the offer, `features` are the single services. Each has a quote, its link and the words to mark.
+- `source` is `website`, `profile` (booking portal) or `review` (Google). A review also has a `date`.
 - `self_pay` and `referral_needed` are separate, because self-payers sometimes need a referral for DEXA too.
 - Cities, categories and services are in `data/catalog.json`. The app builds its filters from it.
 
@@ -187,36 +189,37 @@ Example: `/api/providers?region=wien&category=blood&status=confirmed&feature=iro
 
 ## Collect the data again
 
-Only the search needs a key from [Serper](https://serper.dev), as `SERPER_API_KEY=...` in the file `.env`. The app never reads this file, and neither the repository nor the Docker image contains it.
+Only the search and the Google reviews need a key from [Serper](https://serper.dev), as `SERPER_API_KEY=...` in the file `.env`. The app never reads this file, and neither the repository nor the Docker image contains it.
 
 ```bash
 uv run pipeline/search.py wien             # about 150 Serper credits per city, a second run is free
 uv run pipeline/crawl.py pages wien        # save the pages of each website
-uv run pipeline/triage.py pages/wien       # what the rules say; add a website name to see the passages to read
+uv run pipeline/third_party.py pages wien  # booking profiles (free) and Google reviews (1 credit per place)
 uv run pipeline/build_data.py pages        # check everything and write data/providers.json, all cities
-uv run pipeline/compare.py pages           # how often do the rules agree with the reviewer?
 ```
 
-Between `triage.py` and `build_data.py` comes the only manual step: read the texts and fill in the two review tables.
+Before `build_data.py` comes the only step without a script: the reviewer reads the texts in `pages/` and fills in the tables. That can be an AI or a person.
 
 | File in `data/` | Content |
 |---|---|
 | `candidates.csv`, `leads.csv` | websites from the search, tips from elsewhere |
-| `review.csv` | decision for each of the 1259 websites, how closely it was read and why |
+| `review.csv` | decision for each website and region, how closely it was read and why |
 | `providers_base.csv` | the providers in the app: address, status, price, quote and source |
+| `features.csv` | the single services of each provider: quote, link and words to mark. Without `locations`, a line is valid for all addresses of the chain |
 | `translations.csv` | prices and hints in English and Vietnamese, the base table is in German |
 | `unreadable.csv` | websites that could not be read, with the reason |
+| `third_parties.txt` | portals, magazines and shops that are not providers |
 | `geocache.json` | saved coordinates |
 
-- **New city:** add it to `data/catalog.json` with country, names, bounds and postcodes, then run the steps above. All cities except Berlin were added this way.
-- **Unreadable websites:** `uv run pipeline/unreadable.py pages list` lists them. Open the page in a browser, copy its text into `manual.txt` and run `uv run pipeline/unreadable.py pages import`.
+- **New city:** add it to `data/catalog.json` with country, names and bounds, then run the steps above. All cities except Berlin were added this way.
+- **Unreadable websites:** `uv run pipeline/unreadable.py pages list` lists them. Open the page in a browser, copy its text into `manual.txt` and run `uv run pipeline/unreadable.py pages import`. A post on Instagram works the same way, with city and date: `URL: https://www.instagram.com/p/... wien 2026-05-31`.
 - `pages/`, `search/` and `manual.txt` are not in the repository, because they contain texts of other people. After a fresh clone, run the search and the crawler before `build_data.py`.
 
 ## Check the code
 
 ```bash
-uv run pipeline/test_rules.py   # test the rules with real sentences
-uv run ruff check .             # errors and style
-uv run ruff format .            # formatting
-uv run ty check                 # types
+uv run pipeline/test_pipeline.py   # reading pages, quotes, sources
+uv run ruff check .                # errors and style
+uv run ruff format .               # formatting
+uv run ty check                    # types
 ```

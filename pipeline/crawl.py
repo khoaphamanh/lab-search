@@ -7,9 +7,7 @@ Respects robots.txt and waits between requests to the same site.
 """
 
 import csv
-import html
 import json
-import re
 import shutil
 import ssl
 import subprocess
@@ -20,7 +18,9 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import urllib.robotparser
+import xml.etree.ElementTree
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from html.parser import HTMLParser
 from pathlib import Path
 from threading import Semaphore
 
@@ -50,27 +50,39 @@ CHROME = next(
 CHROMES = Semaphore(3)  # at the same time
 FEW_LETTERS = 400  # menus alone can have some hundred letters
 # A page that only says "you are blocked"
-BLOCKED = re.compile(
-    r"blocked by our security|request has been blocked|access denied|verify(ing)? (that )?you are (a )?human"
-    r"|checking your browser|just a moment\.\.\.|ungewöhnlichen datenverkehr|sie wurden blockiert",
-    re.I,
+BLOCKED = (
+    "blocked by our security",
+    "request has been blocked",
+    "access denied",
+    "you are human",
+    "you are a human",
+    "checking your browser",
+    "just a moment...",
+    "ungewöhnlichen datenverkehr",
+    "sie wurden blockiert",
 )
-# Links worth following: pages about prices, self-payers, patients, blood tests and DEXA
-GOOD_LINK = re.compile(
-    r"selbstzahl|preis|kosten|patient|blut|igel|vorsorge|check|labortest|leistung|direktlabor|termin|faq"
-    r"|dexa|dxa|knochendichte|koerperfett|körperfett|koerperzusammen|körperzusammen|body-?comp",
-    re.I,
+# Words in links. They only decide which pages are saved first, not what a website offers: the reviewer reads the text.
+SERVICE_LINK = (
+    *("selbstzahl", "preis", "igel", "direktlabor", "dexa", "dxa", "knochendichte", "bodycomp"),
+    *("koerperfett", "koerperzusammen", "koerperanalyse", "koerperkomposition"),
+    *("bluttest", "blutuntersuchung", "blutabnahme", "blutentnahme"),
 )
-# Read these first
-BEST_LINK = re.compile(
-    r"selbstzahl|preis|igel|direktlabor|dexa|dxa|knochendichte|k(ö|oe)rper-?(fett|zusammen|analyse|komposition)"
-    r"|body-?comp|blut-?(test|untersuchung|abnahme|entnahme)",
-    re.I,
-)
-CONTACT_LINK = re.compile(r"impressum|imprint|kontakt|contact|standort", re.I)
-BAD_LINK = re.compile(
-    r"\.(pdf|jpe?g|png|zip|docx?|xlsx?|ics)$|impressum|datenschutz|karriere|stellen|news|login|mailto:|tel:", re.I
-)
+OTHER_LINK = ("kosten", "patient", "blut", "vorsorge", "check", "labortest", "leistung", "termin", "faq")
+IMPRINT_LINK = ("impressum", "imprint")
+CONTACT_LINK = (*IMPRINT_LINK, "kontakt", "contact", "standort")
+USELESS_LINK = ("impressum", "datenschutz", "karriere", "stellen", "news", "login", "mailto:", "tel:")
+FILES = (".pdf", ".jpg", ".jpeg", ".png", ".zip", ".doc", ".docx", ".xls", ".xlsx", ".ics")
+MENUS = ("nav", "footer")
+
+
+def has_word(link, words):
+    """Is one of these words in the link? "Körper-Fett" counts as koerperfett."""
+    link = urllib.parse.unquote(link).lower().replace("ö", "oe").replace("-", "")
+    return any(word in link for word in words)
+
+
+def is_useless(url):
+    return url.lower().endswith(FILES) or has_word(url, USELESS_LINK)
 
 
 def ascii_url(url):
@@ -109,79 +121,121 @@ def render(url):
             return ""
 
 
-def to_text(page, drop="script|style|noscript|svg|nav|footer|head"):
-    """Visible text without scripts, menus and footers (menus caused wrong features)."""
-    title = re.search(r"(?is)<title[^>]*>(.*?)</title>", page)
-    page = re.sub(r"(?s)<!--.*?-->", " ", page)
-    page = re.sub(rf"(?is)<({drop})\b.*?</\1>", " ", page)
-    page = re.sub(r"(?i)<(br|/p|/li|/h\d|/div|/td|/th|/tr|/dt|/dd|/option)[^>]*>", "\n", page)
-    text = html.unescape(re.sub(r"<[^>]+>", " ", page))
-    text = re.sub(r"[ \t\xa0]+", " ", text)
-    text = re.sub(r"\s*\n\s*", "\n", text).strip()
-    return html.unescape(title[1]).strip() if title else "", text
+class Page(HTMLParser):
+    """Title, visible text and links of a page. Text inside the tags in `drop` is left out."""
+
+    NEW_LINE = frozenset(
+        [
+            *("br", "p", "li", "ul", "ol", "div", "section", "article", "td", "th", "tr", "dt", "dd", "option"),
+            *("h1", "h2", "h3", "h4", "h5", "h6"),
+        ]
+    )
+
+    def __init__(self, page, drop=MENUS):
+        super().__init__(convert_charrefs=True)
+        self.drop, self.inside = {*drop, "script", "style", "noscript", "svg", "template"}, []
+        self.title, self.in_title = "", False
+        self.links, self.in_link = [], False
+        self.parts = []
+        self.feed(page)
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        href = dict(attrs).get("href")
+        if tag == "a" and href:
+            self.links.append([href.strip(), ""])
+            self.in_link = True
+        elif tag == "title" and not self.title and not self.inside:  # an icon can have a title too
+            self.in_title = True
+        elif tag in self.drop:
+            self.inside.append(tag)
+        elif tag in self.NEW_LINE:
+            self.parts.append("\n")
+
+    def handle_endtag(self, tag):
+        if tag == "a":
+            self.in_link = False
+        elif tag == "title":
+            self.in_title = False
+        elif tag in self.inside:
+            while self.inside.pop() != tag:  # also leaves tags that the page forgot to close
+                pass
+        elif tag in self.NEW_LINE:
+            self.parts.append("\n")
+
+    def handle_data(self, data):
+        if self.in_link:
+            self.links[-1][1] += data
+        if self.in_title:
+            self.title += data
+        elif not self.inside:
+            self.parts.append(data)
+
+    def text(self):
+        """One line per paragraph, without empty lines."""
+        lines = (" ".join(line.split()) for line in "".join(self.parts).split("\n"))
+        return "\n".join(line for line in lines if line)
 
 
-def read(url, drop="script|style|noscript|svg|nav|footer|head"):
-    """(html, final url, title, text) of one page, with Chrome if there is almost no text."""
+def read(url, drop=MENUS):
+    """(page, final url, text), with Chrome if there is almost no text."""
     try:
-        page, final_url = fetch(url)
+        source, final_url = fetch(url)
     except TimeoutError:
-        page, final_url = fetch(url, timeout=30)  # slow website: one more try
-    title, text = to_text(page, drop)
-    if page and len(text) < FEW_LETTERS:
-        page = render(final_url) or page
-        title, text = to_text(page, drop)
-    if len(text) < 2000 and BLOCKED.search(title + " " + text):
+        source, final_url = fetch(url, timeout=30)  # slow website: one more try
+    page = Page(source, drop)
+    if source and len(page.text()) < FEW_LETTERS:
+        page = Page(render(final_url) or source, drop)
+    text = page.text()
+    if len(text) < 2000 and any(words in f"{page.title} {text}".lower() for words in BLOCKED):
         raise PermissionError("page says that the crawler is blocked")
-    return page, final_url, title, text
+    return page, final_url, text
 
 
-def links(page, base):
+def own_links(page, base):
     """(url, link text) of all links to the same website."""
     host = urllib.parse.urlparse(base).netloc.removeprefix("www.")
-    for href, label in re.findall(r'(?is)<a\b[^>]*href="([^"#]+)[^"]*"[^>]*>(.*?)</a>', page):
-        url = urllib.parse.urljoin(base, html.unescape(href.strip()))
+    for href, label in page.links:
+        url = urllib.parse.urldefrag(urllib.parse.urljoin(base, href)).url
         if url.startswith("http") and urllib.parse.urlparse(url).netloc.removeprefix("www.") == host:
-            yield url, re.sub(r"<[^>]+>", " ", label)
+            yield url, label
 
 
-def sitemap(root, robots_text):
+def sitemap(root, robots):
     """Pages about the services from the sitemap: finds what the menu does not show."""
-    queue, found = re.findall(r"(?im)^sitemap:\s*(\S+)", robots_text)[:2] or [root + "/sitemap.xml"], []
+    queue, found = (robots.site_maps() or [])[:2] or [root + "/sitemap.xml"], []
     for _ in range(5):
         if not queue:
             break
         try:
             with open_url(queue.pop(0), 8) as response:
-                urls = re.findall(
-                    r"<loc>\s*(?:<!\[CDATA\[)?\s*([^<\]\s]+)", response.read(3_000_000).decode("utf-8", "replace")
-                )
+                tree = xml.etree.ElementTree.fromstring(response.read(3_000_000))
         except Exception:
             continue
-        queue += [url for url in urls if ".xml" in url and not re.search(r"image|video|author|tag", url)]
-        found += [url for url in urls if ".xml" not in url and BEST_LINK.search(urllib.parse.urlparse(url).path)]
-    return [html.unescape(url) for url in found if not BAD_LINK.search(url)][:MAX_PAGES]
+        urls = [entry.text.strip() for entry in tree.iter() if entry.tag.endswith("}loc") and entry.text]
+        queue += [url for url in urls if ".xml" in url and not has_word(url, ("image", "video", "author", "tag"))]
+        found += [url for url in urls if ".xml" not in url and has_word(urllib.parse.urlparse(url).path, SERVICE_LINK)]
+    return [url for url in found if not is_useless(url)][:MAX_PAGES]
 
 
 def crawl(site, start_urls, aliases):
     """`aliases` are the names of the city: a chain has pages for many cities, those of this city come first."""
-    robots, robots_text = {}, {}
+    robots = {}
 
     def allowed(url):
         root = "{0.scheme}://{0.netloc}".format(urllib.parse.urlparse(url))
         if root not in robots:
-            parser, robots_text[root] = urllib.robotparser.RobotFileParser(), ""
+            parser = urllib.robotparser.RobotFileParser()
             try:
                 with open_url(root + "/robots.txt", 8) as response:
-                    robots_text[root] = response.read(200_000).decode("utf-8", "replace")
-            except Exception as error:
-                robots_text[root] = f"# not available: {error}"
-            parser.parse(robots_text[root].splitlines())
+                    parser.parse(response.read(200_000).decode("utf-8", "replace").splitlines())
+            except Exception:
+                parser.parse([])  # no robots.txt: everything is allowed
             robots[root] = parser
         return robots[root].can_fetch(AGENT, url)
 
     # (order, url): pages from the search, homepage, best links, other links
-    queue: list[tuple[float, str]] = [(0.0, url) for url in dict.fromkeys(start_urls) if not BAD_LINK.search(url)][:4]
+    queue: list[tuple[float, str]] = [(0.0, url) for url in dict.fromkeys(start_urls) if not is_useless(url)][:4]
     queue.append((1, "{0.scheme}://{0.netloc}/".format(urllib.parse.urlparse(start_urls[0]))))
     seen, pages, contact, errors, used_sitemap = set(), [], [], [], False
     contact_links = {}
@@ -197,36 +251,36 @@ def crawl(site, start_urls, aliases):
             errors.append(f"{url}: blocked by robots.txt")
             continue
         try:
-            page, final_url, title, text = read(url)
+            page, final_url, text = read(url)
         except Exception as error:
             errors.append(f"{url}: {error}")
             continue
         seen.add(final_url.rstrip("/"))
         if len(text) > 100 and text not in [p["text"] for p in pages]:
-            pages.append({"url": final_url, "title": title, "text": text})
-        for link, label in links(page, final_url):
+            pages.append({"url": final_url, "title": page.title.strip(), "text": text})
+        for link, label in own_links(page, final_url):
             words = urllib.parse.urlparse(link).path + " " + label
-            if CONTACT_LINK.search(words) and not re.search(r"\.(pdf|jpe?g|png)$", link, re.I):
-                contact_links.setdefault(link, not re.search("impressum|imprint", words, re.I))
-            if link.rstrip("/") not in seen and not BAD_LINK.search(link):
+            if has_word(words, CONTACT_LINK) and not link.lower().endswith(FILES):
+                contact_links.setdefault(link, not has_word(words, IMPRINT_LINK))
+            if link.rstrip("/") not in seen and not is_useless(link):
                 here = any(name in words.lower() for name in aliases)
-                if BEST_LINK.search(words):
+                if has_word(words, SERVICE_LINK):
                     queue.append((1.5 if here else 2, link))
-                elif here and CONTACT_LINK.search(words):
+                elif here and has_word(words, CONTACT_LINK):
                     queue.append((2, link))
-                elif GOOD_LINK.search(words):
+                elif has_word(words, OTHER_LINK):
                     queue.append((3, link))
         if not used_sitemap:
             used_sitemap = True
             root = "{0.scheme}://{0.netloc}".format(urllib.parse.urlparse(final_url))
             allowed(final_url)
-            queue += [(2, link) for link in sitemap(root, robots_text[root]) if link.rstrip("/") not in seen]
+            queue += [(2, link) for link in sitemap(root, robots[root]) if link.rstrip("/") not in seen]
         time.sleep(WAIT_SECONDS)
-    # Address and phone: the rules do not read these pages
+    # Address and phone: no services are read from these pages
     for link in sorted(contact_links, key=lambda link: contact_links[link])[:3]:
         if allowed(link):
             try:
-                _, final_url, _, text = read(link, "script|style|noscript|svg|nav|head")
+                _, final_url, text = read(link, drop=["nav"])
                 contact.append({"url": final_url, "text": text})
             except Exception as error:
                 errors.append(f"{link}: {error}")

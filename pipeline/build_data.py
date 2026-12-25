@@ -1,18 +1,21 @@
-"""Build data/providers.json: reviewed base table + website features (regex) + coordinates.
+"""Build data/providers.json from the tables of the reviewer, and check every quote.
+
+providers_base.csv has one line per address, features.csv one line per service with the sentence that names it. A quote
+that is not on the saved page is reported, so the reviewer cannot invent one.
 
 Usage: python build_data.py pages
 """
 
 import csv
 import json
-import re
 import sys
 import time
+import unicodedata
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
-import rules
+from search import host, is_third_party
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 LANGUAGES = ("de", "en", "vi")
@@ -20,14 +23,14 @@ LANGUAGES = ("de", "en", "vi")
 COUNTRIES = {"DE": ("Deutschland", 5, "EUR"), "AT": ("Österreich", 4, "EUR"), "CH": ("Schweiz", 4, "CHF")}
 REVIEW = {
     "reviewer": "Claude Opus 5.6 (AI model)",
-    "method": "read the website text, no phone calls",
+    "method": "read the website text, profiles on booking portals and Google reviews, no phone calls",
     "details": "README.md",
 }
 
 
 def geocode(row, cache):
     """Address -> coordinates with OpenStreetMap Nominatim (at most 1 request per second)."""
-    street = re.sub(r",.*", "", row["street"])
+    street = row["street"].split(",")[0]
     key = f"{street}, {row['postcode']} {row['city']}"
     if key not in cache:
         query = urllib.parse.urlencode(
@@ -66,39 +69,60 @@ def translated(text, translations):
     return {language: translations.get(text, {}).get(language) or text for language in LANGUAGES} if text else None
 
 
-def on_website(quote, url, pages):
-    """Is the quote of the reviewer really on this page? Line breaks do not matter, " … " stands for left out text."""
-    texts = [rules.clean(page["title"] + "\n" + page["text"]) for page in pages if page["url"] == url]
-    parts = [" ".join(part.split()) for part in quote.split(" … ")]
-    return any(all(part in " ".join(text.split()) for part in parts) for text in texts)
+def clean(text):
+    """One line without invisible hyphens and spaces: they split words such as Körper-zusammensetzung.
+    Some websites write "ü" as "u" plus two dots: NFC makes one letter of it."""
+    for invisible in "\u00ad\u200b\u200c\u200d\ufeff":
+        text = text.replace(invisible, "")
+    return " ".join(unicodedata.normalize("NFC", text).split())
+
+
+def read_pages(folder, site, region):
+    """{url: page} of everything saved about a provider: its website, profiles on portals and Google reviews.
+    A chain is saved in several cities, and a page can be missing in one of them."""
+    pages = {}
+    for file in [*sorted(folder.glob(f"*/{site}.json")), folder / region / "_third_party.json"]:
+        if file.exists():
+            for page in json.loads(file.read_text("utf-8"))["pages"]:
+                pages.setdefault(page["url"], {**page, "text": clean(page["title"] + " " + page["text"])})
+    return pages
+
+
+def has_quote(page, quote):
+    """Is the quote really on this page? " … " stands for left out text."""
+    return bool(page) and all(part in page["text"] for part in clean(quote).split(" … "))
 
 
 def page_of(quote, pages):
     """Address of the first page with this quote, or None."""
-    return next((page["url"] for page in pages if on_website(quote, page["url"], pages)), None)
+    return next((url for url, page in pages.items() if has_quote(page, quote)), None)
 
 
-def evidence(row):
-    """The sentence that proves the offer, chosen by the reviewer. For DEXA with the words the app marks."""
-    patterns = (rules.DEXA, rules.BODY_COMPOSITION) if row["category"] == "dexa" else ()
-    words = [word for pattern in patterns for _, word in rules.matches(row["quote"], pattern)]
-    return {"quote": row["quote"], "url": row["source_url"], "words": list(dict.fromkeys(words))}
+def proof(quote, url, words, pages):
+    """A sentence with its source. The app marks the words in it."""
+    site = host(url)
+    source = "review" if site == "google.com" else "profile" if is_third_party(site) else "website"
+    entry = {"quote": clean(quote), "url": url, "words": words.split(" | ") if words else [], "source": source}
+    return entry | {key: value for key, value in pages.get(url, {}).items() if key == "date"}  # reviews and posts
 
 
-def build(row, pages, position, translations):
-    """One entry of providers.json. The reviewer decides the status, the rules find the features."""
-    category = row["category"]
-    answer = (rules.dexa if category == "dexa" else rules.blood)(pages)[0]
-    # A chain or a big website: only the pages that describe the offer of this location
-    own_pages = [page for page in pages if re.search(row["feature_pages"], page["url"])]
+def features_of(row, table, pages):
+    """The services that the reviewer found for this address. No location in features.csv means all of the chain."""
     found = [
-        {"id": name, **proof}
-        for name, proof in rules.features(own_pages, category).items()
-        if name != "referral_needed"
+        {"id": line["feature"], **proof(line["quote"], line["url"], line["words"], pages)}
+        for line in table
+        if (line["site"], line["category"]) == (row["site"], row["category"])
+        and (not line["locations"] or row["id"] in line["locations"].split(" | "))
     ]
-    if category == "blood" and row["referral_needed"] == "no":  # decided by the reviewer, not by the rules
+    if row["category"] == "blood" and row["referral_needed"] == "no":
         quote = row["referral_quote"]
-        found.append({"id": "no_referral", "quote": quote, "url": page_of(quote, pages), "words": [quote]})
+        found.append({"id": "no_referral", **proof(quote, page_of(quote, pages) or "", quote, pages)})
+    return found
+
+
+def build(row, features, pages, position, translations):
+    """One entry of providers.json."""
+    category = row["category"]
     return {
         "id": row["id"],
         "name": row["name"],
@@ -117,7 +141,6 @@ def build(row, pages, position, translations):
                 "category": category,
                 "type": "body_composition" if category == "dexa" else "blood_test_self_pay",
                 "status": row["status"],  # confirmed / unconfirmed, decided by the reviewer
-                "rule_answer": answer,  # yes / check / no, decided by the regex rules
                 "self_pay": row["self_pay"],  # yes / no / unclear
                 "referral_needed": row["referral_needed"],  # yes / no / not_mentioned
                 "referral_quote": row["referral_quote"] or None,  # the sentence that says yes or no
@@ -126,8 +149,8 @@ def build(row, pages, position, translations):
                     "from": float(row["price_from"]) if row["price_from"] else None,
                     "currency": COUNTRIES[row["country"]][2],
                 },
-                "features": found,
-                "evidence": evidence(row),
+                "features": features,
+                "evidence": proof(row["quote"], row["source_url"], row["quote_words"], pages),
             }
         ],
         "hint": translated(row["hint"], translations),
@@ -137,11 +160,11 @@ def build(row, pages, position, translations):
 
 
 def problems(providers, known_features, cities, translations):
-    """Data checks: missing values, wrong coordinates, duplicates, missing translations."""
+    """Data checks: missing values, wrong coordinates, duplicates, missing translations, quotes without marked words."""
     seen = {}
     for p in providers:
         a, where = p["address"], p["location"]
-        if not (a["street"] and re.fullmatch(rf"\d{{{COUNTRIES[a['country']][1]}}}", a["postcode"])):
+        if not (a["street"] and a["postcode"].isdigit() and len(a["postcode"]) == COUNTRIES[a["country"]][1]):
             yield f"{p['id']}: address incomplete"
         bounds = cities[p["region"]]["bounds"] if p["region"] in cities else {}
         if not where or not bounds or not all(low <= where[k] <= high for k, (low, high) in bounds.items()):
@@ -150,21 +173,28 @@ def problems(providers, known_features, cities, translations):
             if text and not all(translations.get(text["de"], {}).get(language) for language in LANGUAGES[1:]):
                 yield f"{p['id']}: translation missing: {text['de']}"
         for service in p["services"]:
-            key = (re.sub(r"\W|str(aße|\.)?", "", a["street"].lower()), a["postcode"], service["category"])
+            street = "".join(letter for letter in a["street"].lower().replace("straße", "str") if letter.isalnum())
+            key = (street, a["postcode"], service["category"])
             if key in seen:
                 yield f"{p['id']}: same address and category as {seen[key]}, duplicate?"
             seen[key] = p["id"]
-            if service["status"] == "confirmed" and service["rule_answer"] != "yes":
-                yield f"{p['id']}: confirmed by the reviewer, but the rules say {service['rule_answer']}"
-            if service["category"] == "dexa" and service["status"] == "confirmed":
-                quote = service["evidence"]["quote"]
-                if not (rules.DEXA.search(quote) and rules.BODY_COMPOSITION.search(quote)):
-                    yield f"{p['id']}: the quote does not name both DEXA and fat, muscle or body composition"
+            evidence = service["evidence"]
+            if service["category"] == "dexa" and service["status"] == "confirmed" and len(evidence["words"]) < 2:
+                yield f"{p['id']}: mark the device and what it measures (fat, muscle) in the quote"
+            ids = [feature["id"] for feature in service["features"]]
+            if len(ids) != len(set(ids)) or not known_features[service["category"]].issuperset(ids):
+                yield f"{p['id']}: unknown or repeated service in {ids}"
+            for entry in [evidence, *service["features"]]:
+                if any(word not in entry["quote"] for word in entry["words"]):
+                    yield f"{p['id']}: marked words are not in the quote: {entry['quote'][:60]}"
             for feature in service["features"]:
-                if feature["id"] not in known_features:
-                    yield f"{p['id']}: unknown feature {feature['id']}"
                 if not feature["words"]:
-                    yield f"{p['id']}: quote without matched words: {feature['quote'][:60]}"
+                    yield f"{p['id']}: no marked words: {feature['quote'][:60]}"
+
+
+def read_table(name):
+    with (DATA / name).open(encoding="utf-8") as file:
+        return list(csv.DictReader(file))
 
 
 def main():
@@ -172,27 +202,35 @@ def main():
     cache_file = DATA / "geocache.json"
     cache = json.loads(cache_file.read_text("utf-8")) if cache_file.exists() else {}
     catalog = json.loads((DATA / "catalog.json").read_text("utf-8"))
-    with (DATA / "translations.csv").open(encoding="utf-8") as file:
-        translations = {row["de"]: row for row in csv.DictReader(file)}
-    providers = []
-    with (DATA / "providers_base.csv").open(encoding="utf-8") as file:
-        for row in csv.DictReader(file):
-            pages = json.loads((crawled / row["region"] / f"{row['site']}.json").read_text("utf-8"))["pages"]
-            if not on_website(row["quote"], row["source_url"], pages):
-                print(f"look: {row['id']}: the quote is not on {row['source_url']}")
-            if (row["referral_needed"] == "not_mentioned") == bool(row["referral_quote"]):
-                print(f"look: {row['id']}: a referral answer needs a quote, and only then")
-            elif row["referral_quote"] and not page_of(row["referral_quote"], pages):
-                print(f"look: {row['id']}: the referral quote is not on the website")
-            position = geocode(row, cache)
-            if position and position["postcode"] != row["postcode"]:
-                print(f"look: {row['id']}: postcode {row['postcode']}, map says {position['postcode']}")
-            if position and not position["house_number"]:
-                print(f"look: {row['id']}: house number not found, position is only the street")
-            providers.append(build(row, pages, position, translations))
+    translations = {row["de"]: row for row in read_table("translations.csv")}
+    base, table, providers = read_table("providers_base.csv"), read_table("features.csv"), []
+    for row in base:
+        pages = read_pages(crawled, row["site"], row["region"])
+        if not has_quote(pages.get(row["source_url"]), row["quote"]):
+            print(f"look: {row['id']}: the quote is not on {row['source_url']}")
+        if (row["referral_needed"] == "not_mentioned") == bool(row["referral_quote"]):
+            print(f"look: {row['id']}: a referral answer needs a quote, and only then")
+        elif row["referral_quote"] and not page_of(row["referral_quote"], pages):
+            print(f"look: {row['id']}: the referral quote is not on a saved page")
+        features = features_of(row, table, pages)
+        for feature in features:
+            if not has_quote(pages.get(feature["url"]), feature["quote"]):
+                print(f"look: {row['id']}: the quote for {feature['id']} is not on {feature['url']}")
+        position = geocode(row, cache)
+        if position and position["postcode"] != row["postcode"]:
+            print(f"look: {row['id']}: postcode {row['postcode']}, map says {position['postcode']}")
+        if position and not position["house_number"]:
+            print(f"look: {row['id']}: house number not found, position is only the street")
+        providers.append(build(row, features, pages, position, translations))
+    for line in table:
+        ids = {row["id"] for row in base if (row["site"], row["category"]) == (line["site"], line["category"])}
+        if not ids or not ids.issuperset(line["locations"].split(" | ") if line["locations"] else []):
+            print(f"look: features.csv: no provider for {line['site']} {line['category']} {line['locations']}")
     cache_file.write_text(json.dumps(cache, ensure_ascii=False, indent=1), "utf-8")
-    features, cities = {f["id"] for f in catalog["features"]}, {c["id"]: c for c in catalog["cities"]}
-    for problem in problems(providers, features, cities, translations):
+    features = {
+        c["id"]: {f["id"] for f in catalog["features"] if f["category"] == c["id"]} for c in catalog["categories"]
+    }
+    for problem in problems(providers, features, {c["id"]: c for c in catalog["cities"]}, translations):
         print("look:", problem)
     text = json.dumps({"review": REVIEW, "providers": providers}, ensure_ascii=False, indent=1)
     (DATA / "providers.json").write_text(text, "utf-8")

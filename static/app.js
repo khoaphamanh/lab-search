@@ -1,4 +1,4 @@
-import { $, el, getJson, link } from "./dom.js";
+import { $, el, getJson, hostOf, link } from "./dom.js";
 import { formatDate, language, pick, setLanguage, t, translatePage } from "./i18n.js";
 import { initPanelWidth } from "./panel.js";
 import { quoteBlock } from "./quote.js";
@@ -33,7 +33,9 @@ function fits(service) {
     && (state.unconfirmed || service.status === "confirmed")
     && [...state.features].every((id) => ids.has(id));
 }
-const visible = () => providers.filter((p) => p.region === state.city.id && p.services.some(fits));
+/** From A to Z in the chosen language, "Wien 2" before "Wien 10". */
+const byName = (a, b) => a.name.localeCompare(b.name, language(), { numeric: true });
+const visible = () => providers.filter((p) => p.region === state.city.id && p.services.some(fits)).sort(byName);
 /** The service that decides colour and details: the one that fits the filter. */
 const mainService = (p) => p.services.find(fits) || p.services[0];
 
@@ -70,15 +72,18 @@ function drawTabs() {
 function drawFilters() {
   $("city").replaceChildren(...catalog.cities.map((city) =>
     el("option", { value: city.id, textContent: pick(city.label), selected: city === state.city })));
-  if (!state.category) {
-    $("features").replaceChildren(el("p", { className: "note", textContent: t("chooseCategory") }));
+  const category = catalog.categories.find((c) => c.id === state.category);
+  // What am I looking for with this choice?
+  const about = el("p", { className: "note", textContent: category ? pick(category.description) : t("aboutAll") });
+  if (!category) {
+    $("features").replaceChildren(about);
     return;
   }
   const inGroup = (id) => catalog.features.filter((f) => f.category === state.category && f.group === id);
   const groups = catalog.groups.filter((group) => group.category === state.category).map((group) =>
     el("fieldset", {}, el("legend", { textContent: pick(group.label) }), ...inGroup(group.id).map((f) => checkbox(f))));
   // A feature without a group is important: always visible, above the groups
-  $("features").replaceChildren(...inGroup(null).map((f) => checkbox(f, "switch")),
+  $("features").replaceChildren(about, ...inGroup(null).map((f) => checkbox(f, "switch")),
     el("details", { open: state.features.size > 0 }, el("summary", {}, t("moreFilters"), el("b", { id: "chosen" })), ...groups));
 }
 
@@ -206,10 +211,12 @@ function detail(p) {
   const confirmed = service.status === "confirmed";
   const phone = p.contact.phone;
   const referral = { yes: t("needed"), no: t("notNeeded") }[service.referral_needed] || t("notMentioned")[service.category];
+  const { source } = service.evidence;
   // The most important question about DEXA: does it also measure fat and muscle, or only the bones?
-  const proof = service.category === "dexa" ? [
-    el("h3", { textContent: t(confirmed ? "proofTitle" : "whatItSays") }),
-    el("p", { className: "fine", textContent: t(confirmed ? "proofConfirmed" : "proofUnconfirmed") }),
+  // For a blood test the sentence is only shown if it is not from the website of the provider.
+  const proof = service.category === "dexa" || source !== "website" ? [
+    el("h3", { textContent: confirmed ? t("proofTitle")[service.category] : t("whatItSays") }),
+    el("p", { className: "fine", textContent: t(!confirmed ? "proofUnconfirmed" : { website: "proofConfirmed", profile: "proofProfile", review: "proofReview" }[source]) }),
     quoteBlock(service.evidence),
   ] : [];
 
@@ -218,13 +225,13 @@ function detail(p) {
       el("button", { type: "button", className: "back", onclick: backToList }, el("span", { className: "arrow", ariaHidden: "true" }), t("back"))),
     el("div", { className: "tags" },
       el("em", { className: `tag ${service.category}`, textContent: pick(category.service_label) }),
-      el("em", { className: `tag ${confirmed ? "ok" : "open"}`, textContent: t(confirmed ? "confirmed" : "unconfirmed") })),
+      el("em", { className: `tag ${confirmed ? "ok" : "open"}`, textContent: confirmed ? t("confirmed")[source] : t("unconfirmed") })),
     el("h2", { textContent: p.name }),
     el("p", { className: "address", textContent: address(p) }),
     el("div", { className: "actions" },
-      phone && el("a", { href: `tel:${phone.replace(/[^\d+]/g, "")}` }, el("b", { textContent: t("call") }), el("small", { textContent: phone })),
+      phone && el("a", { href: `tel:${[...phone].filter((character) => "+0123456789".includes(character)).join("")}` }, el("b", { textContent: t("call") }), el("small", { textContent: phone })),
       el("a", { href: p.contact.website, target: "_blank", rel: "noopener" },
-        el("b", { textContent: t("openWebsite") }), el("small", { textContent: new URL(p.contact.website).hostname.replace(/^www\./, "") }))),
+        el("b", { textContent: t("openWebsite") }), el("small", { textContent: hostOf(p.contact.website) }))),
     p.hint && el("p", { className: "hint" }, el("b", { textContent: t("goodToKnow") }), pick(p.hint)),
     el("dl", {},
       row(t("price"), pick(service.price.text) || t("noPrice")),
@@ -237,7 +244,7 @@ function detail(p) {
         el("li", {}, el("details", {}, el("summary", { textContent: labels.get(f.id) }), quoteBlock(f)))))
       : el("p", { className: "fine", textContent: t("nothingFound") }),
     el("p", { className: "fine", textContent: t("missing") }),
-    el("p", { className: "fine" }, `${t("updatedOn")} ${formatDate(p.checked_on)}. `, link(p.source_url, t("checkedPage"))),
+    el("p", { className: "fine" }, `${t("updatedOn")} ${formatDate(p.checked_on)}. `, link(service.evidence.url, t("checkedPage"))),
   ].filter(Boolean);
 }
 

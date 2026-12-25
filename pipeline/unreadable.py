@@ -5,29 +5,33 @@ Usage: python unreadable.py pages list     writes data/unreadable.csv: every suc
 
 "list" also writes manual.txt, if there is none yet: one line "URL: https://..." for each probable provider.
 A person opens the page in the browser and pastes its text below that line. More pages: add more "URL:" lines.
+A post on another website, such as Instagram, also needs the city and the date: "URL: https://... wien 2026-05-31".
 """
 
 import csv
 import json
-import re
 import sys
-import urllib.parse
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+from search import ROOT, host, is_third_party
+
 MANUAL = ROOT / "manual.txt"
 HEADER = "# Open each page in the browser, copy its text (Ctrl+A, Ctrl+C) and paste it below its URL line.\n"
 FEW_LETTERS = 600  # less text than this on the whole website: probably built with JavaScript
-# (pattern in the error, who is the reason, explanation). The first hit counts.
+# (texts in the error, who is the reason, explanation). The first hit counts.
 REASONS = [
-    (r"robots\.txt", "crawler not allowed", "robots.txt forbids it, we respect that"),
-    (r"page says that", "crawler blocked", "the website refuses programs, a browser works"),
-    (r"HTTP Error (401|403|405|406|429|451)", "crawler blocked", "the website refuses programs, a browser works"),
-    (r"CERTIFICATE|certificate", "website broken", "the security certificate is wrong or expired"),
-    (r"nodename nor servname|Name or service", "website broken", "the domain does not exist"),
-    (r"HTTP Error (404|410)", "website broken", "the page does not exist any more"),
-    (r"HTTP Error 5\d\d|refused|reset|EOF|SSL", "website broken", "the server answers with an error"),
-    (r"timed out", "no answer", "the server did not answer in time"),
+    (["robots.txt"], "crawler not allowed", "robots.txt forbids it, we respect that"),
+    (["page says that"], "crawler blocked", "the website refuses programs, a browser works"),
+    (
+        [f"HTTP Error {code}" for code in (401, 403, 405, 406, 429, 451)],
+        "crawler blocked",
+        "the website refuses programs, a browser works",
+    ),
+    (["CERTIFICATE", "certificate"], "website broken", "the security certificate is wrong or expired"),
+    (["nodename nor servname", "Name or service"], "website broken", "the domain does not exist"),
+    (["HTTP Error 404", "HTTP Error 410"], "website broken", "the page does not exist any more"),
+    (["HTTP Error 5", "refused", "reset", "EOF", "SSL"], "website broken", "the server answers with an error"),
+    (["timed out"], "no answer", "the server did not answer in time"),
 ]
 
 
@@ -38,8 +42,8 @@ def reason(site):
         return None
     errors = " ".join(site["errors"])
     if not site["pages"]:
-        for pattern, who, why in REASONS:
-            if re.search(pattern, errors):
+        for texts, who, why in REASONS:
+            if any(text in errors for text in texts):
                 return who, why
     return "crawler too simple", "almost no text without JavaScript, or only a PDF or an image"
 
@@ -71,26 +75,37 @@ def write_list(pages):
         print(len(blocks), "probable providers written to manual.txt")
 
 
-def website(url):
-    return re.sub(r"^www\.", "", urllib.parse.urlparse(url).netloc.lower())
+def saved_files(pages, url, place):
+    """Where the text belongs. A chain stands in several cities, e.g. pages/muenchen and pages/hannover."""
+    if is_third_party(host(url)):
+        return [pages / place[0] / "_third_party.json"] if len(place) == 2 and (pages / place[0]).is_dir() else []
+    return sorted(pages.glob(f"*/{host(url)}.json"))
 
 
 def import_texts(pages):
-    text = re.sub(r"(?m)^# .*\n?", "", MANUAL.read_text("utf-8"))
-    parts = re.split(r"(?m)^URL:\s*(\S+)[^\n]*\n", text)
-    for url, copied in zip(parts[1::2], parts[2::2], strict=True):
-        if not copied.strip():
+    copies, lines = [], []
+    for line in MANUAL.read_text("utf-8").splitlines():
+        if line.startswith("URL:"):
+            lines = []
+            copies.append((*line.removeprefix("URL:").split(maxsplit=1), lines))
+        elif not line.startswith("# "):
+            lines.append(line)
+    for url, *place, lines in copies:
+        copied = "\n".join(lines).strip()
+        if not copied:
             continue
-        # A chain stands in several cities, e.g. pages/muenchen and pages/hannover
-        targets = sorted(pages.glob(f"*/{website(url)}.json"))
+        place = place[0].split() if place else []
+        page = {"url": url, "title": "", "text": copied, "source": "copied by hand"}
+        targets = saved_files(pages, url, place)
         if not targets:
-            print(f"look: no website in pages/ belongs to {url}")
+            print(f"look: no website in pages/ belongs to {url}, or its city and date are missing")
         for target in targets:
-            site = json.loads(target.read_text("utf-8"))
-            site["pages"] = [page for page in site["pages"] if page["url"] != url]
-            site["pages"].append({"url": url, "title": "", "text": copied.strip(), "source": "copied by hand"})
+            new = {"site": target.stem, "pages": []}
+            site = json.loads(target.read_text("utf-8")) if target.exists() else new
+            date = {"date": place[1]} if target.stem == "_third_party" else {}
+            site["pages"] = [old for old in site["pages"] if old["url"] != url] + [page | date]
             target.write_text(json.dumps(site, ensure_ascii=False, indent=1), "utf-8")
-            print(target.parent.name, target.stem, len(copied.strip()), "letters added")
+            print(target.parent.name, target.stem, len(copied), "letters added")
 
 
 def main():

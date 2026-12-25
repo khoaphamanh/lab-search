@@ -2,14 +2,13 @@
 
 Needs SERPER_API_KEY in the environment or in .env. Only the person who collects the data needs a key, not the users
 of the app. Every answer is saved in search/<city>/, so a second run costs nothing.
-A hit is only a candidate. Whether it offers the service is decided on its own website (crawl.py, rules.py, review).
+A hit is only a candidate. Whether it offers the service is decided by the reviewer, who reads its website.
 Adds the tips in data/leads.csv and writes data/candidates.csv, one line per website and region.
 """
 
 import csv
 import json
 import os
-import re
 import sys
 import urllib.parse
 import urllib.request
@@ -50,28 +49,29 @@ WEB_QUERIES = [
     "großes Blutbild Selbstzahler {city} Praxis Kosten",
     "Labor Wunschleistung Selbstauftrag Blutentnahme {city}",
 ]
-# Third parties: they never prove an offer, and their pages are not crawled
-NOT_A_PROVIDER = re.compile(
-    r"(^|\.)(doctolib|jameda|sanego|google|facebook|instagram|linkedin|youtube|tiktok|reddit|gutefrage|wikipedia|yelp"
-    r"|gelbeseiten|dasoertliche|11880|arzt-auskunft|onmeda|netdoktor|apotheken-umschau|kaufda|stepstone|indeed|amazon"
-    r"|blutwerte-vergleich|longevityoffice|tagesspiegel|test|tip-berlin|berlin|kvberlin|focus|trustpilot|eterno"
-    r"|check24|verivox|kununu|arzttermine|meinestadt|golocal|cylex|treatwell|groupon|quora|researchgate|pinterest"
-    r"|docfinder|herold|kurier|krone|derstandard|oe24|heute|gesund|geizhals|local|search|onedoc|comparis|moneyland|medicosearch"
-    r"|deindoktor|20min|blick|nzz|tagesanzeiger|srf|orf)"
-    r"\.(de|at|ch|com|org|net|health|info)$"
-)
+# Portals, magazines and shops: not providers, so they are no candidates. third_party.py reads what portals say.
+THIRD_PARTIES = frozenset((ROOT / "data/third_parties.txt").read_text("utf-8").split())
+ENDINGS = ("de", "at", "ch", "com", "org", "net", "health", "info")
+
+
+def is_third_party(site):
+    """True for doctolib.de and www.doctolib.de, but not for the website kv-doctolib.de."""
+    *_, name, ending = ["", *site.split(".")]
+    return name in THIRD_PARTIES and ending in ENDINGS
 
 
 def api_key():
     env = ROOT / ".env"
-    saved = re.search(r"SERPER_API_KEY=(\S+)", env.read_text("utf-8")) if env.exists() else None
-    key = os.environ.get("SERPER_API_KEY") or (saved and saved[1])
+    lines = env.read_text("utf-8").splitlines() if env.exists() else []
+    saved = [line.partition("=")[2].strip() for line in lines if line.startswith("SERPER_API_KEY=")]
+    key = os.environ.get("SERPER_API_KEY") or (saved and saved[0])
     return key or sys.exit("SERPER_API_KEY is missing: put it into .env")
 
 
 def ask(kind, body, folder):
     """One Serper request, or the saved answer of an earlier run."""
-    name = re.sub(r"\W+", "_", " ".join(str(value) for key, value in body.items() if key != "gl").lower())
+    words = " ".join(str(value) for key, value in body.items() if key != "gl").lower()
+    name = "_".join("".join(letter if letter.isalnum() or letter == "_" else " " for letter in words).split())
     file = folder / f"{kind}_{name}.json"
     if not file.exists():
         spent = sum(json.loads(f.read_text("utf-8")).get("credits", 0) for f in folder.glob("*.json"))
@@ -126,7 +126,7 @@ def main():
                 if not inside:
                     continue
                 site = host(place.get("website"))
-                if not site or NOT_A_PROVIDER.search(site):
+                if not site or is_third_party(site):
                     no_website[place["title"], place.get("address", "")] = query
                     continue
                 entry = sites.setdefault(site, {"places": {}, "urls": [], "queries": []})
@@ -139,13 +139,13 @@ def main():
             body = {"gl": gl, "q": query, "location": f"{city['label']['en']}, {country}"}
             for hit in ask("search", {**body, "page": page}, folder).get("organic", []):
                 site = host(hit["link"])
-                if NOT_A_PROVIDER.search(site):
+                if is_third_party(site):
                     continue
                 entry = sites.setdefault(site, {"places": {}, "urls": [], "queries": []})
                 entry["urls"].insert(0, hit["link"])  # the page that names the service is the best start
                 entry["queries"].append("web: " + query)
 
-    # Tips from third parties or a manual search: only a start address, the own website decides
+    # Tips from third parties or a manual search: only a start address for the crawler
     with (ROOT / "data/leads.csv").open(encoding="utf-8") as file:
         for lead in csv.DictReader(file):
             if lead["region"] == city["id"]:

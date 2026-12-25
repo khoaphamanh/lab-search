@@ -922,5 +922,11 @@
   "lng": 9.742843,
   "postcode": "30159",
   "house_number": "10"
+ },
+ "Gottfried-Keller-Strasse 7, 8001 Zürich": {
+  "lat": 47.366441,
+  "lng": 8.547436,
+  "postcode": "8001",
+  "house_number": "7"
  }
 }
