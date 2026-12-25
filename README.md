@@ -2,6 +2,10 @@
 
 A map of practices and labs that offer a **DEXA body composition scan** or a **blood test for self-payers**. Regions: Berlin, Munich and Hanover, Vienna and Salzburg, Zurich and Bern.
 
+![The app with the filters and the list on the left and the map of Berlin on the right](docs/screenshots/overview.jpg)
+
+Blue markers (D) are DEXA providers, red markers (B) are blood labs. A number stands for several addresses close together. More pictures: [Features](#features).
+
 ## Start
 
 You need [uv](https://docs.astral.sh/uv/). It sets up Python and the `.venv` environment on the first start.
@@ -121,10 +125,17 @@ All 1182 readable websites, answer of the rules against decision of the reviewer
 
 ## Features
 
-- Filters for city, category, referral and single services. The number on each category is the number of addresses.
-- Coloured markers with clustering. Unconfirmed providers are striped and hidden at first.
-- Details with phone, website, price, referral and quotes. The source link highlights the words on the website, if the browser supports it.
-- English, German and Vietnamese, light and dark mode, for desktop and phone. Quotes stay in the language of the website.
+**Filter by city, category, referral and single services.** The number on each category is the number of addresses. In this example, only blood labs in Zurich that test the thyroid are left. Unconfirmed providers are hidden at first. If you switch them on, their markers are striped.
+
+![Filters for blood labs in Zurich, with the thyroid test selected and one striped marker on the map](docs/screenshots/filters.jpg)
+
+**See the details and the proof.** Click a marker or a list entry for phone, website, price and referral. For DEXA, the app shows the sentence that names both DEXA and body fat or muscle. The source link highlights the words on the website, if the browser supports it. Quotes stay in the language of the website.
+
+![Details of a DEXA provider in Vienna, with the words DEXA and Körperfett marked in the quote](docs/screenshots/dexa-details.jpg)
+
+**Use it on the phone, in light or dark mode.** The app is available in English, German and Vietnamese. A marker with two colours stands for DEXA providers and blood labs close together.
+
+<img src="docs/screenshots/phone.jpg" width="560" alt="The app on a phone: list in light mode, details in dark mode">
 
 ## Data model
 
