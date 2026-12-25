@@ -1,0 +1,926 @@
+{
+ "Clayallee 225 A, 14195 Berlin": {
+  "lat": 52.449121,
+  "lng": 13.268694,
+  "postcode": "14195",
+  "house_number": "225A"
+ },
+ "Breisgauer Str. 3, 14129 Berlin": {
+  "lat": 52.439172,
+  "lng": 13.215497,
+  "postcode": "14129",
+  "house_number": "3"
+ },
+ "Kaiserdamm 26, 14057 Berlin": {
+  "lat": 52.510231,
+  "lng": 13.281428,
+  "postcode": "14057",
+  "house_number": "26"
+ },
+ "Königstraße 63, 14109 Berlin": {
+  "lat": 52.419627,
+  "lng": 13.163976,
+  "postcode": "14109",
+  "house_number": "63"
+ },
+ "Konrad-Zuse-Ring 6c, 14469 Potsdam": {
+  "lat": 52.433652,
+  "lng": 13.056749,
+  "postcode": "14469",
+  "house_number": "6c"
+ },
+ "Luisenstr. 13, 10117 Berlin": {
+  "lat": 52.524932,
+  "lng": 13.378763,
+  "postcode": "10117",
+  "house_number": "13"
+ },
+ "Sylter Straße 2, 13353 Berlin": {
+  "lat": 52.54152,
+  "lng": 13.338093,
+  "postcode": "13353",
+  "house_number": "2"
+ },
+ "Schicklerstraße 5, 10179 Berlin": {
+  "lat": 52.516177,
+  "lng": 13.416195,
+  "postcode": "10179",
+  "house_number": "5"
+ },
+ "Mehrower Allee 22, 12687 Berlin": {
+  "lat": 52.555459,
+  "lng": 13.561302,
+  "postcode": "12687",
+  "house_number": "22"
+ },
+ "Lützowstr. 24-26, 10785 Berlin": {
+  "lat": 52.504182,
+  "lng": 13.364215,
+  "postcode": "10785",
+  "house_number": "24-26"
+ },
+ "Siemensdamm 50, 13629 Berlin": {
+  "lat": 52.535037,
+  "lng": 13.274254,
+  "postcode": "13629",
+  "house_number": "50"
+ },
+ "Mecklenburgische Straße 28, 14197 Berlin": {
+  "lat": 52.478212,
+  "lng": 13.308234,
+  "postcode": "14197",
+  "house_number": "28"
+ },
+ "Nicolaistraße 22, 12247 Berlin": {
+  "lat": 52.443458,
+  "lng": 13.334135,
+  "postcode": "12247",
+  "house_number": "22"
+ },
+ "Friedrich-Ebert-Str. 33, 14469 Potsdam": {
+  "lat": 52.404332,
+  "lng": 13.05892,
+  "postcode": "14469",
+  "house_number": "33"
+ },
+ "Aroser Allee 68, 13407 Berlin": {
+  "lat": 52.563339,
+  "lng": 13.35376,
+  "postcode": "13407",
+  "house_number": "68"
+ },
+ "Reichartstrasse 2, 10829 Berlin": {
+  "lat": 52.472122,
+  "lng": 13.365708,
+  "postcode": "10829",
+  "house_number": "2"
+ },
+ "Krossener Str. 2, 10245 Berlin": {
+  "lat": 52.509823,
+  "lng": 13.463595,
+  "postcode": "10245",
+  "house_number": "2"
+ },
+ "Sonnenallee 90, 12045 Berlin": {
+  "lat": 52.482387,
+  "lng": 13.437551,
+  "postcode": "12045",
+  "house_number": "90"
+ },
+ "Neue Bergstr. 6a, 13585 Berlin": {
+  "lat": 52.549974,
+  "lng": 13.204885,
+  "postcode": "13585",
+  "house_number": "6A"
+ },
+ "Johannisplatz 5, 10117 Berlin": {
+  "lat": 52.52486,
+  "lng": 13.389792,
+  "postcode": "10117",
+  "house_number": "5"
+ },
+ "Alt-Moabit 101B, 10559 Berlin": {
+  "lat": 52.523467,
+  "lng": 13.346609,
+  "postcode": "10559",
+  "house_number": "101B"
+ },
+ "Neue Kantstraße 32, 14057 Berlin": {
+  "lat": 52.50659,
+  "lng": 13.294306,
+  "postcode": "14057",
+  "house_number": "32"
+ },
+ "Kastanienallee 83, 10435 Berlin": {
+  "lat": 52.537343,
+  "lng": 13.408667,
+  "postcode": "10435",
+  "house_number": "83"
+ },
+ "Kastanienallee 4, 10435 Berlin": {
+  "lat": 52.540523,
+  "lng": 13.410176,
+  "postcode": "10435",
+  "house_number": "4"
+ },
+ "Hebbelstraße 26, 14469 Potsdam": {
+  "lat": 52.408143,
+  "lng": 13.06223,
+  "postcode": "14469",
+  "house_number": "26"
+ },
+ "Elsenstraße 87, 12435 Berlin": {
+  "lat": 52.487198,
+  "lng": 13.451946,
+  "postcode": "12435",
+  "house_number": "87"
+ },
+ "Greifswalder Straße 207, 10405 Berlin": {
+  "lat": 52.532745,
+  "lng": 13.428574,
+  "postcode": "10405",
+  "house_number": "207"
+ },
+ "Goethestraße 42, 10627 Berlin": {
+  "lat": 52.50874,
+  "lng": 13.306415,
+  "postcode": "10625",
+  "house_number": "42"
+ },
+ "Einbecker Str. 119, 10315 Berlin": {
+  "lat": 52.505734,
+  "lng": 13.513567,
+  "postcode": "10315",
+  "house_number": "119"
+ },
+ "Kurfürstendamm 96, 10709 Berlin": {
+  "lat": 52.498662,
+  "lng": 13.298554,
+  "postcode": "10709",
+  "house_number": "96"
+ },
+ "Möllendorffstraße 47, 10367 Berlin": {
+  "lat": 52.524158,
+  "lng": 13.480005,
+  "postcode": "10367",
+  "house_number": "47"
+ },
+ "Turmstraße 65, 10551 Berlin": {
+  "lat": 52.527041,
+  "lng": 13.33018,
+  "postcode": "10551",
+  "house_number": "65"
+ },
+ "Berliner Straße 112a, 13189 Berlin": {
+  "lat": 52.565302,
+  "lng": 13.412977,
+  "postcode": "13189",
+  "house_number": "112a"
+ },
+ "Schönhauser Allee 137, 10437 Berlin": {
+  "lat": 52.543439,
+  "lng": 13.411935,
+  "postcode": "10437",
+  "house_number": "137"
+ },
+ "Torstraße 35, 10119 Berlin": {
+  "lat": 52.528363,
+  "lng": 13.412408,
+  "postcode": "10119",
+  "house_number": "35"
+ },
+ "Wallstraße 16, 10179 Berlin": {
+  "lat": 52.511211,
+  "lng": 13.406445,
+  "postcode": "10179",
+  "house_number": "16"
+ },
+ "Müllerstraße 36, 13353 Berlin": {
+  "lat": 52.549183,
+  "lng": 13.354686,
+  "postcode": "13353",
+  "house_number": "36"
+ },
+ "Friedrichstr. 119, 10117 Berlin": {
+  "lat": 52.526719,
+  "lng": 13.386939,
+  "postcode": "10117",
+  "house_number": "119"
+ },
+ "Bregenzer Straße 5, 10707 Berlin": {
+  "lat": 52.497853,
+  "lng": 13.313148,
+  "postcode": "10707",
+  "house_number": "5"
+ },
+ "Carmerstr. 11, 10623 Berlin": {
+  "lat": 52.506899,
+  "lng": 13.32399,
+  "postcode": "10623",
+  "house_number": "11"
+ },
+ "Tauentzienstraße 1, 10789 Berlin": {
+  "lat": 52.502456,
+  "lng": 13.341889,
+  "postcode": "10789",
+  "house_number": "1"
+ },
+ "Konrad-Wolf-Straße 114, 13055 Berlin": {
+  "lat": 52.544068,
+  "lng": 13.492903,
+  "postcode": "13055",
+  "house_number": "114"
+ },
+ "An der Pirschheide 28, 14471 Potsdam": {
+  "lat": 52.372932,
+  "lng": 13.014869,
+  "postcode": "14471",
+  "house_number": "28"
+ },
+ "Nazarethkirchstraße 50, 13347 Berlin": {
+  "lat": 52.547856,
+  "lng": 13.359205,
+  "postcode": "13347",
+  "house_number": "50"
+ },
+ "Flottenstr. 24, 13407 Berlin": {
+  "lat": 52.578102,
+  "lng": 13.354086,
+  "postcode": "13407",
+  "house_number": "24"
+ },
+ "Währinger Straße 138, 1180 Wien": {
+  "lat": 48.227154,
+  "lng": 16.340068,
+  "postcode": "1180",
+  "house_number": "138"
+ },
+ "Stadlauer Straße 62, 1220 Wien": {
+  "lat": 48.230889,
+  "lng": 16.45792,
+  "postcode": "1220",
+  "house_number": "62"
+ },
+ "Elisabethstraße 3, 2500 Baden": {
+  "lat": 48.002674,
+  "lng": 16.23645,
+  "postcode": "2500",
+  "house_number": "3"
+ },
+ "Meidlinger Hauptstraße 7-9, 1120 Wien": {
+  "lat": 48.182372,
+  "lng": 16.330066,
+  "postcode": "1120",
+  "house_number": "7-9"
+ },
+ "Ziehrerplatz 9, 1030 Wien": {
+  "lat": 48.19998,
+  "lng": 16.391137,
+  "postcode": "1030",
+  "house_number": "9"
+ },
+ "Breitenfurter Straße 372, 1230 Wien": {
+  "lat": 48.137313,
+  "lng": 16.27834,
+  "postcode": "1230",
+  "house_number": "372"
+ },
+ "Praterstraße 22, 1020 Wien": {
+  "lat": 48.213514,
+  "lng": 16.383553,
+  "postcode": "1020",
+  "house_number": "22"
+ },
+ "Favoritenstraße 80, 1100 Wien": {
+  "lat": 48.182928,
+  "lng": 16.374382,
+  "postcode": "1100",
+  "house_number": "80"
+ },
+ "Simmeringer Hauptstraße 147, 1110 Wien": {
+  "lat": 48.171062,
+  "lng": 16.419823,
+  "postcode": "1110",
+  "house_number": "147"
+ },
+ "Hietzinger Kai 131, 1130 Wien": {
+  "lat": 48.191014,
+  "lng": 16.28171,
+  "postcode": "1130",
+  "house_number": "131"
+ },
+ "Meiselstraße 8, 1150 Wien": {
+  "lat": 48.197817,
+  "lng": 16.322117,
+  "postcode": "1150",
+  "house_number": "8"
+ },
+ "Leithastraße 19-23, 1200 Wien": {
+  "lat": 48.237998,
+  "lng": 16.377083,
+  "postcode": "1200",
+  "house_number": "19-23"
+ },
+ "Kürschnergasse 6B, 1210 Wien": {
+  "lat": 48.265955,
+  "lng": 16.44909,
+  "postcode": "1210",
+  "house_number": "6B"
+ },
+ "Langobardenstraße 103B, 1220 Wien": {
+  "lat": 48.219617,
+  "lng": 16.466534,
+  "postcode": "1220",
+  "house_number": "103B"
+ },
+ "Saarplatz 9, 1190 Wien": {
+  "lat": 48.245878,
+  "lng": 16.349853,
+  "postcode": "1190",
+  "house_number": "9"
+ },
+ "Dr.-Karl-Lueger-Platz 2, 1010 Wien": {
+  "lat": 48.211823,
+  "lng": 16.358378,
+  "postcode": "1010",
+  "house_number": "2"
+ },
+ "Operngasse 17-21, 1040 Wien": {
+  "lat": 48.198081,
+  "lng": 16.366331,
+  "postcode": "1040",
+  "house_number": "17-21"
+ },
+ "Westbahnstraße 6A, 1070 Wien": {
+  "lat": 48.201916,
+  "lng": 16.347938,
+  "postcode": "1070",
+  "house_number": "6a"
+ },
+ "Bennogasse 9, 1080 Wien": {
+  "lat": 48.212637,
+  "lng": 16.342273,
+  "postcode": "1080",
+  "house_number": "9"
+ },
+ "Währinger Straße 63, 1090 Wien": {
+  "lat": 48.223852,
+  "lng": 16.350554,
+  "postcode": "1090",
+  "house_number": "63"
+ },
+ "Rotenhofgasse 14, 1100 Wien": {
+  "lat": 48.174078,
+  "lng": 16.375131,
+  "postcode": "1100",
+  "house_number": "14"
+ },
+ "Linzer Straße 71, 1140 Wien": {
+  "lat": 48.19319,
+  "lng": 16.311208,
+  "postcode": "1140",
+  "house_number": "71"
+ },
+ "Gablenzgasse 3, 1150 Wien": {
+  "lat": 48.204005,
+  "lng": 16.336277,
+  "postcode": "1150",
+  "house_number": "3"
+ },
+ "Wagramer Straße 144, 1220 Wien": {
+  "lat": 48.248974,
+  "lng": 16.443199,
+  "postcode": "1220",
+  "house_number": "144"
+ },
+ "Stolberggasse 44, 1050 Wien": {
+  "lat": 48.184391,
+  "lng": 16.356493,
+  "postcode": "1050",
+  "house_number": "44"
+ },
+ "Mariahilfer Straße 82, 1070 Wien": {
+  "lat": 48.19813,
+  "lng": 16.347956,
+  "postcode": "1070",
+  "house_number": "82"
+ },
+ "Schwarzspanierstraße 15, 1090 Wien": {
+  "lat": 48.217106,
+  "lng": 16.35686,
+  "postcode": "1090",
+  "house_number": "15"
+ },
+ "Otto-Probst-Straße 22-24, 1100 Wien": {
+  "lat": 48.154683,
+  "lng": 16.347677,
+  "postcode": "1100",
+  "house_number": "22-24"
+ },
+ "Rosensteingasse 49, 1170 Wien": {
+  "lat": 48.21789,
+  "lng": 16.325874,
+  "postcode": "1170",
+  "house_number": "49"
+ },
+ "Gymnasiumstraße 39, 1180 Wien": {
+  "lat": 48.230669,
+  "lng": 16.345066,
+  "postcode": "1180",
+  "house_number": "39"
+ },
+ "Pius-Parsch-Platz 1, 1210 Wien": {
+  "lat": 48.258228,
+  "lng": 16.39896,
+  "postcode": "1210",
+  "house_number": "1"
+ },
+ "Donaustadtstraße 1, 1220 Wien": {
+  "lat": 48.241616,
+  "lng": 16.436,
+  "postcode": "1220",
+  "house_number": "1"
+ },
+ "Rotenturmstraße 27, 1010 Wien": {
+  "lat": 48.211493,
+  "lng": 16.375701,
+  "postcode": "1010",
+  "house_number": "27"
+ },
+ "Billrothstraße 78, 1190 Wien": {
+  "lat": 48.243646,
+  "lng": 16.347054,
+  "postcode": "1190",
+  "house_number": "78"
+ },
+ "Alser Straße 27, 1080 Wien": {
+  "lat": 48.214908,
+  "lng": 16.349754,
+  "postcode": "1080",
+  "house_number": "27"
+ },
+ "Brandschenkestrasse 150, 8002 Zürich": {
+  "lat": 47.364738,
+  "lng": 8.525059,
+  "postcode": "8002",
+  "house_number": "150"
+ },
+ "Seebahnstrasse 89, 8003 Zürich": {
+  "lat": 47.371366,
+  "lng": 8.5225,
+  "postcode": "8003",
+  "house_number": "89"
+ },
+ "Zürichbergstrasse 20, 8032 Zürich": {
+  "lat": 47.373307,
+  "lng": 8.553038,
+  "postcode": "8032",
+  "house_number": "20"
+ },
+ "Gwattstrasse 15, 8808 Pfäffikon": {
+  "lat": 47.200649,
+  "lng": 8.794966,
+  "postcode": "8808",
+  "house_number": "15"
+ },
+ "Hardturmstrasse 131, 8005 Zürich": {
+  "lat": 47.392634,
+  "lng": 8.513278,
+  "postcode": "8005",
+  "house_number": "131"
+ },
+ "Forchstrasse 340, 8008 Zürich": {
+  "lat": 47.352898,
+  "lng": 8.575469,
+  "postcode": "8008",
+  "house_number": "340"
+ },
+ "Seestrasse 220, 8002 Zürich": {
+  "lat": 47.352596,
+  "lng": 8.531526,
+  "postcode": "8027",
+  "house_number": "220"
+ },
+ "Mühlebachstrasse 7, 8008 Zürich": {
+  "lat": 47.365695,
+  "lng": 8.549699,
+  "postcode": "8008",
+  "house_number": "7"
+ },
+ "Bahnhofstrasse 110, 8001 Zürich": {
+  "lat": 47.376793,
+  "lng": 8.539971,
+  "postcode": "8001",
+  "house_number": "110"
+ },
+ "Seidengasse 17, 8001 Zürich": {
+  "lat": 47.375433,
+  "lng": 8.537002,
+  "postcode": "8001",
+  "house_number": "17"
+ },
+ "Falkenstrasse 14, 8008 Zürich": {
+  "lat": 47.364913,
+  "lng": 8.547794,
+  "postcode": "8008",
+  "house_number": "14"
+ },
+ "Wolfbachstrasse 17, 8032 Zürich": {
+  "lat": 47.370704,
+  "lng": 8.551332,
+  "postcode": "8032",
+  "house_number": "17"
+ },
+ "Albisriederstrasse 5, 8003 Zürich": {
+  "lat": 47.377906,
+  "lng": 8.509562,
+  "postcode": "8003",
+  "house_number": "5"
+ },
+ "Zollstrasse 115, 8005 Zürich": {
+  "lat": 47.381392,
+  "lng": 8.530409,
+  "postcode": "8005",
+  "house_number": "115"
+ },
+ "Kilchbergstrasse 6, 8134 Adliswil": {
+  "lat": 47.312403,
+  "lng": 8.527518,
+  "postcode": "8134",
+  "house_number": "6"
+ },
+ "Uraniastrasse 31, 8001 Zürich": {
+  "lat": 47.373585,
+  "lng": 8.536044,
+  "postcode": "8001",
+  "house_number": "31"
+ },
+ "Ringstrasse 12, 8600 Dübendorf": {
+  "lat": 47.400079,
+  "lng": 8.605415,
+  "postcode": "8600",
+  "house_number": "12"
+ },
+ "Hardstrasse 235, 8005 Zürich": {
+  "lat": 47.387667,
+  "lng": 8.519052,
+  "postcode": "8005",
+  "house_number": "235"
+ },
+ "Poststrasse 6, 8001 Zürich": {
+  "lat": 47.369866,
+  "lng": 8.540309,
+  "postcode": "8001",
+  "house_number": "6"
+ },
+ "Hardturmstrasse 133, 8005 Zürich": {
+  "lat": 47.39298,
+  "lng": 8.513364,
+  "postcode": "8005",
+  "house_number": "133"
+ },
+ "Dufourstrasse 90, 8008 Zürich": {
+  "lat": 47.359637,
+  "lng": 8.550699,
+  "postcode": "8008",
+  "house_number": "90"
+ },
+ "Davidgasse 87-89, 1100 Wien": {
+  "lat": 48.174344,
+  "lng": 16.358476,
+  "postcode": "1100",
+  "house_number": "87 - 89"
+ },
+ "Seestrasse 220, 8027 Zürich": {
+  "lat": 47.352596,
+  "lng": 8.531526,
+  "postcode": "8027",
+  "house_number": "220"
+ },
+ "Langenlebarner Straße 9, 3430 Tulln": {
+  "lat": 48.33241,
+  "lng": 16.060014,
+  "postcode": "3430",
+  "house_number": "9a"
+ },
+ "Operngasse 8, 1010 Wien": {
+  "lat": 48.203107,
+  "lng": 16.368035,
+  "postcode": "1010",
+  "house_number": "8"
+ },
+ "Spitalstrasse 24, 8180 Bülach": {
+  "lat": 47.521294,
+  "lng": 8.53329,
+  "postcode": "8180",
+  "house_number": "24"
+ },
+ "Freiburgstrasse 15, 3010 Bern": {
+  "lat": 46.946899,
+  "lng": 7.425887,
+  "postcode": "3010",
+  "house_number": "15"
+ },
+ "Bubenbergplatz 8, 3011 Bern": {
+  "lat": 46.947442,
+  "lng": 7.438253,
+  "postcode": "3011",
+  "house_number": "8"
+ },
+ "Murtenstrasse 143A, 3008 Bern": {
+  "lat": 46.949183,
+  "lng": 7.409826,
+  "postcode": "3008",
+  "house_number": "143a"
+ },
+ "Eigerweg 4, 3322 Urtenen-Schönbühl": {
+  "lat": 47.019288,
+  "lng": 7.501432,
+  "postcode": "3322",
+  "house_number": "4"
+ },
+ "Marienplatz 18, 80331 München": {
+  "lat": 48.136788,
+  "lng": 11.576234,
+  "postcode": "80331",
+  "house_number": "18"
+ },
+ "Führichstraße 70, 81671 München": {
+  "lat": 48.116478,
+  "lng": 11.614462,
+  "postcode": "81671",
+  "house_number": "70"
+ },
+ "Diefenbachstr. 45, 81479 München": {
+  "lat": 48.076911,
+  "lng": 11.51929,
+  "postcode": "81479",
+  "house_number": "45"
+ },
+ "Lochhamer Str. 29, 82152 Martinsried": {
+  "lat": 48.112384,
+  "lng": 11.45167,
+  "postcode": "82152",
+  "house_number": "29"
+ },
+ "Tal 12, 80331 München": {
+  "lat": 48.135968,
+  "lng": 11.578503,
+  "postcode": "80331",
+  "house_number": "12"
+ },
+ "Paul-Wassermann-Straße 1, 81829 München": {
+  "lat": 48.137468,
+  "lng": 11.685642,
+  "postcode": "81829",
+  "house_number": "1"
+ },
+ "Burgstraße 8, 80331 München": {
+  "lat": 48.137556,
+  "lng": 11.577858,
+  "postcode": "80331",
+  "house_number": "8"
+ },
+ "Prinzregentenstraße 91, 81677 München": {
+  "lat": 48.139095,
+  "lng": 11.607934,
+  "postcode": "81677",
+  "house_number": "91"
+ },
+ "Elisabethplatz 1, 80796 München": {
+  "lat": 48.157767,
+  "lng": 11.574613,
+  "postcode": "80796",
+  "house_number": "1"
+ },
+ "Luisenstraße 1, 80333 München": {
+  "lat": 48.141726,
+  "lng": 11.560994,
+  "postcode": "80335",
+  "house_number": "1"
+ },
+ "Hackenstraße 2, 80331 München": {
+  "lat": 48.135928,
+  "lng": 11.570822,
+  "postcode": "80331",
+  "house_number": "2"
+ },
+ "Nymphenburger Str. 166, 80634 München": {
+  "lat": 48.15359,
+  "lng": 11.533552,
+  "postcode": "80634",
+  "house_number": "166"
+ },
+ "Herzogstraße 60, 80803 München": {
+  "lat": 48.162678,
+  "lng": 11.576245,
+  "postcode": "80803",
+  "house_number": "60"
+ },
+ "Maistraße 1, 80337 München": {
+  "lat": 48.131103,
+  "lng": 11.563792,
+  "postcode": "80337",
+  "house_number": "1"
+ },
+ "Bayerstraße 21, 80335 München": {
+  "lat": 48.139193,
+  "lng": 11.561713,
+  "postcode": "80335",
+  "house_number": "21"
+ },
+ "Am Westpark 7, 81373 München": {
+  "lat": 48.124133,
+  "lng": 11.534712,
+  "postcode": "81373",
+  "house_number": "7"
+ },
+ "Leonhardiweg 29, 81829 München": {
+  "lat": 48.130167,
+  "lng": 11.671982,
+  "postcode": "81829",
+  "house_number": "29"
+ },
+ "Romanplatz 9, 80639 München": {
+  "lat": 48.155056,
+  "lng": 11.512363,
+  "postcode": "80639",
+  "house_number": "9"
+ },
+ "Schwanthalerstraße 115, 80339 München": {
+  "lat": 48.137692,
+  "lng": 11.546374,
+  "postcode": "80339",
+  "house_number": "115"
+ },
+ "Kastanienwall 41, 31785 Hameln": {
+  "lat": 52.105372,
+  "lng": 9.361331,
+  "postcode": "31785",
+  "house_number": "41"
+ },
+ "Auf den Pohläckern 12, 31275 Lehrte": {
+  "lat": 52.366007,
+  "lng": 9.993442,
+  "postcode": "31275",
+  "house_number": "12"
+ },
+ "Günther-Wagner-Allee 5, 30177 Hannover": {
+  "lat": 52.397625,
+  "lng": 9.768778,
+  "postcode": "30177",
+  "house_number": "5"
+ },
+ "Walsroder Straße 93, 30853 Langenhagen": {
+  "lat": 52.438751,
+  "lng": 9.735028,
+  "postcode": "30853",
+  "house_number": "93"
+ },
+ "Falkestraße 10, 31785 Hameln": {
+  "lat": 52.105332,
+  "lng": 9.365937,
+  "postcode": "31785",
+  "house_number": "10"
+ },
+ "Innsbrucker Bundesstraße 83a, 5020 Salzburg": {
+  "lat": 47.798634,
+  "lng": 13.009631,
+  "postcode": "5020",
+  "house_number": "83A"
+ },
+ "Salzachtalstraße 5, 5400 Hallein": {
+  "lat": 47.682704,
+  "lng": 13.100394,
+  "postcode": "5400",
+  "house_number": "5"
+ },
+ "Neutorstraße 13, 5020 Salzburg": {
+  "lat": 47.797471,
+  "lng": 13.036179,
+  "postcode": "5020",
+  "house_number": "13"
+ },
+ "Wolfgangseestraße 25, 5023 Koppl": {
+  "lat": 47.820368,
+  "lng": 13.113907,
+  "postcode": "5023",
+  "house_number": null
+ },
+ "Christian-Doppler-Straße 1, 5020 Salzburg": {
+  "lat": 47.809874,
+  "lng": 13.035426,
+  "postcode": "5020",
+  "house_number": "1"
+ },
+ "Strubergasse 20, 5020 Salzburg": {
+  "lat": 47.809685,
+  "lng": 13.031998,
+  "postcode": "5020",
+  "house_number": "20"
+ },
+ "Pastorstraße 2a, 1210 Wien": {
+  "lat": 48.272975,
+  "lng": 16.44425,
+  "postcode": "1210",
+  "house_number": null
+ },
+ "Ueberlandstrasse 26, 8953 Dietikon": {
+  "lat": 47.40887,
+  "lng": 8.404045,
+  "postcode": "8953",
+  "house_number": "26"
+ },
+ "Europaallee 11, 8004 Zürich": {
+  "lat": 47.378236,
+  "lng": 8.53447,
+  "postcode": "8004",
+  "house_number": "11"
+ },
+ "Sihlfeldstrasse 150, 8004 Zürich": {
+  "lat": 47.379942,
+  "lng": 8.516122,
+  "postcode": "8004",
+  "house_number": "150"
+ },
+ "Zugerstrasse 27, 8810 Horgen": {
+  "lat": 47.259088,
+  "lng": 8.598418,
+  "postcode": "8810",
+  "house_number": "27"
+ },
+ "Thunstrasse 15, 3005 Bern": {
+  "lat": 46.943086,
+  "lng": 7.451914,
+  "postcode": "3005",
+  "house_number": "15"
+ },
+ "Scharnhorststraße 25, 10115 Berlin": {
+  "lat": 52.533843,
+  "lng": 13.370589,
+  "postcode": "10115",
+  "house_number": "25"
+ },
+ "Marienstraße 25, 10117 Berlin": {
+  "lat": 52.522095,
+  "lng": 13.38211,
+  "postcode": "10117",
+  "house_number": "25"
+ },
+ "Skalitzer Straße 137, 10999 Berlin": {
+  "lat": 52.499588,
+  "lng": 13.418275,
+  "postcode": "10999",
+  "house_number": "137"
+ },
+ "Am Friedrichshain 1, 10407 Berlin": {
+  "lat": 52.529708,
+  "lng": 13.436496,
+  "postcode": "10407",
+  "house_number": "1"
+ },
+ "Marburger Straße 3, 10789 Berlin": {
+  "lat": 52.503017,
+  "lng": 13.336799,
+  "postcode": "10789",
+  "house_number": "3"
+ },
+ "Habsburgergasse 5/5a, 1010 Wien": {
+  "lat": 48.207508,
+  "lng": 16.367417,
+  "postcode": "1010",
+  "house_number": null
+ },
+ "Augustenstraße 47, 80333 München": {
+  "lat": 48.148773,
+  "lng": 11.56208,
+  "postcode": "80333",
+  "house_number": "47"
+ },
+ "Ernst-August-Platz 10, 30159 Hannover": {
+  "lat": 52.375403,
+  "lng": 9.742843,
+  "postcode": "30159",
+  "house_number": "10"
+ }
+}

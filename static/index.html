@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="darkreader-lock"> <!-- the app has its own dark mode, the Dark Reader extension should not recolour it -->
+  <title>Lab Search</title>
+  <link rel="icon" href="data:,">
+  <script>
+    // Before the first paint, so the page does not flash in the wrong colours
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
+  <link rel="stylesheet" href="/static/vendor/leaflet.css">
+  <link rel="stylesheet" href="/static/vendor/MarkerCluster.css">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <aside id="panel">
+    <header>
+      <div class="top">
+        <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5C9.9 2.5 5 7.3 5 13.3c0 7.7 11 16.2 11 16.2s11-8.5 11-16.2c0-6-4.9-10.8-11-10.8Z"/><path class="drop" d="M16 7.5s-4.3 4.6-4.3 7.6a4.3 4.3 0 0 0 8.6 0c0-3-4.3-7.6-4.3-7.6Z"/></svg>
+        <h1 data-t="title"></h1>
+        <select id="language" data-t-label="language">
+          <option value="de" lang="de">Deutsch</option>
+          <option value="en" lang="en">English</option>
+          <option value="vi" lang="vi">Tiếng Việt</option>
+        </select>
+        <button type="button" id="theme">
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/></svg>
+        </button>
+      </div>
+      <p data-t="subtitle"></p>
+    </header>
+
+    <section id="filters" data-t-label="filter">
+      <label class="city"><span data-t="city"></span><select id="city"></select></label>
+      <div class="tabs" id="categories" role="group" data-t-label="category"></div>
+      <div id="features"></div>
+      <label class="switch"><span data-t="showUnconfirmed"></span> <span class="swatch" aria-hidden="true"></span><input type="checkbox" id="unconfirmed"></label>
+    </section>
+
+    <section id="results" data-t-label="results">
+      <div class="count"><strong id="count" aria-live="polite"></strong><button type="button" id="reset" data-t="reset" hidden></button></div>
+      <ul id="list"></ul>
+    </section>
+
+    <section id="detail" data-t-label="provider" hidden></section>
+  </aside>
+  <div id="resize" role="separator" aria-orientation="vertical" tabindex="0" data-t-label="resize"></div>
+  <main id="map" data-t-label="map"></main>
+
+  <script src="/static/vendor/leaflet.js"></script>
+  <script src="/static/vendor/leaflet.markercluster.js"></script>
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

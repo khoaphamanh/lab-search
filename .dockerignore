@@ -1,0 +1,6 @@
+*
+!app.py
+!pyproject.toml
+!uv.lock
+!static
+!data

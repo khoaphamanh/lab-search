@@ -1,0 +1,55 @@
+{
+  "cities": [
+    {"id": "berlin", "country": "DE", "aliases": ["berlin"], "label": {"de": "Berlin", "en": "Berlin", "vi": "Berlin"}, "postcodes": "1[0-4]\\d{3}", "center": [52.51, 13.38], "zoom": 11, "bounds": {"lat": [52.3, 52.7], "lng": [12.9, 13.8]}},
+    {"id": "wien", "country": "AT", "aliases": ["wien", "vienna"], "label": {"de": "Wien", "en": "Vienna", "vi": "Viên"}, "postcodes": "1[0-2]\\d0|2[345]\\d\\d|34\\d\\d|30[0-2]\\d", "center": [48.21, 16.37], "zoom": 11, "bounds": {"lat": [47.95, 48.35], "lng": [16.0, 16.6]}, "search_box": {"lat": [48.05, 48.35], "lng": [16.15, 16.6]}},
+    {"id": "zuerich", "country": "CH", "aliases": ["zürich", "zuerich", "zurich"], "label": {"de": "Zürich", "en": "Zurich", "vi": "Zürich"}, "postcodes": "8[013469]\\d\\d|87[01]\\d|88[0-2]\\d", "center": [47.377, 8.54], "zoom": 11, "bounds": {"lat": [47.2, 47.55], "lng": [8.35, 8.85]}},
+    {"id": "bern", "country": "CH", "aliases": ["bern", "berne"], "label": {"de": "Bern", "en": "Bern", "vi": "Bern"}, "postcodes": "3[0-3]\\d\\d", "center": [46.948, 7.447], "zoom": 11, "bounds": {"lat": [46.82, 47.08], "lng": [7.18, 7.67]}, "search_box": {"lat": [46.87, 47.03], "lng": [7.3, 7.6]}},
+    {"id": "muenchen", "country": "DE", "aliases": ["münchen", "muenchen", "munich"], "label": {"de": "München", "en": "Munich", "vi": "München"}, "postcodes": "8[0-25]\\d{3}", "center": [48.137, 11.575], "zoom": 11, "bounds": {"lat": [47.95, 48.35], "lng": [11.25, 11.9]}, "search_box": {"lat": [48.02, 48.28], "lng": [11.35, 11.8]}},
+    {"id": "hannover", "country": "DE", "aliases": ["hannover", "hanover"], "label": {"de": "Hannover", "en": "Hanover", "vi": "Hannover"}, "postcodes": "3[01]\\d{3}", "center": [52.375, 9.735], "zoom": 11, "bounds": {"lat": [52.05, 52.55], "lng": [9.3, 10.05]}, "search_box": {"lat": [52.28, 52.48], "lng": [9.55, 9.95]}},
+    {"id": "salzburg", "country": "AT", "aliases": ["salzburg"], "label": {"de": "Salzburg", "en": "Salzburg", "vi": "Salzburg"}, "postcodes": "5[0-4]\\d\\d", "center": [47.8, 13.045], "zoom": 11, "bounds": {"lat": [47.65, 47.98], "lng": [12.9, 13.3]}, "search_box": {"lat": [47.7, 47.9], "lng": [12.95, 13.15]}}
+  ],
+  "categories": [
+    {"id": "dexa", "service": "body_composition", "label": {"de": "DEXA", "en": "DEXA", "vi": "DEXA"},
+     "service_label": {"de": "DEXA Body Composition Scan", "en": "DEXA body composition scan", "vi": "Đo thành phần cơ thể bằng DEXA"}},
+    {"id": "blood", "service": "blood_test_self_pay", "label": {"de": "Blutlabor", "en": "Blood lab", "vi": "Xét nghiệm máu"},
+     "service_label": {"de": "Blutuntersuchung als Selbstzahler", "en": "Blood test for self-payers", "vi": "Xét nghiệm máu tự trả tiền"}}
+  ],
+  "groups": [
+    {"id": "measures", "category": "dexa", "label": {"de": "Messwerte", "en": "Measurements", "vi": "Chỉ số đo"}},
+    {"id": "dexa_service", "category": "dexa", "label": {"de": "Service", "en": "Service", "vi": "Dịch vụ"}},
+    {"id": "basic", "category": "blood", "label": {"de": "Basiswerte", "en": "Basic values", "vi": "Chỉ số cơ bản"}},
+    {"id": "popular", "category": "blood", "label": {"de": "Beliebte Checks", "en": "Popular checks", "vi": "Gói phổ biến"}},
+    {"id": "special", "category": "blood", "label": {"de": "Spezielle Tests", "en": "Special tests", "vi": "Xét nghiệm đặc biệt"}},
+    {"id": "blood_service", "category": "blood", "label": {"de": "Service", "en": "Service", "vi": "Dịch vụ"}}
+  ],
+  "features": [
+    {"id": "visceral_fat", "category": "dexa", "group": "measures", "label": {"de": "Viszerales Fett", "en": "Visceral fat", "vi": "Mỡ nội tạng"}},
+    {"id": "segmental", "category": "dexa", "group": "measures", "label": {"de": "Werte pro Körperteil", "en": "Values per body part", "vi": "Chỉ số từng phần cơ thể"}},
+    {"id": "bone_density", "category": "dexa", "group": "measures", "label": {"de": "Knochendichte", "en": "Bone density", "vi": "Mật độ xương"}},
+    {"id": "result_explained", "category": "dexa", "group": "dexa_service", "label": {"de": "Ergebnis wird erklärt", "en": "Result explained", "vi": "Được giải thích kết quả"}},
+
+    {"id": "blood_count", "category": "blood", "group": "basic", "label": {"de": "Blutbild", "en": "Blood count", "vi": "Công thức máu"}},
+    {"id": "blood_sugar", "category": "blood", "group": "basic", "label": {"de": "Blutzucker (HbA1c)", "en": "Blood sugar (HbA1c)", "vi": "Đường huyết (HbA1c)"}},
+    {"id": "cholesterol", "category": "blood", "group": "basic", "label": {"de": "Cholesterin", "en": "Cholesterol", "vi": "Cholesterol"}},
+    {"id": "liver", "category": "blood", "group": "basic", "label": {"de": "Leber", "en": "Liver", "vi": "Gan"}},
+    {"id": "kidney", "category": "blood", "group": "basic", "label": {"de": "Niere", "en": "Kidney", "vi": "Thận"}},
+
+    {"id": "thyroid", "category": "blood", "group": "popular", "label": {"de": "Schilddrüse (TSH)", "en": "Thyroid (TSH)", "vi": "Tuyến giáp (TSH)"}},
+    {"id": "vitamins_minerals", "category": "blood", "group": "popular", "label": {"de": "Vitamine und Mineralstoffe", "en": "Vitamins and minerals", "vi": "Vitamin và khoáng chất"}},
+    {"id": "iron", "category": "blood", "group": "popular", "label": {"de": "Eisen (Ferritin)", "en": "Iron (ferritin)", "vi": "Sắt (ferritin)"}},
+    {"id": "hormones", "category": "blood", "group": "popular", "label": {"de": "Hormone", "en": "Hormones", "vi": "Nội tiết tố"}},
+    {"id": "heart_risk", "category": "blood", "group": "popular", "label": {"de": "Herz-Kreislauf-Risiko", "en": "Cardiovascular risk", "vi": "Nguy cơ tim mạch"}},
+    {"id": "sport_check", "category": "blood", "group": "popular", "label": {"de": "Sport-Check", "en": "Sports check", "vi": "Kiểm tra thể thao"}},
+
+    {"id": "allergy", "category": "blood", "group": "special", "label": {"de": "Allergie", "en": "Allergy", "vi": "Dị ứng"}},
+    {"id": "gluten", "category": "blood", "group": "special", "label": {"de": "Gluten", "en": "Gluten", "vi": "Gluten"}},
+    {"id": "sti", "category": "blood", "group": "special", "label": {"de": "HIV / STI", "en": "HIV / STI", "vi": "HIV / bệnh lây qua đường tình dục"}},
+    {"id": "prostate", "category": "blood", "group": "special", "label": {"de": "Prostata (PSA)", "en": "Prostate (PSA)", "vi": "Tuyến tiền liệt (PSA)"}},
+
+    {"id": "no_referral", "category": "blood", "group": null, "label": {"de": "Keine Überweisung nötig", "en": "No referral needed", "vi": "Không cần giấy chuyển (Überweisung)"}},
+    {"id": "no_appointment", "category": "blood", "group": "blood_service", "label": {"de": "Ohne Termin", "en": "No appointment needed", "vi": "Không cần hẹn"}},
+    {"id": "price_public", "category": "blood", "group": "blood_service", "label": {"de": "Preise öffentlich", "en": "Public prices", "vi": "Giá công khai"}},
+    {"id": "result_online", "category": "blood", "group": "blood_service", "label": {"de": "Ergebnis online", "en": "Results online", "vi": "Kết quả trực tuyến"}},
+    {"id": "medical_advice", "category": "blood", "group": "blood_service", "label": {"de": "Ärztliche Beratung", "en": "Medical advice", "vi": "Bác sĩ tư vấn"}}
+  ]
+}

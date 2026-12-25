@@ -1,0 +1,33 @@
+[project]
+name = "lab-search"
+version = "0.1.0"
+description = "Map of providers for DEXA body composition scans and self-pay blood tests"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["flask>=3.0"]
+
+[dependency-groups]
+dev = [
+    "certifi>=2026.11.20",
+    "ruff>=0.17",
+    "truststore>=0.10.5",
+    "ty>=1.5",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+# errors, pyflakes, import order, modern syntax, likely bugs, simplifications, pathlib, ruff's own rules
+select = ["E", "F", "I", "UP", "B", "C4", "SIM", "PTH", "RUF"]
+allowed-confusables = ["–"]  # the dash in quotes from websites
+
+[tool.ruff.lint.per-file-ignores]
+"pipeline/rules.py" = ["E501"]       # long regex patterns
+"pipeline/test_rules.py" = ["E501"]  # real sentences
+
+[tool.ty.environment]
+root = [".", "pipeline"]

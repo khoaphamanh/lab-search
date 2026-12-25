@@ -1,0 +1,80 @@
+region,site,place_in_city,reason,explanation,name,url
+berlin,cdn.lmu-klinikum.de,no,crawler blocked,"the website refuses programs, a browser works",,https://cdn.lmu-klinikum.de/a6983aed7959b72b/75144287d7a8/249_Manual-Endokrine-Tumoren_2017.pdf
+berlin,clinicfiles.rehakliniken.de,no,crawler blocked,"the website refuses programs, a browser works",,https://clinicfiles.rehakliniken.de/12475/documents/broc-Hausprospekt-Orthop%C3%A4die.pdf
+berlin,coronafreepass.de,yes,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",CoronaFreepass Berlin CTB Adlershof,http://www.coronafreepass.de/
+berlin,epub.ub.uni-greifswald.de,no,crawler not allowed,"robots.txt forbids it, we respect that",,https://epub.ub.uni-greifswald.de/files/484/Diss_Przybilla_Petra_2009.pdf
+berlin,hauptstadtlabor.berlin,no,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",,https://www.hauptstadtlabor.berlin/
+berlin,link.springer.com,no,website broken,the server answers with an error,,https://link.springer.com/content/pdf/10.1007/s00108-011-2850-3.pdf
+berlin,mvz-mib.de,yes,crawler not allowed,"robots.txt forbids it, we respect that",MVZ MIB (Medizinisches Infektiologiezentrum Berlin),http://www.mvz-mib.de/
+berlin,refubium.fu-berlin.de,no,no answer,the server did not answer in time,,https://refubium.fu-berlin.de/handle/fub188/3355
+berlin,repositorium.meduniwien.ac.at,no,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",,https://repositorium.meduniwien.ac.at/obvumwhs/content/titleinfo/5792289/full.pdf
+berlin,tst-bibliographie.uni-tuebingen.de,no,no answer,the server did not answer in time,,https://tst-bibliographie.uni-tuebingen.de/xmlui/bitstream/handle/10900/58362/Dissertation_Vanh%C3%B6fen.pdf?sequence=1&isAllowed=y
+berlin,via-sport.de,yes,website broken,the domain does not exist,VIA-Sport,http://www.via-sport.de/
+bern,1820.ch,no,crawler blocked,"the website refuses programs, a browser works",,https://1820.ch/ch/de/c/medizinische-dienstleistungen/bern
+bern,analytics.dkv.global,no,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",,https://analytics.dkv.global/longevity-and-precision-medicine-clinics-switzerland/Report.pdf
+bern,app.healthadvisor.ch,no,crawler not allowed,"robots.txt forbids it, we respect that",,https://app.healthadvisor.ch/bookings/82749aac1519404e880ba74e6d3c7a30
+bern,bonn-innere1.de,no,crawler not allowed,"robots.txt forbids it, we respect that",,https://www.bonn-innere1.de/Leistungsberichte/Leistungsbericht2014_2015.pdf
+bern,booking.denteo.com,no,crawler not allowed,"robots.txt forbids it, we respect that",,https://booking.denteo.com/042a7db508d5283f023596b6e2c54ea2
+bern,dokumen.pub,no,website broken,the domain does not exist,,https://dokumen.pub/biomedizinische-technik-band-6-medizinische-informatik-9783110252224-9783110252040.html
+bern,dsbg.unibas.ch,no,no answer,the server did not answer in time,,https://dsbg.unibas.ch/de/ambulatorium/sportmedizinische-untersuchung/koerperzusammensetzung/
+bern,epdf.pub,no,website broken,the domain does not exist,,https://epdf.pub/gesundheit.html
+bern,files.aerztekammer-bw.de,no,crawler blocked,"the website refuses programs, a browser works",,https://files.aerztekammer-bw.de/0d5f47b2a3d3a557/74154f455cd6/aerzteblatt_baden-wuerttemberg_06-2026.pdf
+bern,journals.sagepub.com,no,crawler blocked,"the website refuses programs, a browser works",,https://journals.sagepub.com/doi/10.1177/00368504241261844
+bern,lasallegeneralhospital.com,no,crawler blocked,"the website refuses programs, a browser works",,https://www.lasallegeneralhospital.com/understanding-bone-density-a-comprehensive-guide/
+bern,link.springer.com,no,website broken,the server answers with an error,,https://link.springer.com/content/pdf/10.1007/s00108-013-3281-0.pdf
+bern,mcl.ch,yes,crawler blocked,"the website refuses programs, a browser works",MCL-Dr Risch - Niederwangen,https://www.mcl.ch/
+bern,my.viewmedica.com,no,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",,https://my.viewmedica.com/share/9703/en/A_19e36120
+bern,sonar.ch,no,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",,https://sonar.ch/documents/303950/files/Lehmann_Jan.pdf
+hannover,aula-online.de,yes,website broken,the security certificate is wrong or expired,Arbeitsgemeinschaft unabhängiger Laborärzte e. V.,http://aula-online.de/
+hannover,cdn.drg.de,no,website broken,the page does not exist any more,,https://cdn.drg.de/media/document/23455/20191209-Praenatale-Strahlenexposition.pdf
+hannover,dokumen.pub,no,website broken,the domain does not exist,,https://dokumen.pub/download/arzthaftungsrecht-neue-entwicklungslinien-der-bgh-rechtsprechung-13-neu-bearb-aufl-9783814557311-s-8385977.html
+hannover,drks.de,no,crawler not allowed,"robots.txt forbids it, we respect that",,https://drks.de/search/de/trial/DRKS00033172
+hannover,elib.tiho-hannover.de,no,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",,https://elib.tiho-hannover.de/servlets/MCRFileNodeServlet/tiho_derivate_00003578/fvets-1-1572887.pdf
+hannover,epaper.zwp-online.info,no,no answer,the server did not answer in time,,https://epaper.zwp-online.info/epaper/gim_int/dt_ch/2015/dtch0615/epaper/ausgabe.pdf
+hannover,link.springer.com,no,website broken,the server answers with an error,,https://link.springer.com/content/pdf/10.1007/978-3-658-07745-7.pdf
+muenchen,abnehmen.com,no,crawler blocked,"the website refuses programs, a browser works",,https://www.abnehmen.com/threads/388271-dxa-scan-zur-koerperfettmessung-wo
+muenchen,cdn.lmu-klinikum.de,no,crawler blocked,"the website refuses programs, a browser works",,https://cdn.lmu-klinikum.de/c2ca738891fd71b6/0d77216c21c4/9783863714154_TZM-Manual_Ernaehrung_in_der_Onkologie.pdf
+muenchen,diagnosticum-muenchen.de,yes,crawler not allowed,"robots.txt forbids it, we respect that",RADIOLOGIE MÜNCHEN im OEZ Moosach,http://www.diagnosticum-muenchen.de/
+muenchen,dokumen.pub,no,website broken,the domain does not exist,,https://dokumen.pub/download/arzthaftungsrecht-neue-entwicklungslinien-der-bgh-rechtsprechung-13-neu-bearb-aufl-9783814557311-s-8385977.html
+muenchen,epaper.zwp-online.info,no,no answer,the server did not answer in time,,https://epaper.zwp-online.info/epaper/gim_int/dt_ch/2015/dtch0615/epaper/ausgabe.pdf
+muenchen,klein-putz.net,no,crawler blocked,"the website refuses programs, a browser works",,https://www.klein-putz.net/forum/viewforum.php?f=123
+muenchen,link.springer.com,no,website broken,the server answers with an error,,https://link.springer.com/content/pdf/10.1007/s00108-011-2850-3.pdf
+muenchen,praxis-wiesholler.de,yes,crawler blocked,"the website refuses programs, a browser works",Allgemeinmedizin München-Ost Dr. Johannes Wiesholler,http://www.praxis-wiesholler.de/
+muenchen,sciencedirect.com,no,crawler blocked,"the website refuses programs, a browser works",,https://www.sciencedirect.com/science/article/pii/S000390982500548X
+muenchen,se75fc76ce69a0e10.jimcontent.com,no,crawler blocked,"the website refuses programs, a browser works",,https://se75fc76ce69a0e10.jimcontent.com/download/version/1308085886/module/5234613863/name/Study%20Prof.%20Dr.%20Schlattmann_Uni%20M%C3%BCnchen.pdf
+muenchen,thieme-connect.com,no,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",,https://www.thieme-connect.com/products/ejournals/conferencepdf/148902/10.1055/s-00000066.pdf
+muenchen,tst-bibliographie.uni-tuebingen.de,no,no answer,the server did not answer in time,,https://tst-bibliographie.uni-tuebingen.de/xmlui/bitstream/handle/10900/58362/Dissertation_Vanh%C3%B6fen.pdf?sequence=1&isAllowed=y
+muenchen,zuechtungskunde.de,no,crawler blocked,"the website refuses programs, a browser works",,https://www.zuechtungskunde.de/archiv/article-5587101-211232/koerperzusammensetzung-und-ebergeruch-bei-intakten-ebern-immunologisch-und-chirurgisch-kastrierten-schweinen-.html
+salzburg,220triathlon.com,no,crawler blocked,"the website refuses programs, a browser works",,https://www.220triathlon.com/training/nutrition-training/racing-weight-4-tips-for-combining-lean-with-power
+salzburg,biospectra.at,yes,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",Biospectra Labor GmbH,http://www.biospectra.at/
+salzburg,bonn-innere1.de,no,crawler not allowed,"robots.txt forbids it, we respect that",,https://www.bonn-innere1.de/Leistungsberichte/Leistungsbericht_2019.pdf
+salzburg,cris.unibo.it,no,crawler blocked,"the website refuses programs, a browser works",,https://cris.unibo.it/retrieve/0492861a-c629-4ba0-96a4-d3a3b1101e48/Book%20of%20Abstract%20ECSS%202022.pdf
+salzburg,eplus.uni-salzburg.at,no,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",,https://eplus.uni-salzburg.at/obvusbhs/content/titleinfo/4596102/full.pdf
+salzburg,firmenabc.at,no,crawler blocked,"the website refuses programs, a browser works",,https://www.firmenabc.at/medilab-dr-mustafa-dr-richter-labor-fuer-medizinisch-chemisc_BAHtd
+salzburg,fountain.clinic,no,crawler blocked,"the website refuses programs, a browser works",,https://fountain.clinic/directory/locations/gesundheitszentrum-wolfgangsee-strobl
+salzburg,ht-mb.de,no,crawler blocked,"the website refuses programs, a browser works",,https://www.ht-mb.de/forum/printthread.php?t=1282228&pp=50
+salzburg,link.springer.com,no,website broken,the server answers with an error,,https://link.springer.com/content/pdf/10.1007/s00108-013-3281-0.pdf
+salzburg,magazin-lebenslust.de,no,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",,http://magazin-lebenslust.de/pdf/Ausgabe_3_2015_Lebenslust.pdf
+salzburg,notdienst141.at,no,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",,https://www.notdienst141.at/en/
+salzburg,schilddruesenpraxis-salzburg.at,yes,website broken,the server answers with an error,Dr. Monika Manzl,http://www.schilddruesenpraxis-salzburg.at/
+salzburg,thieme-connect.de,no,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",,https://www.thieme-connect.de/products/ejournals/conferencepdf/148787/10.1055/s-00000022.pdf
+salzburg,vera.care,yes,website broken,the security certificate is wrong or expired,Vera,https://www.vera.care/
+wien,allianz.at,no,crawler blocked,"the website refuses programs, a browser works",,https://www.allianz.at/content/dam/onemarketing/cee/azat/website/gesundheit-vorsorge/pdfs/BG-Meine-Gesundheit-September-2025.pdf
+wien,endocrine-abstracts.org,no,crawler blocked,"the website refuses programs, a browser works",,https://www.endocrine-abstracts.org/ea/0022/ea0022p110
+wien,epaper.zwp-online.info,no,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",,https://epaper.zwp-online.info/epaper/gim_int/dt_ch/2015/dtch0615/epaper/ausgabe.pdf
+wien,fountain.clinic,no,crawler blocked,"the website refuses programs, a browser works",,https://fountain.clinic/directory/locations/biogena-plaza-vienna-operngasse-wien
+wien,link.springer.com,no,website broken,the server answers with an error,,https://link.springer.com/content/pdf/10.1007/978-3-662-49787-6.pdf
+wien,online.tugraz.at,no,crawler not allowed,"robots.txt forbids it, we respect that",,https://online.tugraz.at/tug_online/pl/ui/$ctx;design=ca2;header=max;lang=DE/vag.detail?vid=37831
+wien,refubium.fu-berlin.de,no,no answer,the server did not answer in time,,https://refubium.fu-berlin.de/bitstream/fub188/3490/1/diss_i.chatterji_bib.pdf
+wien,thieme-connect.de,no,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",,https://www.thieme-connect.de/products/ejournals/abstract/10.1055/s-0029-1239731
+wien,unipub.uni-graz.at,no,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",,https://unipub.uni-graz.at/obvugrhs/download/pdf/10605772
+zuerich,dsbg.unibas.ch,no,no answer,the server did not answer in time,,https://dsbg.unibas.ch/fileadmin/user_upload/dsbg/Ambulatorium/Preisliste_Sport_und_Bewegungsmedizin_2025.pdf
+zuerich,epdf.pub,no,website broken,the domain does not exist,,https://epdf.pub/gesundheit.html
+zuerich,froedtert.com,no,crawler blocked,"the website refuses programs, a browser works",,https://www.froedtert.com/videos/dxa-scan-bone-density
+zuerich,labortoggweiler.ch,yes,crawler blocked,"the website refuses programs, a browser works",Labor Toggweiler AG,https://www.labortoggweiler.ch/
+zuerich,link.springer.com,no,website broken,the server answers with an error,,https://link.springer.com/content/pdf/10.1007/s00108-013-3281-0.pdf
+zuerich,praxisreiden.ch,no,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",,https://www.praxisreiden.ch/behandlungsangebot/diagnostik/
+zuerich,refubium.fu-berlin.de,no,no answer,the server did not answer in time,,https://refubium.fu-berlin.de/bitstream/fub188/3490/1/diss_i.chatterji_bib.pdf
+zuerich,stadt-zuerich.ch,no,no answer,the server did not answer in time,,https://www.stadt-zuerich.ch/stadtspital/de/leistungsangebot/rheumatologie/ambulatorium/osteoporose-sprechstunde.html
+zuerich,tripadvisor.com,no,crawler blocked,"the website refuses programs, a browser works",,https://www.tripadvisor.com/Attraction_Review-g188113-d14068557-Reviews-Healwell-Zurich.html
+zuerich,unipub.uni-graz.at,no,crawler too simple,"almost no text without JavaScript, or only a PDF or an image",,https://unipub.uni-graz.at/obvugrhs/download/pdf/10605772
