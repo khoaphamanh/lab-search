@@ -1,52 +1,264 @@
-# Lab Search DACH (prototype)
+# Lab Search DACH
 
-A map of practices and labs that offer a **DEXA body composition scan** or a **blood test for self-payers**. Regions: Berlin, Munich and Hanover, Vienna and Salzburg, Zurich and Bern.
+This project is a prototype. I built it as the coding challenge for the second interview round at a health coaching company.
 
-![The app with the filters and the list on the left and the map of Berlin on the right](docs/screenshots/overview.jpg)
+It is a web app with a map. It shows where you can get a **DEXA body composition scan** or a **blood test that you pay for yourself** in seven cities: Berlin, Munich, Hanover, Vienna, Salzburg, Zurich and Bern.
 
-Blue markers (D) are DEXA providers, red markers (B) are blood labs. A number stands for several addresses close together. More pictures: [Features](#features).
+## Installation
 
-## Start
+There are two ways: with uv or with Docker. All data is already in the repository, so you need no API key. The map pictures come from OpenStreetMap, so you need an internet connection.
 
-You need [uv](https://docs.astral.sh/uv/). It sets up Python and the `.venv` environment on the first start.
+First download the project:
+
+```bash
+git clone https://github.com/khoaphamanh/lab-search.git
+cd lab-search
+```
+
+### Way 1: uv
+
+[uv](https://docs.astral.sh/uv/) is a tool that installs Python, creates the virtual environment and downloads the libraries. You do not need to install Python first.
+
+**Step 1: install uv** (only once per computer)
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh     # macOS and Linux
+brew install uv                                     # or macOS with Homebrew
+```
+
+```powershell
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"     # Windows
+```
+
+Open a new terminal and check it: `uv --version` must print a version number.
+
+**Step 2: create the environment and download the libraries**
+
+Run this in the folder `lab-search`:
+
+```bash
+uv sync
+```
+
+uv reads three files and creates the folder `.venv` from them:
+
+| File | What uv takes from it |
+|---|---|
+| `.python-version` | the Python version, 3.13. If it is missing on your computer, uv downloads it |
+| `pyproject.toml` | the libraries the project needs: Flask for the app, a few more for collecting data and checking the code |
+| `uv.lock` | the exact version of each library, so that everybody gets the same environment |
+
+`.venv` is the virtual environment. The libraries are only in there and do not change the rest of your computer. You do not have to activate it, because `uv run` uses it by itself.
+
+**Step 3: run the app**
 
 ```bash
 uv run app.py
 ```
 
-The browser opens http://127.0.0.1:8000 by itself. If the port is taken: `PORT=8001 uv run app.py`.
+The browser opens http://127.0.0.1:8000 by itself. Stop the app with `Ctrl+C`. If port 8000 is taken, use another one: `PORT=8001 uv run app.py` (macOS and Linux).
 
-Without uv, with Python 3.11 or newer: `pip install flask`, then `python app.py`.
+If you forget step 2, `uv run` does it for you.
 
-Or with Docker, then open http://127.0.0.1:8000 yourself:
+### Way 2: Docker
 
-```bash
-docker build -t lab-search .
-docker run --rm -p 8000:8000 lab-search
+Docker runs the app in a container with its own Python, so you need neither Python nor uv on your computer.
+
+1. Install [Docker](https://docs.docker.com/get-started/get-docker/) and start it.
+2. Build the image. Docker follows the `Dockerfile`: it takes Python 3.13, installs the versions from `uv.lock` and copies the app and the data.
+
+   ```bash
+   docker build -t lab-search .
+   ```
+
+3. Run the app, then open http://127.0.0.1:8000 yourself:
+
+   ```bash
+   docker run --rm -p 8000:8000 lab-search
+   ```
+
+Stop it with `Ctrl+C`. If port 8000 is taken, use `-p 8001:8000` and open http://127.0.0.1:8001.
+
+## Structure
+
+```text
+lab-search/
+├── app.py                  the web server: shows the page and answers the API calls
+├── static/                 the page in the browser
+│   ├── index.html          the basic page
+│   ├── style.css           colours, layout, dark mode, phone view
+│   ├── app.js              map, filters, list and details
+│   ├── quote.js            shows a quote and marks its words, also on the source website
+│   ├── panel.js            changes the width of the side panel
+│   ├── i18n.js             all texts in German, English and Vietnamese
+│   ├── dom.js              small helper functions
+│   └── vendor/             Leaflet (map) and its plugin for grouping markers
+├── data/
+│   ├── providers.json      the finished data, the app reads only this file and catalog.json
+│   ├── catalog.json        cities, categories and services, the filters are built from it
+│   └── *.csv, ...          the tables behind it, see "Collect the data again"
+├── pipeline/               collects the data, not needed to run the app
+│   ├── search.py           1. finds websites with Serper
+│   ├── crawl.py            2. saves the text of these websites
+│   ├── third_party.py      3. saves booking portal profiles and Google reviews
+│   ├── build_data.py       4. checks the quotes, adds coordinates, writes providers.json
+│   ├── unreadable.py       lists websites that could not be read, imports text copied by hand
+│   └── test_pipeline.py    tests
+├── docs/screenshots/       pictures for this README
+├── pyproject.toml, uv.lock, .python-version     environment for uv
+└── Dockerfile, .dockerignore                    environment for Docker
 ```
 
-All data is in `data/`, no API key is needed. The map tiles come from OpenStreetMap, so the app needs internet access.
+Three more places exist only on the computer that collects the data: `search/` (answers from Serper), `pages/` (saved texts of websites, profiles and reviews) and `.env` (the Serper key). They are not in the repository, because they contain texts of other people or a secret.
 
-## Decisions
+## Tasks
 
-- **Every "confirmed" has a proof with a link.** The provider's own website comes first. The profile of the practice on Doctolib, Jameda, OneDoc or DocFinder counts too, if it names exactly this service. A Google review counts only if a customer describes exactly what we look for, all other reviews are ignored. The app always shows where the proof comes from.
-- **DEXA does not always mean body composition.** Many practices only measure bone density. A DEXA provider is confirmed only if the source names DEXA together with body fat, muscle or body composition, says that you can pay for it yourself, and it is clear where the scan is done. The app shows that sentence and marks both words.
-- **Unknown stays unknown.** If a website says nothing about a referral or a price, the app says exactly that.
-- **An AI reads, a script checks.** The reviewer (Claude Opus 5.6, an AI, not a person) reads the texts, decides, and saves a quote, a link and the words to mark for each offer and each single service. A script then checks that every quote is word for word on the saved page. So the AI can misjudge a sentence, but it cannot invent one.
-- **Read once, save the result.** The AI is not part of the app. The app only shows the saved tables, so it needs no key and always gives the same answer.
-- **Search in advance, not live.** A search started by users would cost money and show unchecked results.
-- **JSON file, Flask and Leaflet.** That is enough for this amount of data and needs neither a database nor a build step.
+### Find providers
 
-## What I would do with more time
+The goal is to find practices and labs in Germany, Austria and Switzerland (DACH) that offer at least one of these two services:
 
-- **Call the providers:** first the 13 confirmed DEXA addresses, then the unconfirmed ones. Questions: price, medical reason, referral. Nobody has been called so far.
-- **Add the 5 blood providers from the second reading:** Medbase Checkup Center and Invenimus (Zurich region), Checkpoint München, Trinicum and Marien Apotheke (Vienna). They are in `review.csv`, but not in the app yet.
-- **Find more DEXA:** there are only 3 addresses in Germany, and none in Munich and Bern. DEXA uses X-rays and needs a reason under radiation protection law, so few practices advertise it.
-- **Close gaps:** read PDF price lists and booking pages. 77 websites could not be read. For the 92 places without a website of their own, only Google reviews were read.
-- **Keep the data fresh:** check regularly whether each quote is still on the website.
-- **More cities:** the existing scripts can do that, see [Collect the data again](#collect-the-data-again). From a few thousand entries on, I would move to a database with radius search.
+- **DEXA body composition scan:** a whole-body X-ray scan that measures body fat, muscle mass and bone density. Many practices with a DEXA device only measure bone density. They do not count.
+- **Blood test for self-payers:** a lab where you can have your blood taken and tested without a referral from a doctor, and pay for it yourself.
 
-## The data
+### Information about each provider
+
+- Name of the practice or lab
+- Category: DEXA or blood lab
+- Services: body composition, bone density, blood test for self-payers
+- Address: street, postcode, city
+- Coordinates: latitude and longitude
+- Contact: phone and website
+- Can you pay for it yourself?
+- Prices, if they are public
+
+### Map
+
+- The map is centred on the chosen region.
+- Each address has a marker, with a different colour for each category.
+- A click on a marker opens the details.
+- Filter: all, only DEXA, only blood labs.
+- It works on a computer and on a phone.
+
+## Solution
+
+The hardest part is the data: there is no central list of such providers. So the work has two main steps:
+
+1. **Collect the data:** find the websites of possible providers and save their texts. See [Search engine](#search-engine).
+2. **Check the data:** read these texts and decide whether a provider really offers the service. See [Data verification](#data-verification).
+
+## Search engine
+
+I use [Serper](https://serper.dev/signup) (the link leads to the free sign-up). Serper is not a search engine of its own. It is an API that returns the results of Google Search, Google Maps and Google reviews as data that a program can read.
+
+- **Price:** 2,500 free searches without a credit card, then $50 for 50,000 credits, which is $1 per 1,000 (December 2026). A web search costs 1 credit, a Maps search 3.
+- **Speed:** 1 to 2 seconds per search, according to Serper.
+- **This project:** about 150 credits per city and 1,136 in total, so the free credits were enough.
+
+**What is searched?** `search.py` sends 23 fixed search queries for each city: 8 to Google Maps, each at 5 points of the city, and 15 to Google Search, 2 result pages each. Some examples:
+
+- Maps: `Blutlabor Selbstzahler`, `Direktlabor`, `DEXA Körperfettmessung`, `Radiologie`
+- Search: `DEXA Scan Körperfett Selbstzahler Berlin Preis`, `Blutuntersuchung Selbstzahler ohne Überweisung Berlin`
+
+**Which cities?** Berlin, Munich and Hanover (Germany), Vienna and Salzburg (Austria), Zurich and Bern (Switzerland), with some places around them.
+
+**What is used from the results?** Only these three sources can prove an offer:
+
+| Source | Saved by | Saved in |
+|---|---|---|
+| The provider's own website, up to 16 relevant pages | `crawl.py` | `pages/<city>/<website>.json` |
+| Its profile on a booking portal: Doctolib, Jameda or OneDoc | `third_party.py` | `pages/<city>/_third_party.json` |
+| Google reviews, only of places that were unconfirmed or had no website of their own | `third_party.py` | the same file |
+
+The own website comes first: if the sources disagree, it decides. A review counts only if a customer describes exactly this service. Magazines, directories and shops prove nothing. The crawler respects robots.txt and does not get around blocks.
+
+Almost all websites were found this way. Only 11 came from tips (`data/leads.csv`).
+
+**Is it automatic?** Searching and saving are. You start each script by hand, once per city, and it does the rest. Deciding is a separate step, see below. The commands are in [Collect the data again](#collect-the-data-again).
+
+## Data verification
+
+The data is quite small and consists of normal text, and every website words its offer differently. Fixed rules or keywords would misunderstand many sentences, so an AI (Claude Opus 5.6, called "the reviewer" below) reads the saved texts. It does two things.
+
+### 1. Decide: yes, no or unconfirmed
+
+- **Yes:** everything needed is written in the source. The app shows it as confirmed.
+- **Unconfirmed:** nothing speaks against it, but one point is open. A phone call could answer it. The app hides these providers until you switch them on, and says why they are unconfirmed.
+- **No:** the source rules it out. The app does not show it.
+
+| | DEXA body composition scan | Blood test for self-payers |
+|---|---|---|
+| **Yes**, if all of this is true | <ul><li>It names DEXA (or DXA) and body fat, muscle or body composition.</li><li>You can pay for it yourself.</li><li>The address of the scan is known.</li></ul> | <ul><li>You can order the test yourself, without a referral or a doctor's decision.</li><li>You can pay for it yourself.</li><li>It is sold on its own.</li><li>The address of the blood draw is known.</li></ul> |
+| **Unconfirmed**, for example | <ul><li>It does not say how body fat is measured.</li><li>It says nothing about self-payers.</li><li>The scan is only sold as an extra to another examination.</li><li>It is not clear where the device is.</li></ul> | <ul><li>It is not clear whether you must see a doctor first.</li><li>Only a doctor gets the result.</li><li>It is fully booked, with no new dates.</li></ul> |
+| **No**, for example | <ul><li>Only bone density is measured.</li><li>Another method is used, such as BIA, InBody or MRI.</li><li>It is only done when medically needed.</li></ul> | <ul><li>A referral is required.</li><li>The test is only part of a check-up.</li><li>It is only for patients of the health insurance.</li><li>There is only a test kit by post.</li></ul> |
+
+It must always be a real place in the region where the test is done. Articles, directories and web shops are a "no".
+
+A website that could not be read is **unknown**, not "no". The app does not show it either, but "no" would claim that the provider does not offer the service, and nobody knows that. These 77 entries stay on a list, so they can be checked later.
+
+### 2. Collect the details
+
+For each provider, the AI also looks for:
+
+- **Referral needed?** Yes, no or not mentioned. "Yes" and "no" need a sentence about this very test.
+- **Can you pay for it yourself?** Yes or unclear.
+- **Medical reason needed?** Only for DEXA, because it uses X-rays.
+- **Price**, if it is public.
+- **Single services**, for example visceral fat, thyroid, iron, results online or no appointment needed.
+
+### Where the results are saved
+
+| File in `data/` | Content |
+|---|---|
+| `review.csv` | the decision for every website that was found, also "no" and "unknown", with the reason |
+| `providers_base.csv` | the providers in the app: address, status, referral, price and the quote that proves it |
+| `features.csv` | the single services, each with its quote |
+| `providers.json` | the finished data for the app, written by `build_data.py` from `providers_base.csv`, `features.csv` and the translations |
+
+The AI must save a quote and a link for each offer and each single service. `build_data.py` then checks that every quote is word for word on the saved page, and reports missing values and duplicates. So the AI can misjudge a sentence, but it cannot invent one unnoticed.
+
+Not all websites were read equally closely:
+
+| How closely | Entries in `review.csv` |
+|---|---|
+| Page by page, including every provider in the app | 124 |
+| Only the passages about blood, lab or body composition | 400 |
+| Only name, title and region, plus a search for words such as DXA | 659 |
+| Not readable, "unknown" | 77 |
+
+These are 1260 entries for 1071 different websites, because a chain is checked in each region.
+
+## Features
+
+**Filter by city, category, referral and single services.** The number on each category is the number of addresses. In this example, only blood labs in Zurich that test the thyroid are left. Unconfirmed providers are hidden at first. If you switch them on, their markers are striped, also a number that contains one of them.
+
+![Filters for blood labs in Zurich, with the thyroid test selected and unconfirmed providers shown as striped markers](docs/screenshots/filters.jpg)
+
+**See the details and the proof.** Click a marker or a list entry for phone, website, price and referral, for DEXA also whether a medical reason is needed. For DEXA, the app shows the sentence that names both DEXA and body fat or muscle. Each single service opens its own quote. The source link highlights the words on the website, if the browser supports it and the text is not in a closed part of the page. Quotes stay in the original language.
+
+![Details of a DEXA provider in Vienna, with the words DEXA and Körperfett marked in the quote](docs/screenshots/dexa-details.jpg)
+
+**Use it on the phone.** The app is a website, so there is nothing to install on the phone. The app runs on your computer and the phone opens it over the Wi-Fi:
+
+1. Connect the phone and the computer to the same Wi-Fi.
+2. Start the app on the computer so that other devices can reach it:
+
+   ```bash
+   HOST=0.0.0.0 uv run app.py
+   ```
+
+   In Windows PowerShell: `$env:HOST="0.0.0.0"; uv run app.py`
+
+3. The terminal prints two addresses. Type the second one, for example `http://192.168.0.11:8000`, into the browser of the phone. If the computer asks whether to allow connections, allow them.
+
+With Docker, the normal `docker run` command is enough. Use the IP address from the Wi-Fi settings of your computer, because the terminal shows the address inside the container. Everybody in the same Wi-Fi can open the app while it runs like this, so use it only in a network you trust.
+
+On the phone, the map is at the top and the filters and the list are below it. Tap a marker or a list entry to see the details, tap "Call" to call the provider, and "Back to the list" to return. To see this view without a phone, make the browser window on the computer narrow.
+
+**Choose language and colours.** The app is available in English, German and Vietnamese, in light or dark mode. A marker with two colours stands for DEXA providers and blood labs close together.
+
+<img src="docs/screenshots/phone.jpg" width="560" alt="The app on a phone: list in light mode, details in dark mode">
+
+## Results
 
 Checked on 24 and 25 December 2026. **81 providers with 157 addresses**, of which 53 providers with 126 addresses are confirmed. The table shows providers / addresses. A chain counts as one provider.
 
@@ -81,61 +293,8 @@ The provider numbers cannot be added up, because some providers are in several c
 
 </details>
 
-### How it was collected
-
-1. **Search:** Serper (Google Maps and Google Search) found almost all websites. 11 came only from tips.
-2. **Download:** a script saved up to 16 relevant pages per website. It respects robots.txt and does not get around blocks.
-3. **Other sources:** a second script saved 184 profiles from booking portals, and Google reviews of places that were unconfirmed or had no website of their own.
-4. **Read:** the reviewer read the texts and set status, price, address, single services and quotes.
-5. **Build:** a script checks every quote against the saved page, adds coordinates (Nominatim), and reports missing values and duplicates.
-
-`review.csv` has 1260 entries for 1071 different websites, because a chain is checked in each region. Not all of them were read equally closely:
-
-| How closely | Entries |
-|---|---|
-| Page by page, including every provider in the app | 124 |
-| Only the passages about blood, lab or body composition | 400 |
-| Only name, title and region, plus a search for words such as DXA | 659 |
-| Not readable, counts as "unknown", not as "no" | 77 |
-
-### When is a provider "yes", "no" or "unconfirmed"?
-
-- **Yes (confirmed):** every condition below is met, and a sentence from the source proves it.
-- **No (not in the app):** the source rules out at least one condition, for example "bone density only".
-- **Unconfirmed:** nothing is ruled out, but at least one condition is still open. A phone call could turn it into a yes.
-
-In every case it must be a real place in the region where the test is done. Articles, directories, web shops and sellers of devices are a "no".
-
-**DEXA body composition**
-
-| Condition | Yes | Unconfirmed | No |
-|---|---|---|---|
-| Measured with DEXA/DXA | The source names DEXA or DXA | Body fat is measured, but the method is not named | Only BIA, InBody, MRI or a 3D scan |
-| Measures fat or muscle, not only bones | Names body fat, muscle or body composition | Only says "whole-body measurement" | Bone density only |
-| Self-payers can book it | Names self-payers, a private service or a price | Says nothing about it | Says that it is not done on personal wish, only when medically needed |
-| It is a clear offer of its own | Offers the scan, alone or together with the bone scan | Only explains DEXA, or sells it only as an extra to another examination, such as an MRI | |
-| The place is known | The scan is done at an address in the region | It is not clear at which address the device is | Only outside the region |
-
-Diagnosezentrum Meidling, Limmat Radiologie and SOZ Pfäffikon offer the scan, but say nothing about self-payers, so they are unconfirmed. FitExpert names a price, but not where its device is, so it is unconfirmed too.
-
-**Blood test for self-payers**
-
-| Condition | Yes | Unconfirmed | No |
-|---|---|---|---|
-| No referral needed | Says so, or people can order or book the test themselves | People can pay themselves, but it is not clear if they must see a doctor first | A referral is required, or a doctor decides about the test |
-| Sold on its own | Single values or a blood test package | Not clear | Only as part of a check-up or another examination |
-| Self-payers pay for it | Names self-payers, a private service or a price | Not clear, or the lab bills the health insurance | Only for patients of the health insurance |
-| You get the result yourself | Nothing else is said | It goes only to a doctor, or a doctor has to unlock it | |
-| You can book it now | Nothing else is said | Fully booked, with no date for new appointments | |
-| Blood is taken on site | There is an address for the blood draw | The address is not clear | Only a test kit by post |
-
-A website that could not be read is "unknown", not "no".
-
-**Rules for both**
-
-- **Sources:** the own website, the profile of the practice on a booking portal, or a Google review that describes exactly this offer. If they disagree, the own website counts. Prices come only from there. Magazines and directories are at most a tip for the search.
-- **Referral (a label, for DEXA it does not change the status):** "yes" or "no" needs a sentence about this very test, otherwise the entry says `not_mentioned`. A sentence about a normal doctor's visit is not enough. For 54 of the 113 confirmed blood addresses, the source says that no referral is needed. At the other 59 you can book or pay for the test yourself, but a referral is not mentioned. The list shows this as a grey label.
-- **Medical reason (a label, only DEXA):** DEXA uses X-rays, so a practice can ask for a reason even without a referral. This too needs a sentence from the source. Of the 26 DEXA addresses, Training & Diagnostics needs a medical reason, VAULT needs a reason of your own (training counts), Diagnose Zentrum Baden offers the scan to everybody over 20, and 23 do not mention it. An advert for athletes alone does not count as "not needed".
+- **Referral:** for 54 of the 113 confirmed blood addresses, the source says that no referral is needed. At the other 59 you can book or pay for the test yourself, but a referral is not mentioned. The list shows this as a grey label.
+- **Medical reason:** of the 26 DEXA addresses, Training & Diagnostics needs a medical reason, VAULT needs a reason of your own (training counts), Diagnose Zentrum Baden offers the scan to everybody over 20, and 23 do not mention it.
 - **Unconfirmed:** each of the 31 unconfirmed addresses has a reason and a question to ask. The app shows both under "Why unconfirmed?".
 
 ### How reliable is it?
@@ -162,19 +321,24 @@ A website that could not be read is "unknown", not "no".
 - The website of the Charité prevention centre names no street. The app shows the address of the clinic (Charitéplatz 1).
 - The address of Medics Walk-In in Bern comes from Google Maps, the website names only the city.
 
-## Features
+## Decisions
 
-**Filter by city, category, referral and single services.** The number on each category is the number of addresses. In this example, only blood labs in Zurich that test the thyroid are left. Unconfirmed providers are hidden at first. If you switch them on, their markers are striped, also a number that contains one of them.
+- **Every "confirmed" has a proof with a link.** The app always shows where the proof comes from, so everybody can check it.
+- **DEXA does not always mean body composition.** This is the most important question about a DEXA provider. The app shows the sentence that names both and marks the words.
+- **Unknown stays unknown.** If a website says nothing about a referral or a price, the app says exactly that.
+- **An AI reads, a script checks.** The AI understands free text, the script makes sure that no quote is invented.
+- **Read once, save the result.** The AI is not part of the app. The app only shows the saved data, so it needs no key and always gives the same answer.
+- **Search in advance, not live.** A search started by users would cost money and show unchecked results.
+- **JSON file, Flask and Leaflet.** That is enough for this amount of data and needs neither a database nor a build step.
 
-![Filters for blood labs in Zurich, with the thyroid test selected and unconfirmed providers shown as striped markers](docs/screenshots/filters.jpg)
+## What I would do with more time
 
-**See the details and the proof.** Click a marker or a list entry for phone, website, price and referral, for DEXA also whether a medical reason is needed. For DEXA, the app shows the sentence that names both DEXA and body fat or muscle. Each single service opens its own quote. The source link highlights the words on the website, if the browser supports it and the text is not in a closed part of the page. Quotes stay in the original language.
-
-![Details of a DEXA provider in Vienna, with the words DEXA and Körperfett marked in the quote](docs/screenshots/dexa-details.jpg)
-
-**Use it on the phone, in light or dark mode.** The app is available in English, German and Vietnamese. A marker with two colours stands for DEXA providers and blood labs close together.
-
-<img src="docs/screenshots/phone.jpg" width="560" alt="The app on a phone: list in light mode, details in dark mode">
+- **Call the providers:** first the 13 confirmed DEXA addresses, then the unconfirmed ones. Questions: price, medical reason, referral. Nobody has been called so far.
+- **Add the 5 blood providers from the second reading:** Medbase Checkup Center and Invenimus (Zurich region), Checkpoint München, Trinicum and Marien Apotheke (Vienna). They are in `review.csv`, but not in the app yet.
+- **Find more DEXA:** there are only 3 addresses in Germany, and none in Munich and Bern. DEXA uses X-rays and needs a reason under radiation protection law, so few practices advertise it.
+- **Close gaps:** read PDF price lists and booking pages. 77 websites could not be read. For the 92 places without a website of their own, only Google reviews were read.
+- **Keep the data fresh:** check regularly whether each quote is still on the website.
+- **More cities:** the existing scripts can do that, see [Collect the data again](#collect-the-data-again). From a few thousand entries on, I would move to a database with radius search.
 
 ## Data model
 
@@ -242,12 +406,11 @@ uv run pipeline/build_data.py pages        # check everything and write data/pro
 
 Before `build_data.py` comes the only step without a script: the reviewer reads the texts in `pages/` and fills in the tables. That can be an AI or a person.
 
+The most important tables are explained under [Data verification](#where-the-results-are-saved). In `features.csv`, a line without `locations` is valid for all addresses of the chain. The other files:
+
 | File in `data/` | Content |
 |---|---|
 | `candidates.csv`, `leads.csv` | websites from the search, tips from elsewhere |
-| `review.csv` | decision for each website and region, how closely it was read and why |
-| `providers_base.csv` | the providers in the app: address, status and its reason, referral, medical reason, price, quote and source |
-| `features.csv` | the single services of each provider: quote, link and words to mark. Without `locations`, a line is valid for all addresses of the chain |
 | `translations.csv` | prices, hints and reasons in English and Vietnamese, the base table is in German |
 | `unreadable.csv` | websites that could not be read, with the reason |
 | `third_parties.txt` | portals, magazines and shops that are not providers |
