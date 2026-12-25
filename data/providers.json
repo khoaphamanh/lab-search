@@ -29,9 +29,12 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -100,9 +103,12 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -162,9 +168,16 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Die Website nennt Ganzkörper-Messungen, aber nicht, ob dabei auch Fett und Muskeln ausgewertet werden.",
+      "en": "The website mentions whole-body scans, but not whether fat and muscle are analysed too.",
+      "vi": "Trang web có nói đến đo toàn thân, nhưng không nói có phân tích cả mỡ và cơ hay không."
+     },
      "self_pay": "unclear",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -192,9 +205,9 @@
     }
    ],
    "hint": {
-    "de": "Die Website nennt nur Ganzkörper-Messungen. Vorher fragen: Werden auch Fett und Muskeln ausgewertet, und an welchem Standort?",
-    "en": "The website only mentions whole-body scans. Ask first: are fat and muscle analysed too, and at which location?",
-    "vi": "Trang web chỉ nói đến đo toàn thân. Nên hỏi trước: có phân tích cả mỡ và cơ không, và ở cơ sở nào?"
+    "de": "Vorher fragen: Werden auch Fett und Muskeln ausgewertet, und an welchem Standort?",
+    "en": "Ask first: are fat and muscle analysed too, and at which location?",
+    "vi": "Nên hỏi trước: có phân tích cả mỡ và cơ không, và ở cơ sở nào?"
    },
    "source_url": "https://orthozentrumplus.de/leistungen/diagnostik/knochendichtemessung-bei-osteoporose.html",
    "checked_on": "2026-12-24"
@@ -223,9 +236,16 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Die Website nennt eine DXA-Messung am ganzen Körper, aber nur für die Knochen.",
+      "en": "The website names a whole-body DXA scan, but only for the bones.",
+      "vi": "Trang web có nói đo DXA toàn thân, nhưng chỉ cho xương."
+     },
      "self_pay": "unclear",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -253,73 +273,11 @@
     }
    ],
    "hint": {
-    "de": "Die Website nennt eine DXA-Messung am ganzen Körper, aber nur für die Knochen. Vorher fragen: Werden auch Fett und Muskeln ausgewertet, auch für Selbstzahler?",
-    "en": "The website names a whole-body DXA scan, but only for the bones. Ask first: are fat and muscle analysed too, also for self-payers?",
-    "vi": "Trang web có nói đo DXA toàn thân nhưng chỉ cho xương. Nên hỏi trước: có phân tích mỡ và cơ không, người tự trả tiền có làm được không?"
+    "de": "Vorher fragen: Werden auch Fett und Muskeln ausgewertet, auch für Selbstzahler?",
+    "en": "Ask first: are fat and muscle analysed too, also for self-payers?",
+    "vi": "Nên hỏi trước: có phân tích mỡ và cơ không, người tự trả tiền có làm được không?"
    },
    "source_url": "https://berlin.immanuel.de/abteilungen/fachabteilungen/osteologie-und-stoffwechselerkrankungen/leistungsspektrum/diagnostik/",
-   "checked_on": "2026-12-24"
-  },
-  {
-   "id": "radiologie-jungfernsee",
-   "name": "Radiologische Privatpraxis am Jungfernsee",
-   "provider": "Radiologische Privatpraxis am Jungfernsee",
-   "region": "berlin",
-   "address": {
-    "street": "Konrad-Zuse-Ring 6c",
-    "postcode": "14469",
-    "city": "Potsdam",
-    "country": "DE"
-   },
-   "location": {
-    "lat": 52.433652,
-    "lng": 13.056749
-   },
-   "contact": {
-    "phone": "0331 76997010",
-    "website": "https://potsdam-radiologie.de/"
-   },
-   "services": [
-    {
-     "category": "dexa",
-     "type": "body_composition",
-     "status": "unconfirmed",
-     "self_pay": "yes",
-     "referral_needed": "yes",
-     "referral_quote": "Für die Untersuchung benötigen wir eine ärztliche Überweisung mit dokumentierter medizinischer Indikation und konkreter Fragestellung.",
-     "price": {
-      "text": null,
-      "from": null,
-      "currency": "EUR"
-     },
-     "features": [
-      {
-       "id": "bone_density",
-       "quote": "In Ihrer Radiologischen Privatpraxis in Potsdam bieten wir Ihnen modernste Knochendichtemessungen (auch als Osteodensitometrie bekannt) an, die eine präzise Beurteilung Ihrer Knochengesundheit ermöglichen.",
-       "url": "https://potsdam-radiologie.de/radiologie/knochendichtemessung/",
-       "words": [
-        "Knochendichtemessungen"
-       ],
-       "source": "website"
-      }
-     ],
-     "evidence": {
-      "quote": "Für die Untersuchung benötigen wir eine ärztliche Überweisung mit dokumentierter medizinischer Indikation und konkreter Fragestellung.",
-      "url": "https://potsdam-radiologie.de/radiologie/koerperfettanalyse-koerperaufbau/",
-      "words": [
-       "ärztliche Überweisung",
-       "medizinischer Indikation"
-      ],
-      "source": "website"
-     }
-    }
-   ],
-   "hint": {
-    "de": "Nur mit Überweisung und medizinischem Grund, nicht für allgemeine Körperfettmessungen. Vorher fragen: Wird mit DEXA gemessen?",
-    "en": "Only with a referral and a medical reason, not for general body fat scans. Ask first: is the scan done with DEXA?",
-    "vi": "Chỉ làm khi có giấy giới thiệu và lý do y tế, không đo mỡ thông thường. Nên hỏi trước: có đo bằng DEXA không?"
-   },
-   "source_url": "https://potsdam-radiologie.de/radiologie/koerperfettanalyse-koerperaufbau/",
    "checked_on": "2026-12-24"
   },
   {
@@ -346,9 +304,23 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Die Tagesklinik misst Fett und Muskeln mit DXA, aber nur bei Patienten mit Überweisung. Das Präventionszentrum misst sie auch und hat Leistungen für Selbstzahler, nennt aber kein DEXA.",
+      "en": "The day clinic measures fat and muscle with DXA, but only for patients with a referral. The prevention centre measures them too and has services for self-payers, but does not name DEXA.",
+      "vi": "Khoa khám trong ngày đo mỡ và cơ bằng DXA, nhưng chỉ cho bệnh nhân có giấy chuyển. Trung tâm phòng ngừa cũng đo và có dịch vụ tự trả tiền, nhưng không nói có dùng DEXA không."
+     },
      "self_pay": "unclear",
      "referral_needed": "yes",
      "referral_quote": "Ohne einen für das laufende Quartal gültigen Überweisungsschein dürfen wir Sie nicht behandeln",
+     "medical_reason_needed": "yes",
+     "medical_reason_proof": {
+      "quote": "Aufnahme in die Tagesklinik: mögliche Indikationen",
+      "url": "https://endokrinologie.charite.de/fuer_patienten/tagesklinik/",
+      "words": [
+       "Aufnahme in die Tagesklinik: mögliche Indikationen"
+      ],
+      "source": "website"
+     },
      "price": {
       "text": null,
       "from": null,
@@ -377,12 +349,12 @@
     }
    ],
    "hint": {
-    "de": "Untersuchung für Patienten der Tagesklinik mit Überweisung. Ein Angebot für Selbstzahler steht nicht auf der Website.",
-    "en": "Examination for patients of the day clinic with a referral. The website names no offer for self-payers.",
-    "vi": "Dành cho bệnh nhân khám trong ngày có giấy giới thiệu. Trang web không nói có dịch vụ cho người tự trả tiền."
+    "de": "Vorher fragen: Misst das Präventionszentrum mit DEXA, und was kostet es?",
+    "en": "Ask first: does the prevention centre use DEXA, and what does it cost?",
+    "vi": "Nên hỏi trước: trung tâm phòng ngừa có đo bằng DEXA không và giá bao nhiêu?"
    },
    "source_url": "https://endokrinologie.charite.de/fuer_patienten/tagesklinik/",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "mein-labor-berlin-wedding",
@@ -408,9 +380,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Zum Beispiel Basis-Check 74,39 €. Blutentnahme 5,00 €.",
@@ -616,9 +591,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Zum Beispiel Basis-Check 74,39 €. Blutentnahme 5,00 €.",
@@ -824,9 +802,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Preis je Test, öffentliche Preisliste. Blutentnahme ab 4,20 €.",
@@ -1039,9 +1020,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Preis je Test, öffentliche Preisliste. Blutentnahme ab 4,20 €.",
@@ -1258,9 +1242,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Preis je Test, öffentliche Preisliste. Blutentnahme ab 4,20 €.",
@@ -1473,9 +1460,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Preis je Test, öffentliche Preisliste. Blutentnahme ab 4,20 €.",
@@ -1682,9 +1672,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "in dem Fall, dass Sie die Laboranalysen selbst beauftragen",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Preis je Test, dazu 4,20 € für die Blutentnahme und 19 % Mehrwertsteuer.",
@@ -1791,9 +1784,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Blutentnahmen ohne Überweisungsschein",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -1859,9 +1855,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "direkt und ohne Überweisung",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Zum Beispiel Vorsorgeprofil 76,34 €, dazu 4,20 € für die Blutentnahme.",
@@ -2053,9 +2052,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Ab 20,50 € mit Blutentnahme.",
@@ -2242,9 +2244,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Bluttest in Berlin ohne Überweisung",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "49 € mit Blutentnahme, dazu die Laborkosten je nach Test.",
@@ -2431,9 +2436,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "ohne Überweisung, ohne Rezept",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 224 € mit Blutentnahme und Besprechung.",
@@ -2566,9 +2574,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Kein Arztbesuch, kein Wartezimmer",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Preis je Wert ab 2,01 €, dazu 15 € für die Blutentnahme im Labor.",
@@ -2774,9 +2785,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst weder ein Rezept noch einen Arztbesuch.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "199 € pro Jahr als Mitgliedschaft, mit einem Bluttest.",
@@ -2974,9 +2988,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst weder ein Rezept noch einen Arztbesuch.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "199 € pro Jahr als Mitgliedschaft, mit einem Bluttest.",
@@ -3174,9 +3191,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst weder ein Rezept noch einen Arztbesuch.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "199 € pro Jahr als Mitgliedschaft, mit einem Bluttest.",
@@ -3374,9 +3394,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst weder ein Rezept noch einen Arztbesuch.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "199 € pro Jahr als Mitgliedschaft, mit einem Bluttest.",
@@ -3574,9 +3597,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst weder ein Rezept noch einen Arztbesuch.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "199 € pro Jahr als Mitgliedschaft, mit einem Bluttest.",
@@ -3774,9 +3800,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst weder ein Rezept noch einen Arztbesuch.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "199 € pro Jahr als Mitgliedschaft, mit einem Bluttest.",
@@ -3974,9 +4003,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -4164,9 +4196,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -4354,9 +4389,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -4544,9 +4582,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -4734,9 +4775,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -4924,9 +4968,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -5114,9 +5161,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -5304,9 +5354,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -5494,9 +5547,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -5684,9 +5740,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -5874,9 +5933,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -6064,9 +6126,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -6254,9 +6319,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Blutentnahme ohne Beratung 15 €, dazu die Laborkosten. Schnelltests ab 25 €.",
@@ -6353,9 +6421,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Laborpreis, dazu etwa 40 €.",
@@ -6488,9 +6559,16 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Die Website sagt nicht, ob man die Blutuntersuchung ohne Arzttermin bekommt.",
+      "en": "The website does not say whether you can get the blood test without seeing the doctor.",
+      "vi": "Trang web không nói có thể xét nghiệm máu mà không cần khám bác sĩ hay không."
+     },
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Abrechnung nach der Gebührenordnung für Ärzte (GOÄ).",
@@ -6566,9 +6644,9 @@
     }
    ],
    "hint": {
-    "de": "Vorher fragen: Geht die Blutanalyse ohne Arzttermin, und was kostet sie?",
-    "en": "Ask first: is the blood analysis possible without seeing the doctor, and what does it cost?",
-    "vi": "Nên hỏi trước: có xét nghiệm được mà không cần khám bác sĩ không và giá bao nhiêu?"
+    "de": "Vorher fragen: Geht es ohne Arzttermin, und was kostet es?",
+    "en": "Ask first: is it possible without seeing the doctor, and what does it cost?",
+    "vi": "Nên hỏi trước: có làm được mà không cần khám bác sĩ không, giá bao nhiêu?"
    },
    "source_url": "https://carmer11.de/gesundheit/blutanalyse/",
    "checked_on": "2026-12-24"
@@ -6597,9 +6675,16 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Die Website sagt nicht, ob man die Blutuntersuchung ohne Arzttermin bekommt.",
+      "en": "The website does not say whether you can get the blood test without seeing the doctor.",
+      "vi": "Trang web không nói có thể xét nghiệm máu mà không cần khám bác sĩ hay không."
+     },
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -6688,124 +6773,11 @@
     }
    ],
    "hint": {
-    "de": "Vorher fragen: Geht die Blutuntersuchung ohne Arzttermin, und was kostet sie?",
-    "en": "Ask first: is the blood test possible without seeing the doctor, and what does it cost?",
-    "vi": "Nên hỏi trước: có xét nghiệm máu mà không cần khám bác sĩ không và giá bao nhiêu?"
+    "de": "Vorher fragen: Geht es ohne Arzttermin, und was kostet es?",
+    "en": "Ask first: is it possible without seeing the doctor, and what does it cost?",
+    "vi": "Nên hỏi trước: có làm được mà không cần khám bác sĩ không, giá bao nhiêu?"
    },
    "source_url": "https://inkardio.de/leistungen/labor",
-   "checked_on": "2026-12-24"
-  },
-  {
-   "id": "medineo",
-   "name": "Medineo Berlin",
-   "provider": "Medineo Berlin",
-   "region": "berlin",
-   "address": {
-    "street": "Konrad-Wolf-Straße 114",
-    "postcode": "13055",
-    "city": "Berlin",
-    "country": "DE"
-   },
-   "location": {
-    "lat": 52.544068,
-    "lng": 13.492903
-   },
-   "contact": {
-    "phone": "030 9864728",
-    "website": "https://www.medineo.berlin/"
-   },
-   "services": [
-    {
-     "category": "blood",
-     "type": "blood_test_self_pay",
-     "status": "unconfirmed",
-     "self_pay": "yes",
-     "referral_needed": "not_mentioned",
-     "referral_quote": null,
-     "price": {
-      "text": null,
-      "from": null,
-      "currency": "EUR"
-     },
-     "features": [
-      {
-       "id": "blood_count",
-       "quote": "Großes Blutbild",
-       "url": "https://www.medineo.berlin/",
-       "words": [
-        "Blutbild"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "liver",
-       "quote": "Leberwerte",
-       "url": "https://www.medineo.berlin/",
-       "words": [
-        "Leberwerte"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "kidney",
-       "quote": "Nierenwerte",
-       "url": "https://www.medineo.berlin/",
-       "words": [
-        "Nierenwerte"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "thyroid",
-       "quote": "Schilddrüsenwerte",
-       "url": "https://www.medineo.berlin/",
-       "words": [
-        "Schilddrüsenwerte"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "vitamins_minerals",
-       "quote": "Vitamin D und Vitamin B12 können bei jedem Check-up zusätzlich bestimmt werden (Selbstzahler-Leistung).",
-       "url": "https://www.medineo.berlin/",
-       "words": [
-        "Vitamin D und Vitamin B12"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "iron",
-       "quote": "Eisenstatus",
-       "url": "https://www.medineo.berlin/",
-       "words": [
-        "Eisenstatus"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "medical_advice",
-       "quote": "Ärztliches Abschlussgespräch mit Beratung",
-       "url": "https://www.medineo.berlin/",
-       "words": [
-        "Ärztliches Abschlussgespräch"
-       ],
-       "source": "website"
-      }
-     ],
-     "evidence": {
-      "quote": "Vitamin D und Vitamin B12 können bei jedem Check-up zusätzlich bestimmt werden (Selbstzahler-Leistung).",
-      "url": "https://www.medineo.berlin/",
-      "words": [],
-      "source": "website"
-     }
-    }
-   ],
-   "hint": {
-    "de": "Extra-Laborwerte nur zusammen mit einem Check-up. Vorher fragen: Geht es auch ohne Check-up, und was kostet es?",
-    "en": "Extra lab values only together with a check-up. Ask first: is it possible without a check-up, and what does it cost?",
-    "vi": "Chỉ thêm xét nghiệm khi khám tổng quát. Nên hỏi trước: có làm riêng được không và giá bao nhiêu?"
-   },
-   "source_url": "https://www.medineo.berlin/",
    "checked_on": "2026-12-24"
   },
   {
@@ -6832,9 +6804,16 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Die Preisliste nennt Laborwerte auf Wunsch, aber nicht, ob neue Patienten nur dafür kommen können.",
+      "en": "The price list names lab values on request, but not whether new patients can come only for that.",
+      "vi": "Bảng giá có xét nghiệm theo yêu cầu, nhưng không nói bệnh nhân mới có thể chỉ đến để xét nghiệm hay không."
+     },
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Öffentliche Preisliste, zum Beispiel Vitamin D 18,65 €.",
@@ -6923,9 +6902,16 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Nur spezielle Tests, zum Beispiel M371 bei Hodenkrebs. Der Befund geht nur an einen Arzt, den Sie nennen.",
+      "en": "Only special tests, for example M371 for testicular cancer. The report goes only to a doctor you name.",
+      "vi": "Chỉ có xét nghiệm đặc biệt, ví dụ M371 cho ung thư tinh hoàn. Kết quả chỉ gửi cho bác sĩ mà bạn chỉ định."
+     },
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "You can request testing without a prior medical referral.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -6951,9 +6937,9 @@
     }
    ],
    "hint": {
-    "de": "Nur spezielle Tests, zum Beispiel M371 bei Hodenkrebs. Der Befund geht nur an einen Arzt, den Sie nennen.",
-    "en": "Only special tests, for example M371 for testicular cancer. The report goes only to a doctor you name.",
-    "vi": "Chỉ có xét nghiệm đặc biệt, ví dụ M371 cho ung thư tinh hoàn. Kết quả chỉ gửi cho bác sĩ mà bạn chỉ định."
+    "de": "Vorher fragen: Gibt es auch allgemeine Bluttests, und bekomme ich den Befund selbst?",
+    "en": "Ask first: are there general blood tests too, and do I get the report myself?",
+    "vi": "Nên hỏi trước: có xét nghiệm máu thông thường không, và tôi có được tự nhận kết quả không?"
    },
    "source_url": "https://dhs-lab.de/leistungen/",
    "checked_on": "2026-12-24"
@@ -6982,9 +6968,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -7045,9 +7034,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 79 €, Paket „Holistic Health“ ab 149 €.",
@@ -7207,9 +7199,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 79 €, Paket „Holistic Health“ ab 149 €.",
@@ -7369,9 +7364,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 79 €, Paket „Holistic Health“ ab 149 €.",
@@ -7531,9 +7529,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 79 €, Paket „Holistic Health“ ab 149 €.",
@@ -7693,9 +7694,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 79 €, Paket „Holistic Health“ ab 149 €.",
@@ -7855,9 +7859,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 79 €, Paket „Holistic Health“ ab 149 €.",
@@ -8017,9 +8024,12 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Es ist keine Zuweisung erforderlich",
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -8089,9 +8099,12 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "90 €",
@@ -8155,9 +8168,19 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "no",
+     "medical_reason_proof": {
+      "quote": "Für alle, die es genau wissen wollen Für alle über 20.",
+      "url": "https://www.dzbaden.at/ganzkoerperfettmessung/",
+      "words": [
+       "Für alle, die es genau wissen wollen Für alle über 20."
+      ],
+      "source": "website"
+     },
      "price": {
       "text": null,
       "from": null,
@@ -8218,9 +8241,12 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "100 €",
@@ -8279,10 +8305,17 @@
     {
      "category": "dexa",
      "type": "body_composition",
-     "status": "confirmed",
+     "status": "unconfirmed",
+     "status_reason": {
+      "de": "Die Website bietet die Fettmessung mit DEXA an, sagt aber nichts über Selbstzahler und nennt keinen Preis.",
+      "en": "The website offers the body fat scan with DEXA, but says nothing about self-payers and names no price.",
+      "vi": "Trang web có dịch vụ đo mỡ bằng DEXA, nhưng không nói gì về người tự trả tiền và không ghi giá."
+     },
      "self_pay": "unclear",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -8320,9 +8353,9 @@
     }
    ],
    "hint": {
-    "de": "Die Website nennt keinen Preis. Vorher fragen: Was kostet die Fettmessung, und braucht man eine Zuweisung?",
-    "en": "The website names no price. Ask first: what does the body fat scan cost, and do you need a referral?",
-    "vi": "Trang web không ghi giá. Nên hỏi trước: đo mỡ giá bao nhiêu, và có cần giấy chuyển không?"
+    "de": "Vorher fragen: Geht es für Selbstzahler ohne Überweisung, und was kostet es?",
+    "en": "Ask first: is it possible for self-payers without a referral, and what does it cost?",
+    "vi": "Nên hỏi trước: người tự trả tiền không có giấy chuyển có làm được không, giá bao nhiêu?"
    },
    "source_url": "https://diagnostikum.at/de/locations/diagnosezentrum-meidling/",
    "checked_on": "2026-12-25"
@@ -8351,9 +8384,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Ohne Überweisung werden unsere Laborleistungen privat verrechnet.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -8474,9 +8510,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Ja, bei uns ist eine Blutabnahme für herkömmliche Untersuchungen in der Regel ohne Überweisung möglich.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -8691,9 +8730,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Alternativ können Sie ohne Zuweisungsschein als Privatpatient kommen",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -8795,9 +8837,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Selbstverständlich können alle Untersuchungen auch ohne Überweisung durchgeführt werden, hier verrechnen wir Ihnen den Privattarif.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -8899,9 +8944,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Selbstverständlich können alle Untersuchungen auch ohne Überweisung durchgeführt werden, hier verrechnen wir Ihnen den Privattarif.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -9003,9 +9051,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Selbstverständlich können alle Untersuchungen auch ohne Überweisung durchgeführt werden, hier verrechnen wir Ihnen den Privattarif.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -9107,9 +9158,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Selbstverständlich können alle Untersuchungen auch ohne Überweisung durchgeführt werden, hier verrechnen wir Ihnen den Privattarif.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -9211,9 +9265,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Selbstverständlich können alle Untersuchungen auch ohne Überweisung durchgeführt werden, hier verrechnen wir Ihnen den Privattarif.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -9315,9 +9372,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Selbstverständlich können alle Untersuchungen auch ohne Überweisung durchgeführt werden, hier verrechnen wir Ihnen den Privattarif.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -9419,9 +9479,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Selbstverständlich können alle Untersuchungen auch ohne Überweisung durchgeführt werden, hier verrechnen wir Ihnen den Privattarif.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -9523,9 +9586,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Selbstverständlich können alle Untersuchungen auch ohne Überweisung durchgeführt werden, hier verrechnen wir Ihnen den Privattarif.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -9627,9 +9693,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Selbstverständlich können alle Untersuchungen auch ohne Überweisung durchgeführt werden, hier verrechnen wir Ihnen den Privattarif.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -9731,9 +9800,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "ohne Zuweisungsschein",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -9853,9 +9925,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Privatpatient*innen brauchen keine ärztliche Anordnung.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -9970,9 +10045,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Privatpatient*innen brauchen keine ärztliche Anordnung.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -10087,9 +10165,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Privatpatient*innen brauchen keine ärztliche Anordnung.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -10204,9 +10285,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Privatpatient*innen brauchen keine ärztliche Anordnung.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -10321,9 +10405,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Privatpatient*innen brauchen keine ärztliche Anordnung.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -10438,9 +10525,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Privatpatient*innen brauchen keine ärztliche Anordnung.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -10555,9 +10645,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Privatpatient*innen brauchen keine ärztliche Anordnung.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -10672,9 +10765,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Privatpatient*innen brauchen keine ärztliche Anordnung.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -10789,9 +10885,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Privatpatient*innen brauchen keine ärztliche Anordnung.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Privattarif je Test. Vorher nach dem Preis fragen.",
@@ -10906,9 +11005,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete zum Selbstzahlen, Preisliste auf der Website.",
@@ -11068,9 +11170,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete zum Selbstzahlen, Preisliste auf der Website.",
@@ -11230,9 +11335,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete zum Selbstzahlen, Preisliste auf der Website.",
@@ -11392,9 +11500,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete zum Selbstzahlen, Preisliste auf der Website.",
@@ -11554,9 +11665,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete zum Selbstzahlen, Preisliste auf der Website.",
@@ -11716,9 +11830,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete zum Selbstzahlen, Preisliste auf der Website.",
@@ -11878,9 +11995,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete zum Selbstzahlen, Preisliste auf der Website.",
@@ -12040,9 +12160,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete zum Selbstzahlen, Preisliste auf der Website.",
@@ -12179,141 +12302,6 @@
    "checked_on": "2026-12-24"
   },
   {
-   "id": "health-life",
-   "name": "Health+Life Vorsorgezentrum",
-   "provider": "Health+Life Vorsorgezentrum",
-   "region": "wien",
-   "address": {
-    "street": "Rotenturmstraße 27",
-    "postcode": "1010",
-    "city": "Wien",
-    "country": "AT"
-   },
-   "location": {
-    "lat": 48.211493,
-    "lng": 16.375701
-   },
-   "contact": {
-    "phone": "+43 1 535 53 59",
-    "website": "https://www.hlm.at/"
-   },
-   "services": [
-    {
-     "category": "blood",
-     "type": "blood_test_self_pay",
-     "status": "unconfirmed",
-     "self_pay": "yes",
-     "referral_needed": "not_mentioned",
-     "referral_quote": null,
-     "price": {
-      "text": {
-       "de": "Laborblock privat zum Beispiel 175 €.",
-       "en": "Lab package at the private price, for example €175.",
-       "vi": "Gói xét nghiệm giá tư nhân, ví dụ 175 €."
-      },
-      "from": 175.0,
-      "currency": "EUR"
-     },
-     "features": [
-      {
-       "id": "blood_sugar",
-       "quote": "Diabetes Früherkennung … HbA1C, HOMA-Index, Insulinresistenz",
-       "url": "https://www.hlm.at/gesundenuntersuchung/oegk",
-       "words": [
-        "Diabetes Früherkennung"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "kidney",
-       "quote": "Nierenwerte (Kreatinin, BUN)",
-       "url": "https://www.hlm.at/gesundenuntersuchung/oegk",
-       "words": [
-        "Nierenwerte"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "thyroid",
-       "quote": "Schilddrüsen Früherkennung … TSH, fT3, fT4",
-       "url": "https://www.hlm.at/gesundenuntersuchung/oegk",
-       "words": [
-        "Schilddrüsen Früherkennung"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "vitamins_minerals",
-       "quote": "Vitamin D … Der Vitamin D Status wird erhoben.",
-       "url": "https://www.hlm.at/gesundenuntersuchung/oegk",
-       "words": [
-        "Vitamin D"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "iron",
-       "quote": "Eisenstatus, Selen, Mag",
-       "url": "https://www.hlm.at/gesundenuntersuchung/oegk",
-       "words": [
-        "Eisenstatus"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "sport_check",
-       "quote": "Sportblutparameter",
-       "url": "https://www.hlm.at/gesundenuntersuchung/oegk",
-       "words": [
-        "Sportblutparameter"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "prostate",
-       "quote": "PSA-Wert",
-       "url": "https://www.hlm.at/gesundenuntersuchung/oegk",
-       "words": [
-        "PSA-Wert"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "price_public",
-       "quote": "€ 85 ,- Privat: € 185,-",
-       "url": "https://www.hlm.at/gesundenuntersuchung/oegk",
-       "words": [
-        "€ 185,-"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "medical_advice",
-       "quote": "Besprechung und Auswertung, die Ergebnisse werden in einer Befundmappe übergeben",
-       "url": "https://www.hlm.at/gesundenuntersuchung/oegk",
-       "words": [
-        "Besprechung und Auswertung"
-       ],
-       "source": "website"
-      }
-     ],
-     "evidence": {
-      "quote": "Sportblutparameter",
-      "url": "https://www.hlm.at/gesundenuntersuchung/oegk",
-      "words": [],
-      "source": "website"
-     }
-    }
-   ],
-   "hint": {
-    "de": "Laborblöcke sind Zusätze zur Vorsorgeuntersuchung. Vorher fragen: Geht es auch ohne diese Untersuchung?",
-    "en": "The lab packages are extras for the check-up. Ask first: are they possible without the check-up?",
-    "vi": "Các gói xét nghiệm là phần thêm của khám tổng quát. Nên hỏi trước: có thể chỉ xét nghiệm không?"
-   },
-   "source_url": "https://www.hlm.at/gesundenuntersuchung/oegk",
-   "checked_on": "2026-12-24"
-  },
-  {
    "id": "rudolfinerhaus",
    "name": "Rudolfinerhaus, Privatambulanz",
    "provider": "Rudolfinerhaus, Privatambulanz",
@@ -12337,9 +12325,16 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Akutlabor in der Ambulanz einer Privatklinik. Die Website sagt nicht, ob ein Bluttest ohne Arztbesuch geht.",
+      "en": "Emergency lab in the outpatient department of a private hospital. The website does not say whether a blood test is possible without seeing a doctor.",
+      "vi": "Phòng xét nghiệm cấp cứu của bệnh viện tư. Trang web không nói có thể xét nghiệm máu mà không khám bác sĩ hay không."
+     },
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -12365,9 +12360,9 @@
     }
    ],
    "hint": {
-    "de": "Akutlabor einer Privatklinik. Vorher fragen: Geht ein Bluttest ohne Arztbesuch, und was kostet er?",
-    "en": "Emergency lab of a private hospital. Ask first: is a blood test possible without seeing a doctor, and what does it cost?",
-    "vi": "Phòng xét nghiệm của bệnh viện tư. Nên hỏi trước: có thể xét nghiệm máu mà không khám bác sĩ không, giá bao nhiêu?"
+    "de": "Vorher fragen: Geht es ohne Arzttermin, und was kostet es?",
+    "en": "Ask first: is it possible without seeing the doctor, and what does it cost?",
+    "vi": "Nên hỏi trước: có làm được mà không cần khám bác sĩ không, giá bao nhiêu?"
    },
    "source_url": "https://www.rudolfinerhaus.at/medizinisches-angebot/akutlabor/",
    "checked_on": "2026-12-24"
@@ -12396,9 +12391,16 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Die Website sagt nicht, ob der Bluttest ohne Arztgespräch geht. Das Blut wird in der Praxis abgenommen, die Analyse macht ein Partnerlabor.",
+      "en": "The website does not say whether the blood test is possible without a talk with the doctor. The blood is drawn in the practice, a partner lab does the analysis.",
+      "vi": "Trang web không nói có thể xét nghiệm máu mà không cần nói chuyện với bác sĩ hay không. Máu lấy tại phòng khám, phòng xét nghiệm đối tác phân tích."
+     },
      "self_pay": "unclear",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -12414,9 +12416,9 @@
     }
    ],
    "hint": {
-    "de": "Blutabnahme in der Praxis, die Analyse macht ein Partnerlabor. Vorher fragen: Geht es ohne Arztgespräch, und was kostet es?",
-    "en": "Blood draw in the practice, a partner lab does the analysis. Ask first: is it possible without a talk with the doctor, and what does it cost?",
-    "vi": "Lấy máu tại phòng khám, phòng xét nghiệm đối tác phân tích. Nên hỏi trước: có cần nói chuyện với bác sĩ không, giá bao nhiêu?"
+    "de": "Vorher fragen: Geht es ohne Arztgespräch, und was kostet es?",
+    "en": "Ask first: is it possible without a talk with the doctor, and what does it cost?",
+    "vi": "Nên hỏi trước: có cần nói chuyện với bác sĩ không, giá bao nhiêu?"
    },
    "source_url": "https://www.sportordination.com/sportlabor/",
    "checked_on": "2026-12-24"
@@ -12445,9 +12447,12 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "yes",
      "referral_quote": "Aufgrund des Strahlenschutzgesetzes, benötigen wir für die Durchführung der Untersuchung eine gültige Überweisung.",
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "100 €, bar zu bezahlen.",
@@ -12501,9 +12506,16 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Nur ein Ärzteverzeichnis nennt die Körperfettmessung, die Website der Praxis nennt nur die Knochendichte.",
+      "en": "Only a doctor directory names the body fat scan, the website of the practice names only bone density.",
+      "vi": "Chỉ một danh bạ bác sĩ nói có đo mỡ cơ thể, trang web của phòng khám chỉ nói đo mật độ xương."
+     },
      "self_pay": "unclear",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -12531,9 +12543,9 @@
     }
    ],
    "hint": {
-    "de": "Nur ein Ärzteverzeichnis nennt die Körperfettmessung, die Website der Praxis nennt nur die Knochendichte. Vorher fragen.",
-    "en": "Only a doctor directory names the body fat scan, the website of the practice names only bone density. Ask first.",
-    "vi": "Chỉ một danh bạ bác sĩ nói có đo mỡ cơ thể, trang web của phòng khám chỉ nói đo mật độ xương. Nên hỏi trước."
+    "de": "Vorher fragen: Werden auch Fett und Muskeln gemessen?",
+    "en": "Ask first: do they measure fat and muscle too?",
+    "vi": "Nên hỏi trước: có đo cả mỡ và cơ không?"
    },
    "source_url": "https://www.roentgen-wien-nord.at/knochendichtemessung/",
    "checked_on": "2026-12-24"
@@ -12562,9 +12574,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -12630,9 +12645,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 79 €, Paket „Holistic Health“ ab 149 €.",
@@ -12792,9 +12810,19 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "personal",
+     "medical_reason_proof": {
+      "quote": "Nach der Schweizer Strahlenschutzverordnung muss deshalb jeder Scan individuell gerechtfertigt sein, zum Beispiel um einen Trainingsblock, eine Rehabilitation oder ein Risiko für Muskelverlust zu begleiten. Für allgemeines Wohlbefinden oder aus Neugier scannen wir nicht.",
+      "url": "https://vaulttraining.ch/de/was-ist-ein-koerperzusammensetzungsscan/",
+      "words": [
+       "Nach der Schweizer Strahlenschutzverordnung muss deshalb jeder Scan individuell gerechtfertigt sein, zum Beispiel um einen Trainingsblock, eine Rehabilitation oder ein Risiko für Muskelverlust zu begleiten. Für allgemeines Wohlbefinden oder aus Neugier scannen wir nicht."
+      ],
+      "source": "website"
+     },
      "price": {
       "text": {
        "de": "CHF 235, mit Besprechung.",
@@ -12885,9 +12913,19 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "yes",
      "referral_quote": "Für die medizinische Nutzenabwägung/Risikoabschätzung der Messung verweisen wir auf Ihren Vertrauensarzt/Vertrauensärztin (Überweisung und medizinische Nutzenabschätzung)",
+     "medical_reason_needed": "yes",
+     "medical_reason_proof": {
+      "quote": "Für die medizinische Nutzenabwägung/Risikoabschätzung der Messung verweisen wir auf Ihren Vertrauensarzt/Vertrauensärztin",
+      "url": "https://www.training-and-diagnostics.ch/angebote/tests-diagnostik.html",
+      "words": [
+       "Für die medizinische Nutzenabwägung/Risikoabschätzung der Messung verweisen wir auf Ihren Vertrauensarzt/Vertrauensärztin"
+      ],
+      "source": "website"
+     },
      "price": {
       "text": {
        "de": "CHF 189, Wiederholung CHF 109.",
@@ -12961,9 +12999,12 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "CHF 275",
@@ -13026,10 +13067,17 @@
     {
      "category": "dexa",
      "type": "body_composition",
-     "status": "confirmed",
+     "status": "unconfirmed",
+     "status_reason": {
+      "de": "Die Website beschreibt die Messung von Fett und Muskeln mit DXA, sagt aber nichts über Selbstzahler. Arztpraxis, etwa 30 km südöstlich von Zürich.",
+      "en": "The website describes the scan for fat and muscle with DXA, but says nothing about self-payers. Medical practice, about 30 km south-east of Zurich.",
+      "vi": "Trang web có mô tả đo mỡ và cơ bằng DXA, nhưng không nói gì về người tự trả tiền. Phòng khám cách Zürich khoảng 30 km về phía đông nam."
+     },
      "self_pay": "unclear",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -13059,9 +13107,9 @@
     }
    ],
    "hint": {
-    "de": "Arztpraxis, etwa 30 km südöstlich von Zürich. Vorher fragen: auch für Selbstzahler, und was kostet es?",
-    "en": "Medical practice, about 30 km south-east of Zurich. Ask first: also for self-payers, and what does it cost?",
-    "vi": "Phòng khám cách Zürich khoảng 30 km về phía đông nam. Nên hỏi trước: người tự trả tiền có làm được không, giá bao nhiêu?"
+    "de": "Vorher fragen: Geht es für Selbstzahler ohne Überweisung, und was kostet es?",
+    "en": "Ask first: is it possible for self-payers without a referral, and what does it cost?",
+    "vi": "Nên hỏi trước: người tự trả tiền không có giấy chuyển có làm được không, giá bao nhiêu?"
    },
    "source_url": "https://www.rheumadiagnostik.ch/THERAPIEN/Body-Composition/body_body-composition.html",
    "checked_on": "2026-12-25"
@@ -13090,9 +13138,16 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Die Website nennt die Messung von Fett und Magermasse neben der DEXA-Messung, sagt aber nichts über Selbstzahler.",
+      "en": "The website names the scan for fat and lean mass next to the DEXA scan, but says nothing about self-payers.",
+      "vi": "Trang web có nói đo mỡ và khối nạc bên cạnh phép đo DEXA, nhưng không nói gì về người tự trả tiền."
+     },
      "self_pay": "unclear",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -13119,22 +13174,24 @@
       }
      ],
      "evidence": {
-      "quote": "Knochendichtemessung (Osteodensitometrie) sowie Ermittlung des Körperfettes",
+      "quote": "Unsere sogenannte DEXA-Messung … Wir können bei Ihnen ebenfalls eine reelle Messung der Körperzusammensetzung (Fettmasse / Knochenmasse / Magermasse) durchführen – dieses speziell für Sportler und sportlich ambitionierte Menschen.",
       "url": "https://www.limmatradiologie.ch/untersuchungsangebot/",
       "words": [
-       "Körperfettes"
+       "DEXA",
+       "Fettmasse",
+       "Magermasse"
       ],
       "source": "website"
      }
     }
    ],
    "hint": {
-    "de": "Radiologie. Vorher fragen: auch für Selbstzahler ohne Überweisung, und was kostet es?",
-    "en": "Radiology. Ask first: also for self-payers without a referral, and what does it cost?",
-    "vi": "Khoa chẩn đoán hình ảnh. Nên hỏi trước: người tự trả tiền không có giấy giới thiệu có làm được không, giá bao nhiêu?"
+    "de": "Vorher fragen: Geht es für Selbstzahler ohne Überweisung, und was kostet es?",
+    "en": "Ask first: is it possible for self-payers without a referral, and what does it cost?",
+    "vi": "Nên hỏi trước: người tự trả tiền không có giấy chuyển có làm được không, giá bao nhiêu?"
    },
    "source_url": "https://www.limmatradiologie.ch/untersuchungsangebot/",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "balgrist",
@@ -13160,9 +13217,16 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Die Website nennt die Fettmessung mit DEXA nur bei den Geräten und sagt nichts über Selbstzahler.",
+      "en": "The website names the body fat scan with DEXA only among its devices and says nothing about self-payers.",
+      "vi": "Trang web chỉ nhắc đến đo mỡ bằng DEXA ở phần thiết bị và không nói gì về người tự trả tiền."
+     },
      "self_pay": "unclear",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -13191,9 +13255,9 @@
     }
    ],
    "hint": {
-    "de": "Radiologie. Vorher fragen: auch für Selbstzahler ohne Überweisung, und was kostet es?",
-    "en": "Radiology. Ask first: also for self-payers without a referral, and what does it cost?",
-    "vi": "Khoa chẩn đoán hình ảnh. Nên hỏi trước: người tự trả tiền không có giấy giới thiệu có làm được không, giá bao nhiêu?"
+    "de": "Vorher fragen: Geht es für Selbstzahler ohne Überweisung, und was kostet es?",
+    "en": "Ask first: is it possible for self-payers without a referral, and what does it cost?",
+    "vi": "Nên hỏi trước: người tự trả tiền không có giấy chuyển có làm được không, giá bao nhiêu?"
    },
    "source_url": "https://www.balgrist.ch/angebot/abteilungen/radiologie/",
    "checked_on": "2026-12-24"
@@ -13222,9 +13286,16 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Die Website erklärt nur, dass man mit DXA auch Fett und Muskeln messen kann. Ein Angebot nennt sie nicht.",
+      "en": "The website only explains that DXA can also measure fat and muscle. It does not name an offer.",
+      "vi": "Trang web chỉ giải thích DXA có thể đo cả mỡ và cơ, không nói là có dịch vụ này."
+     },
      "self_pay": "unclear",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -13253,9 +13324,9 @@
     }
    ],
    "hint": {
-    "de": "Die Website erklärt nur, dass man mit DXA auch Fett und Muskeln messen kann. Vorher fragen: Wird das angeboten, auch für Selbstzahler?",
-    "en": "The website only explains that DXA can also measure fat and muscle. Ask first: do they offer it, also for self-payers?",
-    "vi": "Trang web chỉ giải thích DXA có thể đo cả mỡ và cơ. Nên hỏi trước: họ có làm không, người tự trả tiền có làm được không?"
+    "de": "Vorher fragen: Wird das angeboten, auch für Selbstzahler?",
+    "en": "Ask first: do they offer it, also for self-payers?",
+    "vi": "Nên hỏi trước: họ có làm không, người tự trả tiền có làm được không?"
    },
    "source_url": "https://www.hirslanden.ch/klinik-im-park/de/centers/radiologie-und-neuroradiologie-zuerich/kompetenzen-technologien/roentgen",
    "checked_on": "2026-12-24"
@@ -13284,9 +13355,16 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "DEXA gibt es nur als Zusatz zum Ganzkörper-MRI. Im Mai 2026 kostete es CHF 500 und war nur für Menschen mit Osteoporose (auch in der Familie) und für Frauen ab 50.",
+      "en": "DEXA is only an extra to the full-body MRI. In May 2026 it cost CHF 500 and was only for people with osteoporosis (also in the family) and for women from the age of 50.",
+      "vi": "DEXA chỉ là phần thêm khi chụp MRI toàn thân. Vào tháng 5/2026, giá là 500 CHF và chỉ dành cho người bị loãng xương (hoặc có người nhà bị) và phụ nữ từ 50 tuổi."
+     },
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -13323,9 +13401,9 @@
     }
    ],
    "hint": {
-    "de": "DEXA nur als Zusatz zum Ganzkörper-MRI. Im Mai 2026 kostete er CHF 500 und war nur für Menschen mit Osteoporose (auch in der Familie) und für Frauen ab 50. Vorher fragen, ob das noch gilt.",
-    "en": "DEXA only as an extra to the full-body MRI. In May 2026 it cost CHF 500 and was only for people with osteoporosis (also in the family) and for women from the age of 50. Ask first whether this is still true.",
-    "vi": "DEXA chỉ là phần thêm khi chụp MRI toàn thân. Vào tháng 5/2026, giá là 500 CHF và chỉ dành cho người bị loãng xương (hoặc có người nhà bị) và phụ nữ từ 50 tuổi. Nên hỏi trước xem còn đúng không."
+    "de": "Vorher fragen: Gilt das noch?",
+    "en": "Ask first: is this still true?",
+    "vi": "Nên hỏi trước: điều này còn đúng không?"
    },
    "source_url": "https://aeon.life/de-ch/ganzkorper-mri-zurich-bellevue/",
    "checked_on": "2026-12-25"
@@ -13354,9 +13432,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Für Vorsorgeuntersuchungen ist weder ein Rezept noch eine Überweisung erforderlich",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Eigene Auswahl ab CHF 79. Paket mit DEXA-Scan bei VAULT CHF 519.",
@@ -13543,9 +13624,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Lassen Sie Ihre Laborwerte unkompliziert und ohne ärztliche Verordnung bestimmen.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Profile ab CHF 47.25, Blutentnahme und Gebühren inklusive.",
@@ -13759,9 +13843,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Zum Beispiel Blutfette CHF 62.60.",
@@ -13921,9 +14008,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Sämtliche Analysen, die ohne ärztlichen Auftrag durchgeführt werden, können nur gegen Kartenzahlung und Twint durchgeführt werden.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Preis je Test. Vorher nach dem Preis fragen.",
@@ -14038,9 +14128,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "auf eigenen Wunsch oder auf Verordnung Ihres Hausarztes",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Zum Beispiel Check Allgemein CHF 130.30, dazu CHF 35 Gebühren.",
@@ -14236,9 +14329,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "auf eigenen Wunsch oder auf Verordnung Ihres Hausarztes",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Zum Beispiel Check Allgemein CHF 130.30, dazu CHF 35 Gebühren.",
@@ -14434,9 +14530,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Bei A-Labs Switzerland AG brauchst du für Laboranalysen keine ärztliche Verordnung.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete zum Beispiel Eisenstatus CHF 30.70, dazu Gebühren und Mehrwertsteuer. Mindestens CHF 50.",
@@ -14650,9 +14749,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Laboraufträge, die ohne ärztliche Anordnung durchgeführt werden",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Blöcke ab CHF 54, dazu CHF 34 Gebühren.",
@@ -14839,9 +14941,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Ausgewählte Gesundheitschecks können Sie auch ohne ärztliche Verordnung selbst veranlassen",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -14898,9 +15003,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Check-up für Selbstzahler ab CHF 299.",
@@ -15042,9 +15150,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -15182,9 +15293,16 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Man kann Tests ohne Arzttermin selbst bestellen. Die Ergebnisse stehen aber in der App My Viollier, und die muss ein Arzt einmal freischalten.",
+      "en": "You can order tests yourself without seeing a doctor. But the results are in the app My Viollier, and a doctor has to activate it once.",
+      "vi": "Có thể tự đặt xét nghiệm mà không cần hẹn bác sĩ. Nhưng kết quả nằm trong ứng dụng My Viollier, và bác sĩ phải mở quyền một lần."
+     },
      "self_pay": "unclear",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -15246,12 +15364,12 @@
     }
    ],
    "hint": {
-    "de": "Tests selbst bestellen geht nur in der App My Viollier, und die muss ein Arzt freischalten. Vorher fragen: Geht es auch ohne?",
-    "en": "You can order tests yourself only in the app My Viollier, and a doctor has to activate it. Ask first: is it possible without the app?",
-    "vi": "Chỉ tự đặt xét nghiệm được trong ứng dụng My Viollier, và bác sĩ phải mở quyền. Nên hỏi trước: không dùng ứng dụng có được không?"
+    "de": "Vorher fragen: Geht es auch ohne die Freischaltung, und was kostet es?",
+    "en": "Ask first: is it possible without the activation, and what does it cost?",
+    "vi": "Nên hỏi trước: không cần bác sĩ mở quyền có được không và giá bao nhiêu?"
    },
    "source_url": "https://www.viollier.ch/de/patienten/my-viollier",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "ivilounge",
@@ -15277,9 +15395,16 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Die Website sagt, dass das Labor über die Krankenkasse abrechnet.",
+      "en": "The website says that the lab bills your health insurance.",
+      "vi": "Trang web nói phòng xét nghiệm tính tiền qua bảo hiểm."
+     },
      "self_pay": "unclear",
      "referral_needed": "no",
      "referral_quote": "Nein. Sie können eine Konsultation, einen Check-up oder eine Einzeluntersuchung direkt buchen.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Blutanalyse CHF 150, dazu die Laborkosten.",
@@ -15444,73 +15569,11 @@
     }
    ],
    "hint": {
-    "de": "Die Website sagt, dass das Labor über die Krankenkasse abrechnet. Vorher fragen: Was zahlen Selbstzahler?",
-    "en": "The website says that the lab bills your health insurance. Ask first: what do self-payers pay?",
-    "vi": "Trang web nói phòng xét nghiệm tính tiền qua bảo hiểm. Nên hỏi trước: người tự trả tiền phải trả bao nhiêu?"
+    "de": "Vorher fragen: Was zahlen Selbstzahler?",
+    "en": "Ask first: what do self-payers pay?",
+    "vi": "Nên hỏi trước: người tự trả tiền phải trả bao nhiêu?"
    },
    "source_url": "https://www.ivilounge.ch/de/services/diagnostics/",
-   "checked_on": "2026-12-24"
-  },
-  {
-   "id": "spital-buelach",
-   "name": "Spital Bülach, Osteoporose Zentrum",
-   "provider": "Spital Bülach, Osteoporose Zentrum",
-   "region": "zuerich",
-   "address": {
-    "street": "Spitalstrasse 24",
-    "postcode": "8180",
-    "city": "Bülach",
-    "country": "CH"
-   },
-   "location": {
-    "lat": 47.521294,
-    "lng": 8.53329
-   },
-   "contact": {
-    "phone": "+41 44 863 22 11",
-    "website": "https://www.spitalbuelach.ch/osteoporose-zentrum"
-   },
-   "services": [
-    {
-     "category": "dexa",
-     "type": "body_composition",
-     "status": "unconfirmed",
-     "self_pay": "unclear",
-     "referral_needed": "not_mentioned",
-     "referral_quote": null,
-     "price": {
-      "text": null,
-      "from": null,
-      "currency": "CHF"
-     },
-     "features": [
-      {
-       "id": "bone_density",
-       "quote": "Knochendichtemessung ( Dual-X-Ray-Absorptiometry )",
-       "url": "https://www.spitalbuelach.ch/osteoporose-zentrum",
-       "words": [
-        "Knochendichtemessung"
-       ],
-       "source": "website"
-      }
-     ],
-     "evidence": {
-      "quote": "Zusätzlich kann bei klinischer Relevanz die Körperzusammensetzung bestimmt werden, um die Muskelmasse, den Fettanteil und das kardiovaskuläre Risikoprofil zu bestimmen.",
-      "url": "https://www.spitalbuelach.ch/osteoporose-zentrum",
-      "words": [
-       "Körperzusammensetzung",
-       "Fettanteil"
-      ],
-      "source": "website"
-     }
-    }
-   ],
-   "hint": {
-    "de": "Die Körperzusammensetzung wird nur gemessen, wenn sie medizinisch wichtig ist. Vorher fragen: Geht das auch für Selbstzahler?",
-    "en": "Body composition is measured only if it is medically relevant. Ask first: is it possible for self-payers too?",
-    "vi": "Chỉ đo thành phần cơ thể khi cần về mặt y tế. Nên hỏi trước: người tự trả tiền có đo được không?"
-   },
-   "source_url": "https://www.spitalbuelach.ch/osteoporose-zentrum",
    "checked_on": "2026-12-24"
   },
   {
@@ -15537,9 +15600,12 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -15599,9 +15665,12 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "CHF 290, mit Messung der Knochendichte CHF 490.",
@@ -15666,9 +15735,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst für einen Labortest bei Wunschlabor keine ärztliche Verordnung.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Preis je Test, zum Beispiel Eisen CHF 2.50, dazu CHF 21.60 pro Auftrag.",
@@ -15882,9 +15954,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst für einen Labortest bei Wunschlabor keine ärztliche Verordnung.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Preis je Test, zum Beispiel Eisen CHF 2.50, dazu CHF 21.60 pro Auftrag.",
@@ -16098,9 +16173,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst für einen Labortest bei Wunschlabor keine ärztliche Verordnung.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Preis je Test, zum Beispiel Eisen CHF 2.50, dazu CHF 21.60 pro Auftrag.",
@@ -16314,9 +16392,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Man kann online Termine buchen und wirklich auch ohne ärztliche Verordnung - als Selbstzahler alle Analysen machen, die man möchte.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -16378,9 +16459,16 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Klinik für Knochenkrankheiten: Fett und Muskeln werden bei der Knochendichtemessung miterfasst. Ein Angebot für Selbstzahler steht nicht auf der Website.",
+      "en": "Hospital department for bone diseases: fat and muscle are recorded together with the bone density. The website names no offer for self-payers.",
+      "vi": "Khoa bệnh xương của bệnh viện: mỡ và cơ được đo cùng với mật độ xương. Trang web không nói có dịch vụ cho người tự trả tiền."
+     },
      "self_pay": "unclear",
      "referral_needed": "yes",
      "referral_quote": "Patientinnen und Patienten können über die betreuende Ärzteschaft direkt in die Sprechstunden zugewiesen werden.",
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -16409,9 +16497,9 @@
     }
    ],
    "hint": {
-    "de": "Klinik für Knochenkrankheiten: Fett und Muskeln werden bei der Knochendichtemessung miterfasst. Ein Angebot für Selbstzahler steht nicht auf der Website.",
-    "en": "Hospital department for bone diseases: fat and muscle are recorded together with the bone density. The website names no offer for self-payers.",
-    "vi": "Khoa bệnh xương của bệnh viện: mỡ và cơ được đo cùng với mật độ xương. Trang web không nói có dịch vụ cho người tự trả tiền."
+    "de": "Vorher fragen: Geht das auch für Selbstzahler?",
+    "en": "Ask first: is it possible for self-payers too?",
+    "vi": "Nên hỏi trước: người tự trả tiền có đo được không?"
    },
    "source_url": "https://udem.insel.ch/de/unser-angebot/endokrinologie/sprechstunde-fuer-osteologie",
    "checked_on": "2026-12-24"
@@ -16440,9 +16528,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst für einen Labortest bei Wunschlabor keine ärztliche Verordnung.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Preis je Test, zum Beispiel Eisen CHF 2.50, dazu CHF 21.60 pro Auftrag.",
@@ -16656,9 +16747,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Ohne Laborauftrag von Ihrer Ärztin / Ihrem Arzt in der Schweiz sind unsere Leistungen nicht kassenpflichtig.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -16715,9 +16809,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Ausgewählte Gesundheitschecks können Sie auch ohne ärztliche Verordnung selbst veranlassen",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -16774,9 +16871,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Check-up für Selbstzahler ab CHF 299.",
@@ -16918,9 +17018,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Preis je Paket, zum Beispiel Stoffwechsel & Herzrisiko 158,67 €.",
@@ -17099,9 +17202,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Preis je Paket, zum Beispiel Stoffwechsel & Herzrisiko 158,67 €.",
@@ -17280,9 +17386,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Preis je Paket, zum Beispiel Stoffwechsel & Herzrisiko 158,67 €.",
@@ -17461,9 +17570,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Wenn Sie eine Untersuchung ohne ärztliche Überweisung durchführen lassen möchten, können Sie die Blutentnahme als Selbstzahlerleistung buchen.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -17520,9 +17632,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Wenn Sie eine Untersuchung ohne ärztliche Überweisung durchführen lassen möchten, können Sie die Blutentnahme als Selbstzahlerleistung buchen.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -17579,9 +17694,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Preis je Test, öffentliche Preisliste. Blutentnahme ab 4,20 €.",
@@ -17797,9 +17915,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Ab 20,50 € mit Blutentnahme.",
@@ -17986,9 +18107,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -18176,9 +18300,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -18366,9 +18493,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -18556,9 +18686,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -18746,9 +18879,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -18936,9 +19072,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -19126,9 +19265,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 123 €, Arztgespräch inklusive.",
@@ -19316,9 +19458,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst weder ein Rezept noch einen Arztbesuch.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "199 € pro Jahr als Mitgliedschaft, mit einem Bluttest.",
@@ -19516,9 +19661,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Preis je Laborwert, dazu 5 € für Blutabnahme und Versand.",
@@ -19661,9 +19809,16 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Zusätzliche Laborwerte auf eigenen Wunsch bezahlt man selbst. Die Website sagt nicht, ob man nur dafür kommen kann.",
+      "en": "You pay yourself for extra lab values on your own request. The website does not say whether you can come only for that.",
+      "vi": "Xét nghiệm thêm theo ý muốn thì tự trả tiền. Trang web không nói có thể chỉ đến để xét nghiệm hay không."
+     },
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -19698,9 +19853,9 @@
     }
    ],
    "hint": {
-    "de": "Zusätzliche Laborwerte auf eigenen Wunsch bezahlt man selbst. Vorher fragen: Geht das auch für neue Patienten und nur für den Bluttest?",
-    "en": "You pay yourself for extra lab values on your own request. Ask first: is it possible for new patients and only for the blood test?",
-    "vi": "Xét nghiệm thêm theo ý muốn thì tự trả tiền. Nên hỏi trước: bệnh nhân mới và chỉ xét nghiệm máu có được không?"
+    "de": "Vorher fragen: Geht das auch für neue Patienten und nur für den Bluttest?",
+    "en": "Ask first: is it possible for new patients and only for the blood test?",
+    "vi": "Nên hỏi trước: bệnh nhân mới và chỉ xét nghiệm máu có được không?"
    },
    "source_url": "https://www.hausarztpraxis-am-romanplatz.de/leistungen/grosses-blutbild-muenchen/",
    "checked_on": "2026-12-24"
@@ -19729,9 +19884,16 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Labor mit Leistungen für Selbstzahler (IGeL) und Blutentnahme. Die Website sagt nicht, ob man ohne Arzt kommen kann.",
+      "en": "Lab with tests for self-payers (IGeL) and a blood draw. The website does not say whether you can come without a doctor.",
+      "vi": "Phòng xét nghiệm có dịch vụ tự trả tiền (IGeL) và lấy máu tại chỗ. Trang web không nói có thể tự đến mà không qua bác sĩ hay không."
+     },
      "self_pay": "unclear",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -19747,9 +19909,9 @@
     }
    ],
    "hint": {
-    "de": "Labor mit Leistungen für Selbstzahler (IGeL) und Blutentnahme. Die Website sagt nicht, ob man ohne Arzt kommen kann. Vorher fragen.",
-    "en": "Lab with tests for self-payers (IGeL) and a blood draw. The website does not say whether you can come without a doctor. Ask first.",
-    "vi": "Phòng xét nghiệm có dịch vụ tự trả tiền (IGeL) và lấy máu tại chỗ. Trang web không nói có thể tự đến không qua bác sĩ hay không. Nên hỏi trước."
+    "de": "Vorher fragen: Kann ich ohne Arzt kommen?",
+    "en": "Ask first: can I come without a doctor?",
+    "vi": "Nên hỏi trước: tôi có thể tự đến mà không qua bác sĩ không?"
    },
    "source_url": "https://www.labor-muenchen-zentrum.de/service/kostenuebersicht",
    "checked_on": "2026-12-24"
@@ -19778,9 +19940,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 79 €, Paket „Holistic Health“ ab 149 €.",
@@ -19940,9 +20105,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 79 €, Paket „Holistic Health“ ab 149 €.",
@@ -20102,9 +20270,12 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Preis nach GOÄ (Gebührenordnung für Ärzte).",
@@ -20186,9 +20357,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "direkt und ohne Überweisung",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -20254,9 +20428,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst weder ein Rezept noch einen Arztbesuch.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "199 € pro Jahr als Mitgliedschaft, mit einem Bluttest.",
@@ -20454,9 +20631,16 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Praxis für Selbstzahler, die Check-ups kosten ab 898 €. Die Website sagt nicht, ob man nur den Bluttest buchen kann.",
+      "en": "Practice for self-payers, the check-ups start at €898. The website does not say whether you can book only the blood test.",
+      "vi": "Phòng khám cho người tự trả tiền, gói kiểm tra từ 898 €. Trang web không nói có thể chỉ đặt xét nghiệm máu hay không."
+     },
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -20491,9 +20675,9 @@
     }
    ],
    "hint": {
-    "de": "Praxis für Selbstzahler, die Check-ups kosten ab 898 €. Vorher fragen: Geht auch nur der Bluttest, und was kostet er?",
-    "en": "Practice for self-payers, the check-ups start at €898. Ask first: can you book only the blood test, and what does it cost?",
-    "vi": "Phòng khám cho người tự trả tiền, gói kiểm tra từ 898 €. Nên hỏi trước: chỉ xét nghiệm máu có được không và giá bao nhiêu?"
+    "de": "Vorher fragen: Geht auch nur der Bluttest, und was kostet er?",
+    "en": "Ask first: can you book only the blood test, and what does it cost?",
+    "vi": "Nên hỏi trước: chỉ xét nghiệm máu có được không và giá bao nhiêu?"
    },
    "source_url": "https://www.sport-checkup.de/labor/",
    "checked_on": "2026-12-24"
@@ -20522,9 +20706,16 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Labor mit Leistungen für Selbstzahler (IGeL) und Blutentnahme. Die Website sagt nicht, ob man ohne Arzt kommen kann.",
+      "en": "Lab with tests for self-payers (IGeL) and a blood draw. The website does not say whether you can come without a doctor.",
+      "vi": "Phòng xét nghiệm có dịch vụ tự trả tiền (IGeL) và lấy máu tại chỗ. Trang web không nói có thể tự đến mà không qua bác sĩ hay không."
+     },
      "self_pay": "unclear",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -20642,9 +20833,9 @@
     }
    ],
    "hint": {
-    "de": "Labor mit Leistungen für Selbstzahler (IGeL) und Blutentnahme. Die Website sagt nicht, ob man ohne Arzt kommen kann. Vorher fragen.",
-    "en": "Lab with tests for self-payers (IGeL) and a blood draw. The website does not say whether you can come without a doctor. Ask first.",
-    "vi": "Phòng xét nghiệm có dịch vụ tự trả tiền (IGeL) và lấy máu tại chỗ. Trang web không nói có thể tự đến không qua bác sĩ hay không. Nên hỏi trước."
+    "de": "Vorher fragen: Kann ich ohne Arzt kommen?",
+    "en": "Ask first: can I come without a doctor?",
+    "vi": "Nên hỏi trước: tôi có thể tự đến mà không qua bác sĩ không?"
    },
    "source_url": "https://www.nordlab.de/index.php/de/21-aktuelles/345-preiserhoehung-fuer-individuelle-gesundheitsleistungen",
    "checked_on": "2026-12-24"
@@ -20673,9 +20864,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete ab 79 €, Paket „Holistic Health“ ab 149 €.",
@@ -20835,9 +21029,12 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "60 €, die ÖGK erstattet einen Teil.",
@@ -20901,9 +21098,16 @@
      "category": "dexa",
      "type": "body_composition",
      "status": "unconfirmed",
+     "status_reason": {
+      "de": "Zweiter Standort der Radiologie Doringer. Die Website sagt nicht, ob das DEXA-Gerät auch hier steht.",
+      "en": "Second location of Radiologie Doringer. The website does not say whether the DEXA device is here too.",
+      "vi": "Cơ sở thứ hai của Radiologie Doringer. Trang web không nói ở đây có máy DEXA hay không."
+     },
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "60 €, die ÖGK erstattet einen Teil.",
@@ -20936,9 +21140,9 @@
     }
    ],
    "hint": {
-    "de": "Zweiter Standort der Radiologie Doringer. Die Website sagt nicht, ob das DEXA-Gerät auch hier steht. Vorher fragen.",
-    "en": "Second location of Radiologie Doringer. The website does not say whether the DEXA device is here too. Ask first.",
-    "vi": "Cơ sở thứ hai của Radiologie Doringer. Trang web không nói ở đây có máy DEXA hay không. Nên hỏi trước."
+    "de": "Vorher fragen: Gibt es DEXA auch in Hallein?",
+    "en": "Ask first: is DEXA available in Hallein too?",
+    "vi": "Nên hỏi trước: ở Hallein có đo DEXA không?"
    },
    "source_url": "https://www.doringer.at/leistungen/dexa",
    "checked_on": "2026-12-24"
@@ -20967,9 +21171,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -21035,9 +21242,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
@@ -21103,9 +21313,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": {
        "de": "Pakete 90 € und 170 €, Blutabnahme inklusive.",
@@ -21202,9 +21415,12 @@
      "category": "blood",
      "type": "blood_test_self_pay",
      "status": "confirmed",
+     "status_reason": null,
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,

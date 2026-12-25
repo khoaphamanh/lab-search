@@ -122,6 +122,7 @@ function card(p) {
     service.status === "unconfirmed" && ["open", t("unconfirmed")],
     service.referral_needed === "no" && ["ok", t("noReferral")],
     service.referral_needed === "yes" && ["open", t("withReferral")],
+    service.referral_needed === "not_mentioned" && ["unknown", t("referralNotMentioned")],
   ].filter(Boolean).map(([kind, text]) => el("em", { className: `tag ${kind}`, textContent: text }));
   const open = () => { select(p.id); map.setView(p.location, Math.max(map.getZoom(), 13)); };
   const button = el("button", { type: "button", onclick: open }, pin(p),
@@ -206,7 +207,7 @@ function backToList() {
 }
 const drawDetail = () => $("detail").replaceChildren(...detail(providers.find((p) => p.id === state.selected)));
 
-const row = (label, value) => el("div", {}, el("dt", { textContent: label }), el("dd", { textContent: value }));
+const row = (label, value, proof) => el("div", {}, el("dt", { textContent: label }), el("dd", {}, value, proof));
 
 function detail(p) {
   const service = mainService(p);
@@ -216,6 +217,8 @@ function detail(p) {
   const phone = p.contact.phone;
   const referral = { yes: t("needed"), no: t("notNeeded") }[service.referral_needed] || t("notMentioned")[service.category];
   const { source } = service.evidence;
+  const reason = { yes: t("needed"), personal: t("reasonPersonal"), no: t("notNeeded") }[service.medical_reason_needed] || t("reasonNotMentioned");
+  const reasonProof = service.medical_reason_proof && el("details", {}, el("summary", { textContent: t("showProof") }), quoteBlock(service.medical_reason_proof));
   // The most important question about DEXA: does it also measure fat and muscle, or only the bones?
   // For a blood test the sentence is only shown if it is not from the website of the provider.
   const proof = service.category === "dexa" || source !== "website" ? [
@@ -236,11 +239,14 @@ function detail(p) {
       phone && el("a", { href: `tel:${[...phone].filter((character) => "+0123456789".includes(character)).join("")}` }, el("b", { textContent: t("call") }), el("small", { textContent: phone })),
       el("a", { href: p.contact.website, target: "_blank", rel: "noopener" },
         el("b", { textContent: t("openWebsite") }), el("small", { textContent: hostOf(p.contact.website) }))),
-    p.hint && el("p", { className: "hint" }, el("b", { textContent: t("goodToKnow") }), pick(p.hint)),
+    (p.hint || !confirmed) && el("div", { className: "hint" },
+      el("b", { textContent: t(confirmed ? "goodToKnow" : "whyUnconfirmed") }),
+      ...[service.status_reason, p.hint].filter(Boolean).map((text) => el("p", { textContent: pick(text) }))),
     el("dl", {},
       row(t("price"), pick(service.price.text) || t("noPrice")),
       row(t("selfPay"), t(service.self_pay)),
-      row(t("referral"), referral)),
+      row(t("referral"), referral),
+      ...(service.medical_reason_needed ? [row(t("medicalReason"), reason, reasonProof)] : [])),
     ...proof,
     el("h3", { textContent: t("found") }),
     service.features.length

@@ -116,15 +116,6 @@ eneahealth.de,blood,,price_public,Labordiagnostik mit Blutentnahme ohne Beratung
 hauptstadtlabor.berlin,blood,,no_appointment,kein Termin notwendig!,https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WcllqRlpYM0ZSTFU5eWN6WkJTemRaYXpWV1kxRRAB!2m1!1s0x0:0x9799de114cb837ec!3m1!1s2@1:CAIQACodChtycF9oOnVrYjFZX3FRLU9yczZBSzdZazVWY1E%7C%7C?hl=de,kein Termin
 hausarztpraxis-am-romanplatz.de,blood,,blood_count,Kann ich einfach ein großes Blutbild zur Vorsorge machen lassen?,https://www.hausarztpraxis-am-romanplatz.de/leistungen/grosses-blutbild-muenchen/,großes Blutbild
 hausarztpraxis-am-romanplatz.de,blood,,medical_advice,Wir verbinden die Blutabnahme mit einer gezielten Auswahl der Laborparameter und der ärztlichen Einordnung der Ergebnisse.,https://www.hausarztpraxis-am-romanplatz.de/leistungen/grosses-blutbild-muenchen/,ärztlichen Einordnung der Ergebnisse
-hlm.at,blood,,blood_sugar,"Diabetes Früherkennung … HbA1C, HOMA-Index, Insulinresistenz",https://www.hlm.at/gesundenuntersuchung/oegk,Diabetes Früherkennung
-hlm.at,blood,,kidney,"Nierenwerte (Kreatinin, BUN)",https://www.hlm.at/gesundenuntersuchung/oegk,Nierenwerte
-hlm.at,blood,,thyroid,"Schilddrüsen Früherkennung … TSH, fT3, fT4",https://www.hlm.at/gesundenuntersuchung/oegk,Schilddrüsen Früherkennung
-hlm.at,blood,,vitamins_minerals,Vitamin D … Der Vitamin D Status wird erhoben.,https://www.hlm.at/gesundenuntersuchung/oegk,Vitamin D
-hlm.at,blood,,iron,"Eisenstatus, Selen, Mag",https://www.hlm.at/gesundenuntersuchung/oegk,Eisenstatus
-hlm.at,blood,,sport_check,Sportblutparameter,https://www.hlm.at/gesundenuntersuchung/oegk,Sportblutparameter
-hlm.at,blood,,prostate,PSA-Wert,https://www.hlm.at/gesundenuntersuchung/oegk,PSA-Wert
-hlm.at,blood,,price_public,"€ 85 ,- Privat: € 185,-",https://www.hlm.at/gesundenuntersuchung/oegk,"€ 185,-"
-hlm.at,blood,,medical_advice,"Besprechung und Auswertung, die Ergebnisse werden in einer Befundmappe übergeben",https://www.hlm.at/gesundenuntersuchung/oegk,Besprechung und Auswertung
 hlthy.ch,blood,,blood_count,"Häufige Analysen vor Ort: Blutbild, Entzündungswerte, Blutzucker, Nieren- und Leberwerte, Schilddrüse, Eisenstatus, Vitamine",https://www.hlthy.ch/medizin/praxislabor,Blutbild
 hlthy.ch,blood,,blood_sugar,"Häufige Analysen vor Ort: Blutbild, Entzündungswerte, Blutzucker, Nieren- und Leberwerte, Schilddrüse, Eisenstatus, Vitamine",https://www.hlthy.ch/medizin/praxislabor,Blutzucker
 hlthy.ch,blood,,cholesterol,"zum Beispiel Blutbild, Blutzucker, Blutfette, Nieren- und Leberwerte",https://www.hlthy.ch/medizin/check-up,Blutfette
@@ -281,13 +272,6 @@ medica.ch,blood,,price_public,Preise für Selbstzahler … CHF 35.30 (inkl. Blut
 medica.ch,blood,,result_online,Die Befunde werden per Post oder E-Mail versandt.,https://medica.ch/dienstleistungen/drop-in-ambulatorium/,E-Mail
 medilab.at,blood,,result_online,Online-Befundportal,https://www.medilab.at/service/,Online-Befundportal
 medilab.at,blood,,blood_sugar,Ich war für einen privaten OGTT im Labor.,https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2kweWMycDNRMDB6T0ZWZk5FWnBiRkJJU2xOd2EzYxAB!2m1!1s0x0:0x7f19af680309b314!3m1!1s2@1:CAIQACodChtycF9oOi0yc2p3Q00zOFVfNEZpbFBISlNwa3c%7C%7C?hl=de,OGTT
-medineo.berlin,blood,,blood_count,Großes Blutbild,https://www.medineo.berlin/,Blutbild
-medineo.berlin,blood,,liver,Leberwerte,https://www.medineo.berlin/,Leberwerte
-medineo.berlin,blood,,kidney,Nierenwerte,https://www.medineo.berlin/,Nierenwerte
-medineo.berlin,blood,,thyroid,Schilddrüsenwerte,https://www.medineo.berlin/,Schilddrüsenwerte
-medineo.berlin,blood,,vitamins_minerals,Vitamin D und Vitamin B12 können bei jedem Check-up zusätzlich bestimmt werden (Selbstzahler-Leistung).,https://www.medineo.berlin/,Vitamin D und Vitamin B12
-medineo.berlin,blood,,iron,Eisenstatus,https://www.medineo.berlin/,Eisenstatus
-medineo.berlin,blood,,medical_advice,Ärztliches Abschlussgespräch mit Beratung,https://www.medineo.berlin/,Ärztliches Abschlussgespräch
 mein.laborberlin.com,blood,,blood_count,Hämatologie: Großes Blutbild,https://mein.laborberlin.com/services/basis-check/,Großes Blutbild
 mein.laborberlin.com,blood,,blood_sugar,Diabetes: HbA1C,https://mein.laborberlin.com/services/basis-check/,HbA1C
 mein.laborberlin.com,blood,,cholesterol,"Blutfette: Cholesterin, LDL, HDL, Triglyceride, non-HDL Cholesterin",https://mein.laborberlin.com/services/basis-check/,Cholesterin
@@ -549,7 +533,6 @@ limmatradiologie.ch,dexa,,bone_density,Knochendichtemessung (Osteodensitometrie)
 limmatradiologie.ch,dexa,,result_explained,erhalten Sie einen detaillierten sowie verständlichen Bericht von uns,https://www.limmatradiologie.ch/untersuchungsangebot/,verständlichen Bericht
 orthopaedie-schlachtensee.berlin,dexa,,bone_density,Neben der Knochendichtemessung (DXA) umfasst die Diagnostik ggf. auch Labor- und Röntgenuntersuchungen.,https://www.orthopaedie-schlachtensee.berlin/leistungen/,Knochendichtemessung
 orthozentrumplus.de,dexa,,bone_density,Die Zwei-Spektren-Röntgenabsorption (DXA) misst die Knochendichte im Bereich der Lendenwirbelsäule (L1-L4) und am Oberschenkelhalsknochen.,https://orthozentrumplus.de/leistungen/diagnostik/knochendichtemessung-bei-osteoporose.html,Knochendichte
-potsdam-radiologie.de,dexa,,bone_density,"In Ihrer Radiologischen Privatpraxis in Potsdam bieten wir Ihnen modernste Knochendichtemessungen (auch als Osteodensitometrie bekannt) an, die eine präzise Beurteilung Ihrer Knochengesundheit ermöglichen.",https://potsdam-radiologie.de/radiologie/knochendichtemessung/,Knochendichtemessungen
 radiologie-eins.de,dexa,,bone_density,"Der DEXA Scan gilt als genaueste Möglichkeit, sowohl Knochendichte als auch den Körperfettanteil zu messen.",https://www.radiologie-eins.de/koerperfettmessung-berlin/,Knochendichte
 radiologie-eins.de,dexa,,result_explained,In unserer Praxis in Berlin bieten wir Ihnen die Möglichkeit einer Körperfettmessung nach der DEXA-Methode sowie eine dazugehörige kompetente Beratung an.,https://www.radiologie-eins.de/koerperfettmessung-berlin/,kompetente Beratung
 radiologie-zentrum-hameln.de,dexa,,visceral_fat,Quantifizierung des viszeralen Fettgewebes (VAT),https://www.radiologie-zentrum-hameln.de/leistungen/ganzkoerperanalyse.htm,viszeralen Fettgewebes
@@ -559,7 +542,6 @@ radiologiewaehring.at,dexa,,visceral_fat,Visceral Adipose Tissue (VAT) – das f
 radiologiewaehring.at,dexa,,bone_density,Total Body Bone Mineral Density (BMD) – der Scan gibt einen orientierenden Hinweis auf die Stabilität Ihres gesamten Skeletts und der Knochendichte.,https://www.radiologiewaehring.at/unsere-leistungen/body-composition-dxa-body-scan/,Knochendichte
 rheumadiagnostik.ch,dexa,,bone_density,"genaue und reproduzierbare Methode zur Messung von Fett, Muskelgewebe und Knochenmasse",https://www.rheumadiagnostik.ch/THERAPIEN/Body-Composition/body_body-composition.html,Knochenmasse
 roentgen-wien-nord.at,dexa,,bone_density,Bestimmung der Knochendichte an Hüfte und Wirbelsäule,https://www.roentgen-wien-nord.at/knochendichtemessung/,Knochendichte
-spitalbuelach.ch,dexa,,bone_density,Knochendichtemessung ( Dual-X-Ray-Absorptiometry ),https://www.spitalbuelach.ch/osteoporose-zentrum,Knochendichtemessung
 training-and-diagnostics.ch,dexa,,visceral_fat,"einschliesslich dem gesundheitlich relevanten viszeralen Fett, Prozent Fett, magerer Gewebemasse",https://www.training-and-diagnostics.ch/angebote/tests-diagnostik.html,viszeralen Fett
 training-and-diagnostics.ch,dexa,,segmental,"zur Beurteilung der Körperzusammensetzung, einschließlich der gesamten und regionalen Magermasse eingesetzt wird",https://www.training-and-diagnostics.ch/angebote/tests-diagnostik.html,regionalen Magermasse
 udem.insel.ch,dexa,,bone_density,Mittels iDXA™ erfolgt die Osteodensitometrie (Knochendichtemessung) inklusive Architekturparameter,https://udem.insel.ch/de/unser-angebot/endokrinologie/sprechstunde-fuer-osteologie,Knochendichtemessung

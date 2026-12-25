@@ -122,7 +122,7 @@ def features_of(row, table, pages):
 
 def build(row, features, pages, position, translations):
     """One entry of providers.json."""
-    category = row["category"]
+    category, reason = row["category"], row["medical_reason_quote"]
     return {
         "id": row["id"],
         "name": row["name"],
@@ -141,9 +141,13 @@ def build(row, features, pages, position, translations):
                 "category": category,
                 "type": "body_composition" if category == "dexa" else "blood_test_self_pay",
                 "status": row["status"],  # confirmed / unconfirmed, decided by the reviewer
+                "status_reason": translated(row["status_reason"], translations),  # why it is unconfirmed
                 "self_pay": row["self_pay"],  # yes / no / unclear
                 "referral_needed": row["referral_needed"],  # yes / no / not_mentioned
                 "referral_quote": row["referral_quote"] or None,  # the sentence that says yes or no
+                # yes / personal (training is a reason too) / no / not_mentioned, only for DEXA because of the X-rays
+                "medical_reason_needed": row["medical_reason"] or None,
+                "medical_reason_proof": proof(reason, page_of(reason, pages) or "", reason, pages) if reason else None,
                 "price": {
                     "text": translated(row["price_text"], translations),
                     "from": float(row["price_from"]) if row["price_from"] else None,
@@ -169,7 +173,8 @@ def problems(providers, known_features, cities, translations):
         bounds = cities[p["region"]]["bounds"] if p["region"] in cities else {}
         if not where or not bounds or not all(low <= where[k] <= high for k, (low, high) in bounds.items()):
             yield f"{p['id']}: no coordinates in the region"
-        for text in [p["hint"], *(s["price"]["text"] for s in p["services"])]:
+        service_texts = [text for s in p["services"] for text in (s["status_reason"], s["price"]["text"])]
+        for text in [p["hint"], *service_texts]:
             if text and not all(translations.get(text["de"], {}).get(language) for language in LANGUAGES[1:]):
                 yield f"{p['id']}: translation missing: {text['de']}"
         for service in p["services"]:
@@ -179,6 +184,12 @@ def problems(providers, known_features, cities, translations):
                 yield f"{p['id']}: same address and category as {seen[key]}, duplicate?"
             seen[key] = p["id"]
             evidence = service["evidence"]
+            if (service["status"] == "unconfirmed") != bool(service["status_reason"]):
+                yield f"{p['id']}: an unconfirmed provider needs a reason, and only then"
+            if service["status"] == "confirmed" and service["self_pay"] != "yes":
+                yield f"{p['id']}: confirmed, but the source does not say that self-payers can book it"
+            if (service["category"] == "dexa") != bool(service["medical_reason_needed"]):
+                yield f"{p['id']}: DEXA needs an answer about the medical reason, and only DEXA"
             if service["category"] == "dexa" and service["status"] == "confirmed" and len(evidence["words"]) < 2:
                 yield f"{p['id']}: mark the device and what it measures (fat, muscle) in the quote"
             ids = [feature["id"] for feature in service["features"]]
@@ -208,10 +219,12 @@ def main():
         pages = read_pages(crawled, row["site"], row["region"])
         if not has_quote(pages.get(row["source_url"]), row["quote"]):
             print(f"look: {row['id']}: the quote is not on {row['source_url']}")
-        if (row["referral_needed"] == "not_mentioned") == bool(row["referral_quote"]):
-            print(f"look: {row['id']}: a referral answer needs a quote, and only then")
-        elif row["referral_quote"] and not page_of(row["referral_quote"], pages):
-            print(f"look: {row['id']}: the referral quote is not on a saved page")
+        for name, answer in (("referral", row["referral_needed"]), ("medical_reason", row["medical_reason"])):
+            quote = row[f"{name}_quote"]
+            if (answer in ("", "not_mentioned")) == bool(quote):
+                print(f"look: {row['id']}: an answer about the {name} needs a quote, and only then")
+            elif quote and not page_of(quote, pages):
+                print(f"look: {row['id']}: the {name} quote is not on a saved page")
         features = features_of(row, table, pages)
         for feature in features:
             if not has_quote(pages.get(feature["url"]), feature["quote"]):

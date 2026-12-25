@@ -118,6 +118,7 @@ legend { padding: 0 0 6px; color: var(--muted); font-size: 13.5px; }
 .tag { padding: 2px 9px; border-radius: 10px; font-size: 13px; font-style: normal; font-weight: 600; }
 .tag.ok { background: var(--ok-soft); color: var(--ok); }
 .tag.open { background: var(--open-soft); color: var(--open); }
+.tag.unknown { background: var(--ground); color: var(--muted); }
 .tag.dexa { background: var(--dexa-soft); color: var(--dexa-text); }
 .tag.blood { background: var(--blood-soft); color: var(--blood-text); }
 
@@ -171,10 +172,12 @@ legend { padding: 0 0 6px; color: var(--muted); font-size: 13.5px; }
 .actions small { font-size: 13px; }
 .hint { margin-top: 14px; padding: 12px 14px; border-radius: 12px; background: var(--ground); }
 .hint b { display: block; }
+.hint p + p { margin-top: 6px; }
 dl { margin: 14px 0 0; }
 dl div { display: grid; grid-template-columns: 105px 1fr; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--line); }
 dt { color: var(--muted); }
 dd { margin: 0; overflow-wrap: anywhere; }
+dd summary { margin-top: 4px; color: var(--dexa-text); cursor: pointer; }
 .found { list-style: none; margin: 8px 0 0; padding: 0; }
 .found li { border-top: 1px solid var(--line); }
 .found li:last-child { border-bottom: 1px solid var(--line); }

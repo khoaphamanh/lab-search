@@ -30,7 +30,7 @@ All data is in `data/`, no API key is needed. The map tiles come from OpenStreet
 ## Decisions
 
 - **Every "confirmed" has a proof with a link.** The provider's own website comes first. The profile of the practice on Doctolib, Jameda, OneDoc or DocFinder counts too, if it names exactly this service. A Google review counts only if a customer describes exactly what we look for, all other reviews are ignored. The app always shows where the proof comes from.
-- **DEXA does not always mean body composition.** Many practices only measure bone density. A DEXA provider is confirmed only if the source names DEXA together with body fat, muscle or body composition. The app shows that sentence and marks both words.
+- **DEXA does not always mean body composition.** Many practices only measure bone density. A DEXA provider is confirmed only if the source names DEXA together with body fat, muscle or body composition, and says that you can pay for it yourself. The app shows that sentence and marks both words.
 - **Unknown stays unknown.** If a website says nothing about a referral or a price, the app says exactly that.
 - **An AI reads, a script checks.** The reviewer (Claude Opus 5.6, an AI, not a person) reads the texts, decides, and saves a quote, a link and the words to mark for each offer and each single service. A script then checks that every quote is word for word on the saved page. So the AI can misjudge a sentence, but it cannot invent one.
 - **Read once, save the result.** The AI is not part of the app. The app only shows the saved tables, so it needs no key and always gives the same answer.
@@ -39,7 +39,7 @@ All data is in `data/`, no API key is needed. The map tiles come from OpenStreet
 
 ## What I would do with more time
 
-- **Call the providers:** first the 16 confirmed DEXA addresses, then the unconfirmed ones. Questions: price, medical reason, referral. Nobody has been called so far.
+- **Call the providers:** first the 14 confirmed DEXA addresses, then the unconfirmed ones. Questions: price, medical reason, referral. Nobody has been called so far.
 - **Add the 5 blood providers from the second reading:** Medbase Checkup Center and Invenimus (Zurich region), Checkpoint München, Trinicum and Marien Apotheke (Vienna). They are in `review.csv`, but not in the app yet.
 - **Find more DEXA:** there are only 3 addresses in Germany, and none in Munich and Bern. DEXA uses X-rays and needs a reason under radiation protection law, so few practices advertise it.
 - **Close gaps:** read PDF price lists and booking pages. 77 websites could not be read. For the 92 places without a website of their own, only Google reviews were read.
@@ -48,18 +48,18 @@ All data is in `data/`, no API key is needed. The map tiles come from OpenStreet
 
 ## The data
 
-Checked on 24 and 25 December 2026. **82 providers with 158 addresses**, of which 58 providers with 132 addresses are confirmed. The table shows providers / addresses. A chain counts as one provider.
+Checked on 24 and 25 December 2026. **78 providers with 154 addresses**, of which 56 providers with 130 addresses are confirmed. The table shows providers / addresses. A chain counts as one provider.
 
 | Region | DEXA confirmed | DEXA unconfirmed | Blood confirmed | Blood unconfirmed |
 |---|---|---|---|---|
-| Berlin with Potsdam | 2 / 2 | 4 / 4 | 15 / 40 | 5 / 5 |
+| Berlin with Potsdam | 2 / 2 | 3 / 3 | 15 / 40 | 4 / 4 |
 | Munich | 0 | 0 | 8 / 18 | 2 / 2 |
 | Hanover with Hameln | 1 / 1 | 0 | 3 / 3 | 2 / 2 |
-| Vienna with Baden and Tulln | 6 / 6 | 1 / 1 | 9 / 32 | 3 / 3 |
+| Vienna with Baden and Tulln | 5 / 5 | 2 / 2 | 9 / 32 | 2 / 2 |
 | Salzburg with Hallein | 1 / 1 | 1 / 1 | 3 / 4 | 0 |
-| Zurich and surroundings | 6 / 6 | 5 / 5 | 12 / 15 | 2 / 2 |
+| Zurich and surroundings | 5 / 5 | 5 / 5 | 12 / 15 | 2 / 2 |
 | Bern | 0 | 1 / 1 | 4 / 4 | 0 |
-| **total** | **16 / 16** | **12 / 12** | **42 / 116** | **14 / 14** |
+| **total** | **14 / 14** | **12 / 12** | **42 / 116** | **12 / 12** |
 
 The provider numbers cannot be added up, because some providers are in several cities or columns.
 
@@ -71,11 +71,11 @@ The provider numbers cannot be added up, because some providers are in several c
 - **Munich, blood:** avi medical (7), Becker Care (3), Aware (2), Medicover Diagnostics (2), Aniva, Mein Direktlabor, Praxis Dr. Karl Ludwig Maier, vivatura
 - **Hanover, DEXA:** Radiologie-Zentrum Hameln
 - **Hanover, blood:** Aniva, Aware, MVZ Labor Limbach Lehrte
-- **Vienna, DEXA:** Diagnose Zentrum Baden, Diagnosezentrum Hietzing, Diagnosezentrum med22, Diagnosezentrum Meidling, Radiologie Dr. Rainer & Partner (Tulln), Radiologie Währing
+- **Vienna, DEXA:** Diagnose Zentrum Baden, Diagnosezentrum Hietzing, Diagnosezentrum med22, Radiologie Dr. Rainer & Partner (Tulln), Radiologie Währing
 - **Vienna, blood:** IHR LABOR (9), labors.at (9), SYNLAB (8), Aware, Biogena, Labor Doz. DDr. Mustafa, Labor Dr. Dostal, Labor Vidotto, Zentral-Labor Favoriten
 - **Salzburg, DEXA:** Radiologie Doringer
 - **Salzburg, blood:** Biogena (2), medilab Salzburg, Ordination Dr. Haas
-- **Zurich, DEXA:** Ärztezentrum Limmatfeld, FitExpert, Longevity Center Zürich, Schmerz-, Rheuma- und Osteoporosezentrum SOZ (Pfäffikon), Training & Diagnostics, VAULT Personal Training
+- **Zurich, DEXA:** Ärztezentrum Limmatfeld, FitExpert, Longevity Center Zürich, Training & Diagnostics, VAULT Personal Training
 - **Zurich, blood:** Labor Rothen in partner pharmacies (3), Walk-in Labor (2), A-Labs Switzerland, Aeon, HLTHY, Labology, Labor MEDICA, Labor sviz., LAB TO GO, MEDISYN, Unilabs, Z-Point
 - **Bern, blood:** HLTHY, Labor Rothen in a partner pharmacy, Medics Walk-In, Unilabs
 
@@ -98,19 +98,47 @@ The provider numbers cannot be added up, because some providers are in several c
 | Only name, title and region, plus a search for words such as DXA | 659 |
 | Not readable, counts as "unknown", not as "no" | 77 |
 
-### When is a provider confirmed?
+### When is a provider "yes", "no" or "unconfirmed"?
 
-- **DEXA:** the source offers body composition with DEXA/DXA. Bone density alone, BIA, InBody, MRI or a 3D scan are not enough. Two confirmed addresses (Diagnosezentrum Meidling and SOZ Pfäffikon) do not mention self-payers, so the app says "Unclear, please ask" there.
-- **Blood:** self-payers can order or book the test themselves, and the blood is taken on site.
+- **Yes (confirmed):** every condition below is met, and a sentence from the source proves it.
+- **No (not in the app):** the source rules out at least one condition, for example "bone density only".
+- **Unconfirmed:** nothing is ruled out, but at least one condition is still open. A phone call could turn it into a yes.
+
+In every case it must be a real place in the region where the test is done. Articles, directories, web shops and sellers of devices are a "no".
+
+**DEXA body composition**
+
+| Condition | Yes | Unconfirmed | No |
+|---|---|---|---|
+| Measured with DEXA/DXA | The source names DEXA or DXA | Body fat is measured, but the method is not named | Only BIA, InBody, MRI or a 3D scan |
+| Measures fat or muscle, not only bones | Names body fat, muscle or body composition | Only says "whole-body measurement" | Bone density only |
+| Self-payers can book it | Names self-payers, a private service or a price | Says nothing about it | Says that it is not done on personal wish, only when medically needed |
+
+Diagnosezentrum Meidling, Limmat Radiologie and SOZ Pfäffikon offer the scan, but say nothing about self-payers, so they are unconfirmed.
+
+**Blood test for self-payers**
+
+| Condition | Yes | Unconfirmed | No |
+|---|---|---|---|
+| No referral needed | Says so, or people can order or book the test themselves | People can pay themselves, but it is not clear if they must see a doctor first | A referral is required, or a doctor decides about the test |
+| Sold on its own | Single values or a blood test package | Not clear | Only as part of a check-up or another examination |
+| Blood is taken on site | There is an address for the blood draw | The address is not clear | Only a test kit by post |
+
+A website that could not be read is "unknown", not "no".
+
+**Rules for both**
+
 - **Sources:** the own website, the profile of the practice on a booking portal, or a Google review that describes exactly this offer. If they disagree, the own website counts. Prices come only from there. Magazines and directories are at most a tip for the search.
-- **Referral:** "yes" or "no" needs a sentence about this very test, otherwise the entry says `not_mentioned`. A sentence about a normal doctor's visit is not enough. For 54 of the 116 confirmed blood addresses, the source says that no referral is needed. At the other 62 you can book or pay for the test yourself, but a referral is not mentioned.
+- **Referral (a label, for DEXA it does not change the status):** "yes" or "no" needs a sentence about this very test, otherwise the entry says `not_mentioned`. A sentence about a normal doctor's visit is not enough. For 54 of the 116 confirmed blood addresses, the source says that no referral is needed. At the other 62 you can book or pay for the test yourself, but a referral is not mentioned. The list shows this as a grey label.
+- **Medical reason (a label, only DEXA):** DEXA uses X-rays, so a practice can ask for a reason even without a referral. This too needs a sentence from the source. Of the 26 DEXA addresses, 2 need a medical reason, VAULT needs a reason of your own (training counts), Diagnose Zentrum Baden offers the scan to everybody over 20, and 22 do not mention it. An advert for athletes alone does not count as "not needed".
+- **Unconfirmed:** each of the 24 unconfirmed addresses has a reason and a question to ask. The app shows both under "Why unconfirmed?".
 
 ### How reliable is it?
 
-- **Quotes:** all 569 lines in `features.csv` and all quotes in `providers_base.csv` are word for word on the saved pages. This proves that the sentence exists, not that it was understood correctly.
-- **Services:** the pages of all providers were read once more for the single services, and each difference from the earlier list was checked again. The result is 1421 services at 158 addresses. For 10 addresses, no single service was found.
-- **DEXA was checked twice.** The pages of 13 of the 16 confirmed addresses were read again, 11 of them live in the browser and 2 as text saved on the same day. All 13 still name the offer. The other three were confirmed last. SOZ Pfäffikon was first unconfirmed, because its website does not mention self-payers. At Diagnosezentrum Meidling and Longevity Center Zürich, the offer appears only after JavaScript or a click. The Longevity Center had first been rejected, because its website names no DEXA, only its booking page does.
-- **The reviewer makes mistakes.** Two DEXA providers were first rejected as "bone density only", and a second reading of the "no" websites corrected 10 decisions. A later check of all unconfirmed addresses confirmed 9 of them (4 of Aniva, 4 partner pharmacies of Labor Rothen, SOZ Pfäffikon) and removed one that Aniva no longer lists.
+- **Quotes:** all 551 lines in `features.csv` and all quotes in `providers_base.csv` are word for word on the saved pages. This proves that the sentence exists, not that it was understood correctly.
+- **Services:** the pages of all providers were read once more for the single services, and each difference from the earlier list was checked again. The result is 1403 services at 154 addresses. For 10 addresses, no single service was found.
+- **DEXA was checked twice.** The pages of 13 of the 14 confirmed addresses were read again, 11 of them live in the browser and 2 as text saved on the same day. All 13 still name the offer. The other one, Longevity Center Zürich, was confirmed last. It had first been rejected, because its website names no DEXA, only its booking page does.
+- **The reviewer makes mistakes.** Two DEXA providers were first rejected as "bone density only", and a second reading of the "no" websites corrected 10 decisions. A later check of all unconfirmed addresses confirmed 8 of them (4 of Aniva, 4 partner pharmacies of Labor Rothen) and removed one that Aniva no longer lists. Another check against the rules above changed 4 of them to "no": Radiologische Privatpraxis am Jungfernsee and Spital Bülach measure body composition only when it is medically needed, Medineo and Health+Life sell blood tests only together with a check-up.
 - **The weakest part are the 659 entries that were only checked by name and title.** A blood test for self-payers that is mentioned somewhere on such a website can be missing here.
 - **Three blood labs are confirmed only by one Google review each:** Hauptstadtlabor Berlin (May 2026), medilab Salzburg (July 2026) and MEDISYN in Zurich (February 2024). The app says so and advises to ask first. No booking profile proved another provider.
 
@@ -133,7 +161,7 @@ The provider numbers cannot be added up, because some providers are in several c
 
 ![Filters for blood labs in Zurich, with the thyroid test selected and unconfirmed providers shown as striped markers](docs/screenshots/filters.jpg)
 
-**See the details and the proof.** Click a marker or a list entry for phone, website, price and referral. For DEXA, the app shows the sentence that names both DEXA and body fat or muscle. Each single service opens its own quote. The source link highlights the words on the website, if the browser supports it and the text is not in a closed part of the page. Quotes stay in the original language.
+**See the details and the proof.** Click a marker or a list entry for phone, website, price and referral, for DEXA also whether a medical reason is needed. For DEXA, the app shows the sentence that names both DEXA and body fat or muscle. Each single service opens its own quote. The source link highlights the words on the website, if the browser supports it and the text is not in a closed part of the page. Quotes stay in the original language.
 
 ![Details of a DEXA provider in Vienna, with the words DEXA and Körperfett marked in the quote](docs/screenshots/dexa-details.jpg)
 
@@ -159,9 +187,12 @@ One entry in `data/providers.json` is one location (shortened):
       "category": "dexa",
       "type": "body_composition",
       "status": "confirmed",
+      "status_reason": null,
       "self_pay": "yes",
       "referral_needed": "not_mentioned",
       "referral_quote": null,
+      "medical_reason_needed": "not_mentioned",
+      "medical_reason_proof": null,
       "price": {"text": {"de": "90 €", "en": "90 €", "vi": "90 €"}, "from": 90.0, "currency": "EUR"},
       "features": [{"id": "bone_density", "quote": "…", "url": "…", "words": ["Knochendichtemessung"], "source": "website"}],
       "evidence": {"quote": "Ganzkörper DEXA Messung zur Bestimmung des Körperfettes …", "url": "…", "words": ["DEXA", "Körperfettes"], "source": "website"}
@@ -176,7 +207,9 @@ One entry in `data/providers.json` is one location (shortened):
 - `services` is a list, so one address can have several categories. Today each entry has exactly one.
 - `evidence` proves the offer, `features` are the single services. Each has a quote, its link and the words to mark.
 - `source` is `website`, `profile` (booking portal) or `review` (Google). A review also has a `date`.
+- `status_reason` says why an address is unconfirmed, in three languages. `hint` then has the question to ask.
 - `self_pay` and `referral_needed` are separate, because self-payers sometimes need a referral for DEXA too.
+- `medical_reason_needed` is `yes`, `personal` (a reason of your own, training counts), `no` or `not_mentioned`, and `null` for blood tests. `medical_reason_proof` has the quote.
 - Cities, categories and services are in `data/catalog.json`. The app builds its filters from it.
 
 ## API
@@ -206,9 +239,9 @@ Before `build_data.py` comes the only step without a script: the reviewer reads 
 |---|---|
 | `candidates.csv`, `leads.csv` | websites from the search, tips from elsewhere |
 | `review.csv` | decision for each website and region, how closely it was read and why |
-| `providers_base.csv` | the providers in the app: address, status, price, quote and source |
+| `providers_base.csv` | the providers in the app: address, status and its reason, referral, medical reason, price, quote and source |
 | `features.csv` | the single services of each provider: quote, link and words to mark. Without `locations`, a line is valid for all addresses of the chain |
-| `translations.csv` | prices and hints in English and Vietnamese, the base table is in German |
+| `translations.csv` | prices, hints and reasons in English and Vietnamese, the base table is in German |
 | `unreadable.csv` | websites that could not be read, with the reason |
 | `third_parties.txt` | portals, magazines and shops that are not providers |
 | `geocache.json` | saved coordinates |
