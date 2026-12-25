@@ -83,6 +83,7 @@ select { min-height: 40px; background: var(--surface); border: 1px solid var(--l
 .switch input::before { content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: #fff; }
 .switch input:checked { background: var(--dexa); }
 .switch input:checked::before { left: 19px; }
+.switch + .note { margin-top: 0; }
 #features { margin-top: 6px; }
 #features > .switch { font-weight: 600; }
 #features summary { display: flex; align-items: center; gap: 8px; min-height: 40px; cursor: pointer; }
@@ -126,13 +127,17 @@ legend { padding: 0 0 6px; color: var(--muted); font-size: 13.5px; }
 .pin.dexa { --c: var(--dexa); }
 .pin.blood { --c: var(--blood); }
 /* Unconfirmed: stripes, the letter sits on a plain disc so it stays readable */
-.pin.unconfirmed, .swatch, .cluster .unconfirmed { background: repeating-linear-gradient(45deg, var(--c) 0 3px, #fff 3px 6px); }
+.pin.unconfirmed, .swatch .unconfirmed, .cluster .unconfirmed { background: repeating-linear-gradient(45deg, var(--c) 0 3px, #fff 3px 6px); }
 .pin.unconfirmed { border-color: var(--c); }
 .pin.unconfirmed span { width: 16px; height: 16px; border-radius: 50%; display: grid; place-items: center; background: #fff; color: var(--c); font-size: 12px; line-height: 1; }
-.swatch { --c: var(--strong); width: 18px; height: 18px; flex: none; border: 2px solid var(--c); border-radius: 50%; }
+.swatch { width: 20px; height: 20px; flex: none; display: flex; border-radius: 50%; overflow: hidden; }
+.swatch i { flex: 1; border: 2px solid var(--c); }
+.swatch i:first-child { border-radius: 10px 0 0 10px; border-right: 0; }
+.swatch i:last-child { border-radius: 0 10px 10px 0; border-left: 0; }
+.swatch i:only-child { border: 2px solid var(--c); border-radius: 50%; }
 .cluster { position: relative; width: 36px; height: 36px; border-radius: 50%; overflow: hidden; display: flex; border: 2px solid #fff; box-shadow: 0 1px 5px rgb(0 0 0 / .4); }
-.cluster .dexa { --c: var(--dexa); }
-.cluster .blood { --c: var(--blood); }
+.cluster .dexa, .swatch .dexa { --c: var(--dexa); }
+.cluster .blood, .swatch .blood { --c: var(--blood); }
 .cluster i { flex: 1; background: var(--c); }
 .cluster span { position: absolute; inset: 0; margin: auto; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; background: var(--c); color: #fff; font-weight: 700; }
 .cluster .mixed { background: linear-gradient(90deg, var(--dexa) 50%, var(--blood) 50%); }

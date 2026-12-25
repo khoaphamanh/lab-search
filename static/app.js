@@ -104,11 +104,15 @@ function clusterPin(services) {
   return el("div", { className: "cluster" }, ...halves, number);
 }
 
+/** The stripes of unconfirmed providers, in the colour of the chosen category, or in both colours for "all". */
+const stripes = () => catalog.categories.filter((c) => !state.category || c.id === state.category).map((c) => el("i", { className: `${c.id} unconfirmed` }));
+
 function drawLegend() {
   const entry = (className, letter, text) => el("span", {}, el("i", { className }, el("b", { textContent: letter })), text);
+  $("stripes").replaceChildren(...stripes());
   legend.getContainer().replaceChildren(
     ...catalog.categories.map((c) => entry(`pin ${c.id}`, LETTER[c.id], pick(c.label))),
-    ...(state.unconfirmed ? [entry("swatch", "", t("unconfirmed"))] : []));
+    ...(state.unconfirmed ? [el("span", {}, el("span", { className: "swatch" }, ...stripes()), t("unconfirmed"))] : []));
 }
 
 /** One provider in the list: name, address, price and what the website says about a referral. */
