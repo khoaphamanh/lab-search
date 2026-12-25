@@ -39,7 +39,7 @@ All data is in `data/`, no API key is needed. The map tiles come from OpenStreet
 
 ## What I would do with more time
 
-- **Call the providers:** first the 13 confirmed DEXA addresses, then the unconfirmed ones. Questions: price, medical reason, referral. Nobody has been called so far.
+- **Call the providers:** first the 16 confirmed DEXA addresses, then the unconfirmed ones. Questions: price, medical reason, referral. Nobody has been called so far.
 - **Add the 5 blood providers from the second reading:** Medbase Checkup Center and Invenimus (Zurich region), Checkpoint München, Trinicum and Marien Apotheke (Vienna). They are in `review.csv`, but not in the app yet.
 - **Find more DEXA:** there are only 3 addresses in Germany, and none in Munich and Bern. DEXA uses X-rays and needs a reason under radiation protection law, so few practices advertise it.
 - **Close gaps:** read PDF price lists and booking pages. 77 websites could not be read. For the 92 places without a website of their own, only Google reviews were read.
@@ -48,18 +48,18 @@ All data is in `data/`, no API key is needed. The map tiles come from OpenStreet
 
 ## The data
 
-Checked on 24 and 25 December 2026. **81 providers with 158 addresses**, of which 54 providers with 121 addresses are confirmed. The table shows providers / addresses. A chain counts as one provider.
+Checked on 24 and 25 December 2026. **82 providers with 158 addresses**, of which 58 providers with 132 addresses are confirmed. The table shows providers / addresses. A chain counts as one provider.
 
 | Region | DEXA confirmed | DEXA unconfirmed | Blood confirmed | Blood unconfirmed |
 |---|---|---|---|---|
-| Berlin with Potsdam | 2 / 2 | 4 / 4 | 15 / 36 | 6 / 9 |
-| Munich | 0 | 0 | 8 / 18 | 3 / 3 |
+| Berlin with Potsdam | 2 / 2 | 4 / 4 | 15 / 40 | 5 / 5 |
+| Munich | 0 | 0 | 8 / 18 | 2 / 2 |
 | Hanover with Hameln | 1 / 1 | 0 | 3 / 3 | 2 / 2 |
-| Vienna with Baden and Tulln | 5 / 5 | 2 / 2 | 9 / 32 | 3 / 3 |
+| Vienna with Baden and Tulln | 6 / 6 | 1 / 1 | 9 / 32 | 3 / 3 |
 | Salzburg with Hallein | 1 / 1 | 1 / 1 | 3 / 4 | 0 |
-| Zurich and surroundings | 4 / 4 | 6 / 6 | 11 / 12 | 3 / 5 |
-| Bern | 0 | 1 / 1 | 3 / 3 | 1 / 1 |
-| **total** | **13 / 13** | **14 / 14** | **41 / 108** | **16 / 23** |
+| Zurich and surroundings | 6 / 6 | 5 / 5 | 12 / 15 | 2 / 2 |
+| Bern | 0 | 1 / 1 | 4 / 4 | 0 |
+| **total** | **16 / 16** | **12 / 12** | **42 / 116** | **14 / 14** |
 
 The provider numbers cannot be added up, because some providers are in several cities or columns.
 
@@ -67,17 +67,17 @@ The provider numbers cannot be added up, because some providers are in several c
 <summary>Names of all confirmed providers (number of addresses in brackets, if more than one)</summary>
 
 - **Berlin, DEXA:** Radiologie Eins, Praxis für Orthopädie & Unfallchirurgie am Schlachtensee
-- **Berlin, blood:** avi medical (12), Aware (6), Mein Direktlabor (4), Aniva (2), Mein Labor Berlin (2), ENEA HEALTH, Hauptstadtlabor Berlin, IMD Berlin, IMD Labor Potsdam, MDI Limbach Berlin, meineLaborwerte, MVZ Zähringer, Out of Seven, VampireLab, vivatura
+- **Berlin, blood:** avi medical (12), Aniva (6), Aware (6), Mein Direktlabor (4), Mein Labor Berlin (2), ENEA HEALTH, Hauptstadtlabor Berlin, IMD Berlin, IMD Labor Potsdam, MDI Limbach Berlin, meineLaborwerte, MVZ Zähringer, Out of Seven, VampireLab, vivatura
 - **Munich, blood:** avi medical (7), Becker Care (3), Aware (2), Medicover Diagnostics (2), Aniva, Mein Direktlabor, Praxis Dr. Karl Ludwig Maier, vivatura
 - **Hanover, DEXA:** Radiologie-Zentrum Hameln
 - **Hanover, blood:** Aniva, Aware, MVZ Labor Limbach Lehrte
-- **Vienna, DEXA:** Diagnose Zentrum Baden, Diagnosezentrum Hietzing, Diagnosezentrum med22, Radiologie Dr. Rainer & Partner (Tulln), Radiologie Währing
+- **Vienna, DEXA:** Diagnose Zentrum Baden, Diagnosezentrum Hietzing, Diagnosezentrum med22, Diagnosezentrum Meidling, Radiologie Dr. Rainer & Partner (Tulln), Radiologie Währing
 - **Vienna, blood:** IHR LABOR (9), labors.at (9), SYNLAB (8), Aware, Biogena, Labor Doz. DDr. Mustafa, Labor Dr. Dostal, Labor Vidotto, Zentral-Labor Favoriten
 - **Salzburg, DEXA:** Radiologie Doringer
 - **Salzburg, blood:** Biogena (2), medilab Salzburg, Ordination Dr. Haas
-- **Zurich, DEXA:** Ärztezentrum Limmatfeld, FitExpert, Training & Diagnostics, VAULT Personal Training
-- **Zurich, blood:** Walk-in Labor (2), A-Labs Switzerland, Aeon, HLTHY, Labology, Labor MEDICA, Labor sviz., LAB TO GO, MEDISYN, Unilabs, Z-Point
-- **Bern, blood:** HLTHY, Medics Walk-In, Unilabs
+- **Zurich, DEXA:** Ärztezentrum Limmatfeld, FitExpert, Longevity Center Zürich, Schmerz-, Rheuma- und Osteoporosezentrum SOZ (Pfäffikon), Training & Diagnostics, VAULT Personal Training
+- **Zurich, blood:** Labor Rothen in partner pharmacies (3), Walk-in Labor (2), A-Labs Switzerland, Aeon, HLTHY, Labology, Labor MEDICA, Labor sviz., LAB TO GO, MEDISYN, Unilabs, Z-Point
+- **Bern, blood:** HLTHY, Labor Rothen in a partner pharmacy, Medics Walk-In, Unilabs
 
 </details>
 
@@ -93,24 +93,24 @@ The provider numbers cannot be added up, because some providers are in several c
 
 | How closely | Entries |
 |---|---|
-| Page by page, including every provider in the app | 122 |
-| Only the passages about blood, lab or body composition | 402 |
+| Page by page, including every provider in the app | 123 |
+| Only the passages about blood, lab or body composition | 401 |
 | Only name, title and region, plus a search for words such as DXA | 659 |
 | Not readable, counts as "unknown", not as "no" | 77 |
 
 ### When is a provider confirmed?
 
-- **DEXA:** the source offers body composition with DEXA/DXA. Bone density alone, BIA, InBody, MRI or a 3D scan are not enough.
+- **DEXA:** the source offers body composition with DEXA/DXA. Bone density alone, BIA, InBody, MRI or a 3D scan are not enough. Two confirmed addresses (Diagnosezentrum Meidling and SOZ Pfäffikon) do not mention self-payers, so the app says "Unclear, please ask" there.
 - **Blood:** self-payers can order or book the test themselves, and the blood is taken on site.
 - **Sources:** the own website, the profile of the practice on a booking portal, or a Google review that describes exactly this offer. If they disagree, the own website counts. Prices come only from there. Magazines and directories are at most a tip for the search.
-- **Referral:** "yes" or "no" needs a sentence about this very test, otherwise the entry says `not_mentioned`. A sentence about a normal doctor's visit is not enough. For 46 of the 108 confirmed blood addresses, the source says that no referral is needed. At the other 62 you can book or pay for the test yourself, but a referral is not mentioned.
+- **Referral:** "yes" or "no" needs a sentence about this very test, otherwise the entry says `not_mentioned`. A sentence about a normal doctor's visit is not enough. For 54 of the 116 confirmed blood addresses, the source says that no referral is needed. At the other 62 you can book or pay for the test yourself, but a referral is not mentioned.
 
 ### How reliable is it?
 
-- **Quotes:** all 568 lines in `features.csv` and all quotes in `providers_base.csv` are word for word on the saved pages. This proves that the sentence exists, not that it was understood correctly.
-- **Services:** the pages of all providers were read once more for the single services, and each difference from the earlier list was checked again. The result is 1436 services at 158 addresses. For 10 addresses, no single service was found.
-- **DEXA was checked twice.** The pages of all 13 confirmed addresses were read again, 11 of them live in the browser and 2 as text saved on the same day. All 13 still name the offer.
-- **The reviewer makes mistakes.** Two DEXA providers were first rejected as "bone density only", and a second reading of the "no" websites corrected 10 decisions.
+- **Quotes:** all 569 lines in `features.csv` and all quotes in `providers_base.csv` are word for word on the saved pages. This proves that the sentence exists, not that it was understood correctly.
+- **Services:** the pages of all providers were read once more for the single services, and each difference from the earlier list was checked again. The result is 1421 services at 158 addresses. For 10 addresses, no single service was found.
+- **DEXA was checked twice.** The pages of 13 of the 16 confirmed addresses were read again, 11 of them live in the browser and 2 as text saved on the same day. All 13 still name the offer. The other three were confirmed last. SOZ Pfäffikon was first unconfirmed, because its website does not mention self-payers. At Diagnosezentrum Meidling and Longevity Center Zürich, the offer appears only after JavaScript or a click. The Longevity Center had first been rejected, because its website names no DEXA, only its booking page does.
+- **The reviewer makes mistakes.** Two DEXA providers were first rejected as "bone density only", and a second reading of the "no" websites corrected 10 decisions. A later check of all unconfirmed addresses confirmed 9 of them (4 of Aniva, 4 partner pharmacies of Labor Rothen, SOZ Pfäffikon) and removed one that Aniva no longer lists.
 - **The weakest part are the 659 entries that were only checked by name and title.** A blood test for self-payers that is mentioned somewhere on such a website can be missing here.
 - **Three blood labs are confirmed only by one Google review each:** Hauptstadtlabor Berlin (May 2026), medilab Salzburg (July 2026) and MEDISYN in Zurich (February 2024). The app says so and advises to ask first. No booking profile proved another provider.
 
@@ -119,6 +119,8 @@ The provider numbers cannot be added up, because some providers are in several c
 - No person has checked the list. Prices, opening hours and offers can change, so call before a visit.
 - The search is not complete. In Berlin it missed 4 websites that were already known, and MEDISYN in Zurich was found only through its Google reviews.
 - 22 unreadable websites were opened one by one in a normal browser. 15 could be read, and one of them was a provider (Aware, 10 locations). MCL-Dr Risch (Bern) and Labor Toggweiler (near Zurich) stayed blocked. Both probably offer blood tests for self-payers, but they are not in the app.
+- Some pages load a part of their text with JavaScript. The crawler now opens every page with less than 2000 letters in Chrome, but only the websites of the unconfirmed providers were checked again this way.
+- Posts on Instagram were not read by a program, because its robots.txt forbids it. Two videos were opened by hand. One led to Longevity Center Zürich, the other showed that Aeon offered DEXA only to certain groups in May 2026.
 - Whether the three German DEXA addresses ask for a medical reason has to be clarified by phone. A practice in Munich writes that the scan may not be offered in Germany without one.
 - Chains usually describe the offer for all locations together, not for each one.
 - Aware takes blood in partner practices, often only a few hours per week. Aware and Aniva share two of them (Kastanienallee 83 in Berlin, Bayerstraße 21 in Munich), so these addresses appear twice, as two offers with their own prices.

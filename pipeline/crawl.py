@@ -48,7 +48,7 @@ CHROME = next(
     None,
 )
 CHROMES = Semaphore(3)  # at the same time
-FEW_LETTERS = 400  # menus alone can have some hundred letters
+FEW_LETTERS = 2000  # a page can show its menu and address at once, but its list of services only after JavaScript
 # A page that only says "you are blocked"
 BLOCKED = (
     "blocked by our security",

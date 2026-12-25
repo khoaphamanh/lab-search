@@ -2773,7 +2773,7 @@
     {
      "category": "blood",
      "type": "blood_test_self_pay",
-     "status": "unconfirmed",
+     "status": "confirmed",
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst weder ein Rezept noch einen Arztbesuch.",
@@ -2943,9 +2943,9 @@
     }
    ],
    "hint": {
-    "de": "Nur als Mitgliedschaft, nicht einzeln. Die Website nennt diese Adresse nur an einer Stelle, in den Fragen und Antworten fehlt sie. Vorher fragen: Gibt es diesen Standort noch?",
-    "en": "Only as a membership, not as a single test. The website names this address in only one place, it is missing in the questions and answers. Ask first: does this location still exist?",
-    "vi": "Chỉ bán theo gói thành viên. Trang web chỉ nêu địa chỉ này ở một chỗ, phần hỏi đáp không có. Nên hỏi trước: cơ sở này còn hoạt động không?"
+    "de": "Nur als Mitgliedschaft, nicht einzeln. Adresse bei der Buchung prüfen.",
+    "en": "Only as a membership, not as a single test. Check the address when you book.",
+    "vi": "Chỉ bán theo gói thành viên, không bán lẻ. Kiểm tra địa chỉ khi đặt lịch."
    },
    "source_url": "https://anivahealth.com/de/faq",
    "checked_on": "2026-12-24"
@@ -2973,7 +2973,7 @@
     {
      "category": "blood",
      "type": "blood_test_self_pay",
-     "status": "unconfirmed",
+     "status": "confirmed",
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst weder ein Rezept noch einen Arztbesuch.",
@@ -3143,9 +3143,9 @@
     }
    ],
    "hint": {
-    "de": "Nur als Mitgliedschaft, nicht einzeln. Die Website nennt diese Adresse nur an einer Stelle, in den Fragen und Antworten fehlt sie. Vorher fragen: Gibt es diesen Standort noch?",
-    "en": "Only as a membership, not as a single test. The website names this address in only one place, it is missing in the questions and answers. Ask first: does this location still exist?",
-    "vi": "Chỉ bán theo gói thành viên. Trang web chỉ nêu địa chỉ này ở một chỗ, phần hỏi đáp không có. Nên hỏi trước: cơ sở này còn hoạt động không?"
+    "de": "Nur als Mitgliedschaft, nicht einzeln. Adresse bei der Buchung prüfen.",
+    "en": "Only as a membership, not as a single test. Check the address when you book.",
+    "vi": "Chỉ bán theo gói thành viên, không bán lẻ. Kiểm tra địa chỉ khi đặt lịch."
    },
    "source_url": "https://anivahealth.com/de/faq",
    "checked_on": "2026-12-24"
@@ -3373,7 +3373,7 @@
     {
      "category": "blood",
      "type": "blood_test_self_pay",
-     "status": "unconfirmed",
+     "status": "confirmed",
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst weder ein Rezept noch einen Arztbesuch.",
@@ -3543,9 +3543,9 @@
     }
    ],
    "hint": {
-    "de": "Nur als Mitgliedschaft, nicht einzeln. Die Website nennt diese Adresse nur an einer Stelle, in den Fragen und Antworten fehlt sie. Vorher fragen: Gibt es diesen Standort noch?",
-    "en": "Only as a membership, not as a single test. The website names this address in only one place, it is missing in the questions and answers. Ask first: does this location still exist?",
-    "vi": "Chỉ bán theo gói thành viên. Trang web chỉ nêu địa chỉ này ở một chỗ, phần hỏi đáp không có. Nên hỏi trước: cơ sở này còn hoạt động không?"
+    "de": "Nur als Mitgliedschaft, nicht einzeln. Adresse bei der Buchung prüfen.",
+    "en": "Only as a membership, not as a single test. Check the address when you book.",
+    "vi": "Chỉ bán theo gói thành viên, không bán lẻ. Kiểm tra địa chỉ khi đặt lịch."
    },
    "source_url": "https://anivahealth.com/de/faq",
    "checked_on": "2026-12-24"
@@ -3773,7 +3773,7 @@
     {
      "category": "blood",
      "type": "blood_test_self_pay",
-     "status": "unconfirmed",
+     "status": "confirmed",
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst weder ein Rezept noch einen Arztbesuch.",
@@ -3943,9 +3943,9 @@
     }
    ],
    "hint": {
-    "de": "Nur als Mitgliedschaft, nicht einzeln. Die Website nennt diese Adresse nur an einer Stelle, in den Fragen und Antworten fehlt sie. Vorher fragen: Gibt es diesen Standort noch?",
-    "en": "Only as a membership, not as a single test. The website names this address in only one place, it is missing in the questions and answers. Ask first: does this location still exist?",
-    "vi": "Chỉ bán theo gói thành viên. Trang web chỉ nêu địa chỉ này ở một chỗ, phần hỏi đáp không có. Nên hỏi trước: cơ sở này còn hoạt động không?"
+    "de": "Nur als Mitgliedschaft, nicht einzeln. Adresse bei der Buchung prüfen.",
+    "en": "Only as a membership, not as a single test. Check the address when you book.",
+    "vi": "Chỉ bán theo gói thành viên, không bán lẻ. Kiểm tra địa chỉ khi đặt lịch."
    },
    "source_url": "https://anivahealth.com/de/faq",
    "checked_on": "2026-12-24"
@@ -8279,7 +8279,7 @@
     {
      "category": "dexa",
      "type": "body_composition",
-     "status": "unconfirmed",
+     "status": "confirmed",
      "self_pay": "unclear",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
@@ -8309,23 +8309,23 @@
       }
      ],
      "evidence": {
-      "quote": "Der DEXA Scan gilt als genaueste Möglichkeit, sowohl Knochendichte als auch den Körperfettanteil zu messen.",
-      "url": "https://diagnostikum.at/de/service/dexamessung/",
+      "quote": "Knochendichte-/Fettmessung (DEXA) Mit dem DEXA Scan ermitteln wir die exakte Zusammensetzung Ihres Körpers als Grundlage für das passende Training, die richtige Diät und Ihre Gesundheit.",
+      "url": "https://diagnostikum.at/de/locations/diagnosezentrum-meidling/",
       "words": [
-       "DEXA",
-       "Körperfettanteil"
+       "Fettmessung",
+       "DEXA"
       ],
       "source": "website"
      }
     }
    ],
    "hint": {
-    "de": "Die Beschreibung gilt für die ganze Gruppe mit Standorten in mehreren Städten. Vorher fragen: Gibt es die Fettmessung auch in Wien, und was kostet sie?",
-    "en": "The description is for the whole group with locations in several cities. Ask first: is the body fat scan also available in Vienna, and what does it cost?",
-    "vi": "Phần mô tả là chung cho cả nhóm ở nhiều thành phố. Nên hỏi trước: ở Viên có đo mỡ không và giá bao nhiêu?"
+    "de": "Die Website nennt keinen Preis. Vorher fragen: Was kostet die Fettmessung, und braucht man eine Zuweisung?",
+    "en": "The website names no price. Ask first: what does the body fat scan cost, and do you need a referral?",
+    "vi": "Trang web không ghi giá. Nên hỏi trước: đo mỡ giá bao nhiêu, và có cần giấy chuyển không?"
    },
-   "source_url": "https://diagnostikum.at/de/service/dexamessung/",
-   "checked_on": "2026-12-24"
+   "source_url": "https://diagnostikum.at/de/locations/diagnosezentrum-meidling/",
+   "checked_on": "2026-12-25"
   },
   {
    "id": "labor-mustafa",
@@ -13026,7 +13026,7 @@
     {
      "category": "dexa",
      "type": "body_composition",
-     "status": "unconfirmed",
+     "status": "confirmed",
      "self_pay": "unclear",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
@@ -13047,10 +13047,12 @@
       }
      ],
      "evidence": {
-      "quote": "Die DXA-Body-Composition ist somit ideal zur Kontrolle diätetischer Maßnahmen bei Adipositas geeignet.",
+      "quote": "Die DXA-Body-Composition (Körperzusammensetzung) ist der Goldstandart zur Bestimmung der Körperzusammensetzung. … Methode zur Messung von Fett, Muskelgewebe und Knochenmasse.",
       "url": "https://www.rheumadiagnostik.ch/THERAPIEN/Body-Composition/body_body-composition.html",
       "words": [
-       "DXA-Body-Composition"
+       "DXA",
+       "Fett",
+       "Muskelgewebe"
       ],
       "source": "website"
      }
@@ -13062,7 +13064,7 @@
     "vi": "Phòng khám cách Zürich khoảng 30 km về phía đông nam. Nên hỏi trước: người tự trả tiền có làm được không, giá bao nhiêu?"
    },
    "source_url": "https://www.rheumadiagnostik.ch/THERAPIEN/Body-Composition/body_body-composition.html",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "limmat-radiologie",
@@ -13321,12 +13323,12 @@
     }
    ],
    "hint": {
-    "de": "DEXA nur als Zusatz zum Ganzkörper-MRI. Vorher fragen: Geht der Scan auch einzeln, und was kostet er?",
-    "en": "DEXA only as an extra to the full-body MRI. Ask first: can you book only the scan, and what does it cost?",
-    "vi": "DEXA chỉ là phần thêm của gói chụp MRI toàn thân. Nên hỏi trước: có thể chỉ đo DEXA không, giá bao nhiêu?"
+    "de": "DEXA nur als Zusatz zum Ganzkörper-MRI. Im Mai 2026 kostete er CHF 500 und war nur für Menschen mit Osteoporose (auch in der Familie) und für Frauen ab 50. Vorher fragen, ob das noch gilt.",
+    "en": "DEXA only as an extra to the full-body MRI. In May 2026 it cost CHF 500 and was only for people with osteoporosis (also in the family) and for women from the age of 50. Ask first whether this is still true.",
+    "vi": "DEXA chỉ là phần thêm khi chụp MRI toàn thân. Vào tháng 5/2026, giá là 500 CHF và chỉ dành cho người bị loãng xương (hoặc có người nhà bị) và phụ nữ từ 50 tuổi. Nên hỏi trước xem còn đúng không."
    },
    "source_url": "https://aeon.life/de-ch/ganzkorper-mri-zurich-bellevue/",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "labology",
@@ -15574,6 +15576,73 @@
    "checked_on": "2026-12-24"
   },
   {
+   "id": "longevity-center-zuerich",
+   "name": "Longevity Center Zürich",
+   "provider": "Longevity Center",
+   "region": "zuerich",
+   "address": {
+    "street": "Beethovenstrasse 1",
+    "postcode": "8002",
+    "city": "Zürich",
+    "country": "CH"
+   },
+   "location": {
+    "lat": 47.36504,
+    "lng": 8.537411
+   },
+   "contact": {
+    "phone": "+41 43 243 04 59",
+    "website": "https://longevity-center.eu/longevity-center-switzerland/"
+   },
+   "services": [
+    {
+     "category": "dexa",
+     "type": "body_composition",
+     "status": "confirmed",
+     "self_pay": "yes",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "price": {
+      "text": {
+       "de": "CHF 290, mit Messung der Knochendichte CHF 490.",
+       "en": "CHF 290, together with a bone density scan CHF 490.",
+       "vi": "290 CHF, kèm đo mật độ xương là 490 CHF."
+      },
+      "from": 290.0,
+      "currency": "CHF"
+     },
+     "features": [
+      {
+       "id": "bone_density",
+       "quote": "It measures body fat distribution, muscle mass, bone density",
+       "url": "https://booking.epat.ch/longevity-center/booking",
+       "words": [
+        "bone density"
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "It measures body fat distribution, muscle mass, bone density, resting metabolic rate, and skeletal mass index. DEXA also plays a key role in preventing sarcopenia",
+      "url": "https://booking.epat.ch/longevity-center/booking",
+      "words": [
+       "body fat",
+       "muscle mass",
+       "DEXA"
+      ],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Online buchbar im Bereich „Longevity Diagnostics“, dauert etwa 45 Minuten.",
+    "en": "Can be booked online under “Longevity Diagnostics”, takes about 45 minutes.",
+    "vi": "Đặt lịch trực tuyến ở mục “Longevity Diagnostics”, mất khoảng 45 phút."
+   },
+   "source_url": "https://booking.epat.ch/longevity-center/booking",
+   "checked_on": "2026-12-25"
+  },
+  {
    "id": "rothen-europaallee",
    "name": "TopPharm Europaallee Apotheke (Wunschlabor)",
    "provider": "Labor Rothen (Wunschlabor in Apotheken)",
@@ -15596,7 +15665,7 @@
     {
      "category": "blood",
      "type": "blood_test_self_pay",
-     "status": "unconfirmed",
+     "status": "confirmed",
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst für einen Labortest bei Wunschlabor keine ärztliche Verordnung.",
@@ -15774,20 +15843,20 @@
       }
      ],
      "evidence": {
-      "quote": "Du brauchst für einen Labortest bei Wunschlabor keine ärztliche Verordnung.",
-      "url": "https://www.labor-rothen.ch/wunschlabor/faqs/",
+      "quote": "Die Blutentnahme erfolgt direkt in Ihrer Apotheke.",
+      "url": "https://www.labor-rothen.ch/wunschlabor/fur-apotheken/",
       "words": [],
       "source": "website"
      }
     }
    ],
    "hint": {
-    "de": "Partnerapotheke vom Wunschlabor (Labor Rothen, Basel). Die Website sagt nicht, ob dort Blut abgenommen wird. Vorher fragen.",
-    "en": "Partner pharmacy of Wunschlabor (Labor Rothen, Basel). The website does not say whether they draw blood there. Ask first.",
-    "vi": "Nhà thuốc đối tác của Wunschlabor (Labor Rothen, Basel). Trang web không nói ở đó có lấy máu không. Nên hỏi trước."
+    "de": "Partnerapotheke vom Wunschlabor (Labor Rothen, Basel). Das Blut wird direkt in der Apotheke abgenommen. Es gibt nur ausgewählte Checks, und die Preise können etwas abweichen. Vorher nachfragen.",
+    "en": "Partner pharmacy of Wunschlabor (Labor Rothen, Basel). The blood is taken right in the pharmacy. Only selected checks are available, and prices can differ a little. Ask first.",
+    "vi": "Nhà thuốc đối tác của Wunschlabor (Labor Rothen, Basel). Lấy máu ngay tại nhà thuốc. Chỉ có một số gói xét nghiệm, và giá có thể hơi khác. Nên hỏi trước."
    },
-   "source_url": "https://www.labor-rothen.ch/wunschlabor/faqs/",
-   "checked_on": "2026-12-24"
+   "source_url": "https://www.labor-rothen.ch/wunschlabor/fur-apotheken/",
+   "checked_on": "2026-12-25"
   },
   {
    "id": "rothen-fontana",
@@ -15812,7 +15881,7 @@
     {
      "category": "blood",
      "type": "blood_test_self_pay",
-     "status": "unconfirmed",
+     "status": "confirmed",
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst für einen Labortest bei Wunschlabor keine ärztliche Verordnung.",
@@ -15990,20 +16059,20 @@
       }
      ],
      "evidence": {
-      "quote": "Du brauchst für einen Labortest bei Wunschlabor keine ärztliche Verordnung.",
-      "url": "https://www.labor-rothen.ch/wunschlabor/faqs/",
+      "quote": "Die Blutentnahme erfolgt direkt in Ihrer Apotheke.",
+      "url": "https://www.labor-rothen.ch/wunschlabor/fur-apotheken/",
       "words": [],
       "source": "website"
      }
     }
    ],
    "hint": {
-    "de": "Partnerapotheke vom Wunschlabor (Labor Rothen, Basel). Die Website sagt nicht, ob dort Blut abgenommen wird. Vorher fragen.",
-    "en": "Partner pharmacy of Wunschlabor (Labor Rothen, Basel). The website does not say whether they draw blood there. Ask first.",
-    "vi": "Nhà thuốc đối tác của Wunschlabor (Labor Rothen, Basel). Trang web không nói ở đó có lấy máu không. Nên hỏi trước."
+    "de": "Partnerapotheke vom Wunschlabor (Labor Rothen, Basel). Das Blut wird direkt in der Apotheke abgenommen. Es gibt nur ausgewählte Checks, und die Preise können etwas abweichen. Vorher nachfragen.",
+    "en": "Partner pharmacy of Wunschlabor (Labor Rothen, Basel). The blood is taken right in the pharmacy. Only selected checks are available, and prices can differ a little. Ask first.",
+    "vi": "Nhà thuốc đối tác của Wunschlabor (Labor Rothen, Basel). Lấy máu ngay tại nhà thuốc. Chỉ có một số gói xét nghiệm, và giá có thể hơi khác. Nên hỏi trước."
    },
-   "source_url": "https://www.labor-rothen.ch/wunschlabor/faqs/",
-   "checked_on": "2026-12-24"
+   "source_url": "https://www.labor-rothen.ch/wunschlabor/fur-apotheken/",
+   "checked_on": "2026-12-25"
   },
   {
    "id": "rothen-erzberg",
@@ -16028,7 +16097,7 @@
     {
      "category": "blood",
      "type": "blood_test_self_pay",
-     "status": "unconfirmed",
+     "status": "confirmed",
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst für einen Labortest bei Wunschlabor keine ärztliche Verordnung.",
@@ -16206,20 +16275,20 @@
       }
      ],
      "evidence": {
-      "quote": "Du brauchst für einen Labortest bei Wunschlabor keine ärztliche Verordnung.",
-      "url": "https://www.labor-rothen.ch/wunschlabor/faqs/",
+      "quote": "Die Blutentnahme erfolgt direkt in Ihrer Apotheke.",
+      "url": "https://www.labor-rothen.ch/wunschlabor/fur-apotheken/",
       "words": [],
       "source": "website"
      }
     }
    ],
    "hint": {
-    "de": "Partnerapotheke vom Wunschlabor (Labor Rothen, Basel). Die Website sagt nicht, ob dort Blut abgenommen wird. Vorher fragen.",
-    "en": "Partner pharmacy of Wunschlabor (Labor Rothen, Basel). The website does not say whether they draw blood there. Ask first.",
-    "vi": "Nhà thuốc đối tác của Wunschlabor (Labor Rothen, Basel). Trang web không nói ở đó có lấy máu không. Nên hỏi trước."
+    "de": "Partnerapotheke vom Wunschlabor (Labor Rothen, Basel). Das Blut wird direkt in der Apotheke abgenommen. Es gibt nur ausgewählte Checks, und die Preise können etwas abweichen. Vorher nachfragen.",
+    "en": "Partner pharmacy of Wunschlabor (Labor Rothen, Basel). The blood is taken right in the pharmacy. Only selected checks are available, and prices can differ a little. Ask first.",
+    "vi": "Nhà thuốc đối tác của Wunschlabor (Labor Rothen, Basel). Lấy máu ngay tại nhà thuốc. Chỉ có một số gói xét nghiệm, và giá có thể hơi khác. Nên hỏi trước."
    },
-   "source_url": "https://www.labor-rothen.ch/wunschlabor/faqs/",
-   "checked_on": "2026-12-24"
+   "source_url": "https://www.labor-rothen.ch/wunschlabor/fur-apotheken/",
+   "checked_on": "2026-12-25"
   },
   {
    "id": "medisyn-stadelhofen",
@@ -16370,7 +16439,7 @@
     {
      "category": "blood",
      "type": "blood_test_self_pay",
-     "status": "unconfirmed",
+     "status": "confirmed",
      "self_pay": "yes",
      "referral_needed": "no",
      "referral_quote": "Du brauchst für einen Labortest bei Wunschlabor keine ärztliche Verordnung.",
@@ -16548,20 +16617,20 @@
       }
      ],
      "evidence": {
-      "quote": "Du brauchst für einen Labortest bei Wunschlabor keine ärztliche Verordnung.",
-      "url": "https://www.labor-rothen.ch/wunschlabor/faqs/",
+      "quote": "Die Blutentnahme erfolgt direkt in Ihrer Apotheke.",
+      "url": "https://www.labor-rothen.ch/wunschlabor/fur-apotheken/",
       "words": [],
       "source": "website"
      }
     }
    ],
    "hint": {
-    "de": "Partnerapotheke vom Wunschlabor (Labor Rothen, Basel). Die Website sagt nicht, ob dort Blut abgenommen wird. Vorher fragen.",
-    "en": "Partner pharmacy of Wunschlabor (Labor Rothen, Basel). The website does not say whether they draw blood there. Ask first.",
-    "vi": "Nhà thuốc đối tác của Wunschlabor (Labor Rothen, Basel). Trang web không nói ở đó có lấy máu không. Nên hỏi trước."
+    "de": "Partnerapotheke vom Wunschlabor (Labor Rothen, Basel). Das Blut wird direkt in der Apotheke abgenommen. Es gibt nur ausgewählte Checks, und die Preise können etwas abweichen. Vorher nachfragen.",
+    "en": "Partner pharmacy of Wunschlabor (Labor Rothen, Basel). The blood is taken right in the pharmacy. Only selected checks are available, and prices can differ a little. Ask first.",
+    "vi": "Nhà thuốc đối tác của Wunschlabor (Labor Rothen, Basel). Lấy máu ngay tại nhà thuốc. Chỉ có một số gói xét nghiệm, và giá có thể hơi khác. Nên hỏi trước."
    },
-   "source_url": "https://www.labor-rothen.ch/wunschlabor/faqs/",
-   "checked_on": "2026-12-24"
+   "source_url": "https://www.labor-rothen.ch/wunschlabor/fur-apotheken/",
+   "checked_on": "2026-12-25"
   },
   {
    "id": "medics-walk-in",
@@ -19419,206 +19488,6 @@
     "de": "Nur als Mitgliedschaft, nicht einzeln. Adresse bei der Buchung prüfen.",
     "en": "Only as a membership, not as a single test. Check the address when you book.",
     "vi": "Chỉ bán theo gói thành viên, không bán lẻ. Kiểm tra địa chỉ khi đặt lịch."
-   },
-   "source_url": "https://anivahealth.com/de/faq",
-   "checked_on": "2026-12-24"
-  },
-  {
-   "id": "aniva-muenchen-sendling",
-   "name": "Aniva München Sendling",
-   "provider": "Aniva",
-   "region": "muenchen",
-   "address": {
-    "street": "Am Westpark 7",
-    "postcode": "81373",
-    "city": "München",
-    "country": "DE"
-   },
-   "location": {
-    "lat": 48.124133,
-    "lng": 11.534712
-   },
-   "contact": {
-    "phone": null,
-    "website": "https://anivahealth.com/de"
-   },
-   "services": [
-    {
-     "category": "blood",
-     "type": "blood_test_self_pay",
-     "status": "unconfirmed",
-     "self_pay": "yes",
-     "referral_needed": "no",
-     "referral_quote": "Du brauchst weder ein Rezept noch einen Arztbesuch.",
-     "price": {
-      "text": {
-       "de": "199 € pro Jahr als Mitgliedschaft, mit einem Bluttest.",
-       "en": "€199 per year as a membership, including one blood test.",
-       "vi": "199 € mỗi năm theo gói thành viên, gồm một lần xét nghiệm máu."
-      },
-      "from": 199.0,
-      "currency": "EUR"
-     },
-     "features": [
-      {
-       "id": "blood_count",
-       "quote": "Blutbild (rot & weiß)",
-       "url": "https://anivahealth.com/de/membership",
-       "words": [
-        "Blutbild"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "blood_sugar",
-       "quote": "Blutzucker & Stoffwechsel",
-       "url": "https://anivahealth.com/de/membership",
-       "words": [
-        "Blutzucker"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "cholesterol",
-       "quote": "Herz & Cholesterin",
-       "url": "https://anivahealth.com/de/membership",
-       "words": [
-        "Cholesterin"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "liver",
-       "quote": "Leber, Niere & Entzündung",
-       "url": "https://anivahealth.com/de/membership",
-       "words": [
-        "Leber"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "kidney",
-       "quote": "Leber, Niere & Entzündung",
-       "url": "https://anivahealth.com/de/membership",
-       "words": [
-        "Niere"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "thyroid",
-       "quote": "Schilddrüse & Hormone",
-       "url": "https://anivahealth.com/de/membership",
-       "words": [
-        "Schilddrüse"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "vitamins_minerals",
-       "quote": "Vitamine, Mineralstoffe & Eisen",
-       "url": "https://anivahealth.com/de/membership",
-       "words": [
-        "Vitamine, Mineralstoffe"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "iron",
-       "quote": "Vitamine, Mineralstoffe & Eisen",
-       "url": "https://anivahealth.com/de/membership",
-       "words": [
-        "Eisen"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "hormones",
-       "quote": "Bei Frauen wird Estradiol getestet und bei Männern Gesamttestosteron.",
-       "url": "https://anivahealth.com/de/membership",
-       "words": [
-        "Estradiol",
-        "Gesamttestosteron"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "heart_risk",
-       "quote": "Herz & Cholesterin",
-       "url": "https://anivahealth.com/de/membership",
-       "words": [
-        "Herz"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "allergy",
-       "quote": "etwa erweiterte Hormon-Panels, Omega-Fettsäure-Profile sowie Tests auf Umweltgifte, Geschlechtskrankheiten, Allergien und mehr",
-       "url": "https://anivahealth.com/de/faq",
-       "words": [
-        "Allergien"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "sti",
-       "quote": "etwa erweiterte Hormon-Panels, Omega-Fettsäure-Profile sowie Tests auf Umweltgifte, Geschlechtskrankheiten, Allergien und mehr",
-       "url": "https://anivahealth.com/de/faq",
-       "words": [
-        "Geschlechtskrankheiten"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "price_public",
-       "quote": "199 €/Jahr · 0,55 € pro Tag · alles oben Genannte enthalten",
-       "url": "https://anivahealth.com/de/membership",
-       "words": [
-        "199 €"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "result_online",
-       "quote": "Deine Ergebnisse aus dem Core Panel stehen meist innerhalb von 10 Tagen nach deiner Blutabnahme in der App bereit",
-       "url": "https://anivahealth.com/de/membership",
-       "words": [
-        "Ergebnisse",
-        "in der App"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "medical_advice",
-       "quote": "Für eine vertiefte medizinische Besprechung bieten wir optionale ärztliche Beratungsgespräche als kostenpflichtige Zusatzleistung an.",
-       "url": "https://anivahealth.com/de/faq",
-       "words": [
-        "ärztliche Beratungsgespräche"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "no_referral",
-       "quote": "Du brauchst weder ein Rezept noch einen Arztbesuch.",
-       "url": "https://anivahealth.com/de/faq",
-       "words": [
-        "Du brauchst weder ein Rezept noch einen Arztbesuch."
-       ],
-       "source": "website"
-      }
-     ],
-     "evidence": {
-      "quote": "Du brauchst weder ein Rezept noch einen Arztbesuch.",
-      "url": "https://anivahealth.com/de/faq",
-      "words": [],
-      "source": "website"
-     }
-    }
-   ],
-   "hint": {
-    "de": "Nur als Mitgliedschaft, nicht einzeln. Die Adresse steht nur in den Fragen und Antworten, in der Liste der Standorte fehlt sie. Vorher fragen: Gibt es diesen Standort noch?",
-    "en": "Only as a membership, not as a single test. The address is only in the questions and answers, not in the list of locations. Ask first: does this location still exist?",
-    "vi": "Chỉ có gói thành viên, không bán lẻ. Địa chỉ chỉ có trong phần hỏi đáp, không có trong danh sách cơ sở. Nên hỏi trước: cơ sở này còn không?"
    },
    "source_url": "https://anivahealth.com/de/faq",
    "checked_on": "2026-12-24"

@@ -749,12 +749,6 @@
   "postcode": "80335",
   "house_number": "21"
  },
- "Am Westpark 7, 81373 München": {
-  "lat": 48.124133,
-  "lng": 11.534712,
-  "postcode": "81373",
-  "house_number": "7"
- },
  "Leonhardiweg 29, 81829 München": {
   "lat": 48.130167,
   "lng": 11.671982,
@@ -928,5 +922,11 @@
   "lng": 8.547436,
   "postcode": "8001",
   "house_number": "7"
+ },
+ "Beethovenstrasse 1, 8002 Zürich": {
+  "lat": 47.36504,
+  "lng": 8.537411,
+  "postcode": "8002",
+  "house_number": "1"
  }
 }
