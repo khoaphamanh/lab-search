@@ -526,7 +526,6 @@ doringer.at,dexa,,bone_density,Die DEXA-Messung bestimmt die Knochendichte mit s
 dzbaden.at,dexa,,bone_density,"spezielles Verfahren zur Bestimmung von Körperfett, Muskelmasse und eingeschränkt der Knochendichte",https://www.dzbaden.at/ganzkoerperfettmessung/,Knochendichte
 dzh.at,dexa,,bone_density,Mit der DEXA-Methode messen wir die Dichte Ihrer Knochen an Wirbelsäule und Hüfte.,https://www.dzh.at/knochendichte,Dichte Ihrer Knochen
 dzmed22.at,dexa,,bone_density,Knochendichtemessung mittels Dexa-Methode,https://www.dzmed22.at/page/knochendichte,Knochendichtemessung
-endokrinologie.charite.de,dexa,,bone_density,Knochendichte und Körperzusammensetzung (DXA),https://endokrinologie.charite.de/fuer_patienten/tagesklinik/,Knochendichte
 fitexpert.ch,dexa,,bone_density,"Wir bestimmen die Knochen-, Fett- und Muskelmasse mit Bioimpedanz oder dem wissenschaftlichen Goldstandard: DEXA-Scan.",https://fitexpert.ch/de/testing/,Knochen-
 hirslanden.ch,dexa,,bone_density,DEXA- Knochendichtemessungen,https://www.hirslanden.ch/klinik-im-park/de/centers/radiologie-und-neuroradiologie-zuerich/kompetenzen-technologien/roentgen,Knochendichtemessungen
 limmatradiologie.ch,dexa,,bone_density,Knochendichtemessung (Osteodensitometrie) sowie Ermittlung des Körperfettes,https://www.limmatradiologie.ch/untersuchungsangebot/,Knochendichtemessung
@@ -541,7 +540,6 @@ radiologie-zentrum-hameln.de,dexa,,bone_density,"Knochenmineralgehalt (Bone Mine
 radiologiewaehring.at,dexa,,visceral_fat,Visceral Adipose Tissue (VAT) – das für die Gesundheit besonders relevante viszerale Fett um die Organe im Bauchraum,https://www.radiologiewaehring.at/unsere-leistungen/body-composition-dxa-body-scan/,viszerale Fett
 radiologiewaehring.at,dexa,,bone_density,Total Body Bone Mineral Density (BMD) – der Scan gibt einen orientierenden Hinweis auf die Stabilität Ihres gesamten Skeletts und der Knochendichte.,https://www.radiologiewaehring.at/unsere-leistungen/body-composition-dxa-body-scan/,Knochendichte
 rheumadiagnostik.ch,dexa,,bone_density,"genaue und reproduzierbare Methode zur Messung von Fett, Muskelgewebe und Knochenmasse",https://www.rheumadiagnostik.ch/THERAPIEN/Body-Composition/body_body-composition.html,Knochenmasse
-roentgen-wien-nord.at,dexa,,bone_density,Bestimmung der Knochendichte an Hüfte und Wirbelsäule,https://www.roentgen-wien-nord.at/knochendichtemessung/,Knochendichte
 training-and-diagnostics.ch,dexa,,visceral_fat,"einschliesslich dem gesundheitlich relevanten viszeralen Fett, Prozent Fett, magerer Gewebemasse",https://www.training-and-diagnostics.ch/angebote/tests-diagnostik.html,viszeralen Fett
 training-and-diagnostics.ch,dexa,,segmental,"zur Beurteilung der Körperzusammensetzung, einschließlich der gesamten und regionalen Magermasse eingesetzt wird",https://www.training-and-diagnostics.ch/angebote/tests-diagnostik.html,regionalen Magermasse
 udem.insel.ch,dexa,,bone_density,Mittels iDXA™ erfolgt die Osteodensitometrie (Knochendichtemessung) inklusive Architekturparameter,https://udem.insel.ch/de/unser-angebot/endokrinologie/sprechstunde-fuer-osteologie,Knochendichtemessung
@@ -550,3 +548,15 @@ vaulttraining.ch,dexa,,segmental,Unser Scan misst Fett und Muskelmasse in jeder 
 vaulttraining.ch,dexa,,bone_density,"Knochendichte … Gemessen, ganzer Körper",https://vaulttraining.ch/de/science-based-body-composition-scan/,Knochendichte
 vaulttraining.ch,dexa,,result_explained,"Ein Coach erklärt dir die Resultate am selben Tag und sagt dir, was das für dein Training heisst.",https://vaulttraining.ch/de/science-based-body-composition-scan/,Coach erklärt
 longevity-center.eu,dexa,,bone_density,"It measures body fat distribution, muscle mass, bone density",https://booking.epat.ch/longevity-center/booking,bone density
+hausarztpraxis-stiglmaierplatz.de,blood,,blood_count,"Blutbild 4,02 € Kreatinin (Niere) 2,68 € GGT (Leber) 2,68 €",https://hausarztpraxis-stiglmaierplatz.de/leistungen/,Blutbild
+hausarztpraxis-stiglmaierplatz.de,blood,,kidney,"Blutbild 4,02 € Kreatinin (Niere) 2,68 € GGT (Leber) 2,68 €",https://hausarztpraxis-stiglmaierplatz.de/leistungen/,Kreatinin (Niere)
+hausarztpraxis-stiglmaierplatz.de,blood,,liver,"Blutbild 4,02 € Kreatinin (Niere) 2,68 € GGT (Leber) 2,68 €",https://hausarztpraxis-stiglmaierplatz.de/leistungen/,GGT (Leber)
+hausarztpraxis-stiglmaierplatz.de,blood,,price_public,"Blutbild 4,02 € Kreatinin (Niere) 2,68 € GGT (Leber) 2,68 €",https://hausarztpraxis-stiglmaierplatz.de/leistungen/,"4,02 €"
+hausarztpraxis-stiglmaierplatz.de,blood,,cholesterol,"Cholesterin 2,68 € Glucose 2,68 €",https://hausarztpraxis-stiglmaierplatz.de/leistungen/,Cholesterin
+hausarztpraxis-stiglmaierplatz.de,blood,,blood_sugar,"Cholesterin 2,68 € Glucose 2,68 €",https://hausarztpraxis-stiglmaierplatz.de/leistungen/,Glucose
+dr-micha.com,blood,,vitamins_minerals,"Ich lasse deutlich umfangreichere Laborwerte bestimmen, zum Beispiel Mikronährstoffe, Hormonspiegel, Entzündungsparameter und Mitochondrienmarker.",https://www.dr-micha.com/faq.html,Mikronährstoffe
+dr-micha.com,blood,,hormones,"Ich lasse deutlich umfangreichere Laborwerte bestimmen, zum Beispiel Mikronährstoffe, Hormonspiegel, Entzündungsparameter und Mitochondrienmarker.",https://www.dr-micha.com/faq.html,Hormonspiegel
+dr-micha.com,blood,,price_public,kostet zwischen 1.100 und 1.900 Euro,https://www.dr-micha.com/faq.html,1.100 und 1.900 Euro
+xn--hllen-jua.com,blood,,sti,HIV-Tests Vorsorge (PSA),https://www.xn--hllen-jua.com/de/leistungen/selbstzahlerleistungen.html,HIV-Tests
+xn--hllen-jua.com,blood,,prostate,HIV-Tests Vorsorge (PSA),https://www.xn--hllen-jua.com/de/leistungen/selbstzahlerleistungen.html,PSA
+frauenaerztin-gruber.at,dexa,,segmental,"Fettanteil in Gramm der einzelnen Subregion, Muskelanteil in Gramm",https://www.frauenaerztin-gruber.at/de/medizinischer-ratgeber/fettvermessung.html,einzelnen Subregion

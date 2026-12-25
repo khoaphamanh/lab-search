@@ -928,5 +928,35 @@
   "lng": 8.537411,
   "postcode": "8002",
   "house_number": "1"
+ },
+ "Charitéplatz 1, 10117 Berlin": {
+  "lat": 52.525852,
+  "lng": 13.377757,
+  "postcode": "10117",
+  "house_number": "1"
+ },
+ "Kyffhäuserstraße 11, 10781 Berlin": {
+  "lat": 52.492557,
+  "lng": 13.351291,
+  "postcode": "10781",
+  "house_number": "11"
+ },
+ "Lainzerstraße 147, 1130 Wien": {
+  "lat": 48.176587,
+  "lng": 16.284565,
+  "postcode": "1130",
+  "house_number": "147"
+ },
+ "Stiglmaierplatz 2, 80333 München": {
+  "lat": 48.147801,
+  "lng": 11.559252,
+  "postcode": "80333",
+  "house_number": "2"
+ },
+ "Alpenstraße 95–97, 5020 Salzburg": {
+  "lat": 47.775813,
+  "lng": 13.069415,
+  "postcode": "5020",
+  "house_number": "95-97"
  }
 }

@@ -237,9 +237,9 @@
      "type": "body_composition",
      "status": "unconfirmed",
      "status_reason": {
-      "de": "Die Website nennt eine DXA-Messung am ganzen Körper, aber nur für die Knochen.",
-      "en": "The website names a whole-body DXA scan, but only for the bones.",
-      "vi": "Trang web có nói đo DXA toàn thân, nhưng chỉ cho xương."
+      "de": "Die Website nennt Ganzkörper-Messungen, aber nicht, ob dabei auch Fett und Muskeln ausgewertet werden.",
+      "en": "The website mentions whole-body scans, but not whether fat and muscle are analysed too.",
+      "vi": "Trang web có nói đến đo toàn thân, nhưng không nói có phân tích cả mỡ và cơ hay không."
      },
      "self_pay": "unclear",
      "referral_needed": "not_mentioned",
@@ -278,26 +278,26 @@
     "vi": "Nên hỏi trước: có phân tích mỡ và cơ không, người tự trả tiền có làm được không?"
    },
    "source_url": "https://berlin.immanuel.de/abteilungen/fachabteilungen/osteologie-und-stoffwechselerkrankungen/leistungsspektrum/diagnostik/",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "charite-endokrinologie",
-   "name": "Charité, Endokrinologie, Tagesklinik",
-   "provider": "Charité, Endokrinologie, Tagesklinik",
+   "name": "Charité, Endokrinologie, Präventionszentrum",
+   "provider": "Charité, Endokrinologie, Präventionszentrum",
    "region": "berlin",
    "address": {
-    "street": "Luisenstr. 13",
+    "street": "Charitéplatz 1",
     "postcode": "10117",
     "city": "Berlin",
     "country": "DE"
    },
    "location": {
-    "lat": 52.524932,
-    "lng": 13.378763
+    "lat": 52.525852,
+    "lng": 13.377757
    },
    "contact": {
-    "phone": "030 450514252",
-    "website": "https://endokrinologie.charite.de/"
+    "phone": null,
+    "website": "https://endokrinologie.charite.de/leistungen/praeventionszentrum/"
    },
    "services": [
     {
@@ -305,55 +305,38 @@
      "type": "body_composition",
      "status": "unconfirmed",
      "status_reason": {
-      "de": "Die Tagesklinik misst Fett und Muskeln mit DXA, aber nur bei Patienten mit Überweisung. Das Präventionszentrum misst sie auch und hat Leistungen für Selbstzahler, nennt aber kein DEXA.",
-      "en": "The day clinic measures fat and muscle with DXA, but only for patients with a referral. The prevention centre measures them too and has services for self-payers, but does not name DEXA.",
-      "vi": "Khoa khám trong ngày đo mỡ và cơ bằng DXA, nhưng chỉ cho bệnh nhân có giấy chuyển. Trung tâm phòng ngừa cũng đo và có dịch vụ tự trả tiền, nhưng không nói có dùng DEXA không."
+      "de": "Das Präventionszentrum misst Fett und Muskeln und hat Leistungen für Selbstzahler, nennt aber kein DEXA. Einen Termin gibt es nur, wenn ein Online-Test ein erhöhtes Risiko zeigt.",
+      "en": "The prevention centre measures fat and muscle and has services for self-payers, but does not name DEXA. You only get an appointment if an online test shows a higher risk.",
+      "vi": "Trung tâm phòng bệnh có đo mỡ và cơ, có dịch vụ tự trả tiền, nhưng không nói là đo bằng DEXA. Chỉ được hẹn khi bài kiểm tra trực tuyến cho thấy nguy cơ cao."
      },
-     "self_pay": "unclear",
-     "referral_needed": "yes",
-     "referral_quote": "Ohne einen für das laufende Quartal gültigen Überweisungsschein dürfen wir Sie nicht behandeln",
-     "medical_reason_needed": "yes",
-     "medical_reason_proof": {
-      "quote": "Aufnahme in die Tagesklinik: mögliche Indikationen",
-      "url": "https://endokrinologie.charite.de/fuer_patienten/tagesklinik/",
-      "words": [
-       "Aufnahme in die Tagesklinik: mögliche Indikationen"
-      ],
-      "source": "website"
-     },
+     "self_pay": "yes",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "medical_reason_needed": "not_mentioned",
+     "medical_reason_proof": null,
      "price": {
       "text": null,
       "from": null,
       "currency": "EUR"
      },
-     "features": [
-      {
-       "id": "bone_density",
-       "quote": "Knochendichte und Körperzusammensetzung (DXA)",
-       "url": "https://endokrinologie.charite.de/fuer_patienten/tagesklinik/",
-       "words": [
-        "Knochendichte"
-       ],
-       "source": "website"
-      }
-     ],
+     "features": [],
      "evidence": {
-      "quote": "Knochendichte und Körperzusammensetzung (DXA)",
-      "url": "https://endokrinologie.charite.de/fuer_patienten/tagesklinik/",
+      "quote": "die Bestimmung von Fettanteil und Muskelmasse … auf eigenen Wunsch als Selbstzahlerleistungen",
+      "url": "https://endokrinologie.charite.de/leistungen/praeventionszentrum/",
       "words": [
-       "DXA",
-       "Körperzusammensetzung"
+       "Fettanteil und Muskelmasse",
+       "Selbstzahlerleistungen"
       ],
       "source": "website"
      }
     }
    ],
    "hint": {
-    "de": "Vorher fragen: Misst das Präventionszentrum mit DEXA, und was kostet es?",
-    "en": "Ask first: does the prevention centre use DEXA, and what does it cost?",
-    "vi": "Nên hỏi trước: trung tâm phòng ngừa có đo bằng DEXA không và giá bao nhiêu?"
+    "de": "Termin nur per E-Mail. Vorher fragen: Wird mit DEXA gemessen, an welchem Standort, und was kostet es?",
+    "en": "Appointments only by email. Ask first: do they measure with DEXA, at which location, and what does it cost?",
+    "vi": "Chỉ hẹn qua email. Nên hỏi trước: có đo bằng DEXA không, ở cơ sở nào và giá bao nhiêu?"
    },
-   "source_url": "https://endokrinologie.charite.de/fuer_patienten/tagesklinik/",
+   "source_url": "https://endokrinologie.charite.de/leistungen/praeventionszentrum/",
    "checked_on": "2026-12-25"
   },
   {
@@ -6945,6 +6928,81 @@
    "checked_on": "2026-12-24"
   },
   {
+   "id": "praxis-hoellen",
+   "name": "Praxis Dr. Höllen",
+   "provider": "Praxis Dr. Höllen",
+   "region": "berlin",
+   "address": {
+    "street": "Kyffhäuserstraße 11",
+    "postcode": "10781",
+    "city": "Berlin",
+    "country": "DE"
+   },
+   "location": {
+    "lat": 52.492557,
+    "lng": 13.351291
+   },
+   "contact": {
+    "phone": null,
+    "website": "https://www.xn--hllen-jua.com/de/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "unconfirmed",
+     "status_reason": {
+      "de": "Die Liste für Selbstzahler nennt nur HIV-Test und PSA. Die Website sagt nicht, ob man sie ohne Arzttermin bekommt.",
+      "en": "The list for self-payers names only an HIV test and PSA. The website does not say whether you can get them without seeing the doctor.",
+      "vi": "Danh sách tự trả tiền chỉ có xét nghiệm HIV và PSA. Trang web không nói có cần hẹn bác sĩ không."
+     },
+     "self_pay": "yes",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": null,
+      "from": null,
+      "currency": "EUR"
+     },
+     "features": [
+      {
+       "id": "sti",
+       "quote": "HIV-Tests Vorsorge (PSA)",
+       "url": "https://www.xn--hllen-jua.com/de/leistungen/selbstzahlerleistungen.html",
+       "words": [
+        "HIV-Tests"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "prostate",
+       "quote": "HIV-Tests Vorsorge (PSA)",
+       "url": "https://www.xn--hllen-jua.com/de/leistungen/selbstzahlerleistungen.html",
+       "words": [
+        "PSA"
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "In unserer Praxis bieten wir folgende Leistungen an: … HIV-Tests Vorsorge (PSA)",
+      "url": "https://www.xn--hllen-jua.com/de/leistungen/selbstzahlerleistungen.html",
+      "words": [],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Vorher fragen: Geht es ohne Arzttermin, und was kostet es?",
+    "en": "Ask first: is it possible without seeing the doctor, and what does it cost?",
+    "vi": "Nên hỏi trước: có làm được mà không cần khám bác sĩ không, giá bao nhiêu?"
+   },
+   "source_url": "https://www.xn--hllen-jua.com/de/leistungen/selbstzahlerleistungen.html",
+   "checked_on": "2026-12-25"
+  },
+  {
    "id": "hauptstadtlabor",
    "name": "Hauptstadtlabor Berlin",
    "provider": "Hauptstadtlabor Berlin",
@@ -12483,23 +12541,23 @@
    "checked_on": "2026-12-24"
   },
   {
-   "id": "roentgen-wien-nord",
-   "name": "Röntgen Wien Nord",
-   "provider": "Röntgen Wien Nord",
+   "id": "gruber-gynaekologie",
+   "name": "Ordination Prof. Doris Maria Gruber",
+   "provider": "Ordination Prof. Doris Maria Gruber",
    "region": "wien",
    "address": {
-    "street": "Pastorstraße 2a",
-    "postcode": "1210",
+    "street": "Lainzerstraße 147",
+    "postcode": "1130",
     "city": "Wien",
     "country": "AT"
    },
    "location": {
-    "lat": 48.272975,
-    "lng": 16.44425
+    "lat": 48.176587,
+    "lng": 16.284565
    },
    "contact": {
-    "phone": "+43 1 25841750",
-    "website": "https://www.roentgen-wien-nord.at/knochendichtemessung/"
+    "phone": "+43 1 544 92 02",
+    "website": "https://www.frauenaerztin-gruber.at/"
    },
    "services": [
     {
@@ -12507,9 +12565,9 @@
      "type": "body_composition",
      "status": "unconfirmed",
      "status_reason": {
-      "de": "Nur ein Ärzteverzeichnis nennt die Körperfettmessung, die Website der Praxis nennt nur die Knochendichte.",
-      "en": "Only a doctor directory names the body fat scan, the website of the practice names only bone density.",
-      "vi": "Chỉ một danh bạ bác sĩ nói có đo mỡ cơ thể, trang web của phòng khám chỉ nói đo mật độ xương."
+      "de": "Frauenärztin mit einer Seite über die Fettmessung mit DEXA. Die Seite sagt nicht, ob man sie in der Praxis machen kann.",
+      "en": "Gynaecologist with a page about fat scans with DEXA. The page does not say whether you can have one at the practice.",
+      "vi": "Bác sĩ phụ khoa có một trang về đo mỡ bằng DEXA. Trang này không nói có thể đo tại phòng khám không."
      },
      "self_pay": "unclear",
      "referral_needed": "not_mentioned",
@@ -12523,32 +12581,33 @@
      },
      "features": [
       {
-       "id": "bone_density",
-       "quote": "Bestimmung der Knochendichte an Hüfte und Wirbelsäule",
-       "url": "https://www.roentgen-wien-nord.at/knochendichtemessung/",
+       "id": "segmental",
+       "quote": "Fettanteil in Gramm der einzelnen Subregion, Muskelanteil in Gramm",
+       "url": "https://www.frauenaerztin-gruber.at/de/medizinischer-ratgeber/fettvermessung.html",
        "words": [
-        "Knochendichte"
+        "einzelnen Subregion"
        ],
        "source": "website"
       }
      ],
      "evidence": {
-      "quote": "Unsere DEXA-Untersuchungen umfassen unter anderem:",
-      "url": "https://www.roentgen-wien-nord.at/knochendichtemessung/",
+      "quote": "die Verwendung der Dual Energy X-ray Absorptiometrie (DEXA) … So kann man definierte Körperregionen auf ihren Fett- und Muskelanteil in Gramm genau berechnen.",
+      "url": "https://www.frauenaerztin-gruber.at/de/medizinischer-ratgeber/fettvermessung.html",
       "words": [
-       "DEXA"
+       "DEXA",
+       "Fett- und Muskelanteil"
       ],
       "source": "website"
      }
     }
    ],
    "hint": {
-    "de": "Vorher fragen: Werden auch Fett und Muskeln gemessen?",
-    "en": "Ask first: do they measure fat and muscle too?",
-    "vi": "Nên hỏi trước: có đo cả mỡ và cơ không?"
+    "de": "Vorher fragen: Wird das angeboten, auch für Selbstzahler?",
+    "en": "Ask first: do they offer it, also for self-payers?",
+    "vi": "Nên hỏi trước: họ có làm không, người tự trả tiền có làm được không?"
    },
-   "source_url": "https://www.roentgen-wien-nord.at/knochendichtemessung/",
-   "checked_on": "2026-12-24"
+   "source_url": "https://www.frauenaerztin-gruber.at/de/medizinischer-ratgeber/fettvermessung.html",
+   "checked_on": "2026-12-25"
   },
   {
    "id": "biogena-wien",
@@ -12998,8 +13057,12 @@
     {
      "category": "dexa",
      "type": "body_composition",
-     "status": "confirmed",
-     "status_reason": null,
+     "status": "unconfirmed",
+     "status_reason": {
+      "de": "Der DEXA-Scan steht mit Preis auf der Website, aber nicht, wo das Gerät steht.",
+      "en": "The website names the DEXA scan and its price, but not where the device is.",
+      "vi": "Trang web có nêu DEXA và giá, nhưng không nói máy đặt ở đâu."
+     },
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
@@ -13042,7 +13105,7 @@
     "vi": "Là phòng tập. Nên hỏi trước: máy đặt ở đâu và có cần giấy giới thiệu không?"
    },
    "source_url": "https://fitexpert.ch/de/testing/",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "soz-pfaeffikon",
@@ -15002,8 +15065,12 @@
     {
      "category": "blood",
      "type": "blood_test_self_pay",
-     "status": "confirmed",
-     "status_reason": null,
+     "status": "unconfirmed",
+     "status_reason": {
+      "de": "Hausarztpraxis. Blutwerte auf eigenen Wunsch bezahlt man selbst, aber die Website sagt nicht, ob man vorher zum Arzt muss.",
+      "en": "Family doctor. You pay for blood values on your own request yourself, but the website does not say whether you have to see the doctor first.",
+      "vi": "Phòng khám bác sĩ gia đình. Xét nghiệm theo ý muốn thì tự trả tiền, nhưng trang web không nói có phải gặp bác sĩ trước không."
+     },
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
@@ -15119,12 +15186,12 @@
     }
    ],
    "hint": {
-    "de": "Hausarztpraxis, neue Patienten willkommen. Vorher fragen: Was kostet nur der Bluttest?",
-    "en": "Family doctor, new patients welcome. Ask first: what does only the blood test cost?",
-    "vi": "Phòng khám bác sĩ gia đình, nhận bệnh nhân mới. Nên hỏi trước: chỉ xét nghiệm máu thì giá bao nhiêu?"
+    "de": "Vorher fragen: Geht es ohne Arzttermin, und was kostet es?",
+    "en": "Ask first: is it possible without seeing the doctor, and what does it cost?",
+    "vi": "Nên hỏi trước: có làm được mà không cần khám bác sĩ không, giá bao nhiêu?"
    },
    "source_url": "https://www.hlthy.ch/medizin/praxislabor",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "aeon-paradeplatz",
@@ -16465,8 +16532,8 @@
       "vi": "Khoa bệnh xương của bệnh viện: mỡ và cơ được đo cùng với mật độ xương. Trang web không nói có dịch vụ cho người tự trả tiền."
      },
      "self_pay": "unclear",
-     "referral_needed": "yes",
-     "referral_quote": "Patientinnen und Patienten können über die betreuende Ärzteschaft direkt in die Sprechstunden zugewiesen werden.",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
      "medical_reason_needed": "not_mentioned",
      "medical_reason_proof": null,
      "price": {
@@ -16502,7 +16569,7 @@
     "vi": "Nên hỏi trước: người tự trả tiền có đo được không?"
    },
    "source_url": "https://udem.insel.ch/de/unser-angebot/endokrinologie/sprechstunde-fuer-osteologie",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "rothen-kirchenfeld",
@@ -16870,8 +16937,12 @@
     {
      "category": "blood",
      "type": "blood_test_self_pay",
-     "status": "confirmed",
-     "status_reason": null,
+     "status": "unconfirmed",
+     "status_reason": {
+      "de": "Hausarztpraxis. Blutwerte auf eigenen Wunsch bezahlt man selbst, aber die Website sagt nicht, ob man vorher zum Arzt muss.",
+      "en": "Family doctor. You pay for blood values on your own request yourself, but the website does not say whether you have to see the doctor first.",
+      "vi": "Phòng khám bác sĩ gia đình. Xét nghiệm theo ý muốn thì tự trả tiền, nhưng trang web không nói có phải gặp bác sĩ trước không."
+     },
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
@@ -16987,12 +17058,12 @@
     }
    ],
    "hint": {
-    "de": "Hausarztpraxis, neue Patienten willkommen. Vorher fragen: Was kostet nur der Bluttest?",
-    "en": "Family doctor, new patients welcome. Ask first: what does only the blood test cost?",
-    "vi": "Phòng khám bác sĩ gia đình, nhận bệnh nhân mới. Nên hỏi trước: chỉ xét nghiệm máu thì giá bao nhiêu?"
+    "de": "Vorher fragen: Geht es ohne Arzttermin, und was kostet es?",
+    "en": "Ask first: is it possible without seeing the doctor, and what does it cost?",
+    "vi": "Nên hỏi trước: có làm được mà không cần khám bác sĩ không, giá bao nhiêu?"
    },
    "source_url": "https://www.hlthy.ch/medizin/praxislabor",
-   "checked_on": "2026-12-24"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "becker-care-marienplatz",
@@ -19861,6 +19932,121 @@
    "checked_on": "2026-12-24"
   },
   {
+   "id": "hausarzt-stiglmaierplatz",
+   "name": "Hausarztpraxis Stiglmaierplatz",
+   "provider": "Hausarztpraxis Stiglmaierplatz",
+   "region": "muenchen",
+   "address": {
+    "street": "Stiglmaierplatz 2",
+    "postcode": "80333",
+    "city": "München",
+    "country": "DE"
+   },
+   "location": {
+    "lat": 48.147801,
+    "lng": 11.559252
+   },
+   "contact": {
+    "phone": "089 524252",
+    "website": "https://hausarztpraxis-stiglmaierplatz.de/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "unconfirmed",
+     "status_reason": {
+      "de": "Die Preisliste nennt Laborwerte als Zusatz zum Check-up. Die Website sagt nicht, ob man nur dafür kommen kann.",
+      "en": "The price list names lab values as an extra to the check-up. The website does not say whether you can come only for them.",
+      "vi": "Bảng giá nêu các chỉ số máu như phần thêm của gói khám. Trang web không nói có thể đến chỉ để xét nghiệm không."
+     },
+     "self_pay": "yes",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": {
+       "de": "Öffentliche Preisliste, zum Beispiel Blutbild 4,02 €. Blutentnahme 4,20 €.",
+       "en": "Public price list, for example blood count €4.02. Blood draw €4.20.",
+       "vi": "Có bảng giá công khai, ví dụ công thức máu 4,02 €. Lấy máu 4,20 €."
+      },
+      "from": null,
+      "currency": "EUR"
+     },
+     "features": [
+      {
+       "id": "blood_count",
+       "quote": "Blutbild 4,02 € Kreatinin (Niere) 2,68 € GGT (Leber) 2,68 €",
+       "url": "https://hausarztpraxis-stiglmaierplatz.de/leistungen/",
+       "words": [
+        "Blutbild"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "kidney",
+       "quote": "Blutbild 4,02 € Kreatinin (Niere) 2,68 € GGT (Leber) 2,68 €",
+       "url": "https://hausarztpraxis-stiglmaierplatz.de/leistungen/",
+       "words": [
+        "Kreatinin (Niere)"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "liver",
+       "quote": "Blutbild 4,02 € Kreatinin (Niere) 2,68 € GGT (Leber) 2,68 €",
+       "url": "https://hausarztpraxis-stiglmaierplatz.de/leistungen/",
+       "words": [
+        "GGT (Leber)"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "price_public",
+       "quote": "Blutbild 4,02 € Kreatinin (Niere) 2,68 € GGT (Leber) 2,68 €",
+       "url": "https://hausarztpraxis-stiglmaierplatz.de/leistungen/",
+       "words": [
+        "4,02 €"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "cholesterol",
+       "quote": "Cholesterin 2,68 € Glucose 2,68 €",
+       "url": "https://hausarztpraxis-stiglmaierplatz.de/leistungen/",
+       "words": [
+        "Cholesterin"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "blood_sugar",
+       "quote": "Cholesterin 2,68 € Glucose 2,68 €",
+       "url": "https://hausarztpraxis-stiglmaierplatz.de/leistungen/",
+       "words": [
+        "Glucose"
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "Legen sie jedoch Wert auf weitere Untersuchungen, können sie diese gerne als sogenannte individuelle Gesundheitsleistungen (iGeL) bei uns erhalten.",
+      "url": "https://hausarztpraxis-stiglmaierplatz.de/leistungen/",
+      "words": [],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Vorher fragen: Geht das auch für neue Patienten und nur für den Bluttest?",
+    "en": "Ask first: is it possible for new patients and only for the blood test?",
+    "vi": "Nên hỏi trước: bệnh nhân mới và chỉ xét nghiệm máu có được không?"
+   },
+   "source_url": "https://hausarztpraxis-stiglmaierplatz.de/leistungen/",
+   "checked_on": "2026-12-25"
+  },
+  {
    "id": "labor-muenchen-zentrum",
    "name": "Labor München Zentrum",
    "provider": "Labor München Zentrum",
@@ -21414,8 +21600,12 @@
     {
      "category": "blood",
      "type": "blood_test_self_pay",
-     "status": "confirmed",
-     "status_reason": null,
+     "status": "unconfirmed",
+     "status_reason": {
+      "de": "Nur eine Google-Bewertung vom Juli 2026 nennt einen privaten Bluttest (OGTT = Zuckerbelastungstest). Sie sagt nicht, ob dafür eine Überweisung nötig war.",
+      "en": "Only a Google review from July 2026 names a private blood test (OGTT = glucose tolerance test). It does not say whether a referral was needed.",
+      "vi": "Chỉ một đánh giá Google tháng 7/2026 nói có xét nghiệm máu tự trả tiền (OGTT = nghiệm pháp dung nạp đường). Đánh giá không nói có cần giấy chuyển không."
+     },
      "self_pay": "yes",
      "referral_needed": "not_mentioned",
      "referral_quote": null,
@@ -21459,11 +21649,99 @@
     }
    ],
    "hint": {
-    "de": "Das Angebot für Selbstzahler steht in einer Google-Bewertung vom Juli 2026 (OGTT = Zuckerbelastungstest). Die Website sagt nur, dass die Krankenkasse eine Überweisung verlangt. Vorher nach dem Preis fragen.",
-    "en": "The offer for self-payers is in a Google review from July 2026 (OGTT = glucose tolerance test). The website only says that the health insurance wants a referral. Ask for the price first.",
-    "vi": "Dịch vụ cho người tự trả tiền nằm trong một đánh giá Google tháng 7/2026 (OGTT = nghiệm pháp dung nạp đường). Trang web chỉ nói bảo hiểm y tế cần giấy chuyển. Nên hỏi giá trước."
+    "de": "Vorher fragen: Geht es ohne Überweisung, und was kostet es?",
+    "en": "Ask first: is it possible without a referral, and what does it cost?",
+    "vi": "Nên hỏi trước: có cần giấy chuyển không và giá bao nhiêu?"
    },
    "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2kweWMycDNRMDB6T0ZWZk5FWnBiRkJJU2xOd2EzYxAB!2m1!1s0x0:0x7f19af680309b314!3m1!1s2@1:CAIQACodChtycF9oOi0yc2p3Q00zOFVfNEZpbFBISlNwa3c%7C%7C?hl=de",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "id": "dr-micha",
+   "name": "Praxis Dr. Micha",
+   "provider": "Praxis Dr. Micha",
+   "region": "salzburg",
+   "address": {
+    "street": "Alpenstraße 95–97",
+    "postcode": "5020",
+    "city": "Salzburg",
+    "country": "AT"
+   },
+   "location": {
+    "lat": 47.775813,
+    "lng": 13.069415
+   },
+   "contact": {
+    "phone": "+43 662 230141",
+    "website": "https://www.dr-micha.com/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "unconfirmed",
+     "status_reason": {
+      "de": "Die Blutanalyse für Selbstzahler ist für 2026 ausgebucht. Die Website sagt nicht, wann es neue Termine gibt.",
+      "en": "The blood analysis for self-payers is fully booked for 2026. The website does not say when there will be new appointments.",
+      "vi": "Gói phân tích máu tự trả tiền đã hết lịch năm 2026. Trang web không nói khi nào có lịch mới."
+     },
+     "self_pay": "yes",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": {
+       "de": "1.100 bis 1.900 € mit Auswertung und Empfehlung für Mikronährstoffe.",
+       "en": "€1,100 to €1,900 with evaluation and advice on micronutrients.",
+       "vi": "1.100 đến 1.900 €, gồm đánh giá và tư vấn vi chất."
+      },
+      "from": 1100.0,
+      "currency": "EUR"
+     },
+     "features": [
+      {
+       "id": "vitamins_minerals",
+       "quote": "Ich lasse deutlich umfangreichere Laborwerte bestimmen, zum Beispiel Mikronährstoffe, Hormonspiegel, Entzündungsparameter und Mitochondrienmarker.",
+       "url": "https://www.dr-micha.com/faq.html",
+       "words": [
+        "Mikronährstoffe"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "hormones",
+       "quote": "Ich lasse deutlich umfangreichere Laborwerte bestimmen, zum Beispiel Mikronährstoffe, Hormonspiegel, Entzündungsparameter und Mitochondrienmarker.",
+       "url": "https://www.dr-micha.com/faq.html",
+       "words": [
+        "Hormonspiegel"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "price_public",
+       "quote": "kostet zwischen 1.100 und 1.900 Euro",
+       "url": "https://www.dr-micha.com/faq.html",
+       "words": [
+        "1.100 und 1.900 Euro"
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "Die umfassende Blutanalyse inklusive Auswertung und persönlicher Mikronährstoff-Empfehlung kostet zwischen 1.100 und 1.900 Euro",
+      "url": "https://www.dr-micha.com/faq.html",
+      "words": [],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Vorher fragen: Wann gibt es wieder Termine, und muss man vorher zum Arztgespräch?",
+    "en": "Ask first: when are there new appointments, and do you have to talk to the doctor first?",
+    "vi": "Nên hỏi trước: khi nào có lịch hẹn mới và có phải gặp bác sĩ trước không?"
+   },
+   "source_url": "https://www.dr-micha.com/faq.html",
    "checked_on": "2026-12-25"
   }
  ]

@@ -222,7 +222,7 @@ function detail(p) {
   // The most important question about DEXA: does it also measure fat and muscle, or only the bones?
   // For a blood test the sentence is only shown if it is not from the website of the provider.
   const proof = service.category === "dexa" || source !== "website" ? [
-    el("h3", { textContent: confirmed ? t("proofTitle")[service.category] : t("whatItSays") }),
+    el("h3", { textContent: confirmed ? t("proofTitle")[service.category] : t(source === "review" ? "whatReviewSays" : "whatItSays") }),
     el("p", { className: "fine", textContent: t(!confirmed ? "proofUnconfirmed" : { website: "proofConfirmed", profile: "proofProfile", review: "proofReview" }[source]) }),
     quoteBlock(service.evidence),
   ] : [];
