@@ -1,0 +1,83 @@
+{
+ "site": "trinicum.com",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.4008,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "TRINICUM",
+  "dexa": {
+   "status": "no",
+   "reason": "Body composition is only measured with BIA; no DEXA or DXA device is mentioned."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The ColonAiQ blood test can be booked on its own for a public price of 310 €, with the blood drawn on site and the result sent to the customer; other blood tests appear only as part of check-ups."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Das ColonAiQ-Darmkrebsscreening kann entweder einzeln oder als zusätzliche Untersuchung im Rahmen einer TRINICUM-Vorsorgeuntersuchung gebucht werden.",
+    "url": "https://www.trinicum.com/de/colonaiq_dna_basierter_bluttest_zur_darmkrebsfrueherkennung,23343,50378.html",
+    "words": [
+     "ColonAiQ-Darmkrebsscreening",
+     "einzeln",
+     "gebucht werden"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "310 € für den ColonAiQ-Bluttest zur Darmkrebs-Früherkennung, mit Blutabnahme, DNA-Analyse und Befund.",
+     "en": "€310 for the ColonAiQ blood test for early detection of bowel cancer, including blood draw, DNA analysis and result.",
+     "vi": "310 € cho xét nghiệm máu ColonAiQ để phát hiện sớm ung thư đại trực tràng, gồm lấy máu, phân tích DNA và kết quả."
+    },
+    "price_from": 310,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Einzeln buchbar ist laut Website nur der Bluttest zur Darmkrebs-Früherkennung. Für normale Blutwerte wie Cholesterin oder Vitamine vorher fragen, ob sie ohne Vorsorge-Check möglich sind.",
+     "en": "According to the website, only the blood test for early detection of bowel cancer can be booked on its own. For common values such as cholesterol or vitamins, ask first whether they are possible without a check-up.",
+     "vi": "Theo trang web, chỉ xét nghiệm máu phát hiện sớm ung thư đại trực tràng có thể đặt riêng. Với các chỉ số thông thường như cholesterol hoặc vitamin, nên hỏi trước xem có thể làm mà không cần gói khám tổng quát không."
+    },
+    "locations": [
+     {
+      "name": "TRINICUM",
+      "street": "Schwarzenbergplatz 6",
+      "postcode": "1030",
+      "city": "Wien",
+      "phone": "+43 1 907 60 30"
+     }
+    ],
+    "features": [
+     {
+      "id": "price_public",
+      "quote": "Preis: 310 € · einzeln oder zusätzlich zu einer TRINICUM-Vorsorgeuntersuchung buchbar",
+      "url": "https://www.trinicum.com/de/colonaiq_dna_basierter_bluttest_zur_darmkrebsfrueherkennung,23343,50378.html",
+      "words": [
+       "Preis: 310 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Zum Schutz Ihrer Daten erfolgt die Befundübermittlung per verschlüsselter E-Mail an Sie und/oder Ihren Arzt.",
+      "url": "https://www.trinicum.com/de/colonaiq_dna_basierter_bluttest_zur_darmkrebsfrueherkennung,23343,50378.html",
+      "words": [
+       "Befundübermittlung per verschlüsselter E-Mail"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

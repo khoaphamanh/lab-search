@@ -1067,5 +1067,35 @@
   "lng": 16.368486,
   "postcode": "1010",
   "house_number": "5"
+ },
+ "Schmalzhofgasse 1, 1060 Wien": {
+  "lat": 48.195806,
+  "lng": 16.347808,
+  "postcode": "1060",
+  "house_number": "1"
+ },
+ "Schwarzenbergplatz 6, 1030 Wien": {
+  "lat": 48.199105,
+  "lng": 16.377648,
+  "postcode": "1030",
+  "house_number": "6"
+ },
+ "Industriestrasse 30, 8302 Kloten": {
+  "lat": 47.449951,
+  "lng": 8.592347,
+  "postcode": "8302",
+  "house_number": "30"
+ },
+ "Römerhofplatz 5, 8032 Zürich": {
+  "lat": 47.36837,
+  "lng": 8.560598,
+  "postcode": "8032",
+  "house_number": "5"
+ },
+ "Lindwurmstr. 71, 80337 München": {
+  "lat": 48.12986,
+  "lng": 11.559605,
+  "postcode": "80337",
+  "house_number": "71"
  }
 }

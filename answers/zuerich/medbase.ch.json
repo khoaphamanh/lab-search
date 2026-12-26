@@ -1,0 +1,146 @@
+{
+ "site": "medbase.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 1.4235,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Medbase",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts name no DEXA scan; body composition is measured only with bioelectrical impedance (BIA) or calipers."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "The Checkup Center in Zurich offers the Blood Test Essential to everybody as a standalone test with direct booking, but the texts give no price and do not say that people can pay for this test themselves."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Der Test ergänzt alle Medical Checks und eignet sich auch als eigenständige Basisdiagnostik oder zur Verlaufskontrolle.",
+    "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+    "words": [
+     "eignet sich auch als eigenständige Basisdiagnostik"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es steht nicht auf der Website, ob man diesen Bluttest selbst bezahlen kann und was er kostet.",
+     "en": "The website does not say whether people can pay for this blood test themselves and what it costs.",
+     "vi": "Trang web không ghi rõ có thể tự trả tiền cho xét nghiệm máu này hay không và giá bao nhiêu."
+    },
+    "hint": {
+     "de": "Vorher nach dem Preis und der Bezahlung fragen. Zur Blutentnahme nüchtern kommen, der Termin ist nur im Checkup Center in Zürich möglich.",
+     "en": "Ask about the price and payment first. Come fasting for the blood draw, which is only possible at the Checkup Center in Zurich.",
+     "vi": "Nên hỏi trước về giá và cách thanh toán. Cần nhịn ăn trước khi lấy máu, chỉ thực hiện tại Checkup Center ở Zürich."
+    },
+    "locations": [
+     {
+      "name": "Medbase Checkup Center",
+      "street": "Römerhofplatz 5",
+      "postcode": "8032",
+      "city": "Zürich",
+      "phone": "+41 43 243 79 69"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Blutbild und Urinstatus",
+      "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Langzeitblutzucker (HbA1c)",
+      "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+      "words": [
+       "Langzeitblutzucker (HbA1c)"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Leber-, Nieren-, Blutfett- und Blutzuckerwerte",
+      "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+      "words": [
+       "Blutfett"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leber-, Nieren-, Blutfett- und Blutzuckerwerte",
+      "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Leber-, Nieren-, Blutfett- und Blutzuckerwerte",
+      "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+      "words": [
+       "Nieren"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Bauchspeicheldrüsen- und Schilddrüsenwerte",
+      "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+      "words": [
+       "Schilddrüsenwerte"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamin D und Vitamin B12",
+      "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+      "words": [
+       "Vitamin D",
+       "Vitamin B12"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Eisenwert und Folsäure",
+      "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+      "words": [
+       "Eisenwert"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "PSA bei Männern ab 45 Jahren",
+      "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Besprechung der Ergebnisse mit dem Arzt am gleichen Tag.",
+      "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+      "words": [
+       "Besprechung der Ergebnisse mit dem Arzt"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

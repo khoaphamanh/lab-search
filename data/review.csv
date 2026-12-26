@@ -344,7 +344,7 @@ lokal.infobel.at,wien,no,no,title,No word for DXA and no self-pay blood test fou
 longevity-cities.com,wien,no,no,passages,"Not a provider in the region: article, study, comparison or offer in another place",Claude Opus 5.6,2026-12-24
 longevity-wien.at,wien,no,no,passages,Blood test only after a talk with the doctor; body scan in 3D,Claude Opus 5.6,2026-12-24
 longevity.haus,wien,no,no,passages,"Not a provider in the region: article, study, comparison or offer in another place",Claude Opus 5.6,2026-12-24
-marienapo.eu,wien,no,yes,pages,"Pharmacy, blood from the fingertip: only cholesterol and HbA1c",Claude Opus 5.6,2026-12-25
+marienapo.eu,wien,no,yes,pages,"The pharmacy measures body composition only with bioelectrical impedance analysis (BIA), not with DEXA.; Anyone can book a cholesterol or HbA1c finger-prick test directly at the pharmacy in 1060 Vienna, at public prices and paid on site.",Claude Opus 5.6,2026-12-26
 medpluswien.at,wien,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 meindirektlabor.de,wien,no,no,passages,"Not a provider in the region: article, study, comparison or offer in another place",Claude Opus 5.6,2026-12-24
 mildner.at,wien,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
@@ -414,7 +414,7 @@ systomed.at,wien,no,no,title,No word for DXA and no self-pay blood test found,Cl
 szb.wien,wien,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 thieme-connect.de,wien,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 training-sport.at,wien,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
-trinicum.com,wien,no,yes,pages,"Only one test on its own: ColonAiQ for bowel cancer, 310 €",Claude Opus 5.6,2026-12-25
+trinicum.com,wien,no,yes,pages,"Body composition is only measured with BIA; no DEXA or DXA device is mentioned.; The ColonAiQ blood test can be booked on its own for a public price of 310 €, with the blood drawn on site and the result sent to the customer; other blood tests appear only as part of check-ups.",Claude Opus 5.6,2026-12-26
 trinicumlab.com,wien,no,no,passages,Sells a stool test,Claude Opus 5.6,2026-12-24
 tuschel.at,wien,no,no,passages,DXA for bone density only,Claude Opus 5.6,2026-12-24
 ultraschall-meng.at,wien,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
@@ -494,7 +494,7 @@ huspo.ch,zuerich,no,no,title,No word for DXA and no self-pay blood test found,Cl
 ids-pub.bsz-bw.de,zuerich,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 infos7.org,zuerich,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 inurad.ch,zuerich,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
-invenimus.ch,zuerich,no,yes,pages,"Lab for doctors and private persons, walk-in blood draw, also anonymous",Claude Opus 5.6,2026-12-25
+invenimus.ch,zuerich,no,unsure,pages,"It is a medical laboratory and nothing in the texts mentions a DEXA scan or a body composition measurement.; The lab in Kloten serves private persons and takes blood on site, even anonymously, but the texts do not say that people can order and pay for a blood test themselves without a referral.",Claude Opus 5.6,2026-12-26
 irz.ch,zuerich,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 issuu.com,zuerich,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 ivilounge.ch,zuerich,unsure,yes,pages,"It sells a body composition analysis (muscle, fat, water) for CHF 150, but the texts never say which device or method is used.; The blood analysis can be booked directly in the calendar without a referral or check-up, has a public service fee of CHF 150, and the blood is drawn at Dufourstrasse 90.",Claude Opus 5.6,2026-12-26
@@ -524,7 +524,7 @@ med-sportiv.ch,zuerich,no,no,title,No word for DXA and no self-pay blood test fo
 med.uni-frankfurt.de,zuerich,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 medandsport-kloten.ch,zuerich,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 medathletik.ch,zuerich,no,no,passages,"Sports tests with lactate, no blood test",Claude Opus 5.6,2026-12-24
-medbase.ch,zuerich,no,yes,pages,Checkup Center: Blood Test Essential with 52 values can be booked on its own,Claude Opus 5.6,2026-12-25
+medbase.ch,zuerich,no,unsure,pages,"The texts name no DEXA scan; body composition is measured only with bioelectrical impedance (BIA) or calipers.; The Checkup Center in Zurich offers the Blood Test Essential to everybody as a standalone test with direct booking, but the texts give no price and do not say that people can pay for this test themselves.",Claude Opus 5.6,2026-12-26
 medica.ch,zuerich,no,yes,pages,"The texts describe a medical laboratory and pathology institute and never mention DEXA or a body composition scan.; The drop-in at Wolfbachstrasse 17 takes blood without an appointment and does tests without a doctor's order, paid by card or Twint.",Claude Opus 5.6,2026-12-26
 medics.ch,zuerich,no,no,passages,"Walk-in lab for self-payers, but no location in the region",Claude Opus 5.6,2026-12-24
 medisyn.ch,zuerich,no,yes,pages,"This is a medical laboratory and nothing in the texts mentions a DEXA scan or a body composition measurement.; A Google review of the Stadelhofen centre says that people can get any analysis as self-payers without a doctor's prescription, and the website confirms the blood collection centre and its address without contradicting this.",Claude Opus 5.6,2026-12-26
@@ -793,7 +793,7 @@ bodyup.de,muenchen,no,no,title,No word for DXA and no self-pay blood test found,
 brienner46.de,muenchen,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 cdn.lmu-klinikum.de,muenchen,unknown,unknown,not readable,"No readable page, most likely not a provider in the region",Claude Opus 5.6,2026-12-24
 cellspa.de,muenchen,no,no,passages,"Private practice with check-ups, no blood test on its own",Claude Opus 5.6,2026-12-24
-checkpoint-muenchen.de,muenchen,no,yes,pages,"Public price list, but only HIV, syphilis and hepatitis tests",Claude Opus 5.6,2026-12-25
+checkpoint-muenchen.de,muenchen,no,yes,pages,"The texts only describe tests for HIV and other sexually transmitted infections and do not mention a DEXA scan.; Anyone can book HIV, syphilis and hepatitis laboratory tests directly at listed prices, sold as single tests or packages and done at Lindwurmstr. 71 in Munich.",Claude Opus 5.6,2026-12-26
 classpass.de,muenchen,no,no,passages,DXA for bone density only,Claude Opus 5.6,2026-12-24
 clickdoc.de,muenchen,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 clinicsoncall.com,muenchen,no,no,passages,"Not a provider in the region: article, study, comparison or offer in another place",Claude Opus 5.6,2026-12-24

@@ -12853,6 +12853,94 @@
    "checked_on": "2026-12-26"
   },
   {
+   "id": "marien-apotheke-wien",
+   "name": "Marien Apotheke Wien",
+   "provider": "Marien Apotheke Wien",
+   "region": "wien",
+   "address": {
+    "street": "Schmalzhofgasse 1",
+    "postcode": "1060",
+    "city": "Wien",
+    "country": "AT"
+   },
+   "location": {
+    "lat": 48.195806,
+    "lng": 16.347808
+   },
+   "contact": {
+    "phone": "+43 1 5970207",
+    "website": "https://www.marienapo.eu/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "confirmed",
+     "status_reason": null,
+     "self_pay": "yes",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": {
+       "de": "Cholesterin-Werte mit Blutfetten: 34,90 €. Langzeit-Blutzucker (HbA1c): 24,90 €.",
+       "en": "Cholesterol values with blood fats: €34.90. Long-term blood sugar (HbA1c): €24.90.",
+       "vi": "Các chỉ số cholesterol kèm mỡ máu: 34,90 €. Đường huyết dài hạn (HbA1c): 24,90 €."
+      },
+      "from": 24.9,
+      "currency": "EUR"
+     },
+     "features": [
+      {
+       "id": "cholesterol",
+       "quote": "Dazu zählen die Cholesterin-Werte (HDL, LDL und Gesamt-Cholesterin) und die Blutfette (Triglyceride) sowie der Langzeit-Blutzucker (HbA1c).",
+       "url": "https://www.marienapo.eu/services/blutanalyse",
+       "words": [
+        "Cholesterin-Werte (HDL, LDL und Gesamt-Cholesterin)"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "blood_sugar",
+       "quote": "Die Messung des Langzeit-Blutzuckers (HbA1c) kostet € 24,90 und dauert ebenfalls etwa 25-30 Minuten.",
+       "url": "https://www.marienapo.eu/services/blutanalyse",
+       "words": [
+        "Langzeit-Blutzuckers (HbA1c)"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "price_public",
+       "quote": "Die Messung der Cholesterin-Werte inkl. Blutfette kostet € 34,90 und dauert etwa 25-30 Minuten.",
+       "url": "https://www.marienapo.eu/services/blutanalyse",
+       "words": [
+        "kostet € 34,90"
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "Mit einem kleinen Tropfen Blut aus der Fingerkuppe können wir mit unserem hochmodernen Gerät direkt in der Apotheke verschiedene Blutwerte analysieren.",
+      "url": "https://www.marienapo.eu/services/blutanalyse",
+      "words": [
+       "Tropfen Blut aus der Fingerkuppe",
+       "direkt in der Apotheke",
+       "Blutwerte analysieren"
+      ],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Nur Cholesterin, Blutfette und Langzeit-Blutzucker werden gemessen, mit einem Tropfen Blut aus der Fingerkuppe. Der Termin wird online gebucht, bezahlt wird vor Ort.",
+    "en": "Only cholesterol, blood fats and long-term blood sugar are measured, with a drop of blood from the fingertip. The appointment is booked online and paid on site.",
+    "vi": "Chỉ đo cholesterol, mỡ máu và đường huyết dài hạn, bằng một giọt máu từ đầu ngón tay. Đặt lịch hẹn trực tuyến và thanh toán tại chỗ."
+   },
+   "source_url": "https://www.marienapo.eu/services/blutanalyse",
+   "checked_on": "2026-12-26"
+  },
+  {
    "id": "dr-rainer-partner-radiologie-og",
    "name": "Dr. Rainer & Partner Radiologie OG",
    "provider": "Dr. Rainer & Partner Radiologie OG",
@@ -14535,6 +14623,85 @@
    "checked_on": "2026-12-26"
   },
   {
+   "id": "trinicum",
+   "name": "TRINICUM",
+   "provider": "TRINICUM",
+   "region": "wien",
+   "address": {
+    "street": "Schwarzenbergplatz 6",
+    "postcode": "1030",
+    "city": "Wien",
+    "country": "AT"
+   },
+   "location": {
+    "lat": 48.199105,
+    "lng": 16.377648
+   },
+   "contact": {
+    "phone": "+43 1 907 60 30",
+    "website": "https://www.trinicum.com/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "confirmed",
+     "status_reason": null,
+     "self_pay": "yes",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": {
+       "de": "310 € für den ColonAiQ-Bluttest zur Darmkrebs-Früherkennung, mit Blutabnahme, DNA-Analyse und Befund.",
+       "en": "€310 for the ColonAiQ blood test for early detection of bowel cancer, including blood draw, DNA analysis and result.",
+       "vi": "310 € cho xét nghiệm máu ColonAiQ để phát hiện sớm ung thư đại trực tràng, gồm lấy máu, phân tích DNA và kết quả."
+      },
+      "from": 310.0,
+      "currency": "EUR"
+     },
+     "features": [
+      {
+       "id": "price_public",
+       "quote": "Preis: 310 € · einzeln oder zusätzlich zu einer TRINICUM-Vorsorgeuntersuchung buchbar",
+       "url": "https://www.trinicum.com/de/colonaiq_dna_basierter_bluttest_zur_darmkrebsfrueherkennung,23343,50378.html",
+       "words": [
+        "Preis: 310 €"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "result_online",
+       "quote": "Zum Schutz Ihrer Daten erfolgt die Befundübermittlung per verschlüsselter E-Mail an Sie und/oder Ihren Arzt.",
+       "url": "https://www.trinicum.com/de/colonaiq_dna_basierter_bluttest_zur_darmkrebsfrueherkennung,23343,50378.html",
+       "words": [
+        "Befundübermittlung per verschlüsselter E-Mail"
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "Das ColonAiQ-Darmkrebsscreening kann entweder einzeln oder als zusätzliche Untersuchung im Rahmen einer TRINICUM-Vorsorgeuntersuchung gebucht werden.",
+      "url": "https://www.trinicum.com/de/colonaiq_dna_basierter_bluttest_zur_darmkrebsfrueherkennung,23343,50378.html",
+      "words": [
+       "ColonAiQ-Darmkrebsscreening",
+       "einzeln",
+       "gebucht werden"
+      ],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Einzeln buchbar ist laut Website nur der Bluttest zur Darmkrebs-Früherkennung. Für normale Blutwerte wie Cholesterin oder Vitamine vorher fragen, ob sie ohne Vorsorge-Check möglich sind.",
+    "en": "According to the website, only the blood test for early detection of bowel cancer can be booked on its own. For common values such as cholesterol or vitamins, ask first whether they are possible without a check-up.",
+    "vi": "Theo trang web, chỉ xét nghiệm máu phát hiện sớm ung thư đại trực tràng có thể đặt riêng. Với các chỉ số thông thường như cholesterol hoặc vitamin, nên hỏi trước xem có thể làm mà không cần gói khám tổng quát không."
+   },
+   "source_url": "https://www.trinicum.com/de/colonaiq_dna_basierter_bluttest_zur_darmkrebsfrueherkennung,23343,50378.html",
+   "checked_on": "2026-12-26"
+  },
+  {
    "id": "a-labs-switzerland-ag",
    "name": "A-Labs Switzerland AG",
    "provider": "A-Labs Switzerland AG",
@@ -15605,6 +15772,93 @@
     "vi": "Nên hỏi trước xem có thể chỉ làm xét nghiệm máu không và giá bao nhiêu. Cũng nên hỏi có cần nhịn ăn không."
    },
    "source_url": "https://www.hlthy.ch/medizin/praxislabor",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "id": "invenimus-medizinische-laboratorien-ag",
+   "name": "Invenimus Medizinische Laboratorien AG",
+   "provider": "Invenimus Medizinische Laboratorien AG",
+   "region": "zuerich",
+   "address": {
+    "street": "Industriestrasse 30",
+    "postcode": "8302",
+    "city": "Kloten",
+    "country": "CH"
+   },
+   "location": {
+    "lat": 47.449951,
+    "lng": 8.592347
+   },
+   "contact": {
+    "phone": "044 800 10 20",
+    "website": "https://www.invenimus.ch/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "unconfirmed",
+     "status_reason": {
+      "de": "Es steht nirgends klar, ob Privatpersonen Bluttests ohne Überweisung bestellen und selbst bezahlen können.",
+      "en": "It is not clearly stated whether private persons can order blood tests without a referral and pay for them themselves.",
+      "vi": "Không ghi rõ khách cá nhân có thể tự đặt xét nghiệm máu không cần giấy giới thiệu và tự trả tiền hay không."
+     },
+     "self_pay": "unclear",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": null,
+      "from": null,
+      "currency": "CHF"
+     },
+     "features": [
+      {
+       "id": "hormones",
+       "quote": "Hormone",
+       "url": "https://www.invenimus.ch/",
+       "words": [
+        "Hormone"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "vitamins_minerals",
+       "quote": "Vitamine",
+       "url": "https://www.invenimus.ch/",
+       "words": [
+        "Vitamine"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "allergy",
+       "quote": "Folgende Allergie-Profile haben wir entwickelt, um eine präzise wie auch umfassende Allergieabklärung zu ermöglichen:",
+       "url": "https://www.invenimus.ch/",
+       "words": [
+        "Allergie-Profile"
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "Blutentnahmen im Labor ab 14 Jahren (selbstverständlich auch anonym)",
+      "url": "https://www.invenimus.ch/dienstleistungen/",
+      "words": [
+       "Blutentnahmen im Labor",
+       "auch anonym"
+      ],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Vorher fragen, ob ein Test ohne Überweisung möglich ist und was er kostet. Blutentnahmen gibt es erst ab 14 Jahren.",
+    "en": "Ask first whether a test is possible without a referral and what it costs. Blood is only taken from the age of 14.",
+    "vi": "Nên hỏi trước xem có thể xét nghiệm không cần giấy giới thiệu không và giá bao nhiêu. Chỉ lấy máu cho người từ 14 tuổi."
+   },
+   "source_url": "https://www.invenimus.ch/dienstleistungen/",
    "checked_on": "2026-12-26"
   },
   {
@@ -17151,6 +17405,156 @@
     "vi": "Nên hỏi trước về giá và có cần giấy chuyển của bác sĩ hay không. Khi đặt hẹn, cần nói rõ là muốn đo thành phần cơ thể, không chỉ đo mật độ xương."
    },
    "source_url": "https://www.limmatradiologie.ch/untersuchungsangebot/",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "id": "medbase-checkup-center",
+   "name": "Medbase Checkup Center",
+   "provider": "Medbase",
+   "region": "zuerich",
+   "address": {
+    "street": "Römerhofplatz 5",
+    "postcode": "8032",
+    "city": "Zürich",
+    "country": "CH"
+   },
+   "location": {
+    "lat": 47.36837,
+    "lng": 8.560598
+   },
+   "contact": {
+    "phone": "+41 43 243 79 69",
+    "website": "https://www.medbase.ch/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "unconfirmed",
+     "status_reason": {
+      "de": "Es steht nicht auf der Website, ob man diesen Bluttest selbst bezahlen kann und was er kostet.",
+      "en": "The website does not say whether people can pay for this blood test themselves and what it costs.",
+      "vi": "Trang web không ghi rõ có thể tự trả tiền cho xét nghiệm máu này hay không và giá bao nhiêu."
+     },
+     "self_pay": "unclear",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": null,
+      "from": null,
+      "currency": "CHF"
+     },
+     "features": [
+      {
+       "id": "blood_count",
+       "quote": "Blutbild und Urinstatus",
+       "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+       "words": [
+        "Blutbild"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "blood_sugar",
+       "quote": "Langzeitblutzucker (HbA1c)",
+       "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+       "words": [
+        "Langzeitblutzucker (HbA1c)"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "cholesterol",
+       "quote": "Leber-, Nieren-, Blutfett- und Blutzuckerwerte",
+       "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+       "words": [
+        "Blutfett"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "liver",
+       "quote": "Leber-, Nieren-, Blutfett- und Blutzuckerwerte",
+       "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+       "words": [
+        "Leber"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "kidney",
+       "quote": "Leber-, Nieren-, Blutfett- und Blutzuckerwerte",
+       "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+       "words": [
+        "Nieren"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "thyroid",
+       "quote": "Bauchspeicheldrüsen- und Schilddrüsenwerte",
+       "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+       "words": [
+        "Schilddrüsenwerte"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "vitamins_minerals",
+       "quote": "Vitamin D und Vitamin B12",
+       "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+       "words": [
+        "Vitamin D",
+        "Vitamin B12"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "iron",
+       "quote": "Eisenwert und Folsäure",
+       "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+       "words": [
+        "Eisenwert"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "prostate",
+       "quote": "PSA bei Männern ab 45 Jahren",
+       "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+       "words": [
+        "PSA"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "medical_advice",
+       "quote": "Besprechung der Ergebnisse mit dem Arzt am gleichen Tag.",
+       "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+       "words": [
+        "Besprechung der Ergebnisse mit dem Arzt"
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "Der Test ergänzt alle Medical Checks und eignet sich auch als eigenständige Basisdiagnostik oder zur Verlaufskontrolle.",
+      "url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
+      "words": [
+       "eignet sich auch als eigenständige Basisdiagnostik"
+      ],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Vorher nach dem Preis und der Bezahlung fragen. Zur Blutentnahme nüchtern kommen, der Termin ist nur im Checkup Center in Zürich möglich.",
+    "en": "Ask about the price and payment first. Come fasting for the blood draw, which is only possible at the Checkup Center in Zurich.",
+    "vi": "Nên hỏi trước về giá và cách thanh toán. Cần nhịn ăn trước khi lấy máu, chỉ thực hiện tại Checkup Center ở Zürich."
+   },
+   "source_url": "https://www.medbase.ch/angebot/detail-service/checkup-leistungsdiagnostik/blood-test-essential/",
    "checked_on": "2026-12-26"
   },
   {
@@ -23480,6 +23884,105 @@
     "vi": "Cần đặt lịch trực tuyến trước và mang theo giấy tờ tùy thân cùng xác nhận đặt lịch. Một số xét nghiệm cần nhịn ăn."
    },
    "source_url": "https://becker-care.de/laborwerteindividuell/",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "id": "checkpoint-muenchen",
+   "name": "Checkpoint München",
+   "provider": "Checkpoint München",
+   "region": "muenchen",
+   "address": {
+    "street": "Lindwurmstr. 71",
+    "postcode": "80337",
+    "city": "München",
+    "country": "DE"
+   },
+   "location": {
+    "lat": 48.12986,
+    "lng": 11.559605
+   },
+   "contact": {
+    "phone": "089 54333666",
+    "website": "https://www.checkpoint-muenchen.de/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "confirmed",
+     "status_reason": null,
+     "self_pay": "yes",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": {
+       "de": "Einzeltests ab 10 €, zum Beispiel HIV-Labortest 26 € und Syphilis-Labortest 15 €. Test-Paket mit HIV, Syphilis, Chlamydien und Tripper: 60 €. Die Beratung ist kostenlos.",
+       "en": "Single tests from €10, for example HIV lab test €26 and syphilis lab test €15. Test package with HIV, syphilis, chlamydia and gonorrhoea: €60. Counselling is free.",
+       "vi": "Xét nghiệm lẻ từ 10 €, ví dụ xét nghiệm HIV tại phòng lab 26 € và giang mai 15 €. Gói xét nghiệm HIV, giang mai, chlamydia và lậu: 60 €. Tư vấn miễn phí."
+      },
+      "from": 10.0,
+      "currency": "EUR"
+     },
+     "features": [
+      {
+       "id": "sti",
+       "quote": "Wir führen Tests auf alle gängigen sexuell übertragbaren Infektionen durch.",
+       "url": "https://www.checkpoint-muenchen.de/",
+       "words": [
+        "Tests",
+        "sexuell übertragbaren Infektionen"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "kidney",
+       "quote": "HIV Labortest, Syphilis Labortest, Abstriche auf Chlamydien und Gonorrhoe (Tripper), GFR (Nierenwerte) - Dienstag kein PrEP-Check",
+       "url": "https://www.checkpoint-muenchen.de/preise-und-leistungen.html",
+       "words": [
+        "GFR (Nierenwerte)"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "price_public",
+       "quote": "Einzeltest und Testpakete bieten wir zu fairen Preisen an.",
+       "url": "https://www.checkpoint-muenchen.de/",
+       "words": [
+        "Einzeltest und Testpakete",
+        "Preisen"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "result_online",
+       "quote": "Über den QR-Code kannst du dein Ergebnis erfahren.",
+       "url": "https://www.checkpoint-muenchen.de/",
+       "words": [
+        "QR-Code",
+        "Ergebnis"
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "HIV Labor- oder Schnelltest, Syphilis Labor- oder Schnelltest, Abstriche auf Chlamydien und Gonorrhoe (Tripper)",
+      "url": "https://www.checkpoint-muenchen.de/preise-und-leistungen.html",
+      "words": [
+       "HIV Labor- oder Schnelltest",
+       "Syphilis Labor- oder Schnelltest"
+      ],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Nur Tests auf HIV und andere sexuell übertragbare Infektionen, keine allgemeinen Blutwerte. Ein Termin ist nötig, online oder anonym per Telefon.",
+    "en": "Only tests for HIV and other sexually transmitted infections, no general blood values. An appointment is needed, online or anonymously by phone.",
+    "vi": "Chỉ xét nghiệm HIV và các bệnh lây qua đường tình dục khác, không có các chỉ số máu thông thường. Cần đặt lịch hẹn trước, qua mạng hoặc ẩn danh qua điện thoại."
+   },
+   "source_url": "https://www.checkpoint-muenchen.de/preise-und-leistungen.html",
    "checked_on": "2026-12-26"
   },
   {

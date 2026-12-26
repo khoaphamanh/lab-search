@@ -1,0 +1,101 @@
+{
+ "site": "checkpoint-muenchen.de",
+ "region": "muenchen",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "7b33514bd702",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1158,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Checkpoint München",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts only describe tests for HIV and other sexually transmitted infections and do not mention a DEXA scan."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Anyone can book HIV, syphilis and hepatitis laboratory tests directly at listed prices, sold as single tests or packages and done at Lindwurmstr. 71 in Munich."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "HIV Labor- oder Schnelltest, Syphilis Labor- oder Schnelltest, Abstriche auf Chlamydien und Gonorrhoe (Tripper)",
+    "url": "https://www.checkpoint-muenchen.de/preise-und-leistungen.html",
+    "words": [
+     "HIV Labor- oder Schnelltest",
+     "Syphilis Labor- oder Schnelltest"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Einzeltests ab 10 €, zum Beispiel HIV-Labortest 26 € und Syphilis-Labortest 15 €. Test-Paket mit HIV, Syphilis, Chlamydien und Tripper: 60 €. Die Beratung ist kostenlos.",
+     "en": "Single tests from €10, for example HIV lab test €26 and syphilis lab test €15. Test package with HIV, syphilis, chlamydia and gonorrhoea: €60. Counselling is free.",
+     "vi": "Xét nghiệm lẻ từ 10 €, ví dụ xét nghiệm HIV tại phòng lab 26 € và giang mai 15 €. Gói xét nghiệm HIV, giang mai, chlamydia và lậu: 60 €. Tư vấn miễn phí."
+    },
+    "price_from": 10,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Nur Tests auf HIV und andere sexuell übertragbare Infektionen, keine allgemeinen Blutwerte. Ein Termin ist nötig, online oder anonym per Telefon.",
+     "en": "Only tests for HIV and other sexually transmitted infections, no general blood values. An appointment is needed, online or anonymously by phone.",
+     "vi": "Chỉ xét nghiệm HIV và các bệnh lây qua đường tình dục khác, không có các chỉ số máu thông thường. Cần đặt lịch hẹn trước, qua mạng hoặc ẩn danh qua điện thoại."
+    },
+    "locations": [
+     {
+      "name": "Checkpoint München",
+      "street": "Lindwurmstr. 71",
+      "postcode": "80337",
+      "city": "München",
+      "phone": "089 54333666"
+     }
+    ],
+    "features": [
+     {
+      "id": "sti",
+      "quote": "Wir führen Tests auf alle gängigen sexuell übertragbaren Infektionen durch.",
+      "url": "https://www.checkpoint-muenchen.de/",
+      "words": [
+       "Tests",
+       "sexuell übertragbaren Infektionen"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "HIV Labortest, Syphilis Labortest, Abstriche auf Chlamydien und Gonorrhoe (Tripper), GFR (Nierenwerte) - Dienstag kein PrEP-Check",
+      "url": "https://www.checkpoint-muenchen.de/preise-und-leistungen.html",
+      "words": [
+       "GFR (Nierenwerte)"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Einzeltest und Testpakete bieten wir zu fairen Preisen an.",
+      "url": "https://www.checkpoint-muenchen.de/",
+      "words": [
+       "Einzeltest und Testpakete",
+       "Preisen"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Über den QR-Code kannst du dein Ergebnis erfahren.",
+      "url": "https://www.checkpoint-muenchen.de/",
+      "words": [
+       "QR-Code",
+       "Ergebnis"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

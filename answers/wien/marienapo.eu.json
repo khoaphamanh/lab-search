@@ -1,0 +1,91 @@
+{
+ "site": "marienapo.eu",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1211,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Marien Apotheke Wien",
+  "dexa": {
+   "status": "no",
+   "reason": "The pharmacy measures body composition only with bioelectrical impedance analysis (BIA), not with DEXA."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Anyone can book a cholesterol or HbA1c finger-prick test directly at the pharmacy in 1060 Vienna, at public prices and paid on site."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Mit einem kleinen Tropfen Blut aus der Fingerkuppe können wir mit unserem hochmodernen Gerät direkt in der Apotheke verschiedene Blutwerte analysieren.",
+    "url": "https://www.marienapo.eu/services/blutanalyse",
+    "words": [
+     "Tropfen Blut aus der Fingerkuppe",
+     "direkt in der Apotheke",
+     "Blutwerte analysieren"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Cholesterin-Werte mit Blutfetten: 34,90 €. Langzeit-Blutzucker (HbA1c): 24,90 €.",
+     "en": "Cholesterol values with blood fats: €34.90. Long-term blood sugar (HbA1c): €24.90.",
+     "vi": "Các chỉ số cholesterol kèm mỡ máu: 34,90 €. Đường huyết dài hạn (HbA1c): 24,90 €."
+    },
+    "price_from": 24.9,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Nur Cholesterin, Blutfette und Langzeit-Blutzucker werden gemessen, mit einem Tropfen Blut aus der Fingerkuppe. Der Termin wird online gebucht, bezahlt wird vor Ort.",
+     "en": "Only cholesterol, blood fats and long-term blood sugar are measured, with a drop of blood from the fingertip. The appointment is booked online and paid on site.",
+     "vi": "Chỉ đo cholesterol, mỡ máu và đường huyết dài hạn, bằng một giọt máu từ đầu ngón tay. Đặt lịch hẹn trực tuyến và thanh toán tại chỗ."
+    },
+    "locations": [
+     {
+      "name": "Marien Apotheke Wien",
+      "street": "Schmalzhofgasse 1",
+      "postcode": "1060",
+      "city": "Wien",
+      "phone": "+43 1 5970207"
+     }
+    ],
+    "features": [
+     {
+      "id": "cholesterol",
+      "quote": "Dazu zählen die Cholesterin-Werte (HDL, LDL und Gesamt-Cholesterin) und die Blutfette (Triglyceride) sowie der Langzeit-Blutzucker (HbA1c).",
+      "url": "https://www.marienapo.eu/services/blutanalyse",
+      "words": [
+       "Cholesterin-Werte (HDL, LDL und Gesamt-Cholesterin)"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Die Messung des Langzeit-Blutzuckers (HbA1c) kostet € 24,90 und dauert ebenfalls etwa 25-30 Minuten.",
+      "url": "https://www.marienapo.eu/services/blutanalyse",
+      "words": [
+       "Langzeit-Blutzuckers (HbA1c)"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Die Messung der Cholesterin-Werte inkl. Blutfette kostet € 34,90 und dauert etwa 25-30 Minuten.",
+      "url": "https://www.marienapo.eu/services/blutanalyse",
+      "words": [
+       "kostet € 34,90"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
