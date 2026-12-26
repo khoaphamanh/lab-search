@@ -6,8 +6,9 @@ from pathlib import Path
 
 import unreadable
 from build_data import clean, has_quote, page_of, proof
-from crawl import SERVICE_LINK, Page, has_word, is_useless, own_links
+from crawl import SERVICE_LINK, Page, group, has_word, is_useless, names_city, own_links, page_key, rank
 
+import search
 from search import is_third_party
 
 HTML = """<title>Praxis</title><nav>Menü</nav><h1>DEXA&nbsp;Scan</h1>
@@ -27,6 +28,50 @@ def test_links():
     assert not has_word("/team", SERVICE_LINK)
     assert is_useless("https://praxis.de/preise.pdf")
     assert is_useless("https://praxis.de/datenschutz")
+
+
+def test_reading_order():
+    wien = {"aliases": ["wien"], "country": "AT"}
+    links = [
+        "/preise",
+        "/leistungen/dexa",
+        "/standorte",
+        "/patienten",
+        "/standorte/hamburg",
+        "/en/standorte/bern",
+    ]
+    ranks = [rank("https://praxis.de" + link, "", wien, ["bern"]) for link in links]
+    assert None not in ranks and ranks == sorted(ranks), ranks
+    assert rank("https://praxis.de/team", "", wien, []) is None
+    assert rank("https://praxis.de/standorte/wien", "", wien, []) < rank("https://praxis.de/standorte", "", wien, [])
+    at, de = (rank(f"https://praxis.de/{country}/preise", "", wien, []) for country in ("de-at", "de-de"))
+    assert at < de  # the page for the country of the city
+    assert names_city("/standorte/z%C3%BCrich-city", ["zürich"])
+    assert not names_city("/kostenuebernahme", ["bern"])
+    assert page_key("https://praxis.de/de-at/preise/") == page_key("https://www.praxis.de/en/preise")
+    assert page_key("https://praxis.de/index.php?id=1") != page_key("https://praxis.de/index.php?id=2")
+    assert group("https://praxis.de/preise") == ""
+    assert group("https://praxis.de/labor/werte/eisen") == "/labor/werte"
+    assert group("https://praxis.de/standorte/wien") == "places"
+
+
+def test_branches():
+    berlin = {"id": "berlin", "country": "DE", "aliases": ["berlin"], "label": {"de": "Berlin"}}
+    texts = {"labor.de": "Praxis, 10115 Berlin", "other.de": "Berlin, 80331 München", "known.de": "10115 Berlin"}
+    imprint = {"url": "https://insured.de/impressum", "text": "Versicherung, 10115 Berlin"}
+    root = search.ROOT
+    with tempfile.TemporaryDirectory() as folder:
+        search.ROOT = Path(folder)
+        (search.ROOT / "pages/muenchen").mkdir(parents=True)
+        for site, text in texts.items():
+            pages = [{"url": f"https://{site}/{path}", "text": text} for path in ("preise", "berlin")]
+            file = search.ROOT / f"pages/muenchen/{site}.json"
+            file.write_text(json.dumps({"pages": pages, "contact": []}), "utf-8")
+        file = search.ROOT / "pages/muenchen/insured.de.json"
+        file.write_text(json.dumps({"pages": [imprint], "contact": []}), "utf-8")
+        found = search.branches(berlin, {"known.de"})
+    search.ROOT = root
+    assert found == {"labor.de": ["https://labor.de/berlin", "https://labor.de/preise"]}, found
 
 
 def test_third_parties():

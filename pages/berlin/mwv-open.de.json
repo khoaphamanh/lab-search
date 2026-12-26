@@ -1,0 +1,10 @@
+{
+ "site": "mwv-open.de",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://www.mwv-open.de/contact: blocked by robots.txt",
+  "https://mwv-open.de/contact: blocked by robots.txt",
+  "https://www.mwv-open.de/: blocked by robots.txt"
+ ]
+}

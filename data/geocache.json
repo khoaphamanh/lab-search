@@ -958,5 +958,29 @@
   "lng": 13.069415,
   "postcode": "5020",
   "house_number": "95-97"
+ },
+ "Marburger Str. 3, 10789 Berlin": {
+  "lat": 52.503017,
+  "lng": 13.336799,
+  "postcode": "10789",
+  "house_number": "3"
+ },
+ "Giesshübelstrasse 15, 8045 Zürich": {
+  "lat": 47.359647,
+  "lng": 8.523093,
+  "postcode": "8045",
+  "house_number": "15"
+ },
+ "Strickerstrasse 3, 8400 Winterthur": {
+  "lat": 47.499479,
+  "lng": 8.721196,
+  "postcode": "8400",
+  "house_number": "3"
+ },
+ "Asylstrasse 19, 8810 Horgen": {
+  "lat": 47.262651,
+  "lng": 8.589804,
+  "postcode": "8810",
+  "house_number": "19"
  }
 }

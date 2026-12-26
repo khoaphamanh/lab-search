@@ -16,16 +16,16 @@ a-labs-switzerland.ch,blood,,prostate,Check-up Prostata,https://www.a-labs-switz
 a-labs-switzerland.ch,blood,,no_appointment,Du kannst einfach zu den Öffnungszeiten vorbeikommen.,https://www.a-labs-switzerland.ch/faqs/,Du kannst einfach zu den Öffnungszeiten vorbeikommen.
 a-labs-switzerland.ch,blood,,price_public,CHF 204.60,https://www.a-labs-switzerland.ch/vorsorge-mann-blutuntersuchung/,CHF 204.60
 a-labs-switzerland.ch,blood,,result_online,Sie erhalten einen leicht verständlichen Labor-Befund per secure Email.,https://www.a-labs-switzerland.ch/walk-in/,secure Email
-aeon.life,blood,,blood_count,"Parameter zur Blutbildung, Sauerstoffversorgung und zum zellulären Energiestoffwechsel",https://aeon.life/de-ch/bluttest/,Blutbildung
-aeon.life,blood,,blood_sugar,"Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",https://aeon.life/de-ch/bluttest/,"HbA1c, Nüchternglukose"
-aeon.life,blood,,cholesterol,"Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",https://aeon.life/de-ch/bluttest/,"LDL C, HDL C"
-aeon.life,blood,,liver,"Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",https://aeon.life/de-ch/bluttest/,Leber
-aeon.life,blood,,kidney,"Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",https://aeon.life/de-ch/bluttest/,Nieren
-aeon.life,blood,,thyroid,"Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",https://aeon.life/de-ch/bluttest/,Schilddrüse
-aeon.life,blood,,vitamins_minerals,"Ausgewählte Laborwerte geben Aufschluss über den Status essenzieller Vitamine, Mineralstoffe und Spurenelemente.",https://aeon.life/de-ch/bluttest/,"Vitamine, Mineralstoffe und Spurenelemente"
-aeon.life,blood,,heart_risk,Herz und kardiometabolisches Risiko,https://aeon.life/de-ch/bluttest/,Herz
-aeon.life,blood,,result_online,Voller Zugriff auf das Online Portal mit einem strukturierten Bericht,https://aeon.life/de-ch/bluttest/,Online Portal
-aeon.life,blood,,medical_advice,Eine spezialisierte Ärztin oder ein spezialisierter Arzt bewertet deine Biomarker und ordnet medizinische Schwerpunkte ein.,https://aeon.life/de-ch/bluttest/,Arzt bewertet
+aeon.life,blood,aeon-paradeplatz,blood_count,"Parameter zur Blutbildung, Sauerstoffversorgung und zum zellulären Energiestoffwechsel",https://aeon.life/de-ch/bluttest/,Blutbildung
+aeon.life,blood,aeon-paradeplatz,blood_sugar,"Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",https://aeon.life/de-ch/bluttest/,"HbA1c, Nüchternglukose"
+aeon.life,blood,aeon-paradeplatz,cholesterol,"Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",https://aeon.life/de-ch/bluttest/,"LDL C, HDL C"
+aeon.life,blood,aeon-paradeplatz,liver,"Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",https://aeon.life/de-ch/bluttest/,Leber
+aeon.life,blood,aeon-paradeplatz,kidney,"Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",https://aeon.life/de-ch/bluttest/,Nieren
+aeon.life,blood,aeon-paradeplatz,thyroid,"Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",https://aeon.life/de-ch/bluttest/,Schilddrüse
+aeon.life,blood,aeon-paradeplatz,vitamins_minerals,"Ausgewählte Laborwerte geben Aufschluss über den Status essenzieller Vitamine, Mineralstoffe und Spurenelemente.",https://aeon.life/de-ch/bluttest/,"Vitamine, Mineralstoffe und Spurenelemente"
+aeon.life,blood,aeon-paradeplatz,heart_risk,Herz und kardiometabolisches Risiko,https://aeon.life/de-ch/bluttest/,Herz
+aeon.life,blood,aeon-paradeplatz,result_online,Voller Zugriff auf das Online Portal mit einem strukturierten Bericht,https://aeon.life/de-ch/bluttest/,Online Portal
+aeon.life,blood,aeon-paradeplatz,medical_advice,Eine spezialisierte Ärztin oder ein spezialisierter Arzt bewertet deine Biomarker und ordnet medizinische Schwerpunkte ein.,https://aeon.life/de-ch/bluttest/,Arzt bewertet
 anivahealth.com,blood,,blood_count,Blutbild (rot & weiß),https://anivahealth.com/de/membership,Blutbild
 anivahealth.com,blood,,blood_sugar,Blutzucker & Stoffwechsel,https://anivahealth.com/de/membership,Blutzucker
 anivahealth.com,blood,,cholesterol,Herz & Cholesterin,https://anivahealth.com/de/membership,Cholesterin
@@ -45,14 +45,14 @@ arztpraxis-pirschheide.de,blood,,vitamins_minerals,Vitamin D … Mineralstoffpro
 arztpraxis-pirschheide.de,blood,,heart_risk,Homocyctein – Risikofaktor Herz-Kreislauf-Erkrankungen,https://arztpraxis-pirschheide.de/leistungen/,Homocyctein – Risikofaktor Herz-Kreislauf-Erkrankungen
 arztpraxis-pirschheide.de,blood,,prostate,PSA,https://arztpraxis-pirschheide.de/leistungen/,PSA
 arztpraxis-pirschheide.de,blood,,price_public,"Beratung und Blutentnahme … 14,92 €",https://arztpraxis-pirschheide.de/leistungen/,"14,92 €"
-avimedical.com,blood,,blood_count,"Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",https://www.avimedical.com/labs/avi-labortests/,Blutbild
-avimedical.com,blood,,blood_sugar,"Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",https://www.avimedical.com/labs/avi-labortests/,Blutzucker
-avimedical.com,blood,,cholesterol,"Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",https://www.avimedical.com/labs/avi-labortests/,Blutfette
-avimedical.com,blood,,liver,"Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",https://www.avimedical.com/labs/avi-labortests/,Leber
-avimedical.com,blood,,kidney,"Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",https://www.avimedical.com/labs/avi-labortests/,Niere
-avimedical.com,blood,,thyroid,"Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",https://www.avimedical.com/labs/avi-labortests/,Schilddrüse
+avimedical.com,blood,,blood_count,"Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",https://www.avimedical.com/labs/avi-labortests/avi-basis-check/,Blutbild
+avimedical.com,blood,,blood_sugar,"Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",https://www.avimedical.com/labs/avi-labortests/avi-basis-check/,Blutzucker
+avimedical.com,blood,,cholesterol,"Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",https://www.avimedical.com/labs/avi-labortests/avi-basis-check/,Blutfette
+avimedical.com,blood,,liver,"Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",https://www.avimedical.com/labs/avi-labortests/avi-basis-check/,Leber
+avimedical.com,blood,,kidney,"Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",https://www.avimedical.com/labs/avi-labortests/avi-basis-check/,Niere
+avimedical.com,blood,,thyroid,"Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",https://www.avimedical.com/labs/avi-labortests/avi-basis-check/,Schilddrüse
 avimedical.com,blood,,vitamins_minerals,Mikronährstoffe & Ernährung,https://www.avimedical.com/labs/avi-labortests/,Mikronährstoffe
-avimedical.com,blood,,iron,"Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",https://www.avimedical.com/labs/avi-labortests/,Eisen
+avimedical.com,blood,,iron,"Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",https://www.avimedical.com/labs/avi-labortests/avi-basis-check/,Eisen
 avimedical.com,blood,,hormones,Hormon-Begleitung Frau / Mann,https://www.avimedical.com/labs/avi-labortests/,Hormon-Begleitung
 avimedical.com,blood,,heart_risk,Herz & Gefäße,https://www.avimedical.com/labs/avi-labortests/,Herz & Gefäße
 avimedical.com,blood,,sport_check,Sport & Leistung,https://www.avimedical.com/labs/avi-labortests/,Sport & Leistung
@@ -88,12 +88,6 @@ becker-care.de,blood,,result_online,Ergebnisse digital erhalten,https://becker-c
 becker-care.de,blood,,medical_advice,Das beinhaltet die einzelnen im Testprofil enthaltenen Parameter sowie die ausführliche ärztliche Auswertung und Aufklärung.,https://becker-care.de/,ärztliche Auswertung und Aufklärung
 biogena.com,blood,,vitamins_minerals,mögliche Nährstoffdefizite frühzeitig zu erkennen,https://biogena.com/de-at/medical-treatments/diagnostik,Nährstoffdefizite
 biogena.com,blood,,medical_advice,Individuelles Testergebnis inklusive Befundbesprechung in der Medical Area der BIOGENA PLAZA,https://biogena.com/de-at/medical-treatments/diagnostik,Befundbesprechung
-carmer11.de,blood,,blood_count,"darunter das kleine und große Blutbild, Elektrolyte, Vitamine, Antikörper, Schilddrüsen-, Leber- und Nierenwerte",https://carmer11.de/gesundheit/blutanalyse/,Blutbild
-carmer11.de,blood,,liver,"darunter das kleine und große Blutbild, Elektrolyte, Vitamine, Antikörper, Schilddrüsen-, Leber- und Nierenwerte",https://carmer11.de/gesundheit/blutanalyse/,Leber-
-carmer11.de,blood,,kidney,"darunter das kleine und große Blutbild, Elektrolyte, Vitamine, Antikörper, Schilddrüsen-, Leber- und Nierenwerte",https://carmer11.de/gesundheit/blutanalyse/,Nierenwerte
-carmer11.de,blood,,thyroid,"darunter das kleine und große Blutbild, Elektrolyte, Vitamine, Antikörper, Schilddrüsen-, Leber- und Nierenwerte",https://carmer11.de/gesundheit/blutanalyse/,Schilddrüsen-
-carmer11.de,blood,,vitamins_minerals,"darunter das kleine und große Blutbild, Elektrolyte, Vitamine, Antikörper, Schilddrüsen-, Leber- und Nierenwerte",https://carmer11.de/gesundheit/blutanalyse/,"Elektrolyte, Vitamine"
-carmer11.de,blood,,medical_advice,Die Ergebnisse werden dann von unseren Ärzten ausgewertet und mit Ihnen besprochen.,https://carmer11.de/gesundheit/blutanalyse/,Ärzten | besprochen
 de.labology.ch,blood,,blood_count,Leber · Nieren · Schilddrüse · Cholesterin · Blutbild · Blutzucker,https://de.labology.ch/,Blutbild
 de.labology.ch,blood,,blood_sugar,Leber · Nieren · Schilddrüse · Cholesterin · Blutbild · Blutzucker,https://de.labology.ch/,Blutzucker
 de.labology.ch,blood,,cholesterol,Leber · Nieren · Schilddrüse · Cholesterin · Blutbild · Blutzucker,https://de.labology.ch/,Cholesterin
@@ -519,7 +513,6 @@ aeon.life,dexa,,bone_density,Damit messen wir deine Knochenmineraldichte und Kö
 aeon.life,dexa,,result_explained,kannst du eine online Nachbesprechung mit einem unserer Ärzte buchen,https://aeon.life/de-ch/ganzkorper-mri-zurich-bellevue/,Nachbesprechung
 aerztezentrum-limmatfeld.ch,dexa,,bone_density,DEXA Knochendichtemessung,https://www.aerztezentrum-limmatfeld.ch/Angebot/Radiologie-Institut/DEXA-Knochendichtemessung/index.html,Knochendichtemessung
 balgrist.ch,dexa,,bone_density,DEXA (Knochendichtemessung; Dual-X-Ray-Absorptiometry) mit Möglichkeit zur gleichzeitigen Wirbelfraktur-Risikoabschätzung und Ganzkörper-Fettmessung,https://www.balgrist.ch/angebot/abteilungen/radiologie/,Knochendichtemessung
-berlin.immanuel.de,dexa,,bone_density,"Knochendichtemessung mittels DXA (Durchstrahlverfahren), Messungen an Lendenwirbelsäule, Hüfte, Unterarm und Ganzkörper",https://berlin.immanuel.de/abteilungen/fachabteilungen/osteologie-und-stoffwechselerkrankungen/leistungsspektrum/diagnostik/,Knochendichtemessung
 diagnostikum.at,dexa,,visceral_fat,"auch einzelne Bereiche, wie zum Beispiel das mit hohem Risikofaktor assoziierte Bauchfett, werden dabei unter die Lupe genommen",https://diagnostikum.at/de/service/dexamessung/,Bauchfett
 diagnostikum.at,dexa,,bone_density,"Der DEXA Scan gilt als genaueste Möglichkeit, sowohl Knochendichte als auch den Körperfettanteil zu messen.",https://diagnostikum.at/de/service/dexamessung/,Knochendichte
 doringer.at,dexa,,bone_density,Die DEXA-Messung bestimmt die Knochendichte mit sehr geringer Strahlendosis,https://www.doringer.at/leistungen/dexa,Knochendichte
@@ -527,7 +520,6 @@ dzbaden.at,dexa,,bone_density,"spezielles Verfahren zur Bestimmung von Körperfe
 dzh.at,dexa,,bone_density,Mit der DEXA-Methode messen wir die Dichte Ihrer Knochen an Wirbelsäule und Hüfte.,https://www.dzh.at/knochendichte,Dichte Ihrer Knochen
 dzmed22.at,dexa,,bone_density,Knochendichtemessung mittels Dexa-Methode,https://www.dzmed22.at/page/knochendichte,Knochendichtemessung
 fitexpert.ch,dexa,,bone_density,"Wir bestimmen die Knochen-, Fett- und Muskelmasse mit Bioimpedanz oder dem wissenschaftlichen Goldstandard: DEXA-Scan.",https://fitexpert.ch/de/testing/,Knochen-
-hirslanden.ch,dexa,,bone_density,DEXA- Knochendichtemessungen,https://www.hirslanden.ch/klinik-im-park/de/centers/radiologie-und-neuroradiologie-zuerich/kompetenzen-technologien/roentgen,Knochendichtemessungen
 limmatradiologie.ch,dexa,,bone_density,Knochendichtemessung (Osteodensitometrie) sowie Ermittlung des Körperfettes,https://www.limmatradiologie.ch/untersuchungsangebot/,Knochendichtemessung
 limmatradiologie.ch,dexa,,result_explained,erhalten Sie einen detaillierten sowie verständlichen Bericht von uns,https://www.limmatradiologie.ch/untersuchungsangebot/,verständlichen Bericht
 orthopaedie-schlachtensee.berlin,dexa,,bone_density,Neben der Knochendichtemessung (DXA) umfasst die Diagnostik ggf. auch Labor- und Röntgenuntersuchungen.,https://www.orthopaedie-schlachtensee.berlin/leistungen/,Knochendichtemessung
@@ -547,7 +539,6 @@ vaulttraining.ch,dexa,,visceral_fat,"geschätztes Fett um die Organe (viszerales
 vaulttraining.ch,dexa,,segmental,Unser Scan misst Fett und Muskelmasse in jeder Körperregion.,https://vaulttraining.ch/de/science-based-body-composition-scan/,jeder Körperregion
 vaulttraining.ch,dexa,,bone_density,"Knochendichte … Gemessen, ganzer Körper",https://vaulttraining.ch/de/science-based-body-composition-scan/,Knochendichte
 vaulttraining.ch,dexa,,result_explained,"Ein Coach erklärt dir die Resultate am selben Tag und sagt dir, was das für dein Training heisst.",https://vaulttraining.ch/de/science-based-body-composition-scan/,Coach erklärt
-longevity-center.eu,dexa,,bone_density,"It measures body fat distribution, muscle mass, bone density",https://booking.epat.ch/longevity-center/booking,bone density
 hausarztpraxis-stiglmaierplatz.de,blood,,blood_count,"Blutbild 4,02 € Kreatinin (Niere) 2,68 € GGT (Leber) 2,68 €",https://hausarztpraxis-stiglmaierplatz.de/leistungen/,Blutbild
 hausarztpraxis-stiglmaierplatz.de,blood,,kidney,"Blutbild 4,02 € Kreatinin (Niere) 2,68 € GGT (Leber) 2,68 €",https://hausarztpraxis-stiglmaierplatz.de/leistungen/,Kreatinin (Niere)
 hausarztpraxis-stiglmaierplatz.de,blood,,liver,"Blutbild 4,02 € Kreatinin (Niere) 2,68 € GGT (Leber) 2,68 €",https://hausarztpraxis-stiglmaierplatz.de/leistungen/,GGT (Leber)
@@ -560,3 +551,24 @@ dr-micha.com,blood,,price_public,kostet zwischen 1.100 und 1.900 Euro,https://ww
 xn--hllen-jua.com,blood,,sti,HIV-Tests Vorsorge (PSA),https://www.xn--hllen-jua.com/de/leistungen/selbstzahlerleistungen.html,HIV-Tests
 xn--hllen-jua.com,blood,,prostate,HIV-Tests Vorsorge (PSA),https://www.xn--hllen-jua.com/de/leistungen/selbstzahlerleistungen.html,PSA
 frauenaerztin-gruber.at,dexa,,segmental,"Fettanteil in Gramm der einzelnen Subregion, Muskelanteil in Gramm",https://www.frauenaerztin-gruber.at/de/medizinischer-ratgeber/fettvermessung.html,einzelnen Subregion
+aeon.life,blood,aeon-heal-fabio-nolte | aeon-betty-timpe | aeon-loom-health | aeon-mariposa-heilpraxis | aeon-longevity-practice | aeon-magna-med-muenchen | aeon-praxis-inbalance | aeon-youthconnection,blood_count,"Parameter zur Blutbildung, Sauerstoffversorgung und zum zellulären Energiestoffwechsel",https://aeon.life/de-de/bluttest/,Blutbildung
+aeon.life,blood,aeon-heal-fabio-nolte | aeon-betty-timpe | aeon-loom-health | aeon-mariposa-heilpraxis | aeon-longevity-practice | aeon-magna-med-muenchen | aeon-praxis-inbalance | aeon-youthconnection,blood_sugar,"Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",https://aeon.life/de-de/bluttest/,"HbA1c, Nüchternglukose"
+aeon.life,blood,aeon-heal-fabio-nolte | aeon-betty-timpe | aeon-loom-health | aeon-mariposa-heilpraxis | aeon-longevity-practice | aeon-magna-med-muenchen | aeon-praxis-inbalance | aeon-youthconnection,cholesterol,"Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",https://aeon.life/de-de/bluttest/,"LDL C, HDL C"
+aeon.life,blood,aeon-heal-fabio-nolte | aeon-betty-timpe | aeon-loom-health | aeon-mariposa-heilpraxis | aeon-longevity-practice | aeon-magna-med-muenchen | aeon-praxis-inbalance | aeon-youthconnection,liver,"Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",https://aeon.life/de-de/bluttest/,Leber
+aeon.life,blood,aeon-heal-fabio-nolte | aeon-betty-timpe | aeon-loom-health | aeon-mariposa-heilpraxis | aeon-longevity-practice | aeon-magna-med-muenchen | aeon-praxis-inbalance | aeon-youthconnection,kidney,"Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",https://aeon.life/de-de/bluttest/,Nieren
+aeon.life,blood,aeon-heal-fabio-nolte | aeon-betty-timpe | aeon-loom-health | aeon-mariposa-heilpraxis | aeon-longevity-practice | aeon-magna-med-muenchen | aeon-praxis-inbalance | aeon-youthconnection,thyroid,"Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",https://aeon.life/de-de/bluttest/,Schilddrüse
+aeon.life,blood,aeon-heal-fabio-nolte | aeon-betty-timpe | aeon-loom-health | aeon-mariposa-heilpraxis | aeon-longevity-practice | aeon-magna-med-muenchen | aeon-praxis-inbalance | aeon-youthconnection,vitamins_minerals,"Ausgewählte Laborwerte geben Aufschluss über den Status essenzieller Vitamine, Mineralstoffe und Spurenelemente.",https://aeon.life/de-de/bluttest/,"Vitamine, Mineralstoffe und Spurenelemente"
+aeon.life,blood,aeon-heal-fabio-nolte | aeon-betty-timpe | aeon-loom-health | aeon-mariposa-heilpraxis | aeon-longevity-practice | aeon-magna-med-muenchen | aeon-praxis-inbalance | aeon-youthconnection,heart_risk,Herz und kardiometabolisches Risiko,https://aeon.life/de-de/bluttest/,Herz
+aeon.life,blood,aeon-heal-fabio-nolte | aeon-betty-timpe | aeon-loom-health | aeon-mariposa-heilpraxis | aeon-longevity-practice | aeon-magna-med-muenchen | aeon-praxis-inbalance | aeon-youthconnection,result_online,Voller Zugriff auf das Online Portal mit einem strukturierten Bericht,https://aeon.life/de-de/bluttest/,Online Portal
+aeon.life,blood,aeon-heal-fabio-nolte | aeon-betty-timpe | aeon-loom-health | aeon-mariposa-heilpraxis | aeon-longevity-practice | aeon-magna-med-muenchen | aeon-praxis-inbalance | aeon-youthconnection,medical_advice,Eine spezialisierte Ärztin oder ein spezialisierter Arzt bewertet deine Biomarker und ordnet medizinische Schwerpunkte ein.,https://aeon.life/de-de/bluttest/,Arzt bewertet
+vitalcheck.ch,blood,,blood_count,"Das grosse Blutbild zeigt, wie es um deine Abwehr steht",https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/,Blutbild
+vitalcheck.ch,blood,,blood_sugar,HbA1c (Langzeitblutzucker),https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/,HbA1c
+vitalcheck.ch,blood,,cholesterol,LDL-Cholesterin,https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/,LDL-Cholesterin
+vitalcheck.ch,blood,,liver,Leberprobleme frühzeitig entdecken.,https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/,Leberprobleme
+vitalcheck.ch,blood,,kidney,Wie gut filtern deine Nieren?,https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/,Nieren
+vitalcheck.ch,blood,,iron,"Diese Werte decken auf, ob genug Eisen in deinen Zellen ankommt.",https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/,Eisen
+vitalcheck.ch,blood,,heart_risk,"Diese Werte geben Aufschluss über dein Risiko für Herzinfarkt, Schlaganfall und Arteriosklerose",https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/,Risiko für Herzinfarkt
+vitalcheck.ch,blood,,price_public,CHF 219.00,https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/,CHF 219.00
+vitalcheck.ch,blood,,vitamins_minerals,"Mineralstoffe wie Magnesium, Kalium, Natrium und Phosphat sind entscheidend",https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/,Mineralstoffe
+vitalcheck.ch,blood,,thyroid,von Vitaminstatus bis Schilddrüse und Stoffwechsel,https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/,Schilddrüse
+vitalcheck.ch,blood,,result_online,All deine Resultate sind jederzeit in unserer digitalen Platform abrufbar.,https://www.vitalcheck.ch/de/location/unilabs-zurich-sihlcity/,jederzeit in unserer digitalen Platform abrufbar

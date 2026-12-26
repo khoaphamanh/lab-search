@@ -1,0 +1,9 @@
+{
+ "site": "sportarzt-wien.at",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://www.sportarzt-wien.at/kontakt-3/: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "https://www.sportarzt-wien.at/: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ ]
+}

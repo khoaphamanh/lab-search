@@ -8,6 +8,7 @@ Respects robots.txt and waits between requests to the same site.
 
 import csv
 import json
+import re
 import shutil
 import ssl
 import subprocess
@@ -19,6 +20,7 @@ import urllib.parse
 import urllib.request
 import urllib.robotparser
 import xml.etree.ElementTree
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from html.parser import HTMLParser
 from pathlib import Path
@@ -27,13 +29,17 @@ from threading import Semaphore
 import certifi
 import truststore
 
+from search import host, is_third_party
+
 # Certificates are always checked. The system store adds a certificate that a website forgot to send, as browsers do.
 # The list of Mozilla (certifi) is newer than the store of an old system.
 CONTEXTS = [truststore.SSLContext(ssl.PROTOCOL_TLS_CLIENT), ssl.create_default_context(cafile=certifi.where())]
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 AGENT = "Mozilla/5.0 (compatible; lab-search-prototype/0.1)"
-MAX_PAGES = 16
+MAX_PAGES = 20
+OTHER = 3.0  # rank of a page that is only perhaps useful
+SIMILAR = 0.2  # each saved page moves similar pages back
 WAIT_SECONDS = 0.4
 GIVE_UP = 4  # errors in a row without a single page: the website does not answer
 THREADS = 24  # one website per thread, so no website gets parallel requests
@@ -62,12 +68,36 @@ BLOCKED = (
     "sie wurden blockiert",
 )
 # Words in links. They only decide which pages are saved first, not what a website offers: the reviewer reads the text.
+PRICE_LINK = ("preis", "price", "pricing", "kosten", "tarif", "selbstzahl", "privat", "igel", "faq")
 SERVICE_LINK = (
-    *("selbstzahl", "preis", "igel", "direktlabor", "dexa", "dxa", "knochendichte", "bodycomp"),
+    *("direktlabor", "dexa", "dxa", "knochendichte", "bonedensity", "osteologie", "osteoporose", "bodycomp"),
     *("koerperfett", "koerperzusammen", "koerperanalyse", "koerperkomposition"),
-    *("bluttest", "blutuntersuchung", "blutabnahme", "blutentnahme"),
+    *("bluttest", "blutuntersuchung", "blutabnahme", "blutentnahme", "labortest"),
 )
-OTHER_LINK = ("kosten", "patient", "blut", "vorsorge", "check", "labortest", "leistung", "termin", "faq")
+PLACE_LINK = ("standort", "location", "filiale", "stores", "praxen")
+OTHER_LINK = (
+    "patient",
+    "blut",
+    "vorsorge",
+    "check",
+    "leistung",
+    "termin",
+    "diagnosti",
+    "radiologie",
+)
+ARTICLE_LINK = (
+    "blog",
+    "magazin",
+    "ratgeber",
+    "lexikon",
+    "glossar",
+    "artikel",
+    "wissen",
+    "presse",
+    "event",
+    "fachinformation",
+)
+LANGUAGE = re.compile(r"^/(de|en|fr|it|es|pt|nl|tr|ru|uk|pl|cs|sk|hu|hr|sl|bg|ro|ar|vi|zh)(-[a-z]{2})?(?=/|$)")
 IMPRINT_LINK = ("impressum", "imprint")
 CONTACT_LINK = (*IMPRINT_LINK, "kontakt", "contact", "standort")
 USELESS_LINK = ("impressum", "datenschutz", "karriere", "stellen", "news", "login", "mailto:", "tel:")
@@ -79,6 +109,57 @@ def has_word(link, words):
     """Is one of these words in the link? "Körper-Fett" counts as koerperfett."""
     link = urllib.parse.unquote(link).lower().replace("ö", "oe").replace("-", "")
     return any(word in link for word in words)
+
+
+def names_city(link, names):
+    """Whole words: "bern" is in /standorte/bern, but not in /kostenuebernahme."""
+    link = urllib.parse.unquote(link).lower()
+    return any(re.search(rf"(?<![^\W_]){re.escape(name)}(?![^\W_])", link) for name in names)
+
+
+def without_language(url):
+    """The path without /de or /en-us."""
+    return LANGUAGE.sub("", urllib.parse.urlparse(url).path.lower()).rstrip("/")
+
+
+def page_key(url):
+    """The same for /de/preise and /en/preise, but not for ?id=1 and ?id=2."""
+    parts = urllib.parse.urlparse(url)
+    return parts.netloc.removeprefix("www."), without_language(url), parts.query
+
+
+def group(url):
+    """Similar pages: all pages about places, or all pages of a folder. A page directly below the homepage has none."""
+    path = without_language(url)
+    return "places" if has_word(path, PLACE_LINK) else path.rpartition("/")[0]
+
+
+def rank(link, label, city, other_cities):
+    """When to read a page: a small number comes first, None means never. Only the words in the link are known."""
+    path = urllib.parse.urlparse(link).path
+    words = f"{path} {label}"
+    here = names_city(words, city["aliases"])
+    if has_word(words, PRICE_LINK):
+        number = 1.3 if here else 1.8
+    elif has_word(words, SERVICE_LINK):
+        number = 1.5 if here else 2.0
+    elif has_word(words, PLACE_LINK):  # the place in this city, the list of all places, each other place
+        is_list = has_word(without_language(link).rpartition("/")[2], PLACE_LINK)
+        number = 1.7 if here else 2.2 if is_list else 3.5
+    elif has_word(words, OTHER_LINK):
+        number = OTHER
+    else:
+        return None
+    if not here and names_city(words, other_cities):
+        number += 1
+    if has_word(path, ARTICLE_LINK):
+        number += 1
+    language = LANGUAGE.match(path.lower())
+    if language and language[1] != "de":
+        number += 1
+    if language and language[2] and language[2] != "-" + city["country"].lower():  # /de-ch for a city in Germany
+        number += 0.5
+    return number
 
 
 def is_useless(url):
@@ -202,7 +283,7 @@ def own_links(page, base):
 
 
 def sitemap(root, robots):
-    """Pages about the services from the sitemap: finds what the menu does not show."""
+    """All pages from the sitemap: finds what the menu does not show."""
     queue, found = (robots.site_maps() or [])[:2] or [root + "/sitemap.xml"], []
     for _ in range(5):
         if not queue:
@@ -214,12 +295,12 @@ def sitemap(root, robots):
             continue
         urls = [entry.text.strip() for entry in tree.iter() if entry.tag.endswith("}loc") and entry.text]
         queue += [url for url in urls if ".xml" in url and not has_word(url, ("image", "video", "author", "tag"))]
-        found += [url for url in urls if ".xml" not in url and has_word(urllib.parse.urlparse(url).path, SERVICE_LINK)]
-    return [url for url in found if not is_useless(url)][:MAX_PAGES]
+        found += [url for url in urls if ".xml" not in url and not is_useless(url)]
+    return found
 
 
-def crawl(site, start_urls, aliases):
-    """`aliases` are the names of the city: a chain has pages for many cities, those of this city come first."""
+def crawl(site, start_urls, city, other_cities):
+    """A chain has pages for many cities, those of this city come first."""
     robots = {}
 
     def allowed(url):
@@ -234,17 +315,25 @@ def crawl(site, start_urls, aliases):
             robots[root] = parser
         return robots[root].can_fetch(AGENT, url)
 
-    # (order, url): pages from the search, homepage, best links, other links
-    queue: list[tuple[float, str]] = [(0.0, url) for url in dict.fromkeys(start_urls) if not is_useless(url)][:4]
-    queue.append((1, "{0.scheme}://{0.netloc}/".format(urllib.parse.urlparse(start_urls[0]))))
+    # {url: rank}: pages from the search, homepage, then links by their rank
+    queue: dict[str, float] = dict.fromkeys([url for url in dict.fromkeys(start_urls) if not is_useless(url)][:4], 0.0)
+    queue.setdefault("{0.scheme}://{0.netloc}/".format(urllib.parse.urlparse(start_urls[0])), 1.0)
+    read_pages = set()
+    similar = Counter()  # many similar pages, such as one per laboratory value, must not take all places
+
+    def add(link, label="", limit=9.0):
+        number = rank(link, label, city, other_cities)
+        if number is not None and number < limit and link.rstrip("/") not in seen and not is_useless(link):
+            queue[link] = min(number, queue.get(link, number))
+
     seen, pages, contact, errors, used_sitemap = set(), [], [], [], False
     contact_links = {}
     while queue and len(pages) < MAX_PAGES and len(seen) < 2 * MAX_PAGES:
         if not pages and len(errors) >= GIVE_UP:
             break
-        queue.sort(key=lambda item: item[0])
-        _, url = queue.pop(0)
-        if url.rstrip("/") in seen:
+        url = min(queue, key=lambda link: queue[link] + SIMILAR * similar[group(link)])
+        del queue[url]
+        if url.rstrip("/") in seen or page_key(url) in read_pages:
             continue
         seen.add(url.rstrip("/"))
         if not allowed(url):
@@ -256,25 +345,25 @@ def crawl(site, start_urls, aliases):
             errors.append(f"{url}: {error}")
             continue
         seen.add(final_url.rstrip("/"))
+        if is_third_party(host(final_url)):
+            errors.append(f"{url}: leads to {host(final_url)}")
+            continue
         if len(text) > 100 and text not in [p["text"] for p in pages]:
             pages.append({"url": final_url, "title": page.title.strip(), "text": text})
+            read_pages.add(page_key(final_url))
+            if group(final_url):
+                similar[group(final_url)] += 1
         for link, label in own_links(page, final_url):
             words = urllib.parse.urlparse(link).path + " " + label
             if has_word(words, CONTACT_LINK) and not link.lower().endswith(FILES):
                 contact_links.setdefault(link, not has_word(words, IMPRINT_LINK))
-            if link.rstrip("/") not in seen and not is_useless(link):
-                here = any(name in words.lower() for name in aliases)
-                if has_word(words, SERVICE_LINK):
-                    queue.append((1.5 if here else 2, link))
-                elif here and has_word(words, CONTACT_LINK):
-                    queue.append((2, link))
-                elif has_word(words, OTHER_LINK):
-                    queue.append((3, link))
+            add(link, label)
         if not used_sitemap:
             used_sitemap = True
             root = "{0.scheme}://{0.netloc}".format(urllib.parse.urlparse(final_url))
             allowed(final_url)
-            queue += [(2, link) for link in sitemap(root, robots[root]) if link.rstrip("/") not in seen]
+            for link in sitemap(root, robots[root]):
+                add(link, limit=OTHER)  # the menu shows better which other pages are important
         time.sleep(WAIT_SECONDS)
     # Address and phone: no services are read from these pages
     for link in sorted(contact_links, key=lambda link: contact_links[link])[:3]:
@@ -293,12 +382,13 @@ def main():
     out = Path(sys.argv[1]) / region
     out.mkdir(parents=True, exist_ok=True)
     cities = json.loads((DATA / "catalog.json").read_text("utf-8"))["cities"]
-    aliases = next(city["aliases"] for city in cities if city["id"] == region)
+    city = next(city for city in cities if city["id"] == region)
+    other_cities = [name for other in cities if other["id"] != region for name in other["aliases"]]
     with (DATA / "candidates.csv").open(encoding="utf-8") as file:
         sites = {row["site"]: row["urls"].split(" | ") for row in csv.DictReader(file) if row["region"] == region}
     todo = [site for site in sites if (site in again if again else not (out / f"{site}.json").exists())]
     with ThreadPoolExecutor(THREADS) as pool:
-        for job in as_completed([pool.submit(crawl, site, sites[site], aliases) for site in todo]):
+        for job in as_completed([pool.submit(crawl, site, sites[site], city, other_cities) for site in todo]):
             result = job.result()
             text = json.dumps(result, ensure_ascii=False, indent=1)
             (out / f"{result['site']}.json").write_text(text, "utf-8")

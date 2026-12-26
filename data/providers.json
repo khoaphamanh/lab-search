@@ -213,74 +213,6 @@
    "checked_on": "2026-12-24"
   },
   {
-   "id": "immanuel-osteologie",
-   "name": "Immanuel Krankenhaus Berlin, Osteologie",
-   "provider": "Immanuel Krankenhaus Berlin, Osteologie",
-   "region": "berlin",
-   "address": {
-    "street": "Königstraße 63",
-    "postcode": "14109",
-    "city": "Berlin",
-    "country": "DE"
-   },
-   "location": {
-    "lat": 52.419627,
-    "lng": 13.163976
-   },
-   "contact": {
-    "phone": "030 80505622",
-    "website": "https://berlin.immanuel.de/"
-   },
-   "services": [
-    {
-     "category": "dexa",
-     "type": "body_composition",
-     "status": "unconfirmed",
-     "status_reason": {
-      "de": "Die Website nennt Ganzkörper-Messungen, aber nicht, ob dabei auch Fett und Muskeln ausgewertet werden.",
-      "en": "The website mentions whole-body scans, but not whether fat and muscle are analysed too.",
-      "vi": "Trang web có nói đến đo toàn thân, nhưng không nói có phân tích cả mỡ và cơ hay không."
-     },
-     "self_pay": "unclear",
-     "referral_needed": "not_mentioned",
-     "referral_quote": null,
-     "medical_reason_needed": "not_mentioned",
-     "medical_reason_proof": null,
-     "price": {
-      "text": null,
-      "from": null,
-      "currency": "EUR"
-     },
-     "features": [
-      {
-       "id": "bone_density",
-       "quote": "Knochendichtemessung mittels DXA (Durchstrahlverfahren), Messungen an Lendenwirbelsäule, Hüfte, Unterarm und Ganzkörper",
-       "url": "https://berlin.immanuel.de/abteilungen/fachabteilungen/osteologie-und-stoffwechselerkrankungen/leistungsspektrum/diagnostik/",
-       "words": [
-        "Knochendichtemessung"
-       ],
-       "source": "website"
-      }
-     ],
-     "evidence": {
-      "quote": "Knochendichtemessung mittels DXA (Durchstrahlverfahren), Messungen an Lendenwirbelsäule, Hüfte, Unterarm und Ganzkörper",
-      "url": "https://berlin.immanuel.de/abteilungen/fachabteilungen/osteologie-und-stoffwechselerkrankungen/leistungsspektrum/diagnostik/",
-      "words": [
-       "DXA"
-      ],
-      "source": "website"
-     }
-    }
-   ],
-   "hint": {
-    "de": "Vorher fragen: Werden auch Fett und Muskeln ausgewertet, auch für Selbstzahler?",
-    "en": "Ask first: are fat and muscle analysed too, also for self-payers?",
-    "vi": "Nên hỏi trước: có phân tích mỡ và cơ không, người tự trả tiền có làm được không?"
-   },
-   "source_url": "https://berlin.immanuel.de/abteilungen/fachabteilungen/osteologie-und-stoffwechselerkrankungen/leistungsspektrum/diagnostik/",
-   "checked_on": "2026-12-25"
-  },
-  {
    "id": "charite-endokrinologie",
    "name": "Charité, Endokrinologie, Präventionszentrum",
    "provider": "Charité, Endokrinologie, Präventionszentrum",
@@ -4004,8 +3936,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -4013,8 +3945,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -4022,8 +3954,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -4031,8 +3963,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -4040,8 +3972,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -4049,8 +3981,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -4067,8 +3999,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -4197,8 +4129,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -4206,8 +4138,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -4215,8 +4147,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -4224,8 +4156,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -4233,8 +4165,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -4242,8 +4174,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -4260,8 +4192,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -4390,8 +4322,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -4399,8 +4331,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -4408,8 +4340,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -4417,8 +4349,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -4426,8 +4358,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -4435,8 +4367,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -4453,8 +4385,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -4583,8 +4515,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -4592,8 +4524,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -4601,8 +4533,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -4610,8 +4542,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -4619,8 +4551,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -4628,8 +4560,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -4646,8 +4578,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -4776,8 +4708,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -4785,8 +4717,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -4794,8 +4726,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -4803,8 +4735,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -4812,8 +4744,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -4821,8 +4753,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -4839,8 +4771,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -4969,8 +4901,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -4978,8 +4910,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -4987,8 +4919,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -4996,8 +4928,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -5005,8 +4937,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -5014,8 +4946,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -5032,8 +4964,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -5162,8 +5094,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -5171,8 +5103,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -5180,8 +5112,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -5189,8 +5121,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -5198,8 +5130,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -5207,8 +5139,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -5225,8 +5157,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -5355,8 +5287,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -5364,8 +5296,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -5373,8 +5305,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -5382,8 +5314,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -5391,8 +5323,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -5400,8 +5332,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -5418,8 +5350,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -5548,8 +5480,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -5557,8 +5489,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -5566,8 +5498,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -5575,8 +5507,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -5584,8 +5516,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -5593,8 +5525,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -5611,8 +5543,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -5741,8 +5673,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -5750,8 +5682,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -5759,8 +5691,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -5768,8 +5700,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -5777,8 +5709,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -5786,8 +5718,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -5804,8 +5736,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -5934,8 +5866,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -5943,8 +5875,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -5952,8 +5884,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -5961,8 +5893,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -5970,8 +5902,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -5979,8 +5911,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -5997,8 +5929,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -6127,8 +6059,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -6136,8 +6068,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -6145,8 +6077,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -6154,8 +6086,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -6163,8 +6095,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -6172,8 +6104,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -6190,8 +6122,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -6516,122 +6448,6 @@
     "vi": "Phòng khám bác sĩ có dịch vụ \"Wunschlabor\": làm từng chỉ số, không cần lý do y tế."
    },
    "source_url": "https://mvz-zaehringer.de/sprechstunde-selbstzahler.html",
-   "checked_on": "2026-12-24"
-  },
-  {
-   "id": "carmer-11",
-   "name": "Privatpraxis Carmer 11",
-   "provider": "Privatpraxis Carmer 11",
-   "region": "berlin",
-   "address": {
-    "street": "Carmerstr. 11",
-    "postcode": "10623",
-    "city": "Berlin",
-    "country": "DE"
-   },
-   "location": {
-    "lat": 52.506899,
-    "lng": 13.32399
-   },
-   "contact": {
-    "phone": "030 239839191",
-    "website": "https://carmer11.de/"
-   },
-   "services": [
-    {
-     "category": "blood",
-     "type": "blood_test_self_pay",
-     "status": "unconfirmed",
-     "status_reason": {
-      "de": "Die Website sagt nicht, ob man die Blutuntersuchung ohne Arzttermin bekommt.",
-      "en": "The website does not say whether you can get the blood test without seeing the doctor.",
-      "vi": "Trang web không nói có thể xét nghiệm máu mà không cần khám bác sĩ hay không."
-     },
-     "self_pay": "yes",
-     "referral_needed": "not_mentioned",
-     "referral_quote": null,
-     "medical_reason_needed": null,
-     "medical_reason_proof": null,
-     "price": {
-      "text": {
-       "de": "Abrechnung nach der Gebührenordnung für Ärzte (GOÄ).",
-       "en": "Billed by the German fee schedule for doctors (GOÄ).",
-       "vi": "Tính theo bảng phí bác sĩ của Đức (GOÄ)."
-      },
-      "from": null,
-      "currency": "EUR"
-     },
-     "features": [
-      {
-       "id": "blood_count",
-       "quote": "darunter das kleine und große Blutbild, Elektrolyte, Vitamine, Antikörper, Schilddrüsen-, Leber- und Nierenwerte",
-       "url": "https://carmer11.de/gesundheit/blutanalyse/",
-       "words": [
-        "Blutbild"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "liver",
-       "quote": "darunter das kleine und große Blutbild, Elektrolyte, Vitamine, Antikörper, Schilddrüsen-, Leber- und Nierenwerte",
-       "url": "https://carmer11.de/gesundheit/blutanalyse/",
-       "words": [
-        "Leber-"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "kidney",
-       "quote": "darunter das kleine und große Blutbild, Elektrolyte, Vitamine, Antikörper, Schilddrüsen-, Leber- und Nierenwerte",
-       "url": "https://carmer11.de/gesundheit/blutanalyse/",
-       "words": [
-        "Nierenwerte"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "thyroid",
-       "quote": "darunter das kleine und große Blutbild, Elektrolyte, Vitamine, Antikörper, Schilddrüsen-, Leber- und Nierenwerte",
-       "url": "https://carmer11.de/gesundheit/blutanalyse/",
-       "words": [
-        "Schilddrüsen-"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "vitamins_minerals",
-       "quote": "darunter das kleine und große Blutbild, Elektrolyte, Vitamine, Antikörper, Schilddrüsen-, Leber- und Nierenwerte",
-       "url": "https://carmer11.de/gesundheit/blutanalyse/",
-       "words": [
-        "Elektrolyte, Vitamine"
-       ],
-       "source": "website"
-      },
-      {
-       "id": "medical_advice",
-       "quote": "Die Ergebnisse werden dann von unseren Ärzten ausgewertet und mit Ihnen besprochen.",
-       "url": "https://carmer11.de/gesundheit/blutanalyse/",
-       "words": [
-        "Ärzten",
-        "besprochen"
-       ],
-       "source": "website"
-      }
-     ],
-     "evidence": {
-      "quote": "Wenn Sie als Kassenpatient diese Leistung in Anspruch nehmen möchten, müssen Sie den Betrag als Selbstzahler übernehmen.",
-      "url": "https://carmer11.de/gesundheit/blutanalyse/",
-      "words": [],
-      "source": "website"
-     }
-    }
-   ],
-   "hint": {
-    "de": "Vorher fragen: Geht es ohne Arzttermin, und was kostet es?",
-    "en": "Ask first: is it possible without seeing the doctor, and what does it cost?",
-    "vi": "Nên hỏi trước: có làm được mà không cần khám bác sĩ không, giá bao nhiêu?"
-   },
-   "source_url": "https://carmer11.de/gesundheit/blutanalyse/",
    "checked_on": "2026-12-24"
   },
   {
@@ -13326,75 +13142,6 @@
    "checked_on": "2026-12-24"
   },
   {
-   "id": "klinik-im-park",
-   "name": "Klinik Im Park, Radiologie",
-   "provider": "Klinik Im Park, Radiologie",
-   "region": "zuerich",
-   "address": {
-    "street": "Seestrasse 220",
-    "postcode": "8027",
-    "city": "Zürich",
-    "country": "CH"
-   },
-   "location": {
-    "lat": 47.352596,
-    "lng": 8.531526
-   },
-   "contact": {
-    "phone": "+41 44 387 26 00",
-    "website": "https://www.hirslanden.ch/klinik-im-park/de/centers/radiologie-und-neuroradiologie-zuerich"
-   },
-   "services": [
-    {
-     "category": "dexa",
-     "type": "body_composition",
-     "status": "unconfirmed",
-     "status_reason": {
-      "de": "Die Website erklärt nur, dass man mit DXA auch Fett und Muskeln messen kann. Ein Angebot nennt sie nicht.",
-      "en": "The website only explains that DXA can also measure fat and muscle. It does not name an offer.",
-      "vi": "Trang web chỉ giải thích DXA có thể đo cả mỡ và cơ, không nói là có dịch vụ này."
-     },
-     "self_pay": "unclear",
-     "referral_needed": "not_mentioned",
-     "referral_quote": null,
-     "medical_reason_needed": "not_mentioned",
-     "medical_reason_proof": null,
-     "price": {
-      "text": null,
-      "from": null,
-      "currency": "CHF"
-     },
-     "features": [
-      {
-       "id": "bone_density",
-       "quote": "DEXA- Knochendichtemessungen",
-       "url": "https://www.hirslanden.ch/klinik-im-park/de/centers/radiologie-und-neuroradiologie-zuerich/kompetenzen-technologien/roentgen",
-       "words": [
-        "Knochendichtemessungen"
-       ],
-       "source": "website"
-      }
-     ],
-     "evidence": {
-      "quote": "Das DXA/DEXA-Verfahren eignet sich beispielsweise zur Bestimmung der Körperzusammensetzung aus Knochen-, Fett- und Muskelmasse.",
-      "url": "https://www.hirslanden.ch/klinik-im-park/de/centers/radiologie-und-neuroradiologie-zuerich/kompetenzen-technologien/roentgen",
-      "words": [
-       "DXA/DEXA",
-       "Körperzusammensetzung"
-      ],
-      "source": "website"
-     }
-    }
-   ],
-   "hint": {
-    "de": "Vorher fragen: Wird das angeboten, auch für Selbstzahler?",
-    "en": "Ask first: do they offer it, also for self-payers?",
-    "vi": "Nên hỏi trước: họ có làm không, người tự trả tiền có làm được không?"
-   },
-   "source_url": "https://www.hirslanden.ch/klinik-im-park/de/centers/radiologie-und-neuroradiologie-zuerich/kompetenzen-technologien/roentgen",
-   "checked_on": "2026-12-24"
-  },
-  {
    "id": "aeon-bellevue",
    "name": "Aeon, Zürich Bellevue",
    "provider": "Aeon",
@@ -15707,76 +15454,6 @@
    },
    "source_url": "https://www.aerztezentrum-limmatfeld.ch/Angebot/Radiologie-Institut/DEXA-Knochendichtemessung/index.html",
    "checked_on": "2026-12-24"
-  },
-  {
-   "id": "longevity-center-zuerich",
-   "name": "Longevity Center Zürich",
-   "provider": "Longevity Center",
-   "region": "zuerich",
-   "address": {
-    "street": "Beethovenstrasse 1",
-    "postcode": "8002",
-    "city": "Zürich",
-    "country": "CH"
-   },
-   "location": {
-    "lat": 47.36504,
-    "lng": 8.537411
-   },
-   "contact": {
-    "phone": "+41 43 243 04 59",
-    "website": "https://longevity-center.eu/longevity-center-switzerland/"
-   },
-   "services": [
-    {
-     "category": "dexa",
-     "type": "body_composition",
-     "status": "confirmed",
-     "status_reason": null,
-     "self_pay": "yes",
-     "referral_needed": "not_mentioned",
-     "referral_quote": null,
-     "medical_reason_needed": "not_mentioned",
-     "medical_reason_proof": null,
-     "price": {
-      "text": {
-       "de": "CHF 290, mit Messung der Knochendichte CHF 490.",
-       "en": "CHF 290, together with a bone density scan CHF 490.",
-       "vi": "290 CHF, kèm đo mật độ xương là 490 CHF."
-      },
-      "from": 290.0,
-      "currency": "CHF"
-     },
-     "features": [
-      {
-       "id": "bone_density",
-       "quote": "It measures body fat distribution, muscle mass, bone density",
-       "url": "https://booking.epat.ch/longevity-center/booking",
-       "words": [
-        "bone density"
-       ],
-       "source": "website"
-      }
-     ],
-     "evidence": {
-      "quote": "It measures body fat distribution, muscle mass, bone density, resting metabolic rate, and skeletal mass index. DEXA also plays a key role in preventing sarcopenia",
-      "url": "https://booking.epat.ch/longevity-center/booking",
-      "words": [
-       "body fat",
-       "muscle mass",
-       "DEXA"
-      ],
-      "source": "website"
-     }
-    }
-   ],
-   "hint": {
-    "de": "Online buchbar im Bereich „Longevity Diagnostics“, dauert etwa 45 Minuten.",
-    "en": "Can be booked online under “Longevity Diagnostics”, takes about 45 minutes.",
-    "vi": "Đặt lịch trực tuyến ở mục “Longevity Diagnostics”, mất khoảng 45 phút."
-   },
-   "source_url": "https://booking.epat.ch/longevity-center/booking",
-   "checked_on": "2026-12-25"
   },
   {
    "id": "rothen-europaallee",
@@ -18196,8 +17873,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -18205,8 +17882,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -18214,8 +17891,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -18223,8 +17900,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -18232,8 +17909,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -18241,8 +17918,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -18259,8 +17936,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -18389,8 +18066,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -18398,8 +18075,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -18407,8 +18084,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -18416,8 +18093,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -18425,8 +18102,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -18434,8 +18111,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -18452,8 +18129,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -18582,8 +18259,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -18591,8 +18268,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -18600,8 +18277,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -18609,8 +18286,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -18618,8 +18295,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -18627,8 +18304,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -18645,8 +18322,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -18775,8 +18452,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -18784,8 +18461,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -18793,8 +18470,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -18802,8 +18479,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -18811,8 +18488,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -18820,8 +18497,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -18838,8 +18515,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -18968,8 +18645,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -18977,8 +18654,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -18986,8 +18663,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -18995,8 +18672,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -19004,8 +18681,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -19013,8 +18690,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -19031,8 +18708,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -19161,8 +18838,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -19170,8 +18847,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -19179,8 +18856,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -19188,8 +18865,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -19197,8 +18874,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -19206,8 +18883,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -19224,8 +18901,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -19354,8 +19031,8 @@
      "features": [
       {
        "id": "blood_count",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutbild"
        ],
@@ -19363,8 +19040,8 @@
       },
       {
        "id": "blood_sugar",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutzucker"
        ],
@@ -19372,8 +19049,8 @@
       },
       {
        "id": "cholesterol",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Blutfette"
        ],
@@ -19381,8 +19058,8 @@
       },
       {
        "id": "liver",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Leber"
        ],
@@ -19390,8 +19067,8 @@
       },
       {
        "id": "kidney",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Niere"
        ],
@@ -19399,8 +19076,8 @@
       },
       {
        "id": "thyroid",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Schilddrüse"
        ],
@@ -19417,8 +19094,8 @@
       },
       {
        "id": "iron",
-       "quote": "Blutzucker Blutfette Leber und Galle Niere Mineralstoffe Schilddrüse, Eisen, Entzündung Blutbild",
-       "url": "https://www.avimedical.com/labs/avi-labortests/",
+       "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+       "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
        "words": [
         "Eisen"
        ],
@@ -21743,6 +21420,1645 @@
    },
    "source_url": "https://www.dr-micha.com/faq.html",
    "checked_on": "2026-12-25"
+  },
+  {
+   "id": "aeon-heal-fabio-nolte",
+   "name": "Aeon, heal. Fabio Nolte",
+   "provider": "Aeon",
+   "region": "berlin",
+   "address": {
+    "street": "Scharnhorststraße 25",
+    "postcode": "10115",
+    "city": "Berlin",
+    "country": "DE"
+   },
+   "location": {
+    "lat": 52.533843,
+    "lng": 13.370589
+   },
+   "contact": {
+    "phone": "+41 44 505 88 89",
+    "website": "https://aeon.life/de-de/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "confirmed",
+     "status_reason": null,
+     "self_pay": "yes",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": null,
+      "from": null,
+      "currency": "EUR"
+     },
+     "features": [
+      {
+       "id": "blood_count",
+       "quote": "Parameter zur Blutbildung, Sauerstoffversorgung und zum zellulären Energiestoffwechsel",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Blutbildung"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "blood_sugar",
+       "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "HbA1c, Nüchternglukose"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "cholesterol",
+       "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "LDL C, HDL C"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "liver",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Leber"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "kidney",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Nieren"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "thyroid",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Schilddrüse"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "vitamins_minerals",
+       "quote": "Ausgewählte Laborwerte geben Aufschluss über den Status essenzieller Vitamine, Mineralstoffe und Spurenelemente.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Vitamine, Mineralstoffe und Spurenelemente"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "heart_risk",
+       "quote": "Herz und kardiometabolisches Risiko",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Herz"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "result_online",
+       "quote": "Voller Zugriff auf das Online Portal mit einem strukturierten Bericht",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Online Portal"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "medical_advice",
+       "quote": "Eine spezialisierte Ärztin oder ein spezialisierter Arzt bewertet deine Biomarker und ordnet medizinische Schwerpunkte ein.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Arzt bewertet"
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "Unser 88+ Biomarker Bluttest zeigt kardiometabolische und ernährungsbedingte Risiken frühzeitig auf und liefert klare medizinische Empfehlungen.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Nur ein großes Paket, Termin online buchen. Vorher nach dem Preis fragen.",
+    "en": "Only one big package, book online. Ask for the price first.",
+    "vi": "Chỉ có một gói lớn, đặt lịch qua mạng. Nên hỏi giá trước."
+   },
+   "source_url": "https://aeon.life/de-de/bluttest/",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "id": "aeon-betty-timpe",
+   "name": "Aeon, Heilpraktikerin Betty Timpe",
+   "provider": "Aeon",
+   "region": "berlin",
+   "address": {
+    "street": "Marburger Str. 3",
+    "postcode": "10789",
+    "city": "Berlin",
+    "country": "DE"
+   },
+   "location": {
+    "lat": 52.503017,
+    "lng": 13.336799
+   },
+   "contact": {
+    "phone": "+41 44 505 88 89",
+    "website": "https://aeon.life/de-de/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "confirmed",
+     "status_reason": null,
+     "self_pay": "yes",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": null,
+      "from": null,
+      "currency": "EUR"
+     },
+     "features": [
+      {
+       "id": "blood_count",
+       "quote": "Parameter zur Blutbildung, Sauerstoffversorgung und zum zellulären Energiestoffwechsel",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Blutbildung"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "blood_sugar",
+       "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "HbA1c, Nüchternglukose"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "cholesterol",
+       "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "LDL C, HDL C"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "liver",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Leber"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "kidney",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Nieren"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "thyroid",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Schilddrüse"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "vitamins_minerals",
+       "quote": "Ausgewählte Laborwerte geben Aufschluss über den Status essenzieller Vitamine, Mineralstoffe und Spurenelemente.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Vitamine, Mineralstoffe und Spurenelemente"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "heart_risk",
+       "quote": "Herz und kardiometabolisches Risiko",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Herz"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "result_online",
+       "quote": "Voller Zugriff auf das Online Portal mit einem strukturierten Bericht",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Online Portal"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "medical_advice",
+       "quote": "Eine spezialisierte Ärztin oder ein spezialisierter Arzt bewertet deine Biomarker und ordnet medizinische Schwerpunkte ein.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Arzt bewertet"
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "Unser 88+ Biomarker Bluttest zeigt kardiometabolische und ernährungsbedingte Risiken frühzeitig auf und liefert klare medizinische Empfehlungen.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Nur ein großes Paket, Termin online buchen. Vorher nach dem Preis fragen.",
+    "en": "Only one big package, book online. Ask for the price first.",
+    "vi": "Chỉ có một gói lớn, đặt lịch qua mạng. Nên hỏi giá trước."
+   },
+   "source_url": "https://aeon.life/de-de/bluttest/",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "id": "aeon-loom-health",
+   "name": "Aeon, Loom Health",
+   "provider": "Aeon",
+   "region": "berlin",
+   "address": {
+    "street": "Marienstraße 25",
+    "postcode": "10117",
+    "city": "Berlin",
+    "country": "DE"
+   },
+   "location": {
+    "lat": 52.522095,
+    "lng": 13.38211
+   },
+   "contact": {
+    "phone": "+41 44 505 88 89",
+    "website": "https://aeon.life/de-de/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "confirmed",
+     "status_reason": null,
+     "self_pay": "yes",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": null,
+      "from": null,
+      "currency": "EUR"
+     },
+     "features": [
+      {
+       "id": "blood_count",
+       "quote": "Parameter zur Blutbildung, Sauerstoffversorgung und zum zellulären Energiestoffwechsel",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Blutbildung"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "blood_sugar",
+       "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "HbA1c, Nüchternglukose"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "cholesterol",
+       "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "LDL C, HDL C"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "liver",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Leber"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "kidney",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Nieren"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "thyroid",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Schilddrüse"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "vitamins_minerals",
+       "quote": "Ausgewählte Laborwerte geben Aufschluss über den Status essenzieller Vitamine, Mineralstoffe und Spurenelemente.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Vitamine, Mineralstoffe und Spurenelemente"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "heart_risk",
+       "quote": "Herz und kardiometabolisches Risiko",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Herz"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "result_online",
+       "quote": "Voller Zugriff auf das Online Portal mit einem strukturierten Bericht",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Online Portal"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "medical_advice",
+       "quote": "Eine spezialisierte Ärztin oder ein spezialisierter Arzt bewertet deine Biomarker und ordnet medizinische Schwerpunkte ein.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Arzt bewertet"
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "Unser 88+ Biomarker Bluttest zeigt kardiometabolische und ernährungsbedingte Risiken frühzeitig auf und liefert klare medizinische Empfehlungen.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Nur ein großes Paket, Termin online buchen. Vorher nach dem Preis fragen.",
+    "en": "Only one big package, book online. Ask for the price first.",
+    "vi": "Chỉ có một gói lớn, đặt lịch qua mạng. Nên hỏi giá trước."
+   },
+   "source_url": "https://aeon.life/de-de/bluttest/",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "id": "aeon-mariposa-heilpraxis",
+   "name": "Aeon, Mariposa Heilpraxis",
+   "provider": "Aeon",
+   "region": "berlin",
+   "address": {
+    "street": "Kastanienallee 83",
+    "postcode": "10435",
+    "city": "Berlin",
+    "country": "DE"
+   },
+   "location": {
+    "lat": 52.537343,
+    "lng": 13.408667
+   },
+   "contact": {
+    "phone": "+41 44 505 88 89",
+    "website": "https://aeon.life/de-de/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "confirmed",
+     "status_reason": null,
+     "self_pay": "yes",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": null,
+      "from": null,
+      "currency": "EUR"
+     },
+     "features": [
+      {
+       "id": "blood_count",
+       "quote": "Parameter zur Blutbildung, Sauerstoffversorgung und zum zellulären Energiestoffwechsel",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Blutbildung"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "blood_sugar",
+       "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "HbA1c, Nüchternglukose"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "cholesterol",
+       "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "LDL C, HDL C"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "liver",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Leber"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "kidney",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Nieren"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "thyroid",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Schilddrüse"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "vitamins_minerals",
+       "quote": "Ausgewählte Laborwerte geben Aufschluss über den Status essenzieller Vitamine, Mineralstoffe und Spurenelemente.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Vitamine, Mineralstoffe und Spurenelemente"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "heart_risk",
+       "quote": "Herz und kardiometabolisches Risiko",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Herz"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "result_online",
+       "quote": "Voller Zugriff auf das Online Portal mit einem strukturierten Bericht",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Online Portal"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "medical_advice",
+       "quote": "Eine spezialisierte Ärztin oder ein spezialisierter Arzt bewertet deine Biomarker und ordnet medizinische Schwerpunkte ein.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Arzt bewertet"
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "Unser 88+ Biomarker Bluttest zeigt kardiometabolische und ernährungsbedingte Risiken frühzeitig auf und liefert klare medizinische Empfehlungen.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Nur ein großes Paket, Termin online buchen. Vorher nach dem Preis fragen.",
+    "en": "Only one big package, book online. Ask for the price first.",
+    "vi": "Chỉ có một gói lớn, đặt lịch qua mạng. Nên hỏi giá trước."
+   },
+   "source_url": "https://aeon.life/de-de/bluttest/",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "id": "aeon-longevity-practice",
+   "name": "Aeon, The Longevity Practice",
+   "provider": "Aeon",
+   "region": "berlin",
+   "address": {
+    "street": "Am Friedrichshain 1",
+    "postcode": "10407",
+    "city": "Berlin",
+    "country": "DE"
+   },
+   "location": {
+    "lat": 52.529708,
+    "lng": 13.436496
+   },
+   "contact": {
+    "phone": "+41 44 505 88 89",
+    "website": "https://aeon.life/de-de/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "confirmed",
+     "status_reason": null,
+     "self_pay": "yes",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": null,
+      "from": null,
+      "currency": "EUR"
+     },
+     "features": [
+      {
+       "id": "blood_count",
+       "quote": "Parameter zur Blutbildung, Sauerstoffversorgung und zum zellulären Energiestoffwechsel",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Blutbildung"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "blood_sugar",
+       "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "HbA1c, Nüchternglukose"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "cholesterol",
+       "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "LDL C, HDL C"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "liver",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Leber"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "kidney",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Nieren"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "thyroid",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Schilddrüse"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "vitamins_minerals",
+       "quote": "Ausgewählte Laborwerte geben Aufschluss über den Status essenzieller Vitamine, Mineralstoffe und Spurenelemente.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Vitamine, Mineralstoffe und Spurenelemente"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "heart_risk",
+       "quote": "Herz und kardiometabolisches Risiko",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Herz"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "result_online",
+       "quote": "Voller Zugriff auf das Online Portal mit einem strukturierten Bericht",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Online Portal"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "medical_advice",
+       "quote": "Eine spezialisierte Ärztin oder ein spezialisierter Arzt bewertet deine Biomarker und ordnet medizinische Schwerpunkte ein.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Arzt bewertet"
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "Unser 88+ Biomarker Bluttest zeigt kardiometabolische und ernährungsbedingte Risiken frühzeitig auf und liefert klare medizinische Empfehlungen.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Nur ein großes Paket, Termin online buchen. Vorher nach dem Preis fragen.",
+    "en": "Only one big package, book online. Ask for the price first.",
+    "vi": "Chỉ có một gói lớn, đặt lịch qua mạng. Nên hỏi giá trước."
+   },
+   "source_url": "https://aeon.life/de-de/bluttest/",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "id": "aeon-magna-med-muenchen",
+   "name": "Aeon, Magna Med München",
+   "provider": "Aeon",
+   "region": "muenchen",
+   "address": {
+    "street": "Bayerstraße 21",
+    "postcode": "80335",
+    "city": "München",
+    "country": "DE"
+   },
+   "location": {
+    "lat": 48.139193,
+    "lng": 11.561713
+   },
+   "contact": {
+    "phone": "+41 44 505 88 89",
+    "website": "https://aeon.life/de-de/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "confirmed",
+     "status_reason": null,
+     "self_pay": "yes",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": null,
+      "from": null,
+      "currency": "EUR"
+     },
+     "features": [
+      {
+       "id": "blood_count",
+       "quote": "Parameter zur Blutbildung, Sauerstoffversorgung und zum zellulären Energiestoffwechsel",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Blutbildung"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "blood_sugar",
+       "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "HbA1c, Nüchternglukose"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "cholesterol",
+       "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "LDL C, HDL C"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "liver",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Leber"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "kidney",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Nieren"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "thyroid",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Schilddrüse"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "vitamins_minerals",
+       "quote": "Ausgewählte Laborwerte geben Aufschluss über den Status essenzieller Vitamine, Mineralstoffe und Spurenelemente.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Vitamine, Mineralstoffe und Spurenelemente"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "heart_risk",
+       "quote": "Herz und kardiometabolisches Risiko",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Herz"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "result_online",
+       "quote": "Voller Zugriff auf das Online Portal mit einem strukturierten Bericht",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Online Portal"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "medical_advice",
+       "quote": "Eine spezialisierte Ärztin oder ein spezialisierter Arzt bewertet deine Biomarker und ordnet medizinische Schwerpunkte ein.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Arzt bewertet"
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "Unser 88+ Biomarker Bluttest zeigt kardiometabolische und ernährungsbedingte Risiken frühzeitig auf und liefert klare medizinische Empfehlungen.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Nur ein großes Paket, Termin online buchen. Vorher nach dem Preis fragen.",
+    "en": "Only one big package, book online. Ask for the price first.",
+    "vi": "Chỉ có một gói lớn, đặt lịch qua mạng. Nên hỏi giá trước."
+   },
+   "source_url": "https://aeon.life/de-de/bluttest/",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "id": "aeon-praxis-inbalance",
+   "name": "Aeon, Praxis InBalance",
+   "provider": "Aeon",
+   "region": "muenchen",
+   "address": {
+    "street": "Augustenstraße 47",
+    "postcode": "80333",
+    "city": "München",
+    "country": "DE"
+   },
+   "location": {
+    "lat": 48.148773,
+    "lng": 11.56208
+   },
+   "contact": {
+    "phone": "+41 44 505 88 89",
+    "website": "https://aeon.life/de-de/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "confirmed",
+     "status_reason": null,
+     "self_pay": "yes",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": null,
+      "from": null,
+      "currency": "EUR"
+     },
+     "features": [
+      {
+       "id": "blood_count",
+       "quote": "Parameter zur Blutbildung, Sauerstoffversorgung und zum zellulären Energiestoffwechsel",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Blutbildung"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "blood_sugar",
+       "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "HbA1c, Nüchternglukose"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "cholesterol",
+       "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "LDL C, HDL C"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "liver",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Leber"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "kidney",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Nieren"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "thyroid",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Schilddrüse"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "vitamins_minerals",
+       "quote": "Ausgewählte Laborwerte geben Aufschluss über den Status essenzieller Vitamine, Mineralstoffe und Spurenelemente.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Vitamine, Mineralstoffe und Spurenelemente"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "heart_risk",
+       "quote": "Herz und kardiometabolisches Risiko",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Herz"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "result_online",
+       "quote": "Voller Zugriff auf das Online Portal mit einem strukturierten Bericht",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Online Portal"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "medical_advice",
+       "quote": "Eine spezialisierte Ärztin oder ein spezialisierter Arzt bewertet deine Biomarker und ordnet medizinische Schwerpunkte ein.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Arzt bewertet"
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "Unser 88+ Biomarker Bluttest zeigt kardiometabolische und ernährungsbedingte Risiken frühzeitig auf und liefert klare medizinische Empfehlungen.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Nur ein großes Paket, Termin online buchen. Vorher nach dem Preis fragen.",
+    "en": "Only one big package, book online. Ask for the price first.",
+    "vi": "Chỉ có một gói lớn, đặt lịch qua mạng. Nên hỏi giá trước."
+   },
+   "source_url": "https://aeon.life/de-de/bluttest/",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "id": "aeon-youthconnection",
+   "name": "Aeon, Youthconnection",
+   "provider": "Aeon",
+   "region": "hannover",
+   "address": {
+    "street": "Ernst-August-Platz 10",
+    "postcode": "30159",
+    "city": "Hannover",
+    "country": "DE"
+   },
+   "location": {
+    "lat": 52.375403,
+    "lng": 9.742843
+   },
+   "contact": {
+    "phone": "+41 44 505 88 89",
+    "website": "https://aeon.life/de-de/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "confirmed",
+     "status_reason": null,
+     "self_pay": "yes",
+     "referral_needed": "not_mentioned",
+     "referral_quote": null,
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": null,
+      "from": null,
+      "currency": "EUR"
+     },
+     "features": [
+      {
+       "id": "blood_count",
+       "quote": "Parameter zur Blutbildung, Sauerstoffversorgung und zum zellulären Energiestoffwechsel",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Blutbildung"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "blood_sugar",
+       "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "HbA1c, Nüchternglukose"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "cholesterol",
+       "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "LDL C, HDL C"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "liver",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Leber"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "kidney",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Nieren"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "thyroid",
+       "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Schilddrüse"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "vitamins_minerals",
+       "quote": "Ausgewählte Laborwerte geben Aufschluss über den Status essenzieller Vitamine, Mineralstoffe und Spurenelemente.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Vitamine, Mineralstoffe und Spurenelemente"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "heart_risk",
+       "quote": "Herz und kardiometabolisches Risiko",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Herz"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "result_online",
+       "quote": "Voller Zugriff auf das Online Portal mit einem strukturierten Bericht",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Online Portal"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "medical_advice",
+       "quote": "Eine spezialisierte Ärztin oder ein spezialisierter Arzt bewertet deine Biomarker und ordnet medizinische Schwerpunkte ein.",
+       "url": "https://aeon.life/de-de/bluttest/",
+       "words": [
+        "Arzt bewertet"
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "Unser 88+ Biomarker Bluttest zeigt kardiometabolische und ernährungsbedingte Risiken frühzeitig auf und liefert klare medizinische Empfehlungen.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Nur ein großes Paket, Termin online buchen. Vorher nach dem Preis fragen.",
+    "en": "Only one big package, book online. Ask for the price first.",
+    "vi": "Chỉ có một gói lớn, đặt lịch qua mạng. Nên hỏi giá trước."
+   },
+   "source_url": "https://aeon.life/de-de/bluttest/",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "id": "vitalcheck-zuerich-sihlcity",
+   "name": "Vitalcheck, Zürich Sihlcity (Unilabs)",
+   "provider": "Vitalcheck",
+   "region": "zuerich",
+   "address": {
+    "street": "Giesshübelstrasse 15",
+    "postcode": "8045",
+    "city": "Zürich",
+    "country": "CH"
+   },
+   "location": {
+    "lat": 47.359647,
+    "lng": 8.523093
+   },
+   "contact": {
+    "phone": null,
+    "website": "https://www.vitalcheck.ch/de/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "confirmed",
+     "status_reason": null,
+     "self_pay": "yes",
+     "referral_needed": "no",
+     "referral_quote": "Du kannst deinen Health Checkup direkt online buchen und an einem Vitalcheck-Standort in der Schweiz Blut abnehmen lassen – ganz ohne Überweisung.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": {
+       "de": "Pakete ab CHF 219.",
+       "en": "Packages from CHF 219.",
+       "vi": "Gói từ 219 CHF."
+      },
+      "from": 219.0,
+      "currency": "CHF"
+     },
+     "features": [
+      {
+       "id": "blood_count",
+       "quote": "Das grosse Blutbild zeigt, wie es um deine Abwehr steht",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Blutbild"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "blood_sugar",
+       "quote": "HbA1c (Langzeitblutzucker)",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "HbA1c"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "cholesterol",
+       "quote": "LDL-Cholesterin",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "LDL-Cholesterin"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "liver",
+       "quote": "Leberprobleme frühzeitig entdecken.",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Leberprobleme"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "kidney",
+       "quote": "Wie gut filtern deine Nieren?",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Nieren"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "iron",
+       "quote": "Diese Werte decken auf, ob genug Eisen in deinen Zellen ankommt.",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Eisen"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "heart_risk",
+       "quote": "Diese Werte geben Aufschluss über dein Risiko für Herzinfarkt, Schlaganfall und Arteriosklerose",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Risiko für Herzinfarkt"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "price_public",
+       "quote": "CHF 219.00",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "CHF 219.00"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "vitamins_minerals",
+       "quote": "Mineralstoffe wie Magnesium, Kalium, Natrium und Phosphat sind entscheidend",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Mineralstoffe"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "thyroid",
+       "quote": "von Vitaminstatus bis Schilddrüse und Stoffwechsel",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Schilddrüse"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "result_online",
+       "quote": "All deine Resultate sind jederzeit in unserer digitalen Platform abrufbar.",
+       "url": "https://www.vitalcheck.ch/de/location/unilabs-zurich-sihlcity/",
+       "words": [
+        "jederzeit in unserer digitalen Platform abrufbar"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "no_referral",
+       "quote": "Du kannst deinen Health Checkup direkt online buchen und an einem Vitalcheck-Standort in der Schweiz Blut abnehmen lassen – ganz ohne Überweisung.",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Du kannst deinen Health Checkup direkt online buchen und an einem Vitalcheck-Standort in der Schweiz Blut abnehmen lassen – ganz ohne Überweisung."
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "Zwei Health Checkups – direkt online buchen, ohne Arzttermin.",
+      "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+      "words": [],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Blutabnahme in einem Partnerlabor. Paket vorher online bei Vitalcheck buchen.",
+    "en": "Blood is drawn at a partner lab. Book the package online at Vitalcheck first.",
+    "vi": "Lấy máu tại phòng xét nghiệm đối tác. Đặt gói trước trên trang Vitalcheck."
+   },
+   "source_url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "id": "vitalcheck-winterthur",
+   "name": "Vitalcheck, Winterthur Neuwiesen (Medisyn)",
+   "provider": "Vitalcheck",
+   "region": "zuerich",
+   "address": {
+    "street": "Strickerstrasse 3",
+    "postcode": "8400",
+    "city": "Winterthur",
+    "country": "CH"
+   },
+   "location": {
+    "lat": 47.499479,
+    "lng": 8.721196
+   },
+   "contact": {
+    "phone": null,
+    "website": "https://www.vitalcheck.ch/de/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "confirmed",
+     "status_reason": null,
+     "self_pay": "yes",
+     "referral_needed": "no",
+     "referral_quote": "Du kannst deinen Health Checkup direkt online buchen und an einem Vitalcheck-Standort in der Schweiz Blut abnehmen lassen – ganz ohne Überweisung.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": {
+       "de": "Pakete ab CHF 219.",
+       "en": "Packages from CHF 219.",
+       "vi": "Gói từ 219 CHF."
+      },
+      "from": 219.0,
+      "currency": "CHF"
+     },
+     "features": [
+      {
+       "id": "blood_count",
+       "quote": "Das grosse Blutbild zeigt, wie es um deine Abwehr steht",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Blutbild"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "blood_sugar",
+       "quote": "HbA1c (Langzeitblutzucker)",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "HbA1c"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "cholesterol",
+       "quote": "LDL-Cholesterin",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "LDL-Cholesterin"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "liver",
+       "quote": "Leberprobleme frühzeitig entdecken.",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Leberprobleme"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "kidney",
+       "quote": "Wie gut filtern deine Nieren?",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Nieren"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "iron",
+       "quote": "Diese Werte decken auf, ob genug Eisen in deinen Zellen ankommt.",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Eisen"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "heart_risk",
+       "quote": "Diese Werte geben Aufschluss über dein Risiko für Herzinfarkt, Schlaganfall und Arteriosklerose",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Risiko für Herzinfarkt"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "price_public",
+       "quote": "CHF 219.00",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "CHF 219.00"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "vitamins_minerals",
+       "quote": "Mineralstoffe wie Magnesium, Kalium, Natrium und Phosphat sind entscheidend",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Mineralstoffe"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "thyroid",
+       "quote": "von Vitaminstatus bis Schilddrüse und Stoffwechsel",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Schilddrüse"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "result_online",
+       "quote": "All deine Resultate sind jederzeit in unserer digitalen Platform abrufbar.",
+       "url": "https://www.vitalcheck.ch/de/location/unilabs-zurich-sihlcity/",
+       "words": [
+        "jederzeit in unserer digitalen Platform abrufbar"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "no_referral",
+       "quote": "Du kannst deinen Health Checkup direkt online buchen und an einem Vitalcheck-Standort in der Schweiz Blut abnehmen lassen – ganz ohne Überweisung.",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Du kannst deinen Health Checkup direkt online buchen und an einem Vitalcheck-Standort in der Schweiz Blut abnehmen lassen – ganz ohne Überweisung."
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "Zwei Health Checkups – direkt online buchen, ohne Arzttermin.",
+      "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+      "words": [],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Blutabnahme in einem Partnerlabor. Paket vorher online bei Vitalcheck buchen.",
+    "en": "Blood is drawn at a partner lab. Book the package online at Vitalcheck first.",
+    "vi": "Lấy máu tại phòng xét nghiệm đối tác. Đặt gói trước trên trang Vitalcheck."
+   },
+   "source_url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+   "checked_on": "2026-12-26"
+  },
+  {
+   "id": "vitalcheck-horgen",
+   "name": "Vitalcheck, Horgen See-Spital (Unilabs)",
+   "provider": "Vitalcheck",
+   "region": "zuerich",
+   "address": {
+    "street": "Asylstrasse 19",
+    "postcode": "8810",
+    "city": "Horgen",
+    "country": "CH"
+   },
+   "location": {
+    "lat": 47.262651,
+    "lng": 8.589804
+   },
+   "contact": {
+    "phone": null,
+    "website": "https://www.vitalcheck.ch/de/"
+   },
+   "services": [
+    {
+     "category": "blood",
+     "type": "blood_test_self_pay",
+     "status": "confirmed",
+     "status_reason": null,
+     "self_pay": "yes",
+     "referral_needed": "no",
+     "referral_quote": "Du kannst deinen Health Checkup direkt online buchen und an einem Vitalcheck-Standort in der Schweiz Blut abnehmen lassen – ganz ohne Überweisung.",
+     "medical_reason_needed": null,
+     "medical_reason_proof": null,
+     "price": {
+      "text": {
+       "de": "Pakete ab CHF 219.",
+       "en": "Packages from CHF 219.",
+       "vi": "Gói từ 219 CHF."
+      },
+      "from": 219.0,
+      "currency": "CHF"
+     },
+     "features": [
+      {
+       "id": "blood_count",
+       "quote": "Das grosse Blutbild zeigt, wie es um deine Abwehr steht",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Blutbild"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "blood_sugar",
+       "quote": "HbA1c (Langzeitblutzucker)",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "HbA1c"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "cholesterol",
+       "quote": "LDL-Cholesterin",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "LDL-Cholesterin"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "liver",
+       "quote": "Leberprobleme frühzeitig entdecken.",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Leberprobleme"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "kidney",
+       "quote": "Wie gut filtern deine Nieren?",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Nieren"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "iron",
+       "quote": "Diese Werte decken auf, ob genug Eisen in deinen Zellen ankommt.",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Eisen"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "heart_risk",
+       "quote": "Diese Werte geben Aufschluss über dein Risiko für Herzinfarkt, Schlaganfall und Arteriosklerose",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Risiko für Herzinfarkt"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "price_public",
+       "quote": "CHF 219.00",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "CHF 219.00"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "vitamins_minerals",
+       "quote": "Mineralstoffe wie Magnesium, Kalium, Natrium und Phosphat sind entscheidend",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Mineralstoffe"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "thyroid",
+       "quote": "von Vitaminstatus bis Schilddrüse und Stoffwechsel",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Schilddrüse"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "result_online",
+       "quote": "All deine Resultate sind jederzeit in unserer digitalen Platform abrufbar.",
+       "url": "https://www.vitalcheck.ch/de/location/unilabs-zurich-sihlcity/",
+       "words": [
+        "jederzeit in unserer digitalen Platform abrufbar"
+       ],
+       "source": "website"
+      },
+      {
+       "id": "no_referral",
+       "quote": "Du kannst deinen Health Checkup direkt online buchen und an einem Vitalcheck-Standort in der Schweiz Blut abnehmen lassen – ganz ohne Überweisung.",
+       "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+       "words": [
+        "Du kannst deinen Health Checkup direkt online buchen und an einem Vitalcheck-Standort in der Schweiz Blut abnehmen lassen – ganz ohne Überweisung."
+       ],
+       "source": "website"
+      }
+     ],
+     "evidence": {
+      "quote": "Zwei Health Checkups – direkt online buchen, ohne Arzttermin.",
+      "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+      "words": [],
+      "source": "website"
+     }
+    }
+   ],
+   "hint": {
+    "de": "Blutabnahme in einem Partnerlabor. Paket vorher online bei Vitalcheck buchen.",
+    "en": "Blood is drawn at a partner lab. Book the package online at Vitalcheck first.",
+    "vi": "Lấy máu tại phòng xét nghiệm đối tác. Đặt gói trước trên trang Vitalcheck."
+   },
+   "source_url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+   "checked_on": "2026-12-26"
   }
  ]
 }

@@ -4,12 +4,15 @@ Needs SERPER_API_KEY in the environment or in .env. Only the person who collects
 users of the app. The queries are in data/queries.json. Every answer is saved in search/<city>/, so a second run costs
 nothing.
 A hit is only a candidate. Whether it offers the service is decided by the reviewer, who reads its website.
-Adds the tips in data/leads.csv and writes data/candidates.csv, one line per website and region.
+A website found for another city can have a branch here: its pages in pages/ are searched for an address in this city.
+So run it again after the crawler has read the other cities.
+Writes data/candidates.csv, one line per website and region.
 """
 
 import csv
 import json
 import os
+import re
 import sys
 import urllib.parse
 import urllib.request
@@ -77,6 +80,29 @@ def host(url):
     return urllib.parse.urlparse(url or "").netloc.lower().removeprefix("www.")
 
 
+def branches(city, known):
+    """{website: pages} of websites found for other cities that name an address here, such as "10115 Berlin"."""
+    digits = 5 if city["country"] == "DE" else 4
+    names = "|".join(re.escape(name) for name in {city["label"]["de"], *city["aliases"]})
+    address = re.compile(rf"\b\d{{{digits}}}\s+(?:{names})\b", re.IGNORECASE)
+    found = {}
+    for file in sorted((ROOT / "pages").glob("*/*.json")):
+        site = file.stem
+        if file.parent.name == city["id"] or site in known or site.startswith("_") or is_third_party(site):
+            continue
+        saved = json.loads(file.read_text("utf-8"))
+        for page in saved["pages"] + saved["contact"]:
+            # An imprint also names insurers and associations, a portal names other practices
+            other = is_third_party(host(page["url"])) or re.search("impressum|imprint", page["url"].lower())
+            if not other and address.search(page["text"]):
+                found.setdefault(site, []).append(page["url"])
+    # The page about this city is the best start
+    return {
+        site: sorted(dict.fromkeys(urls), key=lambda url: not any(name in url.lower() for name in city["aliases"]))[:4]
+        for site, urls in found.items()
+    }
+
+
 def main():
     cities = json.loads((ROOT / "data/catalog.json").read_text("utf-8"))["cities"]
     city = next(c for c in cities if c["id"] == sys.argv[1])
@@ -92,7 +118,7 @@ def main():
             for place in ask("maps", {"gl": gl, "q": query, "ll": f"@{lat},{lng},12z"}, folder).get("places", []):
                 inside = all(
                     low <= place[key] <= high
-                    for key, (low, high) in zip(("latitude", "longitude"), search_box(city).values(), strict=True)
+                    for key, (low, high) in zip(("latitude", "longitude"), city["bounds"].values(), strict=True)
                 )
                 if not inside:
                     continue
@@ -116,13 +142,8 @@ def main():
                 entry["urls"].insert(0, hit["link"])  # the page that names the service is the best start
                 entry["queries"].append("web: " + query)
 
-    # Tips from third parties or a manual search: only a start address for the crawler
-    with (ROOT / "data/leads.csv").open(encoding="utf-8") as file:
-        for lead in csv.DictReader(file):
-            if lead["region"] == city["id"]:
-                entry = sites.setdefault(lead["site"], {"places": {}, "urls": [], "queries": []})
-                entry["urls"].insert(0, lead["url"])
-                entry["queries"].append("lead: " + lead["why"])
+    for site, urls in branches(city, sites).items():
+        sites[site] = {"places": {}, "urls": urls, "queries": ["branch: address on a page saved for another city"]}
 
     # Replace the lines of this city, keep the other cities
     file = ROOT / "data/candidates.csv"

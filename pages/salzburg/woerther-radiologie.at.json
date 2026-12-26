@@ -1,0 +1,8 @@
+{
+ "site": "woerther-radiologie.at",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "http://www.woerther-radiologie.at/: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ ]
+}
