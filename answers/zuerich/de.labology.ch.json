@@ -1,0 +1,257 @@
+{
+ "site": "de.labology.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.8666,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Labology",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The DEXA body composition scan at partner Vault in Zurich is only sold in a 519 CHF package together with a blood test, not on its own."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Blood test packages can be booked directly without a referral at public prices, with the blood drawn at Bahnhofstrasse 110 in Zurich."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Eine Ganzkörper-DEXA-Untersuchung, durchgeführt bei Vault (Brandschenkestrasse 150, 8002 Zürich) von einem zertifizierten Techniker: die präziseste Methode zur Bestimmung der Körperzusammensetzung, die es gibt.",
+    "url": "https://de.labology.ch/full-body-scan",
+    "words": [
+     "Ganzkörper-DEXA-Untersuchung",
+     "Körperzusammensetzung"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "43 Biomarker. DEXA-Körperzusammensetzungsanalyse. Ergebnisse innerhalb von 4 bis 5 Werktagen. Keine ärztliche Verschreibung erforderlich.",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "519 CHF für das Paket: DEXA-Scan und Bluttest mit 43 Werten",
+     "en": "519 CHF for the package: DEXA scan and blood test with 43 values",
+     "vi": "519 CHF cho cả gói: chụp DEXA và xét nghiệm máu 43 chỉ số"
+    },
+    "price_from": 519,
+    "status_reason": {
+     "de": "Der DEXA-Scan wird nur im Paket mit einem Bluttest angeboten; ob er auch einzeln erhältlich ist, ist offen.",
+     "en": "The DEXA scan is only offered in a package with a blood test; whether it is also available on its own is open.",
+     "vi": "Chụp DEXA chỉ được bán trong gói kèm xét nghiệm máu; chưa rõ có thể đặt riêng hay không."
+    },
+    "hint": {
+     "de": "Der Scan findet beim Partner Vault statt, die Blutabnahme an der Bahnhofstrasse 110. Vorher fragen, ob der Scan auch ohne Bluttest möglich ist.",
+     "en": "The scan is done at the partner Vault, the blood draw at Bahnhofstrasse 110. Ask first whether the scan is possible without the blood test.",
+     "vi": "Chụp DEXA được thực hiện tại đối tác Vault, còn lấy máu tại Bahnhofstrasse 110. Nên hỏi trước xem có thể chụp mà không cần xét nghiệm máu không."
+    },
+    "locations": [
+     {
+      "name": "Labology (Scan bei Vault Zürich)",
+      "street": "Brandschenkestrasse 150",
+      "postcode": "8002",
+      "city": "Zürich",
+      "phone": "+41 44 551 00 50"
+     }
+    ],
+    "features": [
+     {
+      "id": "visceral_fat",
+      "quote": "Messung des viszeralen Fetts",
+      "url": "https://de.labology.ch/full-body-scan",
+      "words": [
+       "viszeralen Fetts"
+      ]
+     },
+     {
+      "id": "segmental",
+      "quote": "Regionale Analyse (Arme, Beine, Rumpf)",
+      "url": "https://de.labology.ch/full-body-scan",
+      "words": [
+       "Regionale Analyse",
+       "Arme, Beine, Rumpf"
+      ]
+     },
+     {
+      "id": "bone_density",
+      "quote": "Knochenmineraldichte (BMD)",
+      "url": "https://de.labology.ch/full-body-scan",
+      "words": [
+       "Knochenmineraldichte"
+      ]
+     }
+    ]
+   },
+   {
+    "category": "blood",
+    "quote": "Individuell auf Ihre Gesundheitsziele zugeschnittene Blutuntersuchungen. Keine ärztliche Verschreibung erforderlich.",
+    "url": "https://de.labology.ch/",
+    "words": [
+     "Blutuntersuchungen",
+     "Keine ärztliche Verschreibung erforderlich"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Eine Überweisung durch den Hausarzt ist nicht erforderlich.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Eigene Auswahl an Werten ab 79 CHF, Sport-Check 129 CHF, Essential Check-up mit 40 Werten 229 CHF",
+     "en": "Own choice of values from 79 CHF, sports check 129 CHF, Essential Check-up with 40 values 229 CHF",
+     "vi": "Tự chọn chỉ số từ 79 CHF, gói thể thao 129 CHF, gói Essential Check-up với 40 chỉ số 229 CHF"
+    },
+    "price_from": 79,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Für Cholesterin und Blutzucker vorher mindestens 8 Stunden nichts essen, Wasser ist erlaubt. Termine am Samstag sind schnell ausgebucht.",
+     "en": "For cholesterol and blood sugar, no food for at least 8 hours before; water is allowed. Saturday appointments fill up quickly.",
+     "vi": "Khi xét nghiệm cholesterol và đường huyết, cần nhịn ăn ít nhất 8 tiếng trước đó, được uống nước. Lịch hẹn thứ Bảy thường hết chỗ nhanh."
+    },
+    "locations": [
+     {
+      "name": "Labology Zürich",
+      "street": "Bahnhofstrasse 110",
+      "postcode": "8001",
+      "city": "Zürich",
+      "phone": "+41 44 551 00 50"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Großes Blutbild (CBC)",
+      "url": "https://de.labology.ch/grundlegende-prufung",
+      "words": [
+       "Großes Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Blutzuckerwerte (Glukose, HbA1c)",
+      "url": "https://de.labology.ch/grundlegende-prufung",
+      "words": [
+       "Blutzuckerwerte",
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Fettprofil (Cholesterin, Triglyceride)",
+      "url": "https://de.labology.ch/grundlegende-prufung",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leber- und Nierenfunktion",
+      "url": "https://de.labology.ch/grundlegende-prufung",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Leber- und Nierenfunktion",
+      "url": "https://de.labology.ch/grundlegende-prufung",
+      "words": [
+       "Nierenfunktion"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüsenfunktion (TSH)",
+      "url": "https://de.labology.ch/grundlegende-prufung",
+      "words": [
+       "Schilddrüsenfunktion",
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamine und Mineralstoffe (Vitamin D, Ferritin usw.)",
+      "url": "https://de.labology.ch/grundlegende-prufung",
+      "words": [
+       "Vitamine und Mineralstoffe"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Vitamine und Mineralstoffe (Vitamin D, Ferritin usw.)",
+      "url": "https://de.labology.ch/grundlegende-prufung",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Ferritin · Schilddrüse · Hormone · Zink · B12 · Vitamin D",
+      "url": "https://de.labology.ch/",
+      "words": [
+       "Hormone"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "12 Biomarker, die kardiovaskuläre Risiken, Stoffwechselgesundheit, Entzündungsmarker und den Hormonstatus abdecken, darunter ApoB und FSH bei Frauen unter 50 Jahren.",
+      "url": "https://de.labology.ch/metabolic-check-up",
+      "words": [
+       "kardiovaskuläre Risiken",
+       "ApoB"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Ein speziell auf Sportler und aktive Menschen zugeschnittenes Blutuntersuchungspaket.",
+      "url": "https://de.labology.ch/sport-check",
+      "words": [
+       "Sportler",
+       "Blutuntersuchungspaket"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Über 250 Allergene wurden mit ALEX untersucht",
+      "url": "https://de.labology.ch/allergien",
+      "words": [
+       "Allergene"
+      ]
+     },
+     {
+      "id": "no_appointment",
+      "quote": "Spontane Besuche sind willkommen, sofern noch Termine frei sind",
+      "url": "https://de.labology.ch/blood-test-zurich",
+      "words": [
+       "Spontane Besuche sind willkommen"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "229 CHF · Zürich & Genf",
+      "url": "https://de.labology.ch/grundlegende-prufung",
+      "words": [
+       "229 CHF"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Ergebnisse innerhalb von 2–3 Tagen per E-Mail",
+      "url": "https://de.labology.ch/grundlegende-prufung",
+      "words": [
+       "Ergebnisse",
+       "per E-Mail"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

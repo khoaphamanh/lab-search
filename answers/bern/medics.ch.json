@@ -1,0 +1,65 @@
+{
+ "site": "medics.ch",
+ "region": "bern",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa63e6942948",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.0903,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Medics Walk-In",
+  "dexa": {
+   "status": "no",
+   "reason": "The provider is a medical laboratory and nothing in the texts mentions a DEXA scan or body composition."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The Medics Walk-In in Bern takes samples on site and lets self-payers order laboratory tests themselves without a doctor's order."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Möchten Sie eigenständig labormedizinische Untersuchungen veranlassen?",
+    "url": "https://www.medics.ch/walk-in",
+    "words": [
+     "eigenständig",
+     "labormedizinische Untersuchungen"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Ohne Laborauftrag von Ihrer Ärztin / Ihrem Arzt in der Schweiz sind unsere Leistungen nicht kassenpflichtig.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Termin online buchen und vorher nach dem Preis fragen. Bezahlt wird vor Ort, bar, mit Karte oder Twint.",
+     "en": "Book an appointment online and ask about the price first. Payment is on site, in cash, by card or with Twint.",
+     "vi": "Nên đặt lịch hẹn trực tuyến và hỏi giá trước. Thanh toán tại chỗ bằng tiền mặt, thẻ hoặc Twint."
+    },
+    "locations": [
+     {
+      "name": "Medics Walk-In Bern",
+      "street": "Bubenbergplatz 8",
+      "postcode": "3011",
+      "city": "Bern",
+      "phone": "031 372 20 02"
+     }
+    ],
+    "features": []
+   }
+  ]
+ }
+}

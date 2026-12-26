@@ -1,0 +1,129 @@
+{
+ "site": "inkardio.de",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.4207,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "inkardio · Praxis für Kardiologie & Innere Medizin",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts never mention a DEXA scan or any body composition measurement."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "The private practice offers lab appointments with on-site blood draw for self-payers, but does not say whether people can get only the blood test without seeing the doctor first."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Online rund um die Uhr oder telefonisch zu unseren Sprechzeiten, auch kurzfristig und für Selbstzahler.",
+    "url": "https://inkardio.de/leistungen/labor",
+    "words": [
+     "für Selbstzahler"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob nur ein Bluttest ohne vorheriges Arztgespräch möglich ist.",
+     "en": "It is not clear whether only a blood test is possible without seeing the doctor first.",
+     "vi": "Chưa rõ có thể chỉ làm xét nghiệm máu mà không cần gặp bác sĩ trước hay không."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob nur der Bluttest möglich ist und was er kostet. Blutabnahme nur mit Termin, werktags am Vormittag.",
+     "en": "Ask first whether only the blood test is possible and what it costs. Blood is taken by appointment only, on weekday mornings.",
+     "vi": "Nên hỏi trước xem có thể chỉ làm xét nghiệm máu không và giá bao nhiêu. Chỉ lấy máu khi có hẹn, vào buổi sáng các ngày làm việc."
+    },
+    "locations": [
+     {
+      "name": "inkardio · Praxis für Kardiologie & Innere Medizin",
+      "street": "Tauentzienstraße 1",
+      "postcode": "10789",
+      "city": "Berlin",
+      "phone": "030 286 324 82"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Neben Routinewerten wie Blutbild, Leber-, Nieren- und Schilddrüsenwerten bestimmen wir spezielle kardiologische Marker",
+      "url": "https://inkardio.de/leistungen/labor",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Neben Routinewerten wie Blutbild, Leber-, Nieren- und Schilddrüsenwerten bestimmen wir spezielle kardiologische Marker",
+      "url": "https://inkardio.de/leistungen/labor",
+      "words": [
+       "Leber-"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Neben Routinewerten wie Blutbild, Leber-, Nieren- und Schilddrüsenwerten bestimmen wir spezielle kardiologische Marker",
+      "url": "https://inkardio.de/leistungen/labor",
+      "words": [
+       "Nieren-"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Neben Routinewerten wie Blutbild, Leber-, Nieren- und Schilddrüsenwerten bestimmen wir spezielle kardiologische Marker",
+      "url": "https://inkardio.de/leistungen/labor",
+      "words": [
+       "Schilddrüsenwerten"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "bestimmen wir spezielle kardiologische Marker … HbA1c, Elektrolyte und Gerinnungswerte.",
+      "url": "https://inkardio.de/leistungen/labor",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "bestimmen wir spezielle kardiologische Marker: Lipidprofil inklusive Lipoprotein(a)",
+      "url": "https://inkardio.de/leistungen/labor",
+      "words": [
+       "Lipidprofil"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Zur Einschätzung des Herz-Kreislauf-Risikos (Lipidprofil, Lipoprotein(a))",
+      "url": "https://inkardio.de/leistungen/labor",
+      "words": [
+       "Herz-Kreislauf-Risikos"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Die Befunde bespricht Dr. Slama persönlich mit Ihnen.",
+      "url": "https://inkardio.de/leistungen",
+      "words": [
+       "Befunde bespricht Dr. Slama persönlich"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

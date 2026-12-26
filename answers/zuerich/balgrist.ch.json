@@ -1,0 +1,74 @@
+{
+ "site": "balgrist.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.4762,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Universitätsklinik Balgrist",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The radiology department has a DEXA device that can measure whole-body fat, but the texts say nothing about self-payers, a private service or a price."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Blood is only mentioned as part of the examination before an operation and during inpatient care, not as a test people can order themselves."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "DEXA (Knochendichtemessung; Dual-X-Ray-Absorptiometry) mit Möglichkeit zur gleichzeitigen Wirbelfraktur-Risikoabschätzung und Ganzkörper-Fettmessung",
+    "url": "https://www.balgrist.ch/angebot/abteilungen/radiologie/",
+    "words": [
+     "DEXA",
+     "Ganzkörper-Fettmessung"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob die Fettmessung mit DEXA auch für Selbstzahler möglich ist.",
+     "en": "It is not clear whether people can pay for the DEXA body fat scan themselves.",
+     "vi": "Chưa rõ có thể tự trả tiền để đo mỡ cơ thể bằng DEXA hay không."
+    },
+    "hint": {
+     "de": "Vorher in der Radiologie fragen, ob die Fettmessung allein und ohne Überweisung möglich ist. Auch nach dem Preis fragen.",
+     "en": "Ask the radiology department first whether the body fat scan is possible on its own and without a referral. Also ask about the price.",
+     "vi": "Nên hỏi trước khoa X-quang xem có thể chỉ đo mỡ cơ thể và không cần giấy giới thiệu hay không. Cũng nên hỏi giá."
+    },
+    "locations": [
+     {
+      "name": "Universitätsklinik Balgrist",
+      "street": "Forchstrasse 340",
+      "postcode": "8008",
+      "city": "Zürich",
+      "phone": "+41 44 386 12 40"
+     }
+    ],
+    "features": [
+     {
+      "id": "bone_density",
+      "quote": "DEXA (Knochendichtemessung; Dual-X-Ray-Absorptiometry) mit Möglichkeit zur gleichzeitigen Wirbelfraktur-Risikoabschätzung und Ganzkörper-Fettmessung",
+      "url": "https://www.balgrist.ch/angebot/abteilungen/radiologie/",
+      "words": [
+       "Knochendichtemessung"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

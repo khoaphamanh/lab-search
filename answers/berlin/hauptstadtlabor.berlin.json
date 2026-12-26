@@ -1,0 +1,99 @@
+{
+ "site": "hauptstadtlabor.berlin",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1889,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Hauptstadtlabor Berlin",
+  "dexa": {
+   "status": "no",
+   "reason": "It is a medical laboratory and nothing in the texts mentions a DEXA scan or body composition."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Customers describe private, self-paid blood tests without a referral or appointment, and the website gives the address and hours for blood draws."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Fantastic if you just need a private (SELF-PAID, unless you have a formal referral from a doctor) blood test.",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VPUHhuTUxNeHFtaEZ3EAE!2m1!1s0x0:0x9799de114cb837ec!3m1!1s2@1:CIHM0ogKEOPxnMLMxqmhFw%7C%7C?hl=de",
+    "words": [
+     "private",
+     "SELF-PAID",
+     "blood test"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Fantastic if you just need a private (SELF-PAID, unless you have a formal referral from a doctor) blood test.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Auf der Website stehen keine Preise. Vorher nach dem Preis und den möglichen Blutwerten fragen.",
+     "en": "There are no prices on the website. Ask about the price and the available blood values first.",
+     "vi": "Trang web không ghi giá. Nên hỏi trước về giá và các chỉ số máu có thể xét nghiệm."
+    },
+    "locations": [
+     {
+      "name": "Hauptstadtlabor Berlin",
+      "street": "Flottenstr. 24",
+      "postcode": "13407",
+      "city": "Berlin",
+      "phone": "030 2332393-0"
+     }
+    ],
+    "features": [
+     {
+      "id": "no_appointment",
+      "quote": "Günstige, lange Öffnungszeiten (Mo-Fr bis 18 Uhr!) und kein Termin notwendig!",
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WcllqRlpYM0ZSTFU5eWN6WkJTemRaYXpWV1kxRRAB!2m1!1s0x0:0x9799de114cb837ec!3m1!1s2@1:CAIQACodChtycF9oOnVrYjFZX3FRLU9yczZBSzdZazVWY1E%7C%7C?hl=de",
+      "words": [
+       "kein Termin notwendig"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Went there without an appointment (with my insurance card and ID), had my blood taken as soon as I filled out the questionnaire, and got the results by email within a few hours.",
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VPUHhuTUxNeHFtaEZ3EAE!2m1!1s0x0:0x9799de114cb837ec!3m1!1s2@1:CIHM0ogKEOPxnMLMxqmhFw%7C%7C?hl=de",
+      "words": [
+       "results by email"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "Telefonisch sagt man mir, man könne PSA wahrscheinlich heute noch bestimmen, sonst morgen, da wegen es Umzugs die Geräte noch nicht angestellt sind.",
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnTUNRNmRiYzlnRRAB!2m1!1s0x0:0x9799de114cb837ec!3m1!1s2@1:CIHM0ogKEICAgMCQ6dbc9gE%7C%7C?hl=de",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "I received the test the same day and even emailed back with some questions and the doctor answered immediately.",
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNaNGFidEdnEAE!2m1!1s0x0:0x9799de114cb837ec!3m1!1s2@1:CIHM0ogKEICAgICZ4abtGg%7C%7C?hl=de",
+      "words": [
+       "the doctor answered"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

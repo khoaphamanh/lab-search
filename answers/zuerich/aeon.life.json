@@ -1,0 +1,202 @@
+{
+ "site": "aeon.life",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 1.6156,
+ "pages_left_out": [
+  "https://aeon.life/de/blog/darmkrebs-vorsorge/",
+  "https://aeon.life/de-ch/gratis-beratung/?ref=aeon.life",
+  "https://aeon.life/de-ch/mri-bern/"
+ ],
+ "mistakes": [],
+ "answer": {
+  "provider": "Aeon",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The Zurich Bellevue page describes a DEXA scan measuring bone density and body composition, but only as an add-on after the MRI check-up, with no price or separate booking."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Aeon sells a stand-alone 88+ biomarker blood test that customers book online themselves, and lists Zurich Paradeplatz as a blood-only location, although no Swiss price is shown."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Falls zusätzlich ein DEXA-Scan durchgeführt wird, dauert dieser etwa 10 Minuten und wird nach dem MRI durchgeführt. Damit messen wir deine Knochenmineraldichte und Körperzusammensetzung, um weitere Gesundheitsmarker zu erfassen.",
+    "url": "https://aeon.life/de-ch/ganzkorper-mri-zurich-bellevue/",
+    "words": [
+     "DEXA-Scan",
+     "Körperzusammensetzung"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Der DEXA-Scan wird nur als Zusatz zum MRI-Check-up erwähnt; es ist offen, ob er einzeln buchbar ist und was er kostet.",
+     "en": "The DEXA scan is only mentioned as an extra to the MRI check-up; it is open whether it can be booked alone and what it costs.",
+     "vi": "Chụp DEXA chỉ được nhắc đến như phần thêm của gói kiểm tra MRI; chưa rõ có thể đặt riêng hay không và giá bao nhiêu."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob der DEXA-Scan noch angeboten wird und ohne MRI möglich ist. Auch nach dem Preis fragen.",
+     "en": "Ask first whether the DEXA scan is still offered and possible without the MRI. Also ask about the price.",
+     "vi": "Nên hỏi trước xem chụp DEXA còn được cung cấp và có thể làm mà không cần MRI hay không. Cũng nên hỏi giá."
+    },
+    "locations": [
+     {
+      "name": "Aeon Zürich Bellevue",
+      "street": "Mühlebachstrasse 7",
+      "postcode": "8008",
+      "city": "Zürich",
+      "phone": "+41 44 505 88 89"
+     }
+    ],
+    "features": [
+     {
+      "id": "bone_density",
+      "quote": "Damit messen wir deine Knochenmineraldichte und Körperzusammensetzung, um weitere Gesundheitsmarker zu erfassen.",
+      "url": "https://aeon.life/de-ch/ganzkorper-mri-zurich-bellevue/",
+      "words": [
+       "Knochenmineraldichte"
+      ]
+     }
+    ]
+   },
+   {
+    "category": "blood",
+    "quote": "Unser 88+ Biomarker Bluttest zeigt kardiometabolische und ernährungsbedingte Risiken frühzeitig auf und liefert klare medizinische Empfehlungen.",
+    "url": "https://aeon.life/de-ch/bluttest/",
+    "words": [
+     "88+ Biomarker Bluttest"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Der Termin wird online gebucht. Vorher nach dem Preis fragen, er steht nicht auf der Seite zum Bluttest.",
+     "en": "The appointment is booked online. Ask about the price first, it is not on the blood test page.",
+     "vi": "Lịch hẹn được đặt trực tuyến. Nên hỏi giá trước vì trang xét nghiệm máu không ghi giá."
+    },
+    "locations": [
+     {
+      "name": "Aeon Zürich Paradeplatz",
+      "street": "Poststrasse 6",
+      "postcode": "8001",
+      "city": "Zürich",
+      "phone": "+41 44 505 88 89"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Parameter zur Blutbildung, Sauerstoffversorgung und zum zellulären Energiestoffwechsel geben Einblick in die physiologischen Grundlagen von Energie und Leistungsfähigkeit.",
+      "url": "https://aeon.life/de-ch/bluttest/",
+      "words": [
+       "Blutbildung"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP, die eng mit dem Risiko für Herz Kreislauf Erkrankungen und Stoffwechselstörungen verbunden sind.",
+      "url": "https://aeon.life/de-ch/bluttest/",
+      "words": [
+       "HbA1c",
+       "Nüchternglukose"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP, die eng mit dem Risiko für Herz Kreislauf Erkrankungen und Stoffwechselstörungen verbunden sind.",
+      "url": "https://aeon.life/de-ch/bluttest/",
+      "words": [
+       "LDL C",
+       "HDL C"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP, die eng mit dem Risiko für Herz Kreislauf Erkrankungen und Stoffwechselstörungen verbunden sind.",
+      "url": "https://aeon.life/de-ch/bluttest/",
+      "words": [
+       "Risiko für Herz Kreislauf Erkrankungen"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+      "url": "https://aeon.life/de-ch/bluttest/",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+      "url": "https://aeon.life/de-ch/bluttest/",
+      "words": [
+       "Nieren"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+      "url": "https://aeon.life/de-ch/bluttest/",
+      "words": [
+       "Schilddrüse"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Ausgewählte Laborwerte geben Aufschluss über den Status essenzieller Vitamine, Mineralstoffe und Spurenelemente.",
+      "url": "https://aeon.life/de-ch/bluttest/",
+      "words": [
+       "Vitamine",
+       "Mineralstoffe"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Voller Zugriff auf das Online Portal mit einem strukturierten Bericht als Grundlage für fundierte Gespräche mit deiner Ärztin oder deinem Arzt.",
+      "url": "https://aeon.life/de-ch/bluttest/",
+      "words": [
+       "Online Portal"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Spezialisierte Ärztinnen und Ärzte sichten deine Biomarker und ordnen ein, was medizinisch relevant ist.",
+      "url": "https://aeon.life/de-ch/bluttest/",
+      "words": [
+       "Ärztinnen und Ärzte",
+       "ordnen ein"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

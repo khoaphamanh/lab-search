@@ -1,0 +1,82 @@
+{
+ "site": "training-and-diagnostics.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1309,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Training and Diagnostics",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "DXA body composition scans are sold at public prices, but the text points to a doctor's referral and medical benefit assessment, and does not say explicitly where the scan is done."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Only lactate sampling as an extra to performance tests is offered, no blood test sold on its own."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "DXA/DEXA Messung der Körperzusammensetzung (Goldstandardverfahren)",
+    "url": "https://www.training-and-diagnostics.ch/angebote/tests-diagnostik.html",
+    "words": [
+     "DXA/DEXA",
+     "Körperzusammensetzung"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "yes",
+    "referral_quote": "Für die medizinische Nutzenabwägung/Risikoabschätzung der Messung verweisen wir auf Ihren Vertrauensarzt/Vertrauensärztin (Überweisung und medizinische Nutzenabschätzung)",
+    "medical_reason": "yes",
+    "medical_reason_quote": "Für die medizinische Nutzenabwägung/Risikoabschätzung der Messung verweisen wir auf Ihren Vertrauensarzt/Vertrauensärztin (Überweisung und medizinische Nutzenabschätzung)",
+    "price_text": {
+     "de": "Erster Scan Fr. 189 (ca. 45 Min.), Folge-Scan Fr. 109 (ca. 30 Min.)",
+     "en": "First scan CHF 189 (about 45 min), follow-up scan CHF 109 (about 30 min)",
+     "vi": "Lần quét đầu 189 CHF (khoảng 45 phút), lần quét theo dõi 109 CHF (khoảng 30 phút)"
+    },
+    "price_from": 109,
+    "status_reason": {
+     "de": "Es ist offen, ob der Scan auch ohne Überweisung und medizinischen Grund möglich ist und ob er an dieser Adresse gemacht wird.",
+     "en": "It is open whether the scan is possible without a referral and a medical reason, and whether it is done at this address.",
+     "vi": "Chưa rõ có thể quét khi không có giấy giới thiệu và lý do y tế hay không, và việc quét có được làm tại địa chỉ này hay không."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob eine Überweisung vom Arzt nötig ist und wo der Scan gemacht wird. Termine nur nach Vereinbarung.",
+     "en": "Ask first whether a doctor's referral is needed and where the scan is done. By appointment only.",
+     "vi": "Nên hỏi trước có cần giấy giới thiệu của bác sĩ không và quét ở đâu. Chỉ nhận khách có hẹn trước."
+    },
+    "locations": [
+     {
+      "name": "Training and Diagnostics",
+      "street": "Seebahnstrasse 89",
+      "postcode": "8003",
+      "city": "Zürich",
+      "phone": "+41 43 928 70 77"
+     }
+    ],
+    "features": [
+     {
+      "id": "visceral_fat",
+      "quote": "Die Ganzkörperbeurteilung mit DXA bietet eine einzigartige Möglichkeit zur nicht-invasiven Messung von mageren und fetten Gewebekomponenten, einschliesslich dem gesundheitlich relevanten viszeralen Fett, Prozent Fett, magerer Gewebemasse und dem Verhältnis von androidem und gynoidem Fett.",
+      "url": "https://www.training-and-diagnostics.ch/angebote/tests-diagnostik.html",
+      "words": [
+       "viszeralen Fett"
+      ]
+     },
+     {
+      "id": "segmental",
+      "quote": "DXA wird als einfache, sichere und präzise Methode zur Messung der regionalen und gesamten Körperzusammensetzung eingesetzt, wobei eine minimale Strahlenbelastung erfolgt.",
+      "url": "https://www.training-and-diagnostics.ch/angebote/tests-diagnostik.html",
+      "words": [
+       "regionalen und gesamten Körperzusammensetzung"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

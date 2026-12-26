@@ -1,0 +1,154 @@
+{
+ "site": "hausarztpraxis-am-romanplatz.de",
+ "region": "muenchen",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "7b33514bd702",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 1.3735,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Hausarztpraxis am Romanplatz",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts mention no DEXA or DXA scan and no body composition measurement."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "The practice offers self-paid blood values at the patient's own wish with the blood taken on site, but it is not clear whether a doctor's consultation is needed first."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Wunschwerte oder erweiterte Vorsorgeprofile sind häufig Selbstzahlerleistungen.",
+    "url": "https://www.hausarztpraxis-am-romanplatz.de/leistungen/schnelltest-poct/",
+    "words": [
+     "Wunschwerte",
+     "Selbstzahlerleistungen"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Vitamin-Check mit Labor: etwa 100–300 €, je nach Werten. Andere Blutwerte nach GOÄ (Gebührenordnung für Ärzte); der Betrag wird vorher genannt.",
+     "en": "Vitamin check with lab: about €100–300, depending on the values. Other blood values follow the German medical fee schedule (GOÄ); the amount is given beforehand.",
+     "vi": "Kiểm tra vitamin kèm xét nghiệm: khoảng 100–300 €, tùy chỉ số. Các chỉ số máu khác tính theo biểu phí bác sĩ của Đức (GOÄ); số tiền được báo trước."
+    },
+    "price_from": 100,
+    "status_reason": {
+     "de": "Es ist offen, ob vor dem Bluttest ein Gespräch mit dem Arzt nötig ist.",
+     "en": "It is not clear whether a talk with the doctor is needed before the blood test.",
+     "vi": "Chưa rõ có cần gặp bác sĩ trước khi xét nghiệm máu hay không."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob nur der Bluttest ohne Arztgespräch möglich ist und was er kostet. Blutabnahme Montag bis Freitag von 8:00 bis 10:30 Uhr, am besten nüchtern.",
+     "en": "Ask first whether the blood test alone is possible without seeing the doctor, and what it costs. Blood is taken Monday to Friday from 8:00 to 10:30, ideally on an empty stomach.",
+     "vi": "Nên hỏi trước xem có thể chỉ xét nghiệm máu mà không cần gặp bác sĩ không và giá bao nhiêu. Lấy máu từ thứ Hai đến thứ Sáu, 8:00 đến 10:30, tốt nhất là khi bụng đói."
+    },
+    "locations": [
+     {
+      "name": "Hausarztpraxis am Romanplatz",
+      "street": "Romanplatz 9",
+      "postcode": "80639",
+      "city": "München",
+      "phone": "089 170765"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Kleines Blutbild plus Differentialblutbild.",
+      "url": "https://www.hausarztpraxis-am-romanplatz.de/leistungen/grosses-blutbild-muenchen/",
+      "words": [
+       "Blutbild",
+       "Differentialblutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "HbA1c … Langfristige Beurteilung",
+      "url": "https://www.hausarztpraxis-am-romanplatz.de/leistungen/grosses-blutbild-muenchen/",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "GPT, GOT, GGT, AP oder Bilirubin.",
+      "url": "https://www.hausarztpraxis-am-romanplatz.de/leistungen/grosses-blutbild-muenchen/",
+      "words": [
+       "GPT",
+       "GOT",
+       "GGT"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Beispielsweise Kreatinin und daraus",
+      "url": "https://www.hausarztpraxis-am-romanplatz.de/leistungen/grosses-blutbild-muenchen/",
+      "words": [
+       "Kreatinin"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Ferritin-, Vitamin-D- oder Schilddrüsenbestimmung sind",
+      "url": "https://www.hausarztpraxis-am-romanplatz.de/leistungen/grosses-blutbild-muenchen/",
+      "words": [
+       "Schilddrüsenbestimmung"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Deshalb bieten wir Zusatzwerte an, zum Beispiel Vitamin D , Vitamin B12 , Eisen , Zink und Selen .",
+      "url": "https://www.hausarztpraxis-am-romanplatz.de/leistungen/grosses-blutbild-muenchen/",
+      "words": [
+       "Vitamin D",
+       "Vitamin B12",
+       "Zink",
+       "Selen"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Deshalb bieten wir Zusatzwerte an, zum Beispiel Vitamin D , Vitamin B12 , Eisen , Zink und Selen .",
+      "url": "https://www.hausarztpraxis-am-romanplatz.de/leistungen/grosses-blutbild-muenchen/",
+      "words": [
+       "Eisen"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Vitamin-Check / Labor … ca. 100–300 €",
+      "url": "https://www.hausarztpraxis-am-romanplatz.de/leistungen/vitamininfusion/",
+      "words": [
+       "Labor",
+       "100–300 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Ihre Befunde sehen Sie in der ePA-App Ihrer Krankenkasse.",
+      "url": "https://www.hausarztpraxis-am-romanplatz.de/",
+      "words": [
+       "Befunde",
+       "ePA-App"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "der Laborparameter und der ärztlichen Einordnung der Ergebnisse.",
+      "url": "https://www.hausarztpraxis-am-romanplatz.de/leistungen/grosses-blutbild-muenchen/",
+      "words": [
+       "ärztlichen Einordnung der Ergebnisse"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

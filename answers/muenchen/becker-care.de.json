@@ -1,0 +1,198 @@
+{
+ "site": "becker-care.de",
+ "region": "muenchen",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "7b33514bd702",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 1.7199,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Becker Care",
+  "dexa": {
+   "status": "no",
+   "reason": "The website only offers laboratory tests and never mentions a DEXA scan or body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "People choose single blood values or packages online, pay for them themselves and have the blood taken at Becker Care locations in Munich."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Bei Becker Care können Sie aus einer Vielzahl verfügbarer Laborparameter einzelne Blutwerte auswählen und individuell miteinander kombinieren.",
+    "url": "https://becker-care.de/laborwerteindividuell/",
+    "words": [
+     "einzelne Blutwerte auswählen",
+     "individuell miteinander kombinieren"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Pakete von 20,96 € (Cortisol) bis 274,34 € (Nährstoffe), Blutentnahme inklusive. Der Preis für einzelne Werte wird bei der Buchung angezeigt.",
+     "en": "Packages from €20.96 (cortisol) to €274.34 (nutrients), blood draw included. The price for single values is shown when booking.",
+     "vi": "Các gói từ 20,96 € (cortisol) đến 274,34 € (dinh dưỡng), đã gồm phí lấy máu. Giá của từng chỉ số riêng lẻ hiển thị khi đặt lịch."
+    },
+    "price_from": 20.96,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Termin vorher online buchen und Ausweis sowie Buchungsbestätigung mitbringen. Bei manchen Tests ist es nötig, nüchtern zu kommen.",
+     "en": "Book an appointment online first and bring an ID and the booking confirmation. Some tests require fasting.",
+     "vi": "Cần đặt lịch trực tuyến trước và mang theo giấy tờ tùy thân cùng xác nhận đặt lịch. Một số xét nghiệm cần nhịn ăn."
+    },
+    "locations": [
+     {
+      "name": "Becker Care München – Marienplatz",
+      "street": "Marienplatz 18",
+      "postcode": "80331",
+      "city": "München",
+      "phone": "089 4509170"
+     },
+     {
+      "name": "Becker Care München – Ramersdorf",
+      "street": "Führichstraße 70",
+      "postcode": "81671",
+      "city": "München",
+      "phone": "089 4509170"
+     },
+     {
+      "name": "Becker Care München – Solln",
+      "street": "Diefenbachstr. 45",
+      "postcode": "81479",
+      "city": "München",
+      "phone": "089 4509170"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "z.B. Großes Blutbild, Eisen, CRP",
+      "url": "https://becker-care.de/laborwerteindividuell/",
+      "words": [
+       "Großes Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "HbA1c (Langzeit-Blutzucker)",
+      "url": "https://becker-care.de/longevity/stoffwechsel-check-up/",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Cholesterin (inkl. Gesamtcholesterin)",
+      "url": "https://becker-care.de/longevity/stoffwechsel-check-up/",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leberwerte im Blick behalten: GOT und GPT als relevante Stoffwechselwerte ergänzend überprüfen lassen",
+      "url": "https://becker-care.de/longevity/kreatin-check-up/",
+      "words": [
+       "Leberwerte",
+       "GOT und GPT"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Nierenparameter prüfen: Kreatinin und Harnstoff als wichtige Werte rund um Ausscheidung, Proteinstoffwechsel und körperliche Belastung erfassen",
+      "url": "https://becker-care.de/longevity/kreatin-check-up/",
+      "words": [
+       "Nierenparameter",
+       "Kreatinin und Harnstoff"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "TSH (Thyreoidea-stimulierendes Hormon)",
+      "url": "https://becker-care.de/longevity/stoffwechsel-check-up/",
+      "words": [
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Immunsystem & Zellschutz: relevante Mikronährstoffe wie Vitamin D, Zink und Selen bestimmen lassen",
+      "url": "https://becker-care.de/longevity/naehrstoff-check-up/",
+      "words": [
+       "Vitamin D, Zink und Selen"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Ferritin spiegelt die Eisenreserven im Körper wider und ist der wichtigste Marker für den Eisenstatus.",
+      "url": "https://becker-care.de/longevity/naehrstoff-check-up/",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "z.B. AMH, Testosteron, Östradiol",
+      "url": "https://becker-care.de/laborwerteindividuell/",
+      "words": [
+       "AMH, Testosteron, Östradiol"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Der Stoffwechsel- & Herzrisiko-Check-up bietet Ihnen die Möglichkeit, zentrale Laborwerte rund um Stoffwechsel und Herz-Kreislauf-Risiko gezielt bestimmen zu lassen.",
+      "url": "https://becker-care.de/longevity/stoffwechsel-check-up/",
+      "words": [
+       "Herzrisiko-Check-up",
+       "Herz-Kreislauf-Risiko"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Training bewusst begleiten: ausgewählte Werte prüfen, die bei Muskelbelastung, Regeneration und körperlicher Aktivität eine Rolle spielen können",
+      "url": "https://becker-care.de/longevity/gesund-aktiv-check-up/",
+      "words": [
+       "Training",
+       "Muskelbelastung, Regeneration"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "GO-Satz (1,15): Cortisol (16,76 €); Blutentnahme (4,20 €)",
+      "url": "https://becker-care.de/longevity/cortisol-check-up/",
+      "words": [
+       "16,76 €",
+       "4,20 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Digital verfügbar: Ihre Ergebnisse stehen Ihnen nach der Analyse bequem im Becker Care Portal zur Verfügung",
+      "url": "https://becker-care.de/laborwerteindividuell/",
+      "words": [
+       "Digital verfügbar",
+       "Becker Care Portal"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Das beinhaltet die einzelnen im Testprofil enthaltenen Parameter sowie die ausführliche ärztliche Auswertung und Aufklärung.",
+      "url": "https://becker-care.de/laborwerteindividuell/",
+      "words": [
+       "ärztliche Auswertung und Aufklärung"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

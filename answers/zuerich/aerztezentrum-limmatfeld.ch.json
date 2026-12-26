@@ -1,0 +1,67 @@
+{
+ "site": "aerztezentrum-limmatfeld.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.243,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Ärztezentrum Limmatfeld",
+  "dexa": {
+   "status": "yes",
+   "reason": "The DEXA page says the device also measures body composition (fat, muscle mass), that health insurance usually does not cover it, and gives the radiology address in Dietikon."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "The practice only describes blood tests in its own lab as part of its medical consultation, with results for the doctors, and nothing points to self-ordered, self-paid tests."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Knochendichtemessung DEXA … Mit dem uns zur Verfügung stehenden Gerät kann auch die Körperzusammensetzung und -verteilung (Fett, Muskelmasse) bestimmt werden.",
+    "url": "https://www.aerztezentrum-limmatfeld.ch/Angebot/Radiologie-Institut/DEXA-Knochendichtemessung/index.html",
+    "words": [
+     "DEXA",
+     "Körperzusammensetzung",
+     "Fett",
+     "Muskelmasse"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Die Krankenkasse bezahlt diese Messung in der Regel nicht. Vorher nach dem Preis fragen und ob eine Überweisung nötig ist.",
+     "en": "Health insurance usually does not pay for this scan. Ask beforehand about the price and whether a referral is needed.",
+     "vi": "Bảo hiểm y tế thường không chi trả cho lần đo này. Nên hỏi trước về giá và có cần giấy giới thiệu của bác sĩ hay không."
+    },
+    "locations": [
+     {
+      "name": "Ärztezentrum Limmatfeld",
+      "street": "Ueberlandstrasse 26",
+      "postcode": "8953",
+      "city": "Dietikon",
+      "phone": "044 745 17 90"
+     }
+    ],
+    "features": []
+   }
+  ]
+ }
+}

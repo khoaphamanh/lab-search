@@ -1,0 +1,120 @@
+{
+ "site": "labor-mustafa.at",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.2908,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Labor Doz. DDr. Stefan Mustafa",
+  "dexa": {
+   "status": "no",
+   "reason": "This is a medical laboratory and nothing in the texts mentions a DEXA scan or a body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The lab says that services without a referral are billed privately, and blood is taken on site at Ziehrerplatz 9 without an appointment."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Ohne Überweisung werden unsere Laborleistungen privat verrechnet.",
+    "url": "https://www.labor-mustafa.at/fragen-und-antworten",
+    "words": [
+     "Ohne Überweisung",
+     "Laborleistungen",
+     "privat verrechnet"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Ohne Überweisung werden unsere Laborleistungen privat verrechnet.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Allergie-Screening 75 € pro Testpanel, Zuckerbelastungstest ca. 70 €, Covid-19-Antikörper ab 20 €. Für andere Blutwerte steht kein Preis auf der Website.",
+     "en": "Allergy screening €75 per test panel, glucose tolerance test about €70, Covid-19 antibodies from €20. The website gives no price for other blood values.",
+     "vi": "Xét nghiệm dị ứng 75 € mỗi gói, nghiệm pháp dung nạp đường khoảng 70 €, kháng thể Covid-19 từ 20 €. Trang web không ghi giá cho các chỉ số máu khác."
+    },
+    "price_from": 20,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Für die meisten Tests nüchtern kommen. Vorher nach dem Preis der gewünschten Werte fragen.",
+     "en": "Come fasting for most tests. Ask for the price of the desired values beforehand.",
+     "vi": "Cần nhịn ăn trước hầu hết các xét nghiệm. Nên hỏi trước giá của các chỉ số muốn xét nghiệm."
+    },
+    "locations": [
+     {
+      "name": "Labor Doz. DDr. Stefan Mustafa",
+      "street": "Ziehrerplatz 9",
+      "postcode": "1030",
+      "city": "Wien",
+      "phone": "+43 1 713 91 88"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_sugar",
+      "quote": "BLUTZUCKERBELASTUNG in manchen Fällen kassenverrechenbar, sonst betragen die Kosten ca. 70 €.",
+      "url": "https://www.labor-mustafa.at/",
+      "words": [
+       "BLUTZUCKERBELASTUNG"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Bestimmung der Nebennierenhormone",
+      "url": "https://www.labor-mustafa.at/leistungen/renin%2C-aldosteron%2C-adrenalin-und-noradrenalin",
+      "words": [
+       "Nebennierenhormone"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Eines für Pollen- und Tierhaarallergien, das andere für Lebensmittelallergien.",
+      "url": "https://www.labor-mustafa.at/leistungen/allergie-screening",
+      "words": [
+       "Pollen- und Tierhaarallergien",
+       "Lebensmittelallergien"
+      ]
+     },
+     {
+      "id": "no_appointment",
+      "quote": "Eine Blutabnahme ist ohne Termin möglich.",
+      "url": "https://www.labor-mustafa.at/fragen-und-antworten",
+      "words": [
+       "Blutabnahme",
+       "ohne Termin"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Die Kosten werden teilweise von der Krankenkasse übernommen (mit ärztlicher Zuweisung) oder privat mit je 75 Euro pro Testpanel verrechnet.",
+      "url": "https://www.labor-mustafa.at/leistungen/allergie-screening",
+      "words": [
+       "privat",
+       "75 Euro pro Testpanel"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Per App - Sie erhalten Ihren Befund bequem online",
+      "url": "https://www.labor-mustafa.at/fragen-und-antworten",
+      "words": [
+       "Per App",
+       "Befund",
+       "online"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "site": "aware.app",
+ "region": "hannover",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "10c62bd375bf",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1666,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Aware",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts only describe blood tests and never mention a DEXA scan or body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Blood test packages with public prices can be booked online by anyone, with the blood taken at the Aware Lab at Ernst-August-Platz 10 in Hanover."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Ein Bluttest ist … Noch heute buchen, kein Abo, keine Verpflichtung.",
+    "url": "https://www.aware.app/de/shop/hannover",
+    "words": [
+     "Bluttest",
+     "Noch heute buchen"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Pakete von 79 € (35 Werte) bis 689 € (67 Werte). Zusätzliche Werte ab 25 €, nur zusammen mit einem Paket.",
+     "en": "Packages from €79 (35 values) to €689 (67 values). Extra values from €25, only together with a package.",
+     "vi": "Các gói từ 79 € (35 chỉ số) đến 689 € (67 chỉ số). Chỉ số bổ sung từ 25 €, chỉ mua được kèm với một gói."
+    },
+    "price_from": 79,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Termin vorher online buchen. Blutabnahme in Hannover nur Dienstag, Mittwoch und Donnerstag von 9:30 bis 11:30 Uhr, bei youthconnection.",
+     "en": "Book an appointment online first. Blood is taken in Hanover only on Tuesday, Wednesday and Thursday from 9:30 to 11:30, at youthconnection.",
+     "vi": "Cần đặt lịch hẹn trực tuyến trước. Tại Hannover chỉ lấy máu vào thứ Ba, thứ Tư và thứ Năm từ 9:30 đến 11:30, tại youthconnection."
+    },
+    "locations": [
+     {
+      "name": "Aware Lab Hannover",
+      "street": "Ernst-August-Platz 10",
+      "postcode": "30159",
+      "city": "Hannover",
+      "phone": ""
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Blutbild",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Blutzucker & Insulinstoffwechsel",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Blutzucker"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Blutfette",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Blutfette"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leber & Niere",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Leber & Niere",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Niere"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Erweiterte Analyse einschließlich Schilddrüsenmarkern, Mikronährstoffen und Fettsäuren.",
+      "url": "https://www.aware.app/de/shop/hannover",
+      "words": [
+       "Schilddrüsenmarkern"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Erkenne Mikronährstofflücken mit 9 Markern für optimale körperliche Funktionen.",
+      "url": "https://www.aware.app/de/shop/hannover",
+      "words": [
+       "Mikronährstofflücken"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Eisenstatus",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Eisenstatus"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Balance für dein Wohlbefinden: 9 Marker für die weibliche Hormongesundheit.",
+      "url": "https://www.aware.app/de/shop/hannover",
+      "words": [
+       "Hormongesundheit"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Ein gezielter Blick auf 2 essenzielle Marker für dein Herz-Kreislauf-Risikoprofil.",
+      "url": "https://www.aware.app/de/shop/hannover",
+      "words": [
+       "Herz-Kreislauf-Risikoprofil"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Exakt 35 Marker liefern essenzielle Daten für jeden Athleten zur Erfolgskontrolle.",
+      "url": "https://www.aware.app/de/shop/hannover",
+      "words": [
+       "Athleten"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "79,00 €",
+      "url": "https://www.aware.app/de/shop/hannover",
+      "words": [
+       "79,00 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Ergebnisse in der Aware App",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Ergebnisse",
+       "Aware App"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

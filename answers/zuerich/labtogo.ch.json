@@ -1,0 +1,165 @@
+{
+ "site": "labtogo.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1515,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "LAB TO GO",
+  "dexa": {
+   "status": "no",
+   "reason": "The website only offers laboratory analyses and mentions no DEXA or body composition scan."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Customers choose blood tests themselves, pay for them privately and have the blood taken on site at Falkenstrasse 14 in Zurich, even without an appointment."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Unsere Laboranalysen und Bluttests sind für Selbstzahler und keine Kassenleistung.",
+    "url": "https://labtogo.ch/",
+    "words": [
+     "Bluttests",
+     "Selbstzahler"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Blutfette (Cholesterin, LDL, HDL, Triglyceride) CHF 62.60, Blutgruppe CHF 93.30, inkl. MwSt.",
+     "en": "Blood lipids (cholesterol, LDL, HDL, triglycerides) CHF 62.60, blood group CHF 93.30, incl. VAT.",
+     "vi": "Mỡ máu (cholesterol, LDL, HDL, triglyceride) 62.60 CHF, nhóm máu 93.30 CHF, đã gồm VAT."
+    },
+    "price_from": 62.6,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Bezahlt wird direkt vor Ort mit TWINT oder Karte. Das Labor bietet keine Behandlung an und ersetzt keinen Arztbesuch.",
+     "en": "Payment is made on site with TWINT or card. The lab offers no treatment and does not replace a visit to the doctor.",
+     "vi": "Thanh toán tại chỗ bằng TWINT hoặc thẻ. Phòng xét nghiệm không điều trị và không thay thế việc đi khám bác sĩ."
+    },
+    "locations": [
+     {
+      "name": "LAB TO GO",
+      "street": "Falkenstrasse 14",
+      "postcode": "8008",
+      "city": "Zürich",
+      "phone": "+41 44 250 50 00"
+     }
+    ],
+    "features": [
+     {
+      "id": "cholesterol",
+      "quote": "Mithilfe unserer ausgewählten Analysen kannst du schnell und einfach deine Blutfettwerte testen.",
+      "url": "https://labtogo.ch/blutfette/",
+      "words": [
+       "Blutfettwerte"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Alle Analysen Allergie Blut Blutgruppe Check-Up Corona Drogen Entzündung Herz Hormone Individuell Müdigkeit Schilddrüse Schwangerschaft STD Testosteron Zucker",
+      "url": "https://labtogo.ch/laboranalysen/",
+      "words": [
+       "Zucker"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Alle Analysen Allergie Blut Blutgruppe Check-Up Corona Drogen Entzündung Herz Hormone Individuell Müdigkeit Schilddrüse Schwangerschaft STD Testosteron Zucker",
+      "url": "https://labtogo.ch/laboranalysen/",
+      "words": [
+       "Schilddrüse"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Eisen ist ein lebenswichtiges Spurenelement, welches im menschlichen Körper verschiedene",
+      "url": "https://labtogo.ch/laboranalysen/",
+      "words": [
+       "Eisen"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Im «Hormonstatus Frau» sind die Hormone LH (luteinisierendes Hormon), FSH",
+      "url": "https://labtogo.ch/laboranalysen/",
+      "words": [
+       "Hormonstatus Frau"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Herz-Kreislauf-Erkrankungen sind nach Krebserkrankungen die zweithäufigste Todesursache in der Schweiz.",
+      "url": "https://labtogo.ch/laboranalysen/",
+      "words": [
+       "Herz-Kreislauf-Erkrankungen"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Allergien zählen zu den häufigsten Erkrankungen überhaupt.",
+      "url": "https://labtogo.ch/laboranalysen/",
+      "words": [
+       "Allergien"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Die Zöliakie (Glutenintoleranz) ist eine durch Antikörper gegen Gluten induzierte",
+      "url": "https://labtogo.ch/laboranalysen/",
+      "words": [
+       "Zöliakie",
+       "Glutenintoleranz"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "HIV-Screening",
+      "url": "https://labtogo.ch/laboranalysen/",
+      "words": [
+       "HIV-Screening"
+      ]
+     },
+     {
+      "id": "no_appointment",
+      "quote": "Du kannst mit, aber auch ohne Voranmeldung bei uns vorbeikommen.",
+      "url": "https://labtogo.ch/",
+      "words": [
+       "ohne Voranmeldung"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Alle Preise sind bei den Analysen aufgelistet.",
+      "url": "https://labtogo.ch/faq/",
+      "words": [
+       "Alle Preise",
+       "aufgelistet"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Die Befunde werden per E-Mail (verschlüsselt) oder auf Wunsch per A-Post versandt.",
+      "url": "https://labtogo.ch/faq/",
+      "words": [
+       "Befunde",
+       "per E-Mail"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

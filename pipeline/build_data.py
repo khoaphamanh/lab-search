@@ -1,4 +1,4 @@
-"""Build data/providers.json from the tables of the reviewer, and check every quote.
+"""Build data/providers.json from the tables that verify.py writes, and check every quote.
 
 providers_base.csv has one line per address, features.csv one line per service with the sentence that names it. A quote
 that is not on the saved page is reported, so the reviewer cannot invent one.
@@ -8,6 +8,7 @@ Usage: python build_data.py pages
 
 import csv
 import json
+import re
 import sys
 import time
 import unicodedata
@@ -30,7 +31,7 @@ REVIEW = {
 
 def geocode(row, cache):
     """Address -> coordinates with OpenStreetMap Nominatim (at most 1 request per second)."""
-    street = row["street"].split(",")[0]
+    street = re.split(r"\s*[,(/]", row["street"])[0]  # without entrance, stairs and door: "Weg 147 / Stiege 1"
     key = f"{street}, {row['postcode']} {row['city']}"
     if key not in cache:
         query = urllib.parse.urlencode(
@@ -78,10 +79,9 @@ def clean(text):
 
 
 def read_pages(folder, site, region):
-    """{url: page} of everything saved about a provider: its website, profiles on portals and Google reviews.
-    A chain is saved in several cities, and a page can be missing in one of them."""
+    """{url: page} of everything saved about a provider in this city: website, profiles on portals, Google reviews."""
     pages = {}
-    for file in [*sorted(folder.glob(f"*/{site}.json")), folder / region / "_third_party.json"]:
+    for file in (folder / region / f"{site}.json", folder / region / "_third_party.json"):
         if file.exists():
             for page in json.loads(file.read_text("utf-8"))["pages"]:
                 pages.setdefault(page["url"], {**page, "text": clean(page["title"] + " " + page["text"])})

@@ -1,0 +1,75 @@
+{
+ "site": "medisyn.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.5083,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "MEDISYN SA",
+  "dexa": {
+   "status": "no",
+   "reason": "This is a medical laboratory and nothing in the texts mentions a DEXA scan or a body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "A Google review of the Stadelhofen centre says that people can get any analysis as self-payers without a doctor's prescription, and the website confirms the blood collection centre and its address without contradicting this."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Man kann online Termine buchen und wirklich auch ohne ärztliche Verordnung - als Selbstzahler alle Analysen machen, die man möchte.",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUM5c0xfZkFnEAE!2m1!1s0x0:0xdcc917c9835330b2!3m1!1s2@1:CIHM0ogKEICAgIC9sL_fAg%7C%7C?hl=de",
+    "words": [
+     "ohne ärztliche Verordnung",
+     "als Selbstzahler",
+     "alle Analysen"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Man kann online Termine buchen und wirklich auch ohne ärztliche Verordnung - als Selbstzahler alle Analysen machen, die man möchte.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Das Angebot für Selbstzahler steht nur in einer Google-Bewertung von 2024, nicht auf der Website. Vorher anrufen und nach dem Preis der gewünschten Werte fragen.",
+     "en": "The offer for self-payers is only mentioned in a Google review from 2024, not on the website. Call first and ask for the price of the desired values.",
+     "vi": "Dịch vụ tự trả tiền chỉ được nhắc đến trong một đánh giá Google năm 2024, không có trên trang web. Nên gọi điện trước và hỏi giá của các chỉ số muốn xét nghiệm."
+    },
+    "locations": [
+     {
+      "name": "MEDISYN Stadelhofen",
+      "street": "Gottfried-Keller-Strasse 7",
+      "postcode": "8001",
+      "city": "Zürich",
+      "phone": "+41 58 400 16 60"
+     }
+    ],
+    "features": [
+     {
+      "id": "no_appointment",
+      "quote": "Das ist ein kleines, aber sehr feines Walk-in Labor.",
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUM5c0xfZkFnEAE!2m1!1s0x0:0xdcc917c9835330b2!3m1!1s2@1:CIHM0ogKEICAgIC9sL_fAg%7C%7C?hl=de",
+      "words": [
+       "Walk-in Labor"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

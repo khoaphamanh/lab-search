@@ -1,0 +1,66 @@
+{
+ "site": "dzmed22.at",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.0727,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Diagnosezentrum med22",
+  "dexa": {
+   "status": "yes",
+   "reason": "The website offers a whole-body DEXA scan for body fat and skeletal muscle index as a private service for 90 EUR at its own radiology practice in 1220 Vienna."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "The texts describe only radiology and nuclear medicine and mention no blood tests."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Ganzkörper DEXA Messung zur Bestimmung des Körperfettes und des Skelettmuskelindex",
+    "url": "https://www.dzmed22.at/page/knochendichte",
+    "words": [
+     "DEXA",
+     "Körperfettes",
+     "Skelettmuskelindex"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "90 € für die Ganzkörper-DEXA-Messung (Körperfett und Skelettmuskelindex)",
+     "en": "€90 for the whole-body DEXA scan (body fat and skeletal muscle index)",
+     "vi": "90 € cho lần đo DEXA toàn thân (mỡ cơ thể và chỉ số cơ xương)"
+    },
+    "price_from": 90,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Die Messung ist erst ab 20 Jahren möglich. Vorher fragen, ob eine Zuweisung nötig ist.",
+     "en": "The scan is only possible from the age of 20. Ask beforehand whether a referral is needed.",
+     "vi": "Chỉ có thể đo từ 20 tuổi trở lên. Nên hỏi trước xem có cần giấy giới thiệu của bác sĩ không."
+    },
+    "locations": [
+     {
+      "name": "Diagnosezentrum med22",
+      "street": "Stadlauer Straße 62",
+      "postcode": "1220",
+      "city": "Wien",
+      "phone": "+43 1 202 24 34"
+     }
+    ],
+    "features": []
+   }
+  ]
+ }
+}

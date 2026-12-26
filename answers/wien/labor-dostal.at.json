@@ -1,0 +1,122 @@
+{
+ "site": "labor-dostal.at",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1868,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Labor Dr. Dostal",
+  "dexa": {
+   "status": "no",
+   "reason": "The provider is a medical laboratory and nothing in the texts mentions a DEXA scan or a body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The laboratory does the tests a person wishes without a referral, bills them privately and takes blood on site at Saarplatz 9 without an appointment."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "mit Zuweisungschein – Verrechnung mit privater Krankenversicherung bzw. ohne Zuweisungsschein … Mit Ihrer Einverständniserklärung werden die gewünschten Untersuchungen durchgeführt und Ihnen in Rechnung gestellt.",
+    "url": "https://www.labor-dostal.at/fur-patienten/laborbesuch/",
+    "words": [
+     "ohne Zuweisungsschein",
+     "gewünschten Untersuchungen",
+     "Ihnen in Rechnung gestellt"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "mit Zuweisungschein – Verrechnung mit privater Krankenversicherung bzw. ohne Zuweisungsschein",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Blutabnahme Montag bis Freitag von 7 bis 13 Uhr. Preise stehen nicht auf der Website, das Labor nennt die Kosten vor der Untersuchung.",
+     "en": "Blood is taken Monday to Friday from 7 am to 1 pm. Prices are not on the website, the laboratory states the costs before the test.",
+     "vi": "Lấy máu từ thứ Hai đến thứ Sáu, 7 giờ đến 13 giờ. Giá không có trên trang web, phòng xét nghiệm sẽ báo chi phí trước khi xét nghiệm."
+    },
+    "locations": [
+     {
+      "name": "Labor Dr. Dostal",
+      "street": "Saarplatz 9",
+      "postcode": "1190",
+      "city": "Wien",
+      "phone": "+43 1 368 24 72"
+     }
+    ],
+    "features": [
+     {
+      "id": "no_appointment",
+      "quote": "Blutabnahmen finden von Montag bis Freitag von 7 bis 13 Uhr ohne Voranmeldung statt.",
+      "url": "https://www.labor-dostal.at/fur-patienten/laborbesuch/",
+      "words": [
+       "Blutabnahmen",
+       "ohne Voranmeldung"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Mit unserem Patientenportal können Sie jederzeit Online auf Ihre Befunde zugreifen.",
+      "url": "https://www.labor-dostal.at/fur-patienten/befund/",
+      "words": [
+       "Patientenportal",
+       "Online",
+       "Befunde"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "VITAMINE, MINERALSTOFFE UND SPURENELEMENTE",
+      "url": "https://www.labor-dostal.at/",
+      "words": [
+       "VITAMINE",
+       "MINERALSTOFFE"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "HERZ – KREISLAUF – RISIKOFAKTOREN, LDL-SUBFRAKTIONEN",
+      "url": "https://www.labor-dostal.at/",
+      "words": [
+       "HERZ – KREISLAUF – RISIKOFAKTOREN"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "LDL-Subfraktion ist ein neuer, verbesserter Lipidtest, ein verbessertes diagnostisches Instrument für die frühzeitige Erkennung einer koronaren Herzkrankheit.",
+      "url": "https://www.labor-dostal.at/leistungen/ldl-subfraktion/",
+      "words": [
+       "LDL-Subfraktion",
+       "Lipidtest"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Durch die Analyse der Gliadin (Klebereiweiß) Antikörper und Transglutaminase Antikörper sowie einer eventuell vorliegenden genetischen Disposition (Gentest auf HLA DQ2, DQ8) kann eine Zöliakie von einer glutensensitiven Enteropathie unterschieden werden.",
+      "url": "https://www.labor-dostal.at/leistungen/lebensmittelunvertraglichkeit/",
+      "words": [
+       "Gliadin",
+       "Transglutaminase Antikörper",
+       "Zöliakie"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

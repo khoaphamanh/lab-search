@@ -1,0 +1,92 @@
+{
+ "site": "radiologie-zentrum-hameln.de",
+ "region": "hannover",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "10c62bd375bf",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.2294,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Radiologie Zentrum Hameln",
+  "dexa": {
+   "status": "yes",
+   "reason": "The practice in Hameln offers a DEXA whole-body analysis of muscle and fat mass, billed as a self-pay service (IGeL), at its known address."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "This is a radiology practice and nothing in the texts points to self-ordered blood tests."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Die DEXA-Ganzkörperanalyse zur Bestimmung der Körperzusammensetzung wird bei gesetzlich versicherten Patientinnen und Patienten als individuelle Gesundheitsleistung (IGeL) transparent nach der Gebührenordnung für Ärzte (GOÄ) abgerechnet.",
+    "url": "https://www.radiologie-zentrum-hameln.de/leistungen/ganzkoerperanalyse.htm",
+    "words": [
+     "DEXA-Ganzkörperanalyse",
+     "Körperzusammensetzung",
+     "individuelle Gesundheitsleistung (IGeL)"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Der Preis steht nicht auf der Website. Vorher nach dem Preis fragen und ob eine Überweisung nötig ist.",
+     "en": "The price is not on the website. Ask beforehand about the price and whether a referral is needed.",
+     "vi": "Giá không có trên trang web. Nên hỏi trước về giá và có cần giấy chuyển của bác sĩ hay không."
+    },
+    "locations": [
+     {
+      "name": "Radiologie Zentrum Hameln",
+      "street": "Kastanienwall 41",
+      "postcode": "31785",
+      "city": "Hameln",
+      "phone": "0 51 51 / 1 07 48 90"
+     }
+    ],
+    "features": [
+     {
+      "id": "visceral_fat",
+      "quote": "Differenzierte Fettmasse (Fat Mass): Präzise Messung des prozentualen und absoluten Fettgehalts sowie Quantifizierung des viszeralen Fettgewebes (VAT), einem maßgeblichen Parameter für Stoffwechsel- und Herz-Kreislauf-Risiken.",
+      "url": "https://www.radiologie-zentrum-hameln.de/leistungen/ganzkoerperanalyse.htm",
+      "words": [
+       "viszeralen Fettgewebes"
+      ]
+     },
+     {
+      "id": "segmental",
+      "quote": "Muskelmasse und fettfreies Gewebe (Lean Soft Tissue Mass): Quantifizierung der Skelettmuskulatur an Armen, Beinen und Rumpf",
+      "url": "https://www.radiologie-zentrum-hameln.de/leistungen/ganzkoerperanalyse.htm",
+      "words": [
+       "Armen, Beinen und Rumpf"
+      ]
+     },
+     {
+      "id": "bone_density",
+      "quote": "Knochenmineralgehalt (Bone Mineral Content, BMC): Erfassung der Knochenmineralisation zur Beurteilung der Knochenstabilität bei hoher mechanischer Trainingsbelastung.",
+      "url": "https://www.radiologie-zentrum-hameln.de/leistungen/ganzkoerperanalyse.htm",
+      "words": [
+       "Knochenmineralgehalt",
+       "Knochenmineralisation"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

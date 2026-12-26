@@ -1,0 +1,238 @@
+{
+ "site": "ivilounge.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.4136,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "ivilounge",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "It sells a body composition analysis (muscle, fat, water) for CHF 150, but the texts never say which device or method is used."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The blood analysis can be booked directly in the calendar without a referral or check-up, has a public service fee of CHF 150, and the blood is drawn at Dufourstrasse 90."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Muscle, fat and water instead of one number on a scale.",
+    "url": "https://www.ivilounge.ch/services/diagnostics/",
+    "words": [
+     "Muscle",
+     "fat"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "No. You can book a consultation, a check-up or a single investigation directly.",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "CHF 150 für die Analyse der Körperzusammensetzung, mit kurzer Besprechung mit dem Arzt",
+     "en": "CHF 150 for the body composition analysis, including a short talk with the doctor",
+     "vi": "150 CHF cho phân tích thành phần cơ thể, gồm một buổi trao đổi ngắn với bác sĩ"
+    },
+    "price_from": 150,
+    "status_reason": {
+     "de": "Es ist offen, ob mit DEXA oder mit einem anderen Gerät gemessen wird.",
+     "en": "It is not clear whether the measurement is done with DEXA or with another device.",
+     "vi": "Chưa rõ việc đo được thực hiện bằng DEXA hay bằng thiết bị khác."
+    },
+    "hint": {
+     "de": "Vorher fragen, mit welchem Gerät gemessen wird. Auch Wasser wird gemessen, das kann auf eine andere Methode als DEXA hinweisen.",
+     "en": "Ask first which device is used. Water is measured too, which can point to a method other than DEXA.",
+     "vi": "Nên hỏi trước thiết bị đo là loại nào. Lượng nước cũng được đo, điều này có thể cho thấy một phương pháp khác DEXA."
+    },
+    "locations": [
+     {
+      "name": "ivilounge",
+      "street": "Dufourstrasse 90",
+      "postcode": "8008",
+      "city": "Zürich",
+      "phone": "+41 44 383 12 34"
+     }
+    ],
+    "features": [
+     {
+      "id": "segmental",
+      "quote": "Segmental analysis",
+      "url": "https://www.ivilounge.ch/services/diagnostics/",
+      "words": [
+       "Segmental analysis"
+      ]
+     },
+     {
+      "id": "result_explained",
+      "quote": "inklusive kurzer Besprechung mit dem Arzt CHF 150",
+      "url": "https://www.ivilounge.ch/de/prices/",
+      "words": [
+       "Besprechung mit dem Arzt"
+      ]
+     }
+    ]
+   },
+   {
+    "category": "blood",
+    "quote": "Buchen Sie die Blutanalyse direkt im Kalender, oder fragen Sie uns, welche Untersuchung Ihre Frage beantwortet.",
+    "url": "https://www.ivilounge.ch/de/services/diagnostics/",
+    "words": [
+     "Blutanalyse direkt im Kalender"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Nein. Sie können eine Konsultation, einen Check-up oder eine Einzeluntersuchung direkt buchen.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "CHF 150 Servicepauschale für die Blutanalyse, ohne Laborkosten. Hormonanalyse ab CHF 290 (Richtwert).",
+     "en": "CHF 150 service fee for the blood analysis, without laboratory costs. Hormone test from CHF 290 (guide price).",
+     "vi": "Phí dịch vụ 150 CHF cho xét nghiệm máu, chưa gồm chi phí phòng thí nghiệm. Xét nghiệm hormone từ 290 CHF (giá tham khảo)."
+    },
+    "price_from": 150,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Vorher nach den Laborkosten fragen, die Krankenkasse zahlt sie nur bei medizinischem Grund. Auch fragen, ob die Besprechung der Ergebnisse extra kostet.",
+     "en": "Ask first about the laboratory costs, as health insurance only pays them for a medical reason. Also ask whether the talk about the results costs extra.",
+     "vi": "Nên hỏi trước về chi phí phòng thí nghiệm, vì bảo hiểm chỉ trả khi có lý do y tế. Cũng nên hỏi buổi giải thích kết quả có tính thêm tiền không."
+    },
+    "locations": [
+     {
+      "name": "ivilounge",
+      "street": "Dufourstrasse 90",
+      "postcode": "8008",
+      "city": "Zürich",
+      "phone": "+41 44 383 12 34"
+     },
+     {
+      "name": "ivilounge – E-Pulsive Health Club Küsnacht",
+      "street": "Kohlrainstrasse 6b",
+      "postcode": "8700",
+      "city": "Küsnacht",
+      "phone": "+41 44 383 12 34"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Blutbild und Entzündungswerte",
+      "url": "https://www.ivilounge.ch/de/services/diagnostics/",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Blutzucker und HbA1c",
+      "url": "https://www.ivilounge.ch/de/services/diagnostics/",
+      "words": [
+       "Blutzucker",
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Leber-, Nieren- und Fettwerte",
+      "url": "https://www.ivilounge.ch/de/services/diagnostics/",
+      "words": [
+       "Fettwerte"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leber-, Nieren- und Fettwerte",
+      "url": "https://www.ivilounge.ch/de/services/diagnostics/",
+      "words": [
+       "Leber-"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Leber-, Nieren- und Fettwerte",
+      "url": "https://www.ivilounge.ch/de/services/diagnostics/",
+      "words": [
+       "Nieren-"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüsenfunktion",
+      "url": "https://www.ivilounge.ch/de/services/diagnostics/",
+      "words": [
+       "Schilddrüsenfunktion"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Nährstoff- und Mikronährstoffdiagnostik: Vitamin D, B12, Folsäure, Zink, Magnesium",
+      "url": "https://www.ivilounge.ch/de/services/diagnostics/",
+      "words": [
+       "Vitamin D",
+       "Zink",
+       "Magnesium"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Eisen und Ferritin",
+      "url": "https://www.ivilounge.ch/de/services/diagnostics/",
+      "words": [
+       "Eisen",
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Geschlechtshormone",
+      "url": "https://www.ivilounge.ch/de/services/diagnostics/",
+      "words": [
+       "Geschlechtshormone"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Kardiovaskuläres Risiko, berechnet aus Ihren eigenen Werten",
+      "url": "https://www.ivilounge.ch/de/services/diagnostics/",
+      "words": [
+       "Kardiovaskuläres Risiko"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Nahrungsmittelunverträglichkeiten und Allergien",
+      "url": "https://www.ivilounge.ch/de/services/diagnostics/",
+      "words": [
+       "Allergien"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Umfassende Blutanalyse Servicepauschale · das Labor über die Krankenkasse CHF 150",
+      "url": "https://www.ivilounge.ch/de/prices/",
+      "words": [
+       "Blutanalyse",
+       "CHF 150"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Unser Arzt liest Ihre Ergebnisse gegen Ihre Vorgeschichte und gegeneinander.",
+      "url": "https://www.ivilounge.ch/de/services/diagnostics/",
+      "words": [
+       "Unser Arzt liest Ihre Ergebnisse"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

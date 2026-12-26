@@ -1,0 +1,232 @@
+{
+ "site": "meindirektlabor.de",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.8983,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Mein Direktlabor",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts only describe laboratory tests; no DEXA scan or body composition measurement is mentioned."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The lab sells single blood values and test packages directly to self-payers with public prices, optional medical advice and blood draws at known Berlin addresses."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Unser Medizinisches Fachpersonal führt in unserem Labor, am Siemensdamm 50 in Berlin Spandau, für Sie Blutentnahmen durch und analysiert schnell und unkompliziert Ihre Blutwerte.",
+    "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-spandau/",
+    "words": [
+     "Blutentnahmen",
+     "Blutwerte"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Einzelne Werte ab 2,01 €, zum Beispiel großes Blutbild 5,36 € und TSH 16,76 €. Dazu kommen ab 4,20 € für die Blutentnahme und eventuell Auslagen.",
+     "en": "Single values from €2.01, for example full blood count €5.36 and TSH €16.76. The blood draw costs from €4.20 extra, and there may be other expenses.",
+     "vi": "Từng chỉ số từ 2,01 €, ví dụ công thức máu toàn phần 5,36 € và TSH 16,76 €. Cộng thêm phí lấy máu từ 4,20 € và có thể có chi phí phát sinh khác."
+    },
+    "price_from": 2.01,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "In Tiergarten nur mit Termin. In Marzahn, Tiergarten und Spandau ist ein gültiger Ausweis nötig, Tests und Preise können je nach Standort anders sein.",
+     "en": "In Tiergarten by appointment only. A valid ID is needed in Marzahn, Tiergarten and Spandau, and tests and prices can differ by location.",
+     "vi": "Ở Tiergarten chỉ nhận khách có hẹn trước. Ở Marzahn, Tiergarten và Spandau cần giấy tờ tùy thân còn hiệu lực, xét nghiệm và giá có thể khác nhau tùy địa điểm."
+    },
+    "locations": [
+     {
+      "name": "Mein Direktlabor - Bioscientia Berlin-Tiergarten",
+      "street": "Lützowstr. 24-26",
+      "postcode": "10785",
+      "city": "Berlin",
+      "phone": "+49 (030) 485 261 - 36"
+     },
+     {
+      "name": "Mein Direktlabor - Bioscientia Berlin-Marzahn",
+      "street": "Mehrower Allee 22",
+      "postcode": "12687",
+      "city": "Berlin",
+      "phone": "+49 (030) 485 26 - 128"
+     },
+     {
+      "name": "Mein Direktlabor - Bioscientia Berlin-Spandau",
+      "street": "Siemensdamm 50",
+      "postcode": "13629",
+      "city": "Berlin",
+      "phone": "+49 (030) 485 26 208"
+     },
+     {
+      "name": "Mein Direktlabor - Labor 28",
+      "street": "Mecklenburgische Straße 28",
+      "postcode": "14197",
+      "city": "Berlin",
+      "phone": "+49 (30) 820 93 - 0"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Blutbild (groß)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "HbA1c",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Cholesterin, gesamt",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leberwerte (GOT, GPT, gamma-GT)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "Leberwerte"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Unser Basis-Check gibt an, ob Blutbild, Funktion von Leber und Nieren, sowie Stoffwechsel in Ordnung sind.",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "Nieren"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Thyreotropin (TSH)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamin D3 (25-OH)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "Vitamin D3"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Ferritin",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Testosteron, gesamt",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "Testosteron"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Herz-Kreislauf-Check",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "Herz-Kreislauf-Check"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Sport-Check-Up",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "Sport-Check-Up"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Allergie-Bluttest",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "Allergie-Bluttest"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Glutenunverträglichkeit Test",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "Glutenunverträglichkeit"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "HIV (Screening)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "HIV"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "PSA",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Preisliste aller Leistungen",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "Preisliste"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Zum Befundabruf",
+      "url": "https://www.meindirektlabor.de/standorte/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "Befundabruf"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Wir empfehlen Ihnen zusätzlich eine individuelle und persönliche Beratung durch einen unserer Ärzte.",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/bioscientia-berlin-tiergarten/",
+      "words": [
+       "Beratung",
+       "Ärzte"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

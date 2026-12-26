@@ -1,0 +1,90 @@
+{
+ "site": "diagnostikum.at",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.3049,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Diagnosezentrum Meidling (Diagnostikum)",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The website offers a DEXA scan of body fat and muscle at the Meidling location, but says nothing about self-payers, a private service or a price for it."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "It is a radiology centre and its website lists no blood tests; two vague reviews mentioning a lab do not describe a self-paid test without a referral."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Mit dem DEXA Scan ermitteln wir die exakte Zusammensetzung Ihres Körpers als Grundlage für das passende Training, die richtige Diät und Ihre Gesundheit.",
+    "url": "https://diagnostikum.at/de/locations/diagnosezentrum-meidling/",
+    "words": [
+     "DEXA Scan",
+     "Zusammensetzung Ihres Körpers"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Auf der Website steht nicht, ob man die Fettmessung selbst bezahlen kann und was sie kostet.",
+     "en": "The website does not say whether people can pay for the body fat scan themselves or what it costs.",
+     "vi": "Trang web không ghi có thể tự trả tiền cho việc đo mỡ cơ thể hay không và giá là bao nhiêu."
+    },
+    "hint": {
+     "de": "Vorher nach dem Preis fragen und ob eine Überweisung nötig ist. Bei der Buchung sagen, dass es um die Fettmessung geht, nicht nur um die Knochendichte.",
+     "en": "Ask about the price first and whether a referral is needed. When booking, say that it is for the body fat scan, not only for bone density.",
+     "vi": "Nên hỏi trước về giá và có cần giấy chuyển của bác sĩ không. Khi đặt lịch, nên nói rõ là muốn đo mỡ cơ thể, không chỉ đo mật độ xương."
+    },
+    "locations": [
+     {
+      "name": "Diagnosezentrum Meidling",
+      "street": "Meidlinger Hauptstraße 7-9",
+      "postcode": "1120",
+      "city": "Wien",
+      "phone": "+43 1 81 333 81"
+     }
+    ],
+    "features": [
+     {
+      "id": "visceral_fat",
+      "quote": "Nicht nur der Körper als Ganzes, sondern auch einzelne Bereiche, wie zum Beispiel das mit hohem Risikofaktor assoziierte Bauchfett, werden dabei unter die Lupe genommen.",
+      "url": "https://diagnostikum.at/de/service/dexamessung/",
+      "words": [
+       "Bauchfett"
+      ]
+     },
+     {
+      "id": "segmental",
+      "quote": "Nicht nur der Körper als Ganzes, sondern auch einzelne Bereiche, wie zum Beispiel das mit hohem Risikofaktor assoziierte Bauchfett, werden dabei unter die Lupe genommen.",
+      "url": "https://diagnostikum.at/de/service/dexamessung/",
+      "words": [
+       "einzelne Bereiche"
+      ]
+     },
+     {
+      "id": "bone_density",
+      "quote": "Es kann das Volumen von Knochendichte, Muskelmasse und Fett unterscheiden und messen.",
+      "url": "https://diagnostikum.at/de/service/dexamessung/",
+      "words": [
+       "Knochendichte"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "site": "labordiagnostik-wien10.at",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1698,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Labordiagnostik Wien 10",
+  "dexa": {
+   "status": "no",
+   "reason": "This is a medical laboratory group and nothing in the texts mentions a DEXA scan or body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The FAQ says people can come without a referral as private patients and pay for the test themselves, with the blood taken at the three partner labs in Vienna."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Alternativ können Sie ohne Zuweisungsschein als Privatpatient kommen, die Kosten der Untersuchung müssen Sie dann privat tragen.",
+    "url": "https://www.labordiagnostik-wien10.at/faqs/",
+    "words": [
+     "ohne Zuweisungsschein",
+     "als Privatpatient",
+     "privat tragen"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Alternativ können Sie ohne Zuweisungsschein als Privatpatient kommen, die Kosten der Untersuchung müssen Sie dann privat tragen.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Die Blutabnahme ist nur in den drei Partnerlabors möglich, nicht im Großlabor. Vorher nach dem Preis fragen und beim Labor Vidotto auch nach der Hausnummer, denn die Website nennt 350 und 372.",
+     "en": "Blood is only taken at the three partner labs, not at the large central lab. Ask for the price first, and at Labor Vidotto also for the house number, as the website gives both 350 and 372.",
+     "vi": "Chỉ lấy máu tại ba phòng xét nghiệm đối tác, không lấy tại phòng xét nghiệm trung tâm lớn. Nên hỏi giá trước, và với Labor Vidotto nên hỏi cả số nhà vì trang web ghi cả 350 và 372."
+    },
+    "locations": [
+     {
+      "name": "Labordiagnostik Wien 10 – Labor Mustafa",
+      "street": "Ziehrerplatz 9",
+      "postcode": "1030",
+      "city": "Wien",
+      "phone": "+43 1 713 91 88"
+     },
+     {
+      "name": "Labordiagnostik Wien 10 – Zentrallabor Favoriten",
+      "street": "Davidgasse 87-89/2/4",
+      "postcode": "1100",
+      "city": "Wien",
+      "phone": "+43 1 22 66 44 00"
+     },
+     {
+      "name": "Labordiagnostik Wien 10 – Labor Vidotto",
+      "street": "Breitenfurter Straße 372",
+      "postcode": "1230",
+      "city": "Wien",
+      "phone": "+43 1 869 13 76"
+     }
+    ],
+    "features": [
+     {
+      "id": "no_appointment",
+      "quote": "Für die meisten Leistungen brauchen Sie keinen Termin.",
+      "url": "https://www.labordiagnostik-wien10.at/faqs/",
+      "words": [
+       "keinen Termin"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Auch online ist Ihr Befund unter onlinebefunde.com abrufbar, wenn Sie sich zuvor persönlich im bei Ihrem Partnerlabor registrieren und freischalten haben lassen.",
+      "url": "https://www.labordiagnostik-wien10.at/faqs/",
+      "words": [
+       "online",
+       "Befund",
+       "abrufbar"
+      ]
+     },
+     {
+      "id": "blood_count",
+      "quote": "Die Zellen des venösen Blutes werden in Durchflusszytometern gezählt und in Gruppen eingeteilt.",
+      "url": "https://www.labordiagnostik-wien10.at/leistungen/",
+      "words": [
+       "Zellen des venösen Blutes",
+       "gezählt"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Hormone, Tumormarker und Vitamine",
+      "url": "https://www.labordiagnostik-wien10.at/leistungen/",
+      "words": [
+       "Hormone"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Hormone, Tumormarker und Vitamine",
+      "url": "https://www.labordiagnostik-wien10.at/leistungen/",
+      "words": [
+       "Vitamine"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Allergologie",
+      "url": "https://www.labordiagnostik-wien10.at/leistungen/",
+      "words": [
+       "Allergologie"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "HIV-Tests",
+      "url": "https://www.labordiagnostik-wien10.at/leistungen/",
+      "words": [
+       "HIV-Tests"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

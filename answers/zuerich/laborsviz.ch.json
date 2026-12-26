@@ -1,0 +1,213 @@
+{
+ "site": "laborsviz.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.513,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Labor sviz. AG",
+  "dexa": {
+   "status": "no",
+   "reason": "The provider is a medical laboratory and the texts mention no DEXA or body composition scan."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Self-payers can book blood test profiles or single values without a doctor's order, with public prices and the blood draw at Seidengasse 17 in Zurich."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Lassen Sie Ihre Laborwerte unkompliziert und ohne ärztliche Verordnung bestimmen.",
+    "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+    "words": [
+     "Laborwerte",
+     "ohne ärztliche Verordnung"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Lassen Sie Ihre Laborwerte unkompliziert und ohne ärztliche Verordnung bestimmen.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Profile ab CHF 47.25 (Prostata Check), Allgemeiner Check-up CHF 192.40, inklusive Blutentnahme, Auftragstaxe und MwSt.",
+     "en": "Profiles from CHF 47.25 (prostate check), general check-up CHF 192.40, including blood draw, order fee and VAT.",
+     "vi": "Gói xét nghiệm từ CHF 47.25 (kiểm tra tuyến tiền liệt), gói kiểm tra tổng quát CHF 192.40, đã gồm lấy máu, phí xử lý đơn và thuế VAT."
+    },
+    "price_from": 47.25,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Termin nötig, in Zürich nur Dienstag und Freitag von 7 bis 13 Uhr. Das Labor selbst bespricht die Resultate nicht ärztlich, und für einige Profile muss man nüchtern sein.",
+     "en": "Appointment needed, in Zurich only Tuesday and Friday from 7 am to 1 pm. The lab itself gives no medical advice on the results, and some profiles require fasting.",
+     "vi": "Cần đặt lịch hẹn, tại Zurich chỉ có thứ Ba và thứ Sáu từ 7 đến 13 giờ. Phòng xét nghiệm không tư vấn y khoa về kết quả, và một số gói cần nhịn ăn trước."
+    },
+    "locations": [
+     {
+      "name": "Labor sviz. AG, Blutentnahme Zürich",
+      "street": "Seidengasse 17",
+      "postcode": "8001",
+      "city": "Zürich",
+      "phone": "+41 41 552 55 15"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Laboranalysen: Aktives Vitamin B12, CRP, Ferritin, Folsäure und kleines Blutbild",
+      "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+      "words": [
+       "kleines Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Laboranalysen: Cystatin C und eGFR, Glucose nüchtern, HbA1c, HOMA-Index, Insulin",
+      "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+      "words": [
+       "Glucose nüchtern",
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Laboranalysen: Cholesterin, HDL-Cholesterin, LDL-Cholesterin, Lipoprotein(a), Non-HDL-Cholesterin, Triglyceride",
+      "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+      "words": [
+       "Cholesterin",
+       "HDL-Cholesterin",
+       "LDL-Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Zur Überprüfung der Leber- und Bauchspeicheldrüsefunktion",
+      "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Zur frühzeitigen Erkennung von Nierenfunktionsstörungen",
+      "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+      "words": [
+       "Nierenfunktionsstörungen"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Laboranalysen: fT3, fT4 und TSH",
+      "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+      "words": [
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Zur Überprüfung der wichtigsten Vitamine und Mikronährstoffe",
+      "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+      "words": [
+       "Vitamine",
+       "Mikronährstoffe"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Laboranalysen: Aktives Vitamin B12, CRP, Ferritin, Folsäure und kleines Blutbild",
+      "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Laboranalysen: Anti-Müllerhormon, Estradiol, FSH, LH und Progesteron",
+      "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+      "words": [
+       "Estradiol",
+       "FSH",
+       "Progesteron"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Lipide & Arteriosklerose : Apolipoprotein A1, Apolipoprotein B, Cholesterin, hoch-sensitives Troponin I, HDL-Cholesterin, LDL-Cholesterin, Lipoprotein(a), Non-HDL-Cholesterin, NT-proBNP, Triglyceride",
+      "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+      "words": [
+       "Arteriosklerose",
+       "Troponin I",
+       "NT-proBNP"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Zur Kontrolle von Leistungs- und Regenerationsparametern – speziell für Sportlerinnen",
+      "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+      "words": [
+       "Leistungs- und Regenerationsparametern",
+       "Sportlerinnen"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Zur Abklärung einer Allergie",
+      "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+      "words": [
+       "Allergie"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Bei Verdacht auf Glutenunverträglichkeit",
+      "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+      "words": [
+       "Glutenunverträglichkeit"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "Laboranalysen: Aktives Vitamin B12, CMV IgG und IgM, CRP, Ferritin, Folsäure, fT3, fT4, Glucose, HbA1c, HIV Screen, kleines Blutbild, Rubella IgG, Toxoplasmose IgG und TSH",
+      "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+      "words": [
+       "HIV Screen"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "Laboranalysen: PSA total, PSA frei und fPSA/tPSA-Ratio",
+      "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+      "words": [
+       "PSA total",
+       "PSA frei"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Preis: CHF 192.40 inkl. Probenentnahme, Auftragstaxe und MwSt.",
+      "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+      "words": [
+       "Preis: CHF 192.40"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Sie erhalten Ihren Laborbefund per geschützter E-Mail.",
+      "url": "https://www.laborsviz.ch/de/fuer-selbstzahler-zurich",
+      "words": [
+       "Laborbefund",
+       "per geschützter E-Mail"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

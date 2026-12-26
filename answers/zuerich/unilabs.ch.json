@@ -1,0 +1,75 @@
+{
+ "site": "unilabs.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.3408,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Unilabs",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts mention radiology in general but no DEXA scan and no body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Selected health checks can be ordered without a prescription and self-paid at a Unilabs blood collection centre, and Dübendorf is named as such a centre with a known address."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Ausgewählte Gesundheitschecks können Sie auch ohne ärztliche Verordnung selbst veranlassen — online oder in einem Unilabs Blutentnahmezentrum.",
+    "url": "https://unilabs.ch/de/patienten",
+    "words": [
+     "Gesundheitschecks",
+     "ohne ärztliche Verordnung selbst veranlassen",
+     "Blutentnahmezentrum"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Ausgewählte Gesundheitschecks können Sie auch ohne ärztliche Verordnung selbst veranlassen — online oder in einem Unilabs Blutentnahmezentrum.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "In Dübendorf ist immer ein Termin nötig. Vorher fragen, welche Tests ohne Verordnung möglich sind und was sie kosten.",
+     "en": "An appointment is always needed in Dübendorf. Ask first which tests are possible without a prescription and what they cost.",
+     "vi": "Ở Dübendorf luôn cần đặt lịch hẹn trước. Nên hỏi trước những xét nghiệm nào làm được mà không cần chỉ định của bác sĩ và giá bao nhiêu."
+    },
+    "locations": [
+     {
+      "name": "Unilabs Dübendorf",
+      "street": "Ringstrasse 12",
+      "postcode": "8600",
+      "city": "Dübendorf",
+      "phone": "+41 58 864 58 58"
+     }
+    ],
+    "features": [
+     {
+      "id": "result_online",
+      "quote": "Über den sicheren Link können Sie Ihre Identität bestätigen und Ihre verfügbaren Dokumente online ansehen.",
+      "url": "https://unilabs.ch/de/patienten",
+      "words": [
+       "Dokumente online ansehen"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

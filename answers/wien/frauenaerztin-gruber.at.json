@@ -1,0 +1,66 @@
+{
+ "site": "frauenaerztin-gruber.at",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.3098,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Univ. Prof. Dr. Doris Maria Gruber",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The practice explains the DEXA measurement of fat and muscle in its medical guide, but does not say whether it does the scan itself or whether people can pay for it privately."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "The texts only mention a hormone blood test as part of the doctor's work-up of complaints, not a blood test that people can order on their own."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Seit Einführung der Dual Energy X-ray Absorptiometrie (DEXA) ist es möglich die Fettmenge, Muskel- und Knochenmasse quantitativ zu erfassen.",
+    "url": "https://www.frauenaerztin-gruber.at/de/medizinischer-ratgeber/fettvermessung.html",
+    "words": [
+     "DEXA",
+     "Fettmenge",
+     "Muskel- und Knochenmasse"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Die Website erklärt die DEXA-Fettmessung, sagt aber nicht, ob die Ordination sie selbst macht.",
+     "en": "The website explains the DEXA fat measurement, but does not say whether the practice does it itself.",
+     "vi": "Trang web giải thích về đo mỡ bằng DEXA, nhưng không nói phòng khám có tự thực hiện hay không."
+    },
+    "hint": {
+     "de": "Vorher anrufen und fragen, ob die Messung in der Ordination gemacht wird und was sie kostet. Es ist eine Praxis für Frauenheilkunde.",
+     "en": "Call first to ask whether the scan is done at the practice and what it costs. It is a gynaecology practice.",
+     "vi": "Nên gọi trước để hỏi phòng khám có thực hiện phép đo này không và giá bao nhiêu. Đây là phòng khám phụ khoa."
+    },
+    "locations": [
+     {
+      "name": "Univ. Prof. Dr. Doris Maria Gruber",
+      "street": "Lainzerstraße 147 / Stiege 1 / Top 4",
+      "postcode": "1130",
+      "city": "Wien",
+      "phone": "+43 1 544 92 02"
+     }
+    ],
+    "features": []
+   }
+  ]
+ }
+}

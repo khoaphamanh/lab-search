@@ -1,0 +1,82 @@
+{
+ "site": "viollier.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.2144,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Viollier Zürich AG",
+  "dexa": {
+   "status": "no",
+   "reason": "Nothing in the texts mentions a DEXA scan or a body composition measurement."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "People can order analyses themselves without a doctor's appointment and have the sample taken at a collection centre, but self-payment is not stated and the app needs a one-time release by a doctor."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Verordnen Sie Ihre gewünschten Analysen selbst.",
+    "url": "https://www.viollier.ch/de/patienten/my-viollier",
+    "words": [
+     "Verordnen",
+     "Analysen selbst"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "no",
+    "referral_quote": "Verordnen Sie Ihre gewünschten Analysen selbst.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es steht nicht da, ob und zu welchem Preis die selbst bestellten Analysen privat bezahlt werden, und für die App braucht es einmal die Freigabe durch einen Arzt.",
+     "en": "It is not stated whether and at what price self-ordered tests are paid privately, and the app needs a one-time release by a doctor.",
+     "vi": "Không ghi rõ xét nghiệm tự đặt có được tự trả tiền hay không và giá bao nhiêu, và ứng dụng cần được bác sĩ kích hoạt một lần."
+    },
+    "hint": {
+     "de": "Vorher nach dem Preis und nach der Freigabe für die My Viollier App fragen. An der Hardturmstrasse braucht es einen Termin für die Blutentnahme.",
+     "en": "Ask first about the price and the release for the My Viollier app. At Hardturmstrasse, an appointment is needed for the blood draw.",
+     "vi": "Nên hỏi trước về giá và việc kích hoạt ứng dụng My Viollier. Tại Hardturmstrasse cần đặt hẹn để lấy máu."
+    },
+    "locations": [
+     {
+      "name": "Viollier Zürich AG",
+      "street": "Hardturmstrasse 133",
+      "postcode": "8005",
+      "city": "Zürich",
+      "phone": "+41 848 121 121"
+     },
+     {
+      "name": "Viollier, Arzthaus Zürich Enge",
+      "street": "Bederstrasse 4",
+      "postcode": "8002",
+      "city": "Zürich",
+      "phone": "+41 848 121 121"
+     }
+    ],
+    "features": [
+     {
+      "id": "result_online",
+      "quote": "Die Resultate stehen anschliessend direkt in der My Viollier App zur Verfügung.",
+      "url": "https://www.viollier.ch/de/patienten/my-viollier",
+      "words": [
+       "Resultate",
+       "My Viollier App"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

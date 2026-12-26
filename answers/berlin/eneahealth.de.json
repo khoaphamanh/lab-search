@@ -1,0 +1,109 @@
+{
+ "site": "eneahealth.de",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1905,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "ENEA HEALTH",
+  "dexa": {
+   "status": "no",
+   "reason": "Body composition is measured only with BIA and skinfold calipers; no DEXA device is mentioned."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Single blood tests and a five-marker package are sold at public prices to anyone who books, with the blood taken at Friedrichstr. 119 in Berlin and no doctor involved."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Labordiagnostik mit Blutentnahme ohne Beratung | 15 min",
+    "url": "https://eneahealth.de/ueber-uns/preise/",
+    "words": [
+     "Labordiagnostik mit Blutentnahme",
+     "ohne Beratung"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Schnelltests aus der Fingerkuppe: hsCRP 20 €, Ferritin, TSH oder HbA1c je 25 €, Vitamin D 30 €, alle 5 Werte zusammen 120 €. Blutentnahme aus der Vene ohne Beratung: 15 €, mit Vorabbesprechung 50 €.",
+     "en": "Finger-prick quick tests: hsCRP €20, ferritin, TSH or HbA1c €25 each, vitamin D €30, all 5 values together €120. Blood draw from the vein without consultation: €15, with a talk beforehand €50.",
+     "vi": "Xét nghiệm nhanh lấy máu đầu ngón tay: hsCRP 20 €, ferritin, TSH hoặc HbA1c mỗi loại 25 €, vitamin D 30 €, cả 5 chỉ số 120 €. Lấy máu tĩnh mạch không kèm tư vấn: 15 €, có trao đổi trước 50 €."
+    },
+    "price_from": 20,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Bei der Blutentnahme aus der Vene kann das Labor eine eigene Rechnung stellen, bei Vitamin D etwa 20 €. Vorher nach den Laborkosten fragen.",
+     "en": "For a blood draw from the vein, the lab may send a separate bill, about €20 for vitamin D. Ask about the lab costs beforehand.",
+     "vi": "Khi lấy máu tĩnh mạch, phòng xét nghiệm có thể gửi hóa đơn riêng, với vitamin D khoảng 20 €. Nên hỏi trước về chi phí xét nghiệm."
+    },
+    "locations": [
+     {
+      "name": "ENEA HEALTH",
+      "street": "Friedrichstr. 119",
+      "postcode": "10117",
+      "city": "Berlin",
+      "phone": "030 710 740 390"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_sugar",
+      "quote": "HbA1c – Langzeit-Blutzucker (Schnelltest)",
+      "url": "https://eneahealth.de/ueber-uns/preise/",
+      "words": [
+       "HbA1c",
+       "Langzeit-Blutzucker"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "TSH – Schilddrüsenwert (Schnelltest)",
+      "url": "https://eneahealth.de/ueber-uns/preise/",
+      "words": [
+       "TSH",
+       "Schilddrüsenwert"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamin-D-Messung (Schnelltest)",
+      "url": "https://eneahealth.de/ueber-uns/preise/",
+      "words": [
+       "Vitamin-D-Messung"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Ferritin – Eisenspeicherwert (Schnelltest)",
+      "url": "https://eneahealth.de/ueber-uns/preise/",
+      "words": [
+       "Ferritin",
+       "Eisenspeicherwert"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Lasse deinen Vitamin-D-Status schnell und unkompliziert für 30€ bei uns messen und erhalte bereits nach 15 Minuten dein Ergebnis sowie eine individuelle Dosierungsempfehlung.",
+      "url": "https://eneahealth.de/longevity-berlin/labordiagnostik/vitamin-d-bluttest/",
+      "words": [
+       "für 30€"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

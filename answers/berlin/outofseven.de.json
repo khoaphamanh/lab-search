@@ -1,0 +1,142 @@
+{
+ "site": "outofseven.de",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.7169,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Out of Seven",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts mention no DEXA scan and no body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Blood test packages are booked directly without a referral, paid privately, and the blood is taken at the practice at Sonnenallee 90."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Blut- und Stuhldiagnostik sind bei uns Selbstzahlerleistungen, die du direkt buchst — ohne Überweisung, ohne Rezept.",
+    "url": "https://outofseven.de/leistungen/blutdiagnostik-grosser-gesundheitscheck-berlin/",
+    "words": [
+     "Selbstzahlerleistungen",
+     "direkt buchst",
+     "ohne Überweisung"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Blut- und Stuhldiagnostik sind bei uns Selbstzahlerleistungen, die du direkt buchst — ohne Überweisung, ohne Rezept.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Vier Pakete von 224 € bis 464 €. Großer Gesundheitscheck: 384 € mit Vorgespräch, Blutabnahme, Labor, Besprechung und Therapieplan.",
+     "en": "Four packages from €224 to €464. Large health check: €384 including first talk, blood draw, lab, discussion of the results and therapy plan.",
+     "vi": "Bốn gói từ 224 € đến 464 €. Gói kiểm tra sức khỏe lớn: 384 €, gồm trao đổi ban đầu, lấy máu, xét nghiệm, giải thích kết quả và kế hoạch điều trị."
+    },
+    "price_from": 224,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "In der Regel nüchtern kommen: 8 bis 12 Stunden nichts essen, Wasser ist erlaubt. Die Praxis arbeitet mit Heilpraktikern und ersetzt keine Untersuchung beim Arzt.",
+     "en": "Usually come fasting: no food for 8 to 12 hours, water is allowed. The practice works with alternative practitioners (Heilpraktiker) and does not replace a check by a doctor.",
+     "vi": "Thường cần nhịn ăn 8 đến 12 tiếng trước khi lấy máu, được uống nước. Phòng khám làm việc với Heilpraktiker (người chữa bệnh không phải bác sĩ) và không thay thế việc khám bác sĩ."
+    },
+    "locations": [
+     {
+      "name": "Out of Seven",
+      "street": "Sonnenallee 90",
+      "postcode": "12045",
+      "city": "Berlin",
+      "phone": "030 40 36 38 25"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Großes Blutbild. Rote und weiße Blutkörperchen, Blutplättchen — die Grundlage.",
+      "url": "https://outofseven.de/leistungen/blutdiagnostik-grosser-gesundheitscheck-berlin/",
+      "words": [
+       "Großes Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Stoffwechselwerte. Zucker- und Fettstoffwechsel.",
+      "url": "https://outofseven.de/leistungen/blutdiagnostik-grosser-gesundheitscheck-berlin/",
+      "words": [
+       "Zucker-"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Stoffwechselwerte. Zucker- und Fettstoffwechsel.",
+      "url": "https://outofseven.de/leistungen/blutdiagnostik-grosser-gesundheitscheck-berlin/",
+      "words": [
+       "Fettstoffwechsel"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Nierenfunktion. Wie gut die Niere filtert.",
+      "url": "https://outofseven.de/leistungen/blutdiagnostik-grosser-gesundheitscheck-berlin/",
+      "words": [
+       "Nierenfunktion"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüse. Der Taktgeber für Energie, Gewicht, Temperatur.",
+      "url": "https://outofseven.de/leistungen/blutdiagnostik-grosser-gesundheitscheck-berlin/",
+      "words": [
+       "Schilddrüse"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamin D3, B12 und Folsäure. Die drei, die im Berliner Winter am häufigsten auffallen.",
+      "url": "https://outofseven.de/leistungen/blutdiagnostik-grosser-gesundheitscheck-berlin/",
+      "words": [
+       "Vitamin D3",
+       "B12",
+       "Folsäure"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Eisenstatus. Nicht nur Hämoglobin, sondern der Speicher — der fällt zuerst.",
+      "url": "https://outofseven.de/leistungen/blutdiagnostik-grosser-gesundheitscheck-berlin/",
+      "words": [
+       "Eisenstatus",
+       "Speicher"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Erweiterte Werte inklusive Stoffwechsel und Hormonen",
+      "url": "https://outofseven.de/preise/",
+      "words": [
+       "Hormonen"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Blutdiagnostik in Berlin-Neukölln: vier Pakete ab 224 €, inklusive Befundbesprechung und Therapieplan.",
+      "url": "https://outofseven.de/leistungen/",
+      "words": [
+       "ab 224 €"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

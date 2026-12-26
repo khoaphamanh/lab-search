@@ -1,0 +1,189 @@
+{
+ "site": "vivatura.care",
+ "region": "muenchen",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "7b33514bd702",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.7879,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "vivatura",
+  "dexa": {
+   "status": "no",
+   "reason": "Nothing in the texts mentions a DEXA scan or any body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "People choose and pay for blood tests online themselves, with public prices, and the venous blood draw is done at Burgstraße 8 in Munich."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Professionelle venöse Blutentnahme durch medizinisches Fachpersonal an unseren Abnahmestationen. Wähle Deinen Standort und buche online einen Termin.",
+    "url": "https://www.vivatura.care/bluttest/muenchen",
+    "words": [
+     "venöse Blutentnahme",
+     "an unseren Abnahmestationen",
+     "buche online einen Termin"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Einzelne Laborwerte ab 20,50 €, Blutbild und Basischecks ab 27,50 €. Der Basispreis für die Blutabnahme ist enthalten.",
+     "en": "Single lab values from €20.50, blood count and basic checks from €27.50. The base price for the blood draw is included.",
+     "vi": "Xét nghiệm từng chỉ số từ 20,50 €, công thức máu và gói kiểm tra cơ bản từ 27,50 €. Đã bao gồm giá cơ bản cho việc lấy máu."
+    },
+    "price_from": 20.5,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Nur mit Online-Termin. Einen Lichtbildausweis mitbringen und vorher prüfen, ob der Test nüchtern gemacht werden muss.",
+     "en": "Only with an appointment booked online. Bring a photo ID and check first if the test requires fasting.",
+     "vi": "Chỉ nhận khi đã đặt lịch hẹn trực tuyến. Cần mang theo giấy tờ tùy thân có ảnh và kiểm tra trước xem xét nghiệm có cần nhịn ăn không."
+    },
+    "locations": [
+     {
+      "name": "vivatura München",
+      "street": "Burgstraße 8",
+      "postcode": "80331",
+      "city": "München",
+      "phone": "+49 521 73069944"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Großes Blutbild",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Großes Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "HbA1c",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Cholesterin",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leber Basic",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Niere",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Niere"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüse",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Schilddrüse"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamine und Nährstoffe Basis",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Vitamine und Nährstoffe"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Ferritin (Eisen-Depot)",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Testosteron",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Testosteron"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Herz und Stoffwechsel Basis",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Herz und Stoffwechsel"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Sport Performance & Regeneration",
+      "url": "https://www.vivatura.care/bluttest/muenchen",
+      "words": [
+       "Sport Performance"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "HIV",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "HIV"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "PSA",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Preise inkl. gesetzlicher Mehrwertsteuer und Basispreis für die Blutentnahme.",
+      "url": "https://www.vivatura.care/bluttest/muenchen",
+      "words": [
+       "Preise",
+       "Basispreis für die Blutentnahme"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Die meisten Ergebnisse stehen innerhalb weniger Werktage in Deinem persönlichen vivatura-Konto zur Verfügung.",
+      "url": "https://www.vivatura.care/bluttest/muenchen",
+      "words": [
+       "Ergebnisse",
+       "in Deinem persönlichen vivatura-Konto"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

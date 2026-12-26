@@ -1,0 +1,65 @@
+{
+ "site": "rudolfinerhaus.at",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 1.0065,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Rudolfinerhaus Privatklinik",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts only mention bone density measurement and a DEXA device at the partner Radiologie Oberdöbling, without any fat or muscle measurement; body composition is measured with BIA."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "The private outpatient clinic offers any lab test with blood taken on site and paid by the patient, but it is not clear whether a doctor must be seen first."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "In der Privatambulanz können Sie jede Form der Labordiagnostik durchführen lassen.",
+    "url": "https://www.rudolfinerhaus.at/medizinisches-angebot/akutlabor/",
+    "words": [
+     "Privatambulanz",
+     "jede Form der Labordiagnostik"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist nicht klar, ob ein Bluttest allein möglich ist oder ob vorher ein Arztgespräch nötig ist.",
+     "en": "It is not clear whether a blood test alone is possible or whether a doctor must be seen first.",
+     "vi": "Chưa rõ có thể chỉ làm xét nghiệm máu hay phải gặp bác sĩ trước."
+    },
+    "hint": {
+     "de": "Vorher nach dem Preis fragen und ob ein Bluttest ohne Arztgespräch möglich ist. Die Ergebnisse sind in 1–2 Stunden fertig.",
+     "en": "Ask first about the price and whether a blood test is possible without seeing a doctor. The results are ready in 1–2 hours.",
+     "vi": "Nên hỏi trước về giá và liệu có thể xét nghiệm máu mà không cần gặp bác sĩ. Kết quả có sau 1–2 giờ."
+    },
+    "locations": [
+     {
+      "name": "Rudolfinerhaus Privatklinik",
+      "street": "Billrothstraße 78",
+      "postcode": "1190",
+      "city": "Wien",
+      "phone": "+43 1 360 36-4100"
+     }
+    ],
+    "features": []
+   }
+  ]
+ }
+}

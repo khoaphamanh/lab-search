@@ -1,0 +1,76 @@
+{
+ "site": "limmatradiologie.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.2533,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Limmat Radiologie",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The practice offers a DEXA body composition measurement (fat, bone and lean mass) at its own address, but the texts mention no price, self-payers or private service."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "The blood test is only offered as part of a whole-body MRI check-up, not on its own."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Unsere sogenannte DEXA-Messung … Wir können bei Ihnen ebenfalls eine reelle Messung der Körperzusammensetzung (Fettmasse / Knochenmasse / Magermasse) durchführen",
+    "url": "https://www.limmatradiologie.ch/untersuchungsangebot/",
+    "words": [
+     "DEXA-Messung",
+     "Messung der Körperzusammensetzung",
+     "Fettmasse",
+     "Magermasse"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es steht nicht auf der Website, ob man die Messung selbst bezahlen kann und was sie kostet.",
+     "en": "The website does not say whether people can pay for the scan themselves or what it costs.",
+     "vi": "Trang web không ghi rõ có thể tự trả tiền cho lần đo này hay không và giá là bao nhiêu."
+    },
+    "hint": {
+     "de": "Vorher nach dem Preis fragen und ob eine Überweisung nötig ist. Bei der Anmeldung sagen, dass die Körperzusammensetzung gemessen werden soll, nicht nur die Knochendichte.",
+     "en": "Ask about the price and whether a referral is needed first. When booking, say that body composition should be measured, not only bone density.",
+     "vi": "Nên hỏi trước về giá và có cần giấy chuyển của bác sĩ hay không. Khi đặt hẹn, cần nói rõ là muốn đo thành phần cơ thể, không chỉ đo mật độ xương."
+    },
+    "locations": [
+     {
+      "name": "Limmat Radiologie",
+      "street": "Hardturmstrasse 131",
+      "postcode": "8005",
+      "city": "Zürich",
+      "phone": "+41 44 532 12 12"
+     }
+    ],
+    "features": [
+     {
+      "id": "bone_density",
+      "quote": "Knochendichtemessung (Osteodensitometrie) sowie Ermittlung des Körperfettes",
+      "url": "https://www.limmatradiologie.ch/untersuchungsangebot/",
+      "words": [
+       "Knochendichtemessung"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

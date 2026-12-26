@@ -1,0 +1,76 @@
+{
+ "site": "doringer.at",
+ "region": "salzburg",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "5d398720446d",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.3014,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Radiologie Doringer",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The practice offers a DEXA body composition analysis (fat and muscle) in Salzburg and names a price of 60 €, but describes it as an add-on to the bone density scan, so it is open whether it can be booked alone and at what price."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "It is a radiology practice and nothing in the texts points to a self-ordered blood test."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Die DEXA-Messung bestimmt die Knochendichte mit sehr geringer Strahlendosis — zur Diagnose und Verlaufskontrolle von Osteoporose. Auf Wunsch mit Trabecular Bone Score (TBS) sowie einer Fitness-Körperanalyse (Körperfett- und Muskelanteil).",
+    "url": "https://www.doringer.at/leistungen/dexa",
+    "words": [
+     "DEXA-Messung",
+     "Fitness-Körperanalyse",
+     "Körperfett- und Muskelanteil"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "60 € für die DEXA-Messung. Unklar ist, ob die Körperanalyse im Preis enthalten ist.",
+     "en": "€60 for the DEXA scan. It is not clear whether the body analysis is included.",
+     "vi": "60 € cho lần đo DEXA. Chưa rõ giá này có gồm phân tích cơ thể hay không."
+    },
+    "price_from": 60,
+    "status_reason": {
+     "de": "Die Körperanalyse wird als Zusatz zur Knochendichtemessung beschrieben; offen ist, ob sie auch allein möglich ist.",
+     "en": "The body analysis is described as an extra to the bone density scan; it is open whether it can be done on its own.",
+     "vi": "Phân tích cơ thể được mô tả là phần thêm của đo mật độ xương; chưa rõ có thể làm riêng hay không."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob die Körperanalyse allein und ohne Überweisung möglich ist und was sie kostet.",
+     "en": "Ask first whether the body analysis is possible on its own and without a referral, and what it costs.",
+     "vi": "Nên hỏi trước xem có thể làm riêng phân tích cơ thể mà không cần giấy chuyển của bác sĩ không, và giá bao nhiêu."
+    },
+    "locations": [
+     {
+      "name": "Radiologie Doringer Salzburg",
+      "street": "Innsbrucker Bundesstraße 83a",
+      "postcode": "5020",
+      "city": "Salzburg",
+      "phone": "+43 50 994"
+     }
+    ],
+    "features": [
+     {
+      "id": "bone_density",
+      "quote": "Die DEXA-Messung bestimmt die Knochendichte mit sehr geringer Strahlendosis — deutlich niedriger als ein normales Röntgen.",
+      "url": "https://www.doringer.at/leistungen/dexa",
+      "words": [
+       "DEXA-Messung",
+       "Knochendichte"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "site": "dr-micha.com",
+ "region": "salzburg",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "5d398720446d",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1312,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Praxis Dr. Micha",
+  "dexa": {
+   "status": "no",
+   "reason": "Nothing in the texts mentions a DEXA scan or any body fat measurement."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "The private practice in Salzburg sells a comprehensive blood analysis to self-payers, but it is fully booked for 2026 and it is not clear whether the blood test is possible without a doctor's appointment."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Die umfassende Blutanalyse inklusive Auswertung und persönlicher Mikronährstoff-Empfehlung kostet zwischen 1.100 und 1.900 Euro , je nach Umfang der Laborwerte.",
+    "url": "https://www.dr-micha.com/faq.html",
+    "words": [
+     "umfassende Blutanalyse",
+     "kostet zwischen 1.100 und 1.900 Euro"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "1.100 bis 1.900 € je nach Umfang, mit Auswertung und Mikronährstoff-Empfehlung",
+     "en": "€1,100 to €1,900 depending on the scope, including evaluation and micronutrient recommendation",
+     "vi": "1.100 đến 1.900 € tùy số lượng chỉ số, gồm đánh giá kết quả và tư vấn vi chất"
+    },
+    "price_from": 1100,
+    "status_reason": {
+     "de": "Die Termine für 2026 sind ausgebucht, und es ist offen, ob der Bluttest ohne Arzttermin möglich ist.",
+     "en": "Appointments for 2026 are fully booked, and it is open whether the blood test is possible without seeing the doctor.",
+     "vi": "Lịch hẹn năm 2026 đã kín, và chưa rõ có thể chỉ xét nghiệm máu mà không cần khám bác sĩ hay không."
+    },
+    "hint": {
+     "de": "Vorher nach neuen Terminen fragen. Auch fragen, ob nur der Bluttest möglich ist.",
+     "en": "Ask about new appointments first. Also ask whether only the blood test is possible.",
+     "vi": "Nên hỏi trước về lịch hẹn mới. Cũng nên hỏi có thể chỉ làm xét nghiệm máu hay không."
+    },
+    "locations": [
+     {
+      "name": "Praxis Dr. Micha",
+      "street": "Alpenstraße 95–97",
+      "postcode": "5020",
+      "city": "Salzburg",
+      "phone": "+43 662 230141"
+     }
+    ],
+    "features": [
+     {
+      "id": "vitamins_minerals",
+      "quote": "Ich lasse deutlich umfangreichere Laborwerte bestimmen, zum Beispiel Mikronährstoffe, Hormonspiegel, Entzündungsparameter und Mitochondrienmarker.",
+      "url": "https://www.dr-micha.com/faq.html",
+      "words": [
+       "Mikronährstoffe"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Dabei untersuche ich unter anderem Ihre Vitalstoffe, Hormone, Entzündungsmarker und Organfunktionen, deutlich tiefgehender als bei Standard-Checks.",
+      "url": "https://www.dr-micha.com/leistungen.html",
+      "words": [
+       "Hormone"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Ferritin: Der beste Marker für Ihre Eisenspeicher, wichtig für Energie, Stimmung und Leistungsfähigkeit.",
+      "url": "https://www.dr-micha.com/wissen-blutwerte.html",
+      "words": [
+       "Ferritin",
+       "Eisenspeicher"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "inkl. Auswertung inkl. Mikronährstoff-Empfehlung 1.100–1.900 € je nach Umfang",
+      "url": "https://www.dr-micha.com/leistungen.html",
+      "words": [
+       "1.100–1.900 €"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Auf Basis Ihrer Werte erstelle ich für Sie einen maßgeschneiderten Plan: Welche Vitamine, Mineralstoffe oder Aminosäuren benötigen Sie?",
+      "url": "https://www.dr-micha.com/leistungen.html",
+      "words": [
+       "Auf Basis Ihrer Werte",
+       "erstelle ich für Sie einen maßgeschneiderten Plan"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

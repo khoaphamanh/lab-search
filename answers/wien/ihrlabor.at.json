@@ -1,0 +1,172 @@
+{
+ "site": "ihrlabor.at",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.5213,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "IHR LABOR",
+  "dexa": {
+   "status": "no",
+   "reason": "It is a medical laboratory and nothing in the texts mentions a DEXA scan or a body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Blood tests are done at the patient's own wish, private patients need no doctor's order, and the blood is taken without an appointment at nine Vienna locations."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Eine Blutuntersuchung wird vom Arzt oder der Ärztin verordnet oder kann auf Wunsch des Patienten oder der Patientin durchgeführt werden.",
+    "url": "https://ihrlabor.at/blutabnahme/",
+    "words": [
+     "Blutuntersuchung",
+     "auf Wunsch des Patienten"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Privatpatient*innen brauchen keine ärztliche Anordnung.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Vorher nach dem Preis fragen und einen Ausweis mitbringen. Für manche Werte, zum Beispiel Blutzucker und Cholesterin, muss man nüchtern sein.",
+     "en": "Ask about the price first and bring an ID. Some values, for example blood sugar and cholesterol, need an empty stomach.",
+     "vi": "Nên hỏi giá trước và mang theo giấy tờ tùy thân. Một số chỉ số, ví dụ đường huyết và cholesterol, cần nhịn ăn trước khi lấy máu."
+    },
+    "locations": [
+     {
+      "name": "IHR LABOR 1010 Wien",
+      "street": "Dr. Karl Lueger Platz 2",
+      "postcode": "1010",
+      "city": "Wien",
+      "phone": ""
+     },
+     {
+      "name": "IHR LABOR 1040 Wien",
+      "street": "Operngasse 17-21",
+      "postcode": "1040",
+      "city": "Wien",
+      "phone": ""
+     },
+     {
+      "name": "IHR LABOR 1070 Wien",
+      "street": "Westbahnstraße 6A",
+      "postcode": "1070",
+      "city": "Wien",
+      "phone": ""
+     },
+     {
+      "name": "IHR LABOR 1080 Wien",
+      "street": "Bennogasse 9",
+      "postcode": "1080",
+      "city": "Wien",
+      "phone": ""
+     },
+     {
+      "name": "IHR LABOR 1090 Wien",
+      "street": "Währinger Straße 63",
+      "postcode": "1090",
+      "city": "Wien",
+      "phone": "+43 1 408 31 31"
+     },
+     {
+      "name": "IHR LABOR 1100 Wien",
+      "street": "Rotenhofgasse 14",
+      "postcode": "1100",
+      "city": "Wien",
+      "phone": "+43 1 604 91 19"
+     },
+     {
+      "name": "IHR LABOR 1140 Wien",
+      "street": "Linzer Straße 71",
+      "postcode": "1140",
+      "city": "Wien",
+      "phone": ""
+     },
+     {
+      "name": "IHR LABOR 1150 Wien",
+      "street": "Gablenzgasse 3/4",
+      "postcode": "1150",
+      "city": "Wien",
+      "phone": ""
+     },
+     {
+      "name": "IHR LABOR 1220 Wien",
+      "street": "Wagramer Straße 144",
+      "postcode": "1220",
+      "city": "Wien",
+      "phone": "+43 1 2036774"
+     }
+    ],
+    "features": [
+     {
+      "id": "no_appointment",
+      "quote": "An allen IHR LABOR Standorten können Sie ohne Terminvereinbarung zur Blutabnahme kommen.",
+      "url": "https://ihrlabor.at/blutabnahme/",
+      "words": [
+       "ohne Terminvereinbarung",
+       "Blutabnahme"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Persönliche Abholung im IHR LABOR Standort von Mo-Fr 7.00-15.30 Uhr, digitale Übermittlung, Zustellung per Post oder Übermittlung an Ihren Arzt oder Ihre Ärztin.",
+      "url": "https://ihrlabor.at/blutabnahme/",
+      "words": [
+       "digitale Übermittlung"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Kommen Sie bitte nüchtern für Untersuchungen von Blutzucker, Cholesterin und Triglyceride (Lipide), Insulin, Homocystein, Katecholamine und Glucocorticoide (Cortisol)",
+      "url": "https://ihrlabor.at/leistungen/",
+      "words": [
+       "Blutzucker"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Kommen Sie bitte nüchtern für Untersuchungen von Blutzucker, Cholesterin und Triglyceride (Lipide), Insulin, Homocystein, Katecholamine und Glucocorticoide (Cortisol)",
+      "url": "https://ihrlabor.at/leistungen/",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Kommen Sie bitte nüchtern für Untersuchungen von Blutzucker, Cholesterin und Triglyceride (Lipide), Insulin, Homocystein, Katecholamine und Glucocorticoide (Cortisol)",
+      "url": "https://ihrlabor.at/leistungen/",
+      "words": [
+       "Insulin",
+       "Cortisol"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Allergietest ALEX",
+      "url": "https://ihrlabor.at/leistungen/",
+      "words": [
+       "Allergietest"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

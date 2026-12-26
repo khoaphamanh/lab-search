@@ -1,0 +1,218 @@
+{
+ "site": "mein.laborberlin.com",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.6691,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Mein Labor Berlin",
+  "dexa": {
+   "status": "no",
+   "reason": "The body analysis is done with a 3D body scanner, and no DEXA device is mentioned."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Private customers choose and book lab checks online, pay the listed prices themselves and have the blood taken at two Berlin addresses."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Unser Angebot für Privatpersonen: Wählen Sie aus einer Vielzahl an Labor-Checks rund um Ihre persönliche Gesundheitsvorsorge und buchen Sie bequem online einen Termin zur Blutentnahme.",
+    "url": "https://mein.laborberlin.com/",
+    "words": [
+     "Privatpersonen",
+     "Labor-Checks",
+     "buchen Sie bequem online einen Termin zur Blutentnahme"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Checks ab 24,15 € (Diabetes-Check), Basis-Check 74,39 €. Blutabnahme und MwSt. sind enthalten.",
+     "en": "Checks from €24.15 (diabetes check), basic check €74.39. Blood draw and VAT are included.",
+     "vi": "Gói xét nghiệm từ 24,15 € (kiểm tra tiểu đường), gói cơ bản 74,39 €. Đã bao gồm lấy máu và thuế VAT."
+    },
+    "price_from": 24.15,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Nur mit Termin und ab 18 Jahren, Personalausweis mitbringen. Für viele Checks 12 Stunden vorher nichts essen.",
+     "en": "Only with an appointment and from age 18, bring an ID card. For many checks, no food for 12 hours before.",
+     "vi": "Chỉ nhận khi có lịch hẹn và từ 18 tuổi, cần mang theo giấy tờ tùy thân. Với nhiều gói xét nghiệm, cần nhịn ăn 12 tiếng trước đó."
+    },
+    "locations": [
+     {
+      "name": "Mein Labor Berlin – Wedding",
+      "street": "Sylter Straße 2",
+      "postcode": "13353",
+      "city": "Berlin",
+      "phone": "030 40 50 26 541"
+     },
+     {
+      "name": "Mein Labor Berlin – Mitte",
+      "street": "Schicklerstraße 5",
+      "postcode": "10179",
+      "city": "Berlin",
+      "phone": "030 40 50 26 541"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Hämatologie: Großes Blutbild",
+      "url": "https://mein.laborberlin.com/services/basis-check/",
+      "words": [
+       "Großes Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Diabetes: HbA1C",
+      "url": "https://mein.laborberlin.com/services/basis-check/",
+      "words": [
+       "HbA1C"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Blutfette: Cholesterin, LDL, HDL, Triglyceride, non-HDL Cholesterin",
+      "url": "https://mein.laborberlin.com/services/basis-check/",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leber: GPT",
+      "url": "https://mein.laborberlin.com/services/basis-check/",
+      "words": [
+       "Leber",
+       "GPT"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Nieren: Kreatinin, Natrium, Kalium, Calcium, geschätzte GFR",
+      "url": "https://mein.laborberlin.com/services/basis-check/",
+      "words": [
+       "Nieren",
+       "Kreatinin"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüse: TSH",
+      "url": "https://mein.laborberlin.com/services/basis-check/",
+      "words": [
+       "Schilddrüse",
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Folsäure und aktives Vitamin B12 (Holotranscobalamin)",
+      "url": "https://mein.laborberlin.com/services/naehrstoffmangel-check/",
+      "words": [
+       "Folsäure",
+       "Vitamin B12"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Hämatologie und Eisen: Großes Blutbild, Retikulozyten, Ferritin",
+      "url": "https://mein.laborberlin.com/services/fitness-check-2/",
+      "words": [
+       "Eisen",
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Bestimmung von Östradiol, Progesteron und Testosteron",
+      "url": "https://mein.laborberlin.com/services/fertilitaets-check-frauen-2/",
+      "words": [
+       "Östradiol",
+       "Progesteron",
+       "Testosteron"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Testen Sie mit dem Kardiovaskuläres Risiko-Check, ob Sie ernährungsbedingte und genetisch verursachte Risikofaktoren für Herz-/Kreislauferkrankungen aufweisen.",
+      "url": "https://mein.laborberlin.com/",
+      "words": [
+       "Kardiovaskuläres Risiko-Check"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Wie es um Ihre körperliche Leistungsfähigkeit steht, erfahren Sie mit unserem Fitness-Check.",
+      "url": "https://mein.laborberlin.com/",
+      "words": [
+       "Fitness-Check"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Der Screening-Test für Nahrungsmittelallergene testet auf Hühnereiweiß, Milcheiweiß, Kabeljau, Weizenmehl, Erdnuss und Soja",
+      "url": "https://mein.laborberlin.com/services/allergie-check-2/",
+      "words": [
+       "Screening-Test für Nahrungsmittelallergene"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Transglutaminase Antikörper IgA 35,89 €",
+      "url": "https://mein.laborberlin.com/uebersicht-aller-einzelkosten/",
+      "words": [
+       "Transglutaminase Antikörper"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "HIV-Suchtest 23,93 €",
+      "url": "https://mein.laborberlin.com/uebersicht-aller-einzelkosten/",
+      "words": [
+       "HIV-Suchtest"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "PSA 23,93 €",
+      "url": "https://mein.laborberlin.com/uebersicht-aller-einzelkosten/",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Preis: 74,39 €, inkl. Blutabnahme und 19 % MwSt.",
+      "url": "https://mein.laborberlin.com/services/basis-check/",
+      "words": [
+       "Preis: 74,39 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Ihren Befund erhalten Sie sicher und unkompliziert per E-Mail zugestellt.",
+      "url": "https://mein.laborberlin.com/faq/",
+      "words": [
+       "Befund",
+       "per E-Mail"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

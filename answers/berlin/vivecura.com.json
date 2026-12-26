@@ -1,0 +1,65 @@
+{
+ "site": "vivecura.com",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 1.2565,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "ViveCura – Ärztliche Privatpraxis Shukri Jarmoukli",
+  "dexa": {
+   "status": "no",
+   "reason": "None of the texts mentions a DEXA scan or any measurement of body composition."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "The private practice in Berlin offers diagnostics and describes blood tests as a self-pay service, but it does not say whether people can get only the blood test without a consultation or a doctor's decision."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Ohne diesen Anlass läuft der Test als Selbstzahlerleistung, in der Praxis meist über die Gebührenordnung für Ärzte.",
+    "url": "https://vivecura.com/blog/aminosaeureprofil-bluttest-wann-sinnvoll",
+    "words": [
+     "Test",
+     "Selbstzahlerleistung"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob nur ein Bluttest ohne vorheriges Arztgespräch möglich ist.",
+     "en": "It is open whether only a blood test is possible without seeing the doctor first.",
+     "vi": "Chưa rõ có thể chỉ làm xét nghiệm máu mà không cần gặp bác sĩ trước hay không."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob ein Bluttest ohne Beratung möglich ist. Auch nach dem Preis für Test und Arztgespräch fragen.",
+     "en": "Ask first whether a blood test is possible without a consultation. Also ask about the price of the test and the consultation.",
+     "vi": "Nên hỏi trước xem có thể xét nghiệm máu mà không cần tư vấn hay không. Cũng nên hỏi giá xét nghiệm và giá tư vấn với bác sĩ."
+    },
+    "locations": [
+     {
+      "name": "ViveCura – Ärztliche Privatpraxis Shukri Jarmoukli",
+      "street": "Skalitzer Straße 137",
+      "postcode": "10999",
+      "city": "Berlin",
+      "phone": "030 200060860"
+     }
+    ],
+    "features": []
+   }
+  ]
+ }
+}

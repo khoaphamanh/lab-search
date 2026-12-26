@@ -1,0 +1,97 @@
+{
+ "site": "arztpraxis-pirschheide.de",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.2049,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Arztpraxis Pirschheide (Thomas Hoffmann | Olaf Peter | Susanne Krebs)",
+  "dexa": {
+   "status": "no",
+   "reason": "Nothing in the texts mentions a DEXA scan or any body composition measurement."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "The practice lists self-pay lab tests on request with prices and a blood draw, but the draw is listed together with a consultation and it is not stated that people can get only the blood test."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Labordiagnostische Wunschliste (Beispielliste)",
+    "url": "https://arztpraxis-pirschheide.de/leistungen/",
+    "words": [
+     "Labordiagnostische Wunschliste"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Einzelne Werte ab 5,25 € (Zink), zum Beispiel Vitamin D 18,65 €. Dazu kommen 14,92 € für Beratung und Blutentnahme. Die Laborpreise sind unverbindlich.",
+     "en": "Single values from €5.25 (zinc), for example vitamin D €18.65. The consultation and blood draw cost another €14.92. The lab prices are not binding.",
+     "vi": "Từng chỉ số từ 5,25 € (kẽm), ví dụ vitamin D 18,65 €. Cộng thêm 14,92 € cho tư vấn và lấy máu. Giá xét nghiệm chỉ để tham khảo."
+    },
+    "price_from": 5.25,
+    "status_reason": {
+     "de": "Es ist offen, ob nur der Bluttest möglich ist oder ob vorher ein Arztgespräch nötig ist.",
+     "en": "It is not clear whether it is possible to get only the blood test or whether a talk with a doctor is needed first.",
+     "vi": "Chưa rõ có thể chỉ làm xét nghiệm máu hay phải gặp bác sĩ trước."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob ein Arztgespräch nötig ist. Die Rechnung für die Laborwerte kommt vom Labor.",
+     "en": "Ask first whether a talk with a doctor is needed. The bill for the lab values comes from the laboratory.",
+     "vi": "Nên hỏi trước xem có cần gặp bác sĩ không. Hóa đơn xét nghiệm do phòng xét nghiệm gửi."
+    },
+    "locations": [
+     {
+      "name": "Arztpraxis Pirschheide",
+      "street": "An der Pirschheide 28",
+      "postcode": "14471",
+      "city": "Potsdam",
+      "phone": "+49 331 9721 88"
+     }
+    ],
+    "features": [
+     {
+      "id": "vitamins_minerals",
+      "quote": "Mineralstoffprofil 11+4",
+      "url": "https://arztpraxis-pirschheide.de/leistungen/",
+      "words": [
+       "Mineralstoffprofil"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Homocyctein – Risikofaktor Herz-Kreislauf-Erkrankungen",
+      "url": "https://arztpraxis-pirschheide.de/leistungen/",
+      "words": [
+       "Risikofaktor Herz-Kreislauf-Erkrankungen"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "PSA",
+      "url": "https://arztpraxis-pirschheide.de/leistungen/",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Die hier angegeben Gebühren sind unverbindlich, sie werden durch das Labor festgelegt.",
+      "url": "https://arztpraxis-pirschheide.de/leistungen/",
+      "words": [
+       "angegeben Gebühren"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "site": "biogena.com",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.946,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "BIOGENA",
+  "dexa": {
+   "status": "no",
+   "reason": "BIOGENA only measures bone density, with Echolight ultrasound; DEXA is only explained in articles and no body composition scan is offered."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "Customers can book a blood draw at the Plaza Wien Operngasse and choose a package or lab values themselves, but the texts give no price, do not mention self-payment and do not say whether the discussion of the results with a doctor is mandatory."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Buche jetzt einen Blutabnahme-Termin und wähle entweder aus unseren BIOGENA-Diagnostics®-Package aus oder definiere deine gewünschten Laborparameter (gern mit unserer Med. Area-Team bzw. Wahlärzt:innen vor Ort).",
+    "url": "https://biogena.com/de-at/medical-treatments/diagnostik",
+    "words": [
+     "Blutabnahme-Termin",
+     "definiere deine gewünschten Laborparameter"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, was der Bluttest kostet, ob er selbst bezahlt wird und ob die Befundbesprechung Pflicht ist.",
+     "en": "It is open what the blood test costs, whether it is paid privately and whether the discussion of the results is mandatory.",
+     "vi": "Chưa rõ xét nghiệm máu giá bao nhiêu, có phải tự trả tiền không và có bắt buộc phải có buổi tư vấn kết quả không."
+    },
+    "hint": {
+     "de": "Vorher nach dem Preis fragen und ob der Bluttest auch ohne Befundbesprechung möglich ist. Die Blutabnahme gibt es nur mit Termin von Montag bis Donnerstag.",
+     "en": "Ask first about the price and whether the blood test is possible without the discussion of the results. Blood is taken by appointment only, Monday to Thursday.",
+     "vi": "Nên hỏi trước về giá và liệu có thể chỉ xét nghiệm máu mà không cần buổi tư vấn kết quả không. Chỉ lấy máu theo lịch hẹn, từ thứ Hai đến thứ Năm."
+    },
+    "locations": [
+     {
+      "name": "BIOGENA Plaza Wien Operngasse",
+      "street": "Operngasse 8",
+      "postcode": "1010",
+      "city": "Wien",
+      "phone": "+43 1595 101010"
+     }
+    ],
+    "features": [
+     {
+      "id": "medical_advice",
+      "quote": "Unsere erfahrenen Ärzt:innen betrachten deine Werte ganzheitlich – weg von Standardergebnissen, hin zu individuellen Lösungen, abgestimmt auf deine persönlichen Bedürfnisse und Gesundheitsziele.",
+      "url": "https://biogena.com/de-at/medical-treatments/diagnostik",
+      "words": [
+       "Ärzt:innen",
+       "betrachten deine Werte"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

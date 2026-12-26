@@ -1,0 +1,187 @@
+{
+ "site": "z-point.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.2949,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Z-Point (ZetLab AG)",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts only describe blood and urine sampling; no DEXA scan is mentioned."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Private persons can book single analyses or test packages without a doctor's order, pay on site, and have the blood taken at Uraniastrasse 31 in Zurich."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Laboraufträge, die ohne ärztliche Anordnung durchgeführt werden, können nicht über die Krankenkasse abgerechnet werden. Sie bezahlen gleich vor Ort und können zwischen allen gängigen Zahlungsmöglichkeiten wählen.",
+    "url": "https://z-point.ch/",
+    "words": [
+     "ohne ärztliche Anordnung",
+     "Sie bezahlen gleich vor Ort"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Laboraufträge, die ohne ärztliche Anordnung durchgeführt werden, können nicht über die Krankenkasse abgerechnet werden.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Pakete von CHF 44 (Blutgruppe) bis CHF 345 (Seniorin), zum Beispiel Sport CHF 54 oder Check-up CHF 134. Pro Auftrag kommen CHF 26 Bearbeitungsgebühr und CHF 8 für die Blutentnahme dazu.",
+     "en": "Packages from CHF 44 (blood type) to CHF 345 (senior women), for example Sport CHF 54 or Check-up CHF 134. Each order also costs a CHF 26 handling fee and CHF 8 for the blood draw.",
+     "vi": "Các gói từ CHF 44 (nhóm máu) đến CHF 345 (nữ cao tuổi), ví dụ gói Thể thao CHF 54 hoặc gói Check-up CHF 134. Mỗi lần xét nghiệm cộng thêm CHF 26 phí xử lý và CHF 8 phí lấy máu."
+    },
+    "price_from": 44,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Für einige Pakete, zum Beispiel den Check-up, ist ein Termin am Morgen nötig, nüchtern seit 12 Stunden. HIV- und Hepatitis-Tests gibt es nur mit Angabe eines Hausarztes.",
+     "en": "Some packages, for example the Check-up, need a morning appointment after 12 hours without food. HIV and hepatitis tests are only done if a family doctor is named.",
+     "vi": "Một số gói, ví dụ gói Check-up, cần hẹn buổi sáng và nhịn ăn 12 tiếng trước đó. Xét nghiệm HIV và viêm gan chỉ được làm khi cung cấp tên bác sĩ gia đình."
+    },
+    "locations": [
+     {
+      "name": "Z-Point",
+      "street": "Uraniastrasse 31",
+      "postcode": "8001",
+      "city": "Zürich",
+      "phone": "+41 43 888 62 92"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Hämatogramm gross",
+      "url": "https://z-point.ch/",
+      "words": [
+       "Hämatogramm"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "HbA1c",
+      "url": "https://z-point.ch/",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "LDL-Cholesterin",
+      "url": "https://z-point.ch/",
+      "words": [
+       "LDL-Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Gamma GT (GGT)",
+      "url": "https://z-point.ch/",
+      "words": [
+       "Gamma GT"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Kreatinin",
+      "url": "https://z-point.ch/",
+      "words": [
+       "Kreatinin"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "TSH basal",
+      "url": "https://z-point.ch/",
+      "words": [
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Mit dem Block «Vitamine» lassen sich diese einfach überprüfen.",
+      "url": "https://z-point.ch/",
+      "words": [
+       "Vitamine"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Ferritin",
+      "url": "https://z-point.ch/",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Mit dem Block «Hormone Frau» werden die wesentlichen Parameter dafür ausgewertet und befundet.",
+      "url": "https://z-point.ch/",
+      "words": [
+       "Hormone Frau"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Der Block «Sport» bietet die Möglichkeit die Fortschritte zu überwachen und eventuelle Defizite auszugleichen.",
+      "url": "https://z-point.ch/",
+      "words": [
+       "Block «Sport»"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "HIV- und Hepatitis Analysen können wir nur mit Angabe eines Hausarztes durchführen.",
+      "url": "https://z-point.ch/",
+      "words": [
+       "HIV"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "PSA",
+      "url": "https://z-point.ch/",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Kosten: CHF 134.00",
+      "url": "https://z-point.ch/",
+      "words": [
+       "CHF 134.00"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Wenn der Befund vorliegt, wird Ihnen eine SMS und/oder E-Mail mit einem Link gesendet.",
+      "url": "https://z-point.ch/",
+      "words": [
+       "Befund",
+       "E-Mail mit einem Link"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Wir bieten zu jedem bei uns durchgeführten Auftrag eine max. 5–10-minütige ärztliche Beratung.",
+      "url": "https://z-point.ch/",
+      "words": [
+       "ärztliche Beratung"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

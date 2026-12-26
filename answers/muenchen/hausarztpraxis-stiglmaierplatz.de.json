@@ -1,0 +1,118 @@
+{
+ "site": "hausarztpraxis-stiglmaierplatz.de",
+ "region": "muenchen",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "7b33514bd702",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.0918,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Hausarztpraxis Stiglmaierplatz",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts mention no DEXA scan and no body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The practice lists lab values and the blood draw as self-pay services with prices, and patients can choose one or more of them when booking an appointment at its Munich address."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Wir haben Ihnen im Folgenden mögliche iGeL-Leistungen und die für Sie entstehenden Kosten nach GOÄ aufgelistet: … Blutentnahme … Sollten Sie Interesse an einer oder mehrerer dieser Leistungen haben, wenden Sie sich bitte an uns und geben Sie bei der Terminvereinbarung an, welche Leistungen Sie wünschen!",
+    "url": "https://hausarztpraxis-stiglmaierplatz.de/leistungen/",
+    "words": [
+     "iGeL-Leistungen",
+     "Blutentnahme",
+     "einer oder mehrerer dieser Leistungen",
+     "welche Leistungen Sie wünschen"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Labor 31,67 €: Blutbild, Niere, Leber, Bauchspeicheldrüse, Galle, Natrium, Kalium, Cholesterin, Glucose und Blutentnahme. Einzelne Werte ab 2,01 €, Blutentnahme 4,20 €.",
+     "en": "Lab tests €31.67: blood count, kidney, liver, pancreas, bile, sodium, potassium, cholesterol, glucose and the blood draw. Single values from €2.01, blood draw €4.20.",
+     "vi": "Gói xét nghiệm 31,67 €: công thức máu, thận, gan, tuyến tụy, mật, natri, kali, cholesterol, đường huyết và lấy máu. Từng chỉ số từ 2,01 €, lấy máu 4,20 €."
+    },
+    "price_from": 31.67,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Beim Termin angeben, welche Werte gewünscht sind. Vorher fragen, ob ein Arztgespräch dazukommt und extra kostet.",
+     "en": "Say which values are wanted when booking. Ask first whether a talk with the doctor is added and costs extra.",
+     "vi": "Khi đặt lịch, nói rõ muốn xét nghiệm chỉ số nào. Nên hỏi trước xem có thêm buổi tư vấn với bác sĩ và có tính thêm phí không."
+    },
+    "locations": [
+     {
+      "name": "Hausarztpraxis Stiglmaierplatz",
+      "street": "Stiglmaierplatz 2",
+      "postcode": "80333",
+      "city": "München",
+      "phone": "(089) 52 42 52"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Blutbild",
+      "url": "https://hausarztpraxis-stiglmaierplatz.de/leistungen/",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Glucose",
+      "url": "https://hausarztpraxis-stiglmaierplatz.de/leistungen/",
+      "words": [
+       "Glucose"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Cholesterin",
+      "url": "https://hausarztpraxis-stiglmaierplatz.de/leistungen/",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "GPT (Leber)",
+      "url": "https://hausarztpraxis-stiglmaierplatz.de/leistungen/",
+      "words": [
+       "GPT",
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Kreatinin (Niere)",
+      "url": "https://hausarztpraxis-stiglmaierplatz.de/leistungen/",
+      "words": [
+       "Kreatinin",
+       "Niere"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "31,67 €",
+      "url": "https://hausarztpraxis-stiglmaierplatz.de/leistungen/",
+      "words": [
+       "31,67 €"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

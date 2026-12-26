@@ -1,0 +1,213 @@
+{
+ "site": "meindirektlabor.de",
+ "region": "muenchen",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "7b33514bd702",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.7375,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Mein Direktlabor - Labor Staber München",
+  "dexa": {
+   "status": "no",
+   "reason": "The provider is a medical laboratory and nothing in the texts mentions a DEXA scan or a body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The Munich lab offers blood tests chosen by the customer, bookable online and paid on site from a public price list, with doctor's advice only as an option and the blood drawn at Paul-Wassermann-Straße 1."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Sie erhalten von uns ein maßgeschneidertes Untersuchungsprofil, mit dem genau die Werte untersucht werden, die Ihnen wichtig und für Ihre Gesundheit relevant sind.",
+    "url": "https://www.meindirektlabor.de/standorte/standort/labor-staber-muenchen/",
+    "words": [
+     "maßgeschneidertes Untersuchungsprofil",
+     "genau die Werte untersucht werden, die Ihnen wichtig"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Einzelne Blutwerte ab 2,01 €, großes Blutbild 5,37 €. Die Blutentnahme kostet ab 4,20 € extra.",
+     "en": "Single blood values from €2.01, full blood count €5.37. The blood draw costs from €4.20 extra.",
+     "vi": "Từng chỉ số máu từ 2,01 €, công thức máu đầy đủ 5,37 €. Phí lấy máu tính thêm từ 4,20 €."
+    },
+    "price_from": 2.01,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Blutentnahme nur mit Online-Termin und ab 18 Jahren. Vom 24.12.2026 bis 08.01.2027 ist das Labor geschlossen.",
+     "en": "Blood is only taken with an online appointment and from the age of 18. The lab is closed from 24 December 2026 to 8 January 2027.",
+     "vi": "Chỉ lấy máu khi đã đặt hẹn trực tuyến và từ 18 tuổi. Phòng xét nghiệm đóng cửa từ 24/12/2026 đến 08/01/2027."
+    },
+    "locations": [
+     {
+      "name": "Mein Direktlabor - Labor Staber München",
+      "street": "Paul-Wassermann-Straße 1",
+      "postcode": "81829",
+      "city": "München",
+      "phone": "+49 (89) 63 02 38 - 980"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Blutbild (groß)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/labor-muenchen/",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Blutzucker und HbA1c-Wert",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/labor-muenchen/",
+      "words": [
+       "Blutzucker",
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Cholesterin, gesamt",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/labor-muenchen/",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Unser Basis-Check gibt an, ob Blutbild, Funktion von Leber und Nieren, sowie Stoffwechsel in Ordnung sind.",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/labor-muenchen/",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Unser Basis-Check gibt an, ob Blutbild, Funktion von Leber und Nieren, sowie Stoffwechsel in Ordnung sind.",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/labor-muenchen/",
+      "words": [
+       "Nieren"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüsen-Funktion (TSH-Wert)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/labor-muenchen/",
+      "words": [
+       "Schilddrüsen-Funktion",
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamin D3 (25-OH)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/labor-muenchen/",
+      "words": [
+       "Vitamin D3"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Ferritin",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/labor-muenchen/",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Testosteron, gesamt",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/labor-muenchen/",
+      "words": [
+       "Testosteron"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Herz-Kreislauf-Check",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/labor-muenchen/",
+      "words": [
+       "Herz-Kreislauf-Check"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Sport-Check-Up",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/labor-muenchen/",
+      "words": [
+       "Sport-Check-Up"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Allergie-Bluttest",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/labor-muenchen/",
+      "words": [
+       "Allergie-Bluttest"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Glutenunverträglichkeit Test",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/labor-muenchen/",
+      "words": [
+       "Glutenunverträglichkeit"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "HIV-1/2-Suchtest",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/labor-muenchen/",
+      "words": [
+       "HIV"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "freies PSA",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/labor-muenchen/",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Preisliste aller Leistungen",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/standort/labor-muenchen/",
+      "words": [
+       "Preisliste"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Sobald Ihre Ergebnisse fertig sind, können Sie diese über unsere Laborbefund-Seite im Internet abrufen.",
+      "url": "https://www.meindirektlabor.de/standorte/standort/labor-staber-muenchen/",
+      "words": [
+       "Ergebnisse",
+       "im Internet abrufen"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Falls Sie eine ärztliche Beratung wünschen kann Frau Dr. Schobert Ihre Fragen kompetent beantworten und bei Bedarf diagnostische und therapeutische Maßnahmen besprechen.",
+      "url": "https://www.meindirektlabor.de/standorte/standort/labor-staber-muenchen/",
+      "words": [
+       "ärztliche Beratung"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

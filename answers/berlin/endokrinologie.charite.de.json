@@ -1,0 +1,75 @@
+{
+ "site": "endokrinologie.charite.de",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.3913,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Charité – Medizinische Klinik für Endokrinologie und Stoffwechselmedizin",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The day clinic lists DXA for body composition and the prevention centre offers self-paid services including fat and muscle measurement, but the texts do not say that self-payers can get the DXA body composition scan."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "The outpatient clinic takes no blood without a referral, and in the prevention centre lab tests are only part of examination modules agreed with the doctors."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Knochendichte und Körperzusammensetzung (DXA)",
+    "url": "https://endokrinologie.charite.de/fuer_patienten/tagesklinik/",
+    "words": [
+     "Körperzusammensetzung",
+     "DXA"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob Selbstzahler die Messung von Fett und Muskeln mit DXA bekommen können.",
+     "en": "It is not clear whether self-payers can get the DXA measurement of fat and muscle.",
+     "vi": "Chưa rõ người tự trả tiền có thể đo mỡ và cơ bằng DXA hay không."
+    },
+    "hint": {
+     "de": "Vorher beim Präventionszentrum (praevention-endokrinologie@charite.de) fragen, ob Fett und Muskeln mit DXA gemessen werden und was es kostet. Für einen Termin dort wird das Ergebnis eines Online-Risikotests verlangt.",
+     "en": "Ask the prevention centre (praevention-endokrinologie@charite.de) first whether fat and muscle are measured with DXA and what it costs. For an appointment there, the result of an online risk test is required.",
+     "vi": "Nên hỏi trước trung tâm dự phòng (praevention-endokrinologie@charite.de) xem mỡ và cơ có được đo bằng DXA không và giá bao nhiêu. Để đặt hẹn ở đó, cần gửi kết quả bài kiểm tra nguy cơ trực tuyến."
+    },
+    "locations": [
+     {
+      "name": "Charité – Klinik für Endokrinologie und Stoffwechselmedizin, Tagesklinik Campus Charité Mitte",
+      "street": "Luisenstr. 13",
+      "postcode": "10117",
+      "city": "Berlin",
+      "phone": "+49 30 450 614 264"
+     }
+    ],
+    "features": [
+     {
+      "id": "bone_density",
+      "quote": "Knochendichte und Körperzusammensetzung (DXA)",
+      "url": "https://endokrinologie.charite.de/fuer_patienten/tagesklinik/",
+      "words": [
+       "Knochendichte",
+       "DXA"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

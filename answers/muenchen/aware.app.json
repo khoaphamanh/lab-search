@@ -1,0 +1,179 @@
+{
+ "site": "aware.app",
+ "region": "muenchen",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "7b33514bd702",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1448,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Aware",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts only describe blood tests and never mention a DEXA scan or a body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Customers book blood test packages online themselves at public prices, and the blood is taken at two named addresses in Munich."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Wähle deinen Einstieg: Hormone, Sport, Nährstoffe oder ein vollständiger Überblick. Noch heute buchen, kein Abo, keine Verpflichtung.",
+    "url": "https://www.aware.app/de/shop/munich-hauptbahnhof",
+    "words": [
+     "Hormone, Sport, Nährstoffe",
+     "Noch heute buchen"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Sport-Paket ab 79 €, Holistic Core mit 51 Werten 149 €, Hormone ab 189 €, Holistic Advanced mit 78 Werten 499 €.",
+     "en": "Sport package from €79, Holistic Core with 51 values €149, hormones from €189, Holistic Advanced with 78 values €499.",
+     "vi": "Gói thể thao từ 79 €, Holistic Core với 51 chỉ số 149 €, nội tiết tố từ 189 €, Holistic Advanced với 78 chỉ số 499 €."
+    },
+    "price_from": 79,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Den Termin vorher online buchen. Blut wird nur an bestimmten Vormittagen abgenommen: Hauptbahnhof Mo bis Do, Maxvorstadt nur Do.",
+     "en": "Book the appointment online first. Blood is only taken on certain mornings: Central Station Mon to Thu, Maxvorstadt only Thu.",
+     "vi": "Cần đặt lịch hẹn trực tuyến trước. Chỉ lấy máu vào một số buổi sáng: Ga trung tâm từ thứ Hai đến thứ Năm, Maxvorstadt chỉ thứ Năm."
+    },
+    "locations": [
+     {
+      "name": "Aware Lab München Hauptbahnhof",
+      "street": "Bayerstraße 21",
+      "postcode": "80335",
+      "city": "München",
+      "phone": ""
+     },
+     {
+      "name": "Aware Lab München Maxvorstadt",
+      "street": "Augustenstraße 47",
+      "postcode": "80333",
+      "city": "München",
+      "phone": ""
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Blutbild",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Blutzucker & Insulinstoffwechsel",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Blutzucker"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Blutfette",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Blutfette"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leber & Niere",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Leber & Niere",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Niere"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüse",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Schilddrüse"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Mikronährstoffe",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Mikronährstoffe"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Eisenstatus",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Eisenstatus"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Wichtige Hormonwerte klar erkennen und verstehen",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Hormonwerte"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Bestimme dein genetisches Herzrisiko mit 1 speziellen Marker für Gefäßgesundheit.",
+      "url": "https://www.aware.app/de/shop/munich-hauptbahnhof",
+      "words": [
+       "Herzrisiko"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Optimierung für Leistung, Energie und Regeneration",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Leistung",
+       "Regeneration"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "149,00 €",
+      "url": "https://www.aware.app/de/shop/munich-hauptbahnhof",
+      "words": [
+       "149,00 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Ergebnisse in der Aware App",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Ergebnisse",
+       "Aware App"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

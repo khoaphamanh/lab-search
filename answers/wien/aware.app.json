@@ -1,0 +1,164 @@
+{
+ "site": "aware.app",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1358,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Aware",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts only describe blood tests and never mention a DEXA scan or body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "People book and pay for blood test packages online themselves, and a Vienna lab with address and opening hours is listed."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Wähle Standort und Termin – schnell und einfach direkt online.",
+    "url": "https://www.aware.app/de",
+    "words": [
+     "Wähle Standort und Termin",
+     "direkt online"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Pakete ab 79 € (Sport), Körpergewicht ab 125 €, Ernährung ab 139 €, Holistic Health ab 149 €, Hormone ab 189 €.",
+     "en": "Packages from €79 (sport), body weight from €125, nutrition from €139, Holistic Health from €149, hormones from €189.",
+     "vi": "Các gói từ 79 € (thể thao), cân nặng từ 125 €, dinh dưỡng từ 139 €, Holistic Health từ 149 €, hormone từ 189 €."
+    },
+    "price_from": 79,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "In Wien wird nur am Montag von 9:00 bis 12:30 Uhr Blut abgenommen, der Termin wird online gebucht. Vorher prüfen, welche Pakete und Preise in Wien gelten.",
+     "en": "In Vienna, blood is only taken on Mondays from 9:00 to 12:30, and the appointment is booked online. Check first which packages and prices apply in Vienna.",
+     "vi": "Tại Viên chỉ lấy máu vào thứ Hai từ 9:00 đến 12:30, lịch hẹn được đặt trực tuyến. Nên kiểm tra trước các gói và giá áp dụng tại Viên."
+    },
+    "locations": [
+     {
+      "name": "Aware Lab Wien (Youth Club)",
+      "street": "Habsburgergasse 5/5a",
+      "postcode": "1010",
+      "city": "Wien",
+      "phone": ""
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Blutbild",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Blutzucker & Insulinstoffwechsel",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Blutzucker"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Blutfette",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Blutfette"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leber & Niere",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Leber & Niere",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Niere"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüse",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Schilddrüse"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Mikronährstoffe",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Mikronährstoffe"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Eisenstatus",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Eisenstatus"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Wichtige Hormonwerte klar erkennen und verstehen",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Hormonwerte"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Optimierung für Leistung, Energie und Regeneration",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Leistung",
+       "Regeneration"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "149,00 €",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "149,00 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Ergebnisse in der Aware App",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Ergebnisse",
+       "Aware App"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

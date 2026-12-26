@@ -1,0 +1,208 @@
+{
+ "site": "aware.app",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1389,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Aware",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts only describe blood tests and never mention DEXA or a body composition scan."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "People book priced blood test packages online themselves, and the blood is taken at listed Aware Labs in Berlin."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Von Experten kuratierte Bluttests … Wähle Standort und Termin – schnell und einfach direkt online.",
+    "url": "https://www.aware.app/de",
+    "words": [
+     "Bluttests",
+     "Wähle Standort und Termin",
+     "direkt online"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Pakete ab 79 € (Sport), Holistic Health ab 149 €, Hormone ab 189 €",
+     "en": "Packages from €79 (Sport), Holistic Health from €149, hormones from €189",
+     "vi": "Các gói từ 79 € (thể thao), Holistic Health từ 149 €, hormone từ 189 €"
+    },
+    "price_from": 79,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Den Termin vorher online buchen. Die Blutabnahme gibt es je nach Standort nur an bestimmten Tagen am Vormittag.",
+     "en": "Book the appointment online first. Depending on the location, blood is only taken on certain mornings.",
+     "vi": "Cần đặt lịch hẹn trực tuyến trước. Tùy địa điểm, việc lấy máu chỉ có vào một số buổi sáng nhất định."
+    },
+    "locations": [
+     {
+      "name": "Aware Lab Berlin Europacity",
+      "street": "Scharnhorststraße 25",
+      "postcode": "10115",
+      "city": "Berlin",
+      "phone": ""
+     },
+     {
+      "name": "Aware Lab Berlin Friedrichstraße",
+      "street": "Marienstraße 25",
+      "postcode": "10117",
+      "city": "Berlin",
+      "phone": ""
+     },
+     {
+      "name": "Aware Lab Berlin Kastanienallee",
+      "street": "Kastanienallee 83",
+      "postcode": "10435",
+      "city": "Berlin",
+      "phone": ""
+     },
+     {
+      "name": "Aware Lab Berlin Kreuzberg",
+      "street": "Skalitzer Straße 137",
+      "postcode": "10999",
+      "city": "Berlin",
+      "phone": ""
+     },
+     {
+      "name": "Aware Lab Berlin Prenzlauer Berg",
+      "street": "Am Friedrichshain 1",
+      "postcode": "10407",
+      "city": "Berlin",
+      "phone": ""
+     },
+     {
+      "name": "Aware Lab Berlin West",
+      "street": "Marburger Straße 3",
+      "postcode": "10789",
+      "city": "Berlin",
+      "phone": ""
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Blutbild",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Blutzucker & Insulinstoffwechsel",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Blutzucker"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Blutfette",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Blutfette"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leber & Niere",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Leber & Niere",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Niere"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüse",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Schilddrüse"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Mikronährstoffe",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Mikronährstoffe"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Eisenstatus",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Eisenstatus"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Wichtige Hormonwerte klar erkennen und verstehen",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Hormonwerte"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Ein gezielter Blick auf 2 essenzielle Marker für dein Herz-Kreislauf-Risikoprofil.",
+      "url": "https://www.aware.app/de/shop/hannover",
+      "words": [
+       "Herz-Kreislauf-Risikoprofil"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Optimierung für Leistung, Energie und Regeneration",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Leistung",
+       "Regeneration"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "149,00 €",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "149,00 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Ergebnisse in der Aware App",
+      "url": "https://www.aware.app/de",
+      "words": [
+       "Ergebnisse",
+       "App"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

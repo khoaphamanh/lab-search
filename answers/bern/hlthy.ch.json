@@ -1,0 +1,139 @@
+{
+ "site": "hlthy.ch",
+ "region": "bern",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa63e6942948",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.3554,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "HLTHY",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts mention no DEXA device and no body composition measurement."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "The practice near Bern does blood analyses at a person's own wish as a self-pay service, but it is not clear whether a doctor's consultation is required first."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Analysen auf eigenen Wunsch ohne Indikation sind Selbstzahlerleistungen; wir informieren vorab über die voraussichtlichen Kosten.",
+    "url": "https://www.hlthy.ch/medizin/praxislabor",
+    "words": [
+     "Analysen auf eigenen Wunsch",
+     "ohne Indikation",
+     "Selbstzahlerleistungen"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob nur ein Bluttest gebucht werden kann oder ob zuerst ein Arztgespräch nötig ist.",
+     "en": "It is open whether only a blood test can be booked or whether a talk with a doctor is needed first.",
+     "vi": "Chưa rõ có thể chỉ đặt xét nghiệm máu hay phải gặp bác sĩ trước."
+    },
+    "hint": {
+     "de": "Vorher nach dem Preis fragen und ob ein Arztgespräch dazugehört. Auch fragen, ob man nüchtern kommen soll.",
+     "en": "Ask first about the price and whether a talk with a doctor is included. Also ask whether fasting is needed.",
+     "vi": "Nên hỏi trước về giá và có kèm buổi gặp bác sĩ không. Cũng nên hỏi có cần nhịn ăn không."
+    },
+    "locations": [
+     {
+      "name": "HLTHY Praxis Eigerpark",
+      "street": "Eigerweg 4",
+      "postcode": "3322",
+      "city": "Urtenen-Schönbühl",
+      "phone": "031 859 93 93"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Häufige Analysen vor Ort: Blutbild, Entzündungswerte, Blutzucker, Nieren- und Leberwerte, Schilddrüse, Eisenstatus, Vitamine",
+      "url": "https://www.hlthy.ch/medizin/praxislabor",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Häufige Analysen vor Ort: Blutbild, Entzündungswerte, Blutzucker, Nieren- und Leberwerte, Schilddrüse, Eisenstatus, Vitamine",
+      "url": "https://www.hlthy.ch/medizin/praxislabor",
+      "words": [
+       "Blutzucker"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Zur Kontrolle von Blutzucker, Blutfetten, Nieren-, Leber- und Schilddrüsenwerten",
+      "url": "https://www.hlthy.ch/medizin/praxislabor",
+      "words": [
+       "Blutfetten"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Häufige Analysen vor Ort: Blutbild, Entzündungswerte, Blutzucker, Nieren- und Leberwerte, Schilddrüse, Eisenstatus, Vitamine",
+      "url": "https://www.hlthy.ch/medizin/praxislabor",
+      "words": [
+       "Leberwerte"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Häufige Analysen vor Ort: Blutbild, Entzündungswerte, Blutzucker, Nieren- und Leberwerte, Schilddrüse, Eisenstatus, Vitamine",
+      "url": "https://www.hlthy.ch/medizin/praxislabor",
+      "words": [
+       "Nieren-"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Häufige Analysen vor Ort: Blutbild, Entzündungswerte, Blutzucker, Nieren- und Leberwerte, Schilddrüse, Eisenstatus, Vitamine",
+      "url": "https://www.hlthy.ch/medizin/praxislabor",
+      "words": [
+       "Schilddrüse"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Häufige Analysen vor Ort: Blutbild, Entzündungswerte, Blutzucker, Nieren- und Leberwerte, Schilddrüse, Eisenstatus, Vitamine",
+      "url": "https://www.hlthy.ch/medizin/praxislabor",
+      "words": [
+       "Vitamine"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Häufige Analysen vor Ort: Blutbild, Entzündungswerte, Blutzucker, Nieren- und Leberwerte, Schilddrüse, Eisenstatus, Vitamine",
+      "url": "https://www.hlthy.ch/medizin/praxislabor",
+      "words": [
+       "Eisenstatus"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Besprechung: Ihre Ärztin oder Ihr Arzt erklärt den Befund persönlich.",
+      "url": "https://www.hlthy.ch/medizin/praxislabor",
+      "words": [
+       "Ihre Ärztin oder Ihr Arzt erklärt den Befund persönlich"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

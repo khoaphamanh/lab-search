@@ -1,0 +1,226 @@
+{
+ "site": "anivahealth.com",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.9511,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Aniva",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts only describe blood and genetic tests; no DEXA scan or body composition measurement is mentioned."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "People book and pay for the yearly blood test (199 €) themselves without a prescription or doctor's visit, with a venous blood draw at listed Berlin and Potsdam locations."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Du brauchst weder ein Rezept noch einen Arztbesuch. Starte einfach deine Mitgliedschaft und buche deinen Bluttest-Termin online.",
+    "url": "https://anivahealth.com/de/faq",
+    "words": [
+     "weder ein Rezept noch einen Arztbesuch",
+     "buche deinen Bluttest-Termin online"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Du brauchst weder ein Rezept noch einen Arztbesuch.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "199 € pro Jahr als Mitgliedschaft, mit einem Bluttest (über 100 Werte), Blutabnahme und Gesundheitsplan. Zusätzliche Tests kosten extra.",
+     "en": "199 € per year as a membership, including one blood test (over 100 values), the blood draw and a health plan. Additional tests cost extra.",
+     "vi": "199 € mỗi năm theo dạng thành viên, gồm một lần xét nghiệm máu (hơn 100 chỉ số), lấy máu và kế hoạch sức khỏe. Xét nghiệm thêm tính phí riêng."
+    },
+    "price_from": 199,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Der Test wird als Jahresmitgliedschaft verkauft, Termine gibt es nur online. Vor dem Core Panel 10–12 Stunden nichts essen.",
+     "en": "The test is sold as a yearly membership, and appointments are booked online only. No food for 10–12 hours before the Core Panel.",
+     "vi": "Xét nghiệm được bán theo dạng thành viên một năm, chỉ đặt lịch hẹn trực tuyến. Cần nhịn ăn 10–12 tiếng trước khi làm gói Core Panel."
+    },
+    "locations": [
+     {
+      "name": "Aniva Berlin Tacheles",
+      "street": "Johannisplatz 5",
+      "postcode": "10117",
+      "city": "Berlin",
+      "phone": ""
+     },
+     {
+      "name": "Aniva Berlin Spreebogen",
+      "street": "Alt-Moabit 101B",
+      "postcode": "10559",
+      "city": "Berlin",
+      "phone": ""
+     },
+     {
+      "name": "Aniva Berlin P-Berg | Mariposa",
+      "street": "Kastanienallee 83",
+      "postcode": "10435",
+      "city": "Berlin",
+      "phone": ""
+     },
+     {
+      "name": "Aniva Berlin P-Berg | Nedelmann",
+      "street": "Kastanienallee 4",
+      "postcode": "10435",
+      "city": "Berlin",
+      "phone": ""
+     },
+     {
+      "name": "Aniva Berlin Charlottenburg",
+      "street": "Neue Kantstraße 32",
+      "postcode": "14057",
+      "city": "Berlin",
+      "phone": ""
+     },
+     {
+      "name": "Aniva Potsdam",
+      "street": "Hebbelstraße 26",
+      "postcode": "14469",
+      "city": "Potsdam",
+      "phone": ""
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Entzündungsmarker, großes Blutbild, Elektrolyte und mehr.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "großes Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Das Core Panel enthält Nüchternblutzucker, Insulin und HbA1c",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Nüchternblutzucker",
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Neben Gesamtcholesterin, HDL und LDL testen wir ApoB (Apolipoprotein B), Lp(a) (Lipoprotein(a)), Triglyceride und hs-CRP (hochsensitives C-reaktives Protein).",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Gesamtcholesterin",
+       "HDL",
+       "LDL"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leber, Niere & Entzündung",
+      "url": "https://anivahealth.com/de/membership",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Leber, Niere & Entzündung",
+      "url": "https://anivahealth.com/de/membership",
+      "words": [
+       "Niere"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Das Core Panel enthält die wichtigsten Schilddrüsenmarker freies T4 und TSH (Thyreoidea-stimulierendes Hormon).",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Schilddrüsenmarker",
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Das Core Panel enthält wichtige Vitamine und Mineralstoffe wie Vitamin D, Ferritin (Eisenspeicher), Zink und mehr.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Vitamine und Mineralstoffe"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Das Core Panel enthält wichtige Vitamine und Mineralstoffe wie Vitamin D, Ferritin (Eisenspeicher), Zink und mehr.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Ferritin (Eisenspeicher)"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Gesamttestosteron ist im Core Panel enthalten.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Gesamttestosteron"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Diese erweiterten Marker gelten als Goldstandard zur Einschätzung des Herz-Kreislauf-Risikos und werden bei Routine-Check-ups selten getestet.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Herz-Kreislauf-Risikos"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Über dein Core Panel als Basis hinaus kannst du zusätzliche Diagnostik dazubuchen, etwa erweiterte Hormon-Panels, Omega-Fettsäure-Profile sowie Tests auf Umweltgifte, Geschlechtskrankheiten, Allergien und mehr.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Allergien"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "Über dein Core Panel als Basis hinaus kannst du zusätzliche Diagnostik dazubuchen, etwa erweiterte Hormon-Panels, Omega-Fettsäure-Profile sowie Tests auf Umweltgifte, Geschlechtskrankheiten, Allergien und mehr.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Geschlechtskrankheiten"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Dein jährlicher Bluttest mit dem Core Panel ist in deiner Mitgliedschaft für 199 €/Jahr enthalten.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "199 €/Jahr"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Die Ergebnisse deines Core Panels liegen in der Regel innerhalb von 10 Tagen nach deiner Blutabnahme in der App vor, gelegentlich dauert es etwas länger.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Ergebnisse",
+       "in der App"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Wir bieten außerdem optionale kostenpflichtige Beratungsgespräche mit einem Arzt an, wenn du eine tiefere medizinische Einordnung möchtest.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Beratungsgespräche mit einem Arzt"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

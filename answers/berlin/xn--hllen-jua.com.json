@@ -1,0 +1,81 @@
+{
+ "site": "xn--hllen-jua.com",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1416,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Praxis Dr. med. Nikolaus Peter Höllen",
+  "dexa": {
+   "status": "no",
+   "reason": "No text mentions a DEXA device or any body composition measurement."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "The practice lists HIV tests and PSA as self-pay services, but does not say whether the blood test can be had without seeing the doctor first."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "In unserer Praxis bieten wir folgende Leistungen an: … HIV-Tests",
+    "url": "https://www.xn--hllen-jua.com/de/leistungen/selbstzahlerleistungen.html",
+    "words": [
+     "HIV-Tests"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob der Bluttest ohne vorheriges Arztgespräch möglich ist.",
+     "en": "It is not clear whether the blood test is possible without seeing the doctor first.",
+     "vi": "Chưa rõ có thể xét nghiệm máu mà không cần gặp bác sĩ trước hay không."
+    },
+    "hint": {
+     "de": "Als Leistungen für Selbstzahler sind nur HIV-Tests und PSA genannt. Vorher nach dem Preis fragen und ob neue Patienten angenommen werden.",
+     "en": "Only HIV tests and PSA are listed as self-pay services. Ask first about the price and whether new patients are accepted.",
+     "vi": "Chỉ có xét nghiệm HIV và PSA được ghi là dịch vụ tự trả tiền. Nên hỏi trước về giá và việc phòng khám có nhận bệnh nhân mới không."
+    },
+    "locations": [
+     {
+      "name": "Praxis Dr. med. Nikolaus Peter Höllen",
+      "street": "Kyffhäuserstraße 11",
+      "postcode": "10781",
+      "city": "Berlin",
+      "phone": "+49 30 216 44 94"
+     }
+    ],
+    "features": [
+     {
+      "id": "sti",
+      "quote": "HIV-Tests",
+      "url": "https://www.xn--hllen-jua.com/de/leistungen/selbstzahlerleistungen.html",
+      "words": [
+       "HIV-Tests"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "Vorsorge (PSA)",
+      "url": "https://www.xn--hllen-jua.com/de/leistungen/selbstzahlerleistungen.html",
+      "words": [
+       "PSA"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

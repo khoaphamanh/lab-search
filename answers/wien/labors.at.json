@@ -1,0 +1,166 @@
+{
+ "site": "labors.at",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.4606,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "labors.at",
+  "dexa": {
+   "status": "no",
+   "reason": "The provider is a medical laboratory and nothing in the texts mentions a DEXA scan or a body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The FAQ says all tests can be done without a referral at the private rate, with walk-in blood draws at nine Vienna locations."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Selbstverständlich können alle Untersuchungen auch ohne Überweisung durchgeführt werden, hier verrechnen wir Ihnen den Privattarif.",
+    "url": "https://www.labors.at/faq/",
+    "words": [
+     "alle Untersuchungen",
+     "ohne Überweisung",
+     "Privattarif"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Selbstverständlich können alle Untersuchungen auch ohne Überweisung durchgeführt werden, hier verrechnen wir Ihnen den Privattarif.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Privattarif je nach Untersuchung, die Preise stehen im Analysenverzeichnis auf der Website. Beispiel: Alzheimer-Bluttest 175 €.",
+     "en": "Private rate depending on the test, the prices are in the test directory on the website. Example: Alzheimer blood test €175.",
+     "vi": "Giá tư nhân tùy theo xét nghiệm, bảng giá có trong danh mục xét nghiệm trên trang web. Ví dụ: xét nghiệm máu Alzheimer 175 €."
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Nüchtern kommen (etwa 12 Stunden nichts essen) und einen amtlichen Lichtbildausweis mitbringen. Den Privattarif vorher im Analysenverzeichnis nachsehen.",
+     "en": "Come fasting (no food for about 12 hours) and bring an official photo ID. Check the private rate in the test directory beforehand.",
+     "vi": "Cần nhịn ăn khoảng 12 giờ trước khi lấy máu và mang theo giấy tờ tùy thân có ảnh. Nên xem trước giá tư nhân trong danh mục xét nghiệm."
+    },
+    "locations": [
+     {
+      "name": "labors.at Wien 2",
+      "street": "Praterstraße 22",
+      "postcode": "1020",
+      "city": "Wien",
+      "phone": "(01) 260 53-0"
+     },
+     {
+      "name": "labors.at Wien 10",
+      "street": "Favoritenstraße 80",
+      "postcode": "1100",
+      "city": "Wien",
+      "phone": "(01) 260 53-0"
+     },
+     {
+      "name": "labors.at Wien 11",
+      "street": "Simmeringer Hauptstraße 147",
+      "postcode": "1110",
+      "city": "Wien",
+      "phone": "(01) 260 53-0"
+     },
+     {
+      "name": "labors.at Wien 12",
+      "street": "Meidlinger Hauptstraße 7-9",
+      "postcode": "1120",
+      "city": "Wien",
+      "phone": "(01) 260 53-0"
+     },
+     {
+      "name": "labors.at Wien 13",
+      "street": "Hietzinger Kai 131/1.1",
+      "postcode": "1130",
+      "city": "Wien",
+      "phone": "(01) 260 53-0"
+     },
+     {
+      "name": "labors.at Wien 15",
+      "street": "Meiselstraße 8",
+      "postcode": "1150",
+      "city": "Wien",
+      "phone": "(01) 260 53-0"
+     },
+     {
+      "name": "labors.at Wien 20",
+      "street": "Leithastraße 19-23",
+      "postcode": "1200",
+      "city": "Wien",
+      "phone": "(01) 260 53-0"
+     },
+     {
+      "name": "labors.at Wien 21",
+      "street": "Kürschnergasse 6 B",
+      "postcode": "1210",
+      "city": "Wien",
+      "phone": "(01) 260 53-0"
+     },
+     {
+      "name": "labors.at Wien 22",
+      "street": "Langobardenstraße 103 B",
+      "postcode": "1220",
+      "city": "Wien",
+      "phone": "(01) 260 53-0"
+     }
+    ],
+    "features": [
+     {
+      "id": "no_appointment",
+      "quote": "Standarduntersuchungen werden ohne Terminvereinbarung an allen Standorten von 7.00 bis 15.30 h durchgeführt",
+      "url": "https://www.labors.at/patienten/",
+      "words": [
+       "ohne Terminvereinbarung"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Informationen zu Privattarifen finden Sie in unserem Analysenverzeichnis",
+      "url": "https://www.labors.at/faq/",
+      "words": [
+       "Privattarifen",
+       "Analysenverzeichnis"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Sofort nach Fertigstellung können Sie Ihren Befund einfach online abrufen!",
+      "url": "https://www.labors.at/patienten/",
+      "words": [
+       "Befund",
+       "online abrufen"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Allergietest und Nahrungsmittel-Intoleranzdiagnostik von MADx.",
+      "url": "https://www.labors.at/patienten/downloads-informationen-fur-patientinnen-und-patienten/",
+      "words": [
+       "Allergietest"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "Inf-Check (sexuell übertragbare Erkrankungen) Patient:innen-Information",
+      "url": "https://www.labors.at/patienten/downloads-informationen-fur-patientinnen-und-patienten/",
+      "words": [
+       "Inf-Check",
+       "sexuell übertragbare Erkrankungen"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "site": "aeon.life",
+ "region": "muenchen",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "7b33514bd702",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 1.4341,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Aeon",
+  "dexa": {
+   "status": "no",
+   "reason": "In Munich body composition is only measured from MRI data; a DEXA scan is mentioned only on the page for Berlin-Charlottenburg."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Blood test packages can be booked online and paid for privately (membership 365 € per year), and two partner practices in Munich are listed as 'Nur Blut' locations."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Unser 88+ Biomarker Bluttest zeigt kardiometabolische und ernährungsbedingte Risiken frühzeitig auf und liefert klare medizinische Empfehlungen.",
+    "url": "https://aeon.life/de-de/bluttest/",
+    "words": [
+     "88+ Biomarker Bluttest"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Mitgliedschaft 365 € pro Jahr: Blutpaket mit über 100 Werten und eine Verlaufskontrolle später im Jahr.",
+     "en": "Membership 365 € per year: blood panel with over 100 values and a follow-up test later in the year.",
+     "vi": "Gói thành viên 365 € mỗi năm: gói xét nghiệm máu với hơn 100 chỉ số và một lần kiểm tra lại trong năm."
+    },
+    "price_from": 365,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Die Blutabnahme findet in Partnerpraxen statt. Vorher nach dem Preis für einen einzelnen Test ohne Mitgliedschaft fragen.",
+     "en": "The blood is taken at partner practices. Ask first about the price of a single test without membership.",
+     "vi": "Việc lấy máu được thực hiện tại các phòng khám đối tác. Nên hỏi trước giá của một lần xét nghiệm không cần gói thành viên."
+    },
+    "locations": [
+     {
+      "name": "Aeon – Magna Med München",
+      "street": "Bayerstraße 21",
+      "postcode": "80335",
+      "city": "München",
+      "phone": "+41 44 505 88 89"
+     },
+     {
+      "name": "Aeon – Praxis InBalance",
+      "street": "Augustenstraße 47",
+      "postcode": "80333",
+      "city": "München",
+      "phone": "+41 44 505 88 89"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Es deckt diese Bereiche ab: Blutbild, Blutzucker und Insulinresistenz, Cholesterin und Blutfette, Entzündung, Leber, Nieren, Bauchspeicheldrüse, Schilddrüse, Eisen, Elektrolyte und Vitamine.",
+      "url": "https://aeon.life/de-de/",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Es deckt diese Bereiche ab: Blutbild, Blutzucker und Insulinresistenz, Cholesterin und Blutfette, Entzündung, Leber, Nieren, Bauchspeicheldrüse, Schilddrüse, Eisen, Elektrolyte und Vitamine.",
+      "url": "https://aeon.life/de-de/",
+      "words": [
+       "Blutzucker"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Es deckt diese Bereiche ab: Blutbild, Blutzucker und Insulinresistenz, Cholesterin und Blutfette, Entzündung, Leber, Nieren, Bauchspeicheldrüse, Schilddrüse, Eisen, Elektrolyte und Vitamine.",
+      "url": "https://aeon.life/de-de/",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [
+       "Nieren"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [
+       "Schilddrüse"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Ausgewählte Laborwerte geben Aufschluss über den Status essenzieller Vitamine, Mineralstoffe und Spurenelemente.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [
+       "Vitamine",
+       "Mineralstoffe"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Es deckt diese Bereiche ab: Blutbild, Blutzucker und Insulinresistenz, Cholesterin und Blutfette, Entzündung, Leber, Nieren, Bauchspeicheldrüse, Schilddrüse, Eisen, Elektrolyte und Vitamine.",
+      "url": "https://aeon.life/de-de/",
+      "words": [
+       "Eisen"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Wir bewerten zentrale Marker wie ApoB, LDL C, HDL C, Triglyzeride, HbA1c, Nüchternglukose und hs CRP, die eng mit dem Risiko für Herz Kreislauf Erkrankungen und Stoffwechselstörungen verbunden sind.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [
+       "Risiko für Herz Kreislauf Erkrankungen"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "365 € inkl. MwSt., jährlich abgerechnet",
+      "url": "https://aeon.life/de-de/",
+      "words": [
+       "365 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Voller Zugriff auf das Online Portal mit einem strukturierten Bericht als Grundlage für fundierte Gespräche mit deiner Ärztin oder deinem Arzt.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [
+       "Online Portal"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "In einfacher Sprache erklären dir unsere Ärzte was dein Befund bedeutet.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [
+       "erklären dir unsere Ärzte"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

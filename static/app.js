@@ -124,7 +124,10 @@ function card(p) {
     service.referral_needed === "yes" && ["open", t("withReferral")],
     service.referral_needed === "not_mentioned" && ["unknown", t("referralNotMentioned")],
   ].filter(Boolean).map(([kind, text]) => el("em", { className: `tag ${kind}`, textContent: text }));
-  const open = () => { select(p.id); map.setView(p.location, Math.max(map.getZoom(), 13)); };
+  const open = () => {
+    select(p.id);
+    if (p.location) map.setView(p.location, Math.max(map.getZoom(), 13)); // a few addresses are not on the map
+  };
   const button = el("button", { type: "button", onclick: open }, pin(p),
     el("span", {},
       el("strong", { textContent: p.name }),

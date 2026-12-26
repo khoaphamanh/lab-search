@@ -1,0 +1,131 @@
+{
+ "site": "mvz-zaehringer.de",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.6617,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "MVZ Zähringer",
+  "dexa": {
+   "status": "no",
+   "reason": "Body composition is only measured with bioimpedance analysis (BIA); no DEXA device is mentioned."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The practice sells single lab values on request without a medical reason (\"Wunschlabor\") as a self-pay service without a programme, with a guide price and a known address."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Einzelne Laborwerte ohne medizinischen Anlass.",
+    "url": "https://mvz-zaehringer.de/sprechstunde-selbstzahler.html",
+    "words": [
+     "Einzelne Laborwerte",
+     "ohne medizinischen Anlass"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Wunschlabor: Laborpreis plus ca. 40 €. Lp(a) und ApoB: ca. 80 € mit Labor. Nüchterninsulin mit HOMA-Index: ca. 50 €.",
+     "en": "Lab values on request: lab price plus about €40. Lp(a) and ApoB: about €80 including lab. Fasting insulin with HOMA index: about €50.",
+     "vi": "Xét nghiệm theo yêu cầu: giá phòng xét nghiệm cộng khoảng 40 €. Lp(a) và ApoB: khoảng 80 € gồm phí xét nghiệm. Insulin lúc đói với chỉ số HOMA: khoảng 50 €."
+    },
+    "price_from": 50,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Vor der Untersuchung gibt es ein kurzes Gespräch und eine schriftliche Vereinbarung mit dem Preis. Für Vitamin D, TSH, Ferritin und hs-CRP kommt eine eigene Rechnung vom Labor.",
+     "en": "Before the test there is a short talk and a written agreement with the price. For vitamin D, TSH, ferritin and hs-CRP, the lab sends a separate bill.",
+     "vi": "Trước khi xét nghiệm có một cuộc trao đổi ngắn và một thỏa thuận bằng văn bản ghi rõ giá. Với vitamin D, TSH, ferritin và hs-CRP, phòng xét nghiệm gửi hóa đơn riêng."
+    },
+    "locations": [
+     {
+      "name": "MVZ Zähringer",
+      "street": "Bregenzer Straße 5",
+      "postcode": "10707",
+      "city": "Berlin",
+      "phone": "030 88 13 64 7"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Basislabor über unsere Laborgemeinschaft auf unserer Rechnung: kleines Blutbild, Lipidprofil (4 Werte), HbA1c",
+      "url": "https://mvz-zaehringer.de/sprechstunde-selbstzahler.html",
+      "words": [
+       "kleines Blutbild"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Basislabor über unsere Laborgemeinschaft auf unserer Rechnung: kleines Blutbild, Lipidprofil (4 Werte), HbA1c",
+      "url": "https://mvz-zaehringer.de/sprechstunde-selbstzahler.html",
+      "words": [
+       "Lipidprofil"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Basislabor über unsere Laborgemeinschaft auf unserer Rechnung: kleines Blutbild, Lipidprofil (4 Werte), HbA1c",
+      "url": "https://mvz-zaehringer.de/sprechstunde-selbstzahler.html",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Speziallabor auf der Rechnung des Facharztlabors: Vitamin D, TSH, Ferritin, hs-CRP",
+      "url": "https://mvz-zaehringer.de/sprechstunde-selbstzahler.html",
+      "words": [
+       "Vitamin D"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Speziallabor auf der Rechnung des Facharztlabors: Vitamin D, TSH, Ferritin, hs-CRP",
+      "url": "https://mvz-zaehringer.de/sprechstunde-selbstzahler.html",
+      "words": [
+       "TSH"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Speziallabor auf der Rechnung des Facharztlabors: Vitamin D, TSH, Ferritin, hs-CRP",
+      "url": "https://mvz-zaehringer.de/sprechstunde-selbstzahler.html",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Lipoprotein(a) und ApoB : ca. 80 € inkl. Labor",
+      "url": "https://mvz-zaehringer.de/wissen-igel-kassenleistung.html",
+      "words": [
+       "Lipoprotein(a)",
+       "ApoB"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Labor Wunschlabor Richtwert Laborpreis + ca. 40 €",
+      "url": "https://mvz-zaehringer.de/sprechstunde-selbstzahler.html",
+      "words": [
+       "Laborpreis + ca. 40 €"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

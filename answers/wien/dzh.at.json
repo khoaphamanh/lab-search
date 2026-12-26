@@ -1,0 +1,66 @@
+{
+ "site": "dzh.at",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.0817,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Diagnosezentrum Hietzing",
+  "dexa": {
+   "status": "yes",
+   "reason": "The website offers a whole-body fat and muscle measurement with its DEXA device as a private service for 100 euros at its own address in 1130 Vienna."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "It is a radiology centre and nothing in the texts points to blood tests; patients must even bring their own blood results for a CT."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Neben der DEXA zur Beurteilung der Knochendichte bieten wir als Privatleistung (€100) die Messung des Fett-/ Muskelanteils im Körper, z.B. zur Verlaufsanalyse bei Diät oder Training.",
+    "url": "https://www.dzh.at/",
+    "words": [
+     "DEXA",
+     "Privatleistung",
+     "Messung des Fett-/ Muskelanteils im Körper"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "100 € für die Messung von Körperfett und Muskelmasse am ganzen Körper",
+     "en": "€100 for the measurement of body fat and muscle mass of the whole body",
+     "vi": "100 € cho việc đo mỡ và khối lượng cơ toàn thân"
+    },
+    "price_from": 100,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Vorher fragen, ob die Messung auch ohne Knochendichtemessung möglich ist und ob eine Überweisung nötig ist.",
+     "en": "Ask first whether the measurement is possible without a bone density scan and whether a referral is needed.",
+     "vi": "Nên hỏi trước xem có thể đo mà không cần đo mật độ xương không và có cần giấy chuyển của bác sĩ không."
+    },
+    "locations": [
+     {
+      "name": "Diagnosezentrum Hietzing",
+      "street": "Hietzinger Kai 131",
+      "postcode": "1130",
+      "city": "Wien",
+      "phone": "01 804 62 25"
+     }
+    ],
+    "features": []
+   }
+  ]
+ }
+}

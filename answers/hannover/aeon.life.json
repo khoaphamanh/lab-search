@@ -1,0 +1,164 @@
+{
+ "site": "aeon.life",
+ "region": "hannover",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "10c62bd375bf",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 1.5848,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Aeon",
+  "dexa": {
+   "status": "no",
+   "reason": "A DEXA scan is only mentioned for the Berlin-Charlottenburg partner practice; the Hanover location is listed as blood only."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Blood panels can be booked online and paid for privately on their own, and the Hanover partner location at Ernst-August-Platz 10 is listed as blood only."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Wähle einen Aeon Standort in der Schweiz oder in Deutschland und buche deinen Termin online. … Kurze Blutabnahme durch medizinisches Fachpersonal.",
+    "url": "https://aeon.life/de-de/bluttest/",
+    "words": [
+     "buche deinen Termin online",
+     "Blutabnahme"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Mitgliedschaft 365 € pro Jahr: großes Blutpaket mit über 100 Werten und eine Kontrolle später im Jahr",
+     "en": "Membership €365 per year: large blood panel with over 100 values and a follow-up test later in the year",
+     "vi": "Gói thành viên 365 € mỗi năm: gói xét nghiệm máu lớn với hơn 100 chỉ số và một lần kiểm tra lại trong năm"
+    },
+    "price_from": 365,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Die Blutabnahme ist beim Partner Youthconnection. Vorher nach dem Preis für einen einzelnen Test fragen und beachten, dass die Mitgliedschaft jährlich abgerechnet wird.",
+     "en": "The blood is taken at the partner Youthconnection. Ask first about the price of a single test, and note that the membership is billed yearly.",
+     "vi": "Việc lấy máu được thực hiện tại đối tác Youthconnection. Nên hỏi trước giá của một lần xét nghiệm riêng lẻ và lưu ý rằng gói thành viên được tính phí theo năm."
+    },
+    "locations": [
+     {
+      "name": "Aeon – Youthconnection",
+      "street": "Ernst-August-Platz 10",
+      "postcode": "30159",
+      "city": "Hannover",
+      "phone": "+41 44 505 88 89"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Es deckt diese Bereiche ab: Blutbild, Blutzucker und Insulinresistenz, Cholesterin und Blutfette, Entzündung, Leber, Nieren, Bauchspeicheldrüse, Schilddrüse, Eisen, Elektrolyte und Vitamine.",
+      "url": "https://aeon.life/de-de/",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Es deckt diese Bereiche ab: Blutbild, Blutzucker und Insulinresistenz, Cholesterin und Blutfette, Entzündung, Leber, Nieren, Bauchspeicheldrüse, Schilddrüse, Eisen, Elektrolyte und Vitamine.",
+      "url": "https://aeon.life/de-de/",
+      "words": [
+       "Blutzucker"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Es deckt diese Bereiche ab: Blutbild, Blutzucker und Insulinresistenz, Cholesterin und Blutfette, Entzündung, Leber, Nieren, Bauchspeicheldrüse, Schilddrüse, Eisen, Elektrolyte und Vitamine.",
+      "url": "https://aeon.life/de-de/",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [
+       "Nieren"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Spezifische Marker für Leber, Nieren und Schilddrüse ermöglichen eine strukturierte Beurteilung zentraler Organfunktionen.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [
+       "Schilddrüse"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Ausgewählte Laborwerte geben Aufschluss über den Status essenzieller Vitamine, Mineralstoffe und Spurenelemente.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [
+       "Vitamine",
+       "Mineralstoffe"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Es deckt diese Bereiche ab: Blutbild, Blutzucker und Insulinresistenz, Cholesterin und Blutfette, Entzündung, Leber, Nieren, Bauchspeicheldrüse, Schilddrüse, Eisen, Elektrolyte und Vitamine.",
+      "url": "https://aeon.life/de-de/",
+      "words": [
+       "Eisen"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Herz und kardiometabolisches Risiko",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [
+       "Herz und kardiometabolisches Risiko"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "365 € inkl. MwSt., jährlich abgerechnet",
+      "url": "https://aeon.life/de-de/",
+      "words": [
+       "365 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Voller Zugriff auf das Online Portal mit einem strukturierten Bericht als Grundlage für fundierte Gespräche mit deiner Ärztin oder deinem Arzt.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [
+       "Online Portal",
+       "Bericht"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "In einfacher Sprache erklären dir unsere Ärzte was dein Befund bedeutet.",
+      "url": "https://aeon.life/de-de/bluttest/",
+      "words": [
+       "erklären dir unsere Ärzte"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

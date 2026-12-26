@@ -1,0 +1,77 @@
+{
+ "site": "udem.insel.ch",
+ "region": "bern",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa63e6942948",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.2508,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Universitätsklinik für Diabetologie, Endokrinologie, Ernährungsmedizin & Metabolismus (UDEM), Inselspital Bern",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The clinic's iDXA measures muscle and fat in addition to bone density, but the texts say nothing about self-payers, a private service or a price."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Blood tests are only mentioned as part of a specialist's medical assessment, not as a test people can order themselves."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Zusätzlich wird bei hoher Präzision durch die einzigartige Detektortechnologie im iDXA™ die Körperzusammensetzung (Muskulatur, Fett) quantitativ erfasst, was unter anderem die Diagnose einer Sarkopenie (Muskelschwund) und damit eine ganzheitliche Beurteilung ermöglicht.",
+    "url": "https://udem.insel.ch/de/unser-angebot/endokrinologie/sprechstunde-fuer-osteologie",
+    "words": [
+     "iDXA™",
+     "Körperzusammensetzung",
+     "Muskulatur",
+     "Fett"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob man die Messung ohne Zuweisung selbst bezahlen kann.",
+     "en": "It is open whether people can pay for the scan themselves without a referral.",
+     "vi": "Chưa rõ có thể tự trả tiền để đo mà không cần giấy giới thiệu của bác sĩ hay không."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob Selbstzahler ohne Zuweisung möglich sind und was die Messung kostet. Die Klinik misst Muskeln und Fett zusätzlich zur Knochendichte.",
+     "en": "Ask first whether self-payers are accepted without a referral and what the scan costs. The clinic measures muscle and fat in addition to bone density.",
+     "vi": "Nên hỏi trước xem có nhận người tự trả tiền không có giấy giới thiệu không và giá bao nhiêu. Phòng khám đo cơ và mỡ kèm theo đo mật độ xương."
+    },
+    "locations": [
+     {
+      "name": "Universitätsklinik für Diabetologie, Endokrinologie, Ernährungsmedizin & Metabolismus (UDEM), Inselspital",
+      "street": "Freiburgstrasse 15",
+      "postcode": "3010",
+      "city": "Bern",
+      "phone": "+41 31 632 40 70"
+     }
+    ],
+    "features": [
+     {
+      "id": "bone_density",
+      "quote": "Mittels iDXA™ erfolgt die Osteodensitometrie (Knochendichtemessung) inklusive Architekturparameter (trabecular bone score – TBS) und soweit angezeigt der vertebralen Frakturanalyse, um das Risiko für Osteoporose-bedingte Frakturen angeben zu können.",
+      "url": "https://udem.insel.ch/de/unser-angebot/endokrinologie/sprechstunde-fuer-osteologie",
+      "words": [
+       "iDXA™",
+       "Knochendichtemessung"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

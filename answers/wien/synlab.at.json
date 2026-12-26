@@ -1,0 +1,214 @@
+{
+ "site": "synlab.at",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 1.1492,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "SYNLAB Österreich",
+  "dexa": {
+   "status": "no",
+   "reason": "SYNLAB is a medical laboratory and nothing in the texts mentions a DEXA scan or body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The lab sells private blood test packages for personal prevention, separate from insurance tests on referral, with walk-in blood draws at eight Vienna locations."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Wir bieten sowohl „Kassenuntersuchungen“ auf ärztliche Überweisung, deren Bezahlung Ihre Krankenkasse übernimmt, als auch eine Vielzahl an privat zu bezahlenden Untersuchungen für Ihre persönliche Gesundheitsvorsorge.",
+    "url": "https://www.synlab.at/leistungen/patienten/",
+    "words": [
+     "privat zu bezahlenden Untersuchungen",
+     "persönliche Gesundheitsvorsorge"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Wir bieten sowohl „Kassenuntersuchungen“ auf ärztliche Überweisung, deren Bezahlung Ihre Krankenkasse übernimmt, als auch eine Vielzahl an privat zu bezahlenden Untersuchungen für Ihre persönliche Gesundheitsvorsorge.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Für die meisten Blutwerte 12 Stunden vorher nichts essen, nur Wasser oder ungezuckerten Tee trinken. Die Preise stehen in der Preisliste auf der Website.",
+     "en": "For most blood values, no food for 12 hours before the test, only water or unsweetened tea. The prices are in the price list on the website.",
+     "vi": "Với hầu hết các chỉ số máu, cần nhịn ăn 12 tiếng trước khi lấy máu, chỉ uống nước lọc hoặc trà không đường. Giá có trong bảng giá trên trang web."
+    },
+    "locations": [
+     {
+      "name": "SYNLAB Labor Favoriten",
+      "street": "Otto-Probst-Straße 22-24",
+      "postcode": "1100",
+      "city": "Wien",
+      "phone": "+43 1 545 31 82"
+     },
+     {
+      "name": "SYNLAB Labor Margareten",
+      "street": "Stolberggasse 44",
+      "postcode": "1050",
+      "city": "Wien",
+      "phone": "+43 1 545 31 82"
+     },
+     {
+      "name": "SYNLAB Labor Neubau",
+      "street": "Mariahilfer Str. 82",
+      "postcode": "1070",
+      "city": "Wien",
+      "phone": "+43 1 545 31 82"
+     },
+     {
+      "name": "SYNLAB Labor Hernals",
+      "street": "Rosensteingasse 49",
+      "postcode": "1170",
+      "city": "Wien",
+      "phone": "+43 1 545 31 82"
+     },
+     {
+      "name": "SYNLAB Labor Alsergrund",
+      "street": "Schwarzspanierstraße 15",
+      "postcode": "1090",
+      "city": "Wien",
+      "phone": "+43 1 545 31 82"
+     },
+     {
+      "name": "SYNLAB Labor Donauzentrum",
+      "street": "Donaustadtstraße 1",
+      "postcode": "1220",
+      "city": "Wien",
+      "phone": "+43 1 545 31 82"
+     },
+     {
+      "name": "SYNLAB Labor Floridsdorf",
+      "street": "Pius-Parsch-Platz 1, 1. Stock/Top 4",
+      "postcode": "1210",
+      "city": "Wien",
+      "phone": "+43 1 545 31 82"
+     },
+     {
+      "name": "SYNLAB Labor Währing",
+      "street": "Gymnasiumstraße 39",
+      "postcode": "1180",
+      "city": "Wien",
+      "phone": "+43 1 545 31 82"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Mineralstoffe im Vollblut: Ca, Fe, K, Cu, Mg, Mn, Mo, Se, Zn, Vitamin B6, kleines Blutbild",
+      "url": "https://www.synlab.at/leistungen/patienten/private-leistungspakete/immunabwehr-infektionen/",
+      "words": [
+       "kleines Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Blutzucker",
+      "url": "https://www.synlab.at/leistungen/patienten/private-leistungspakete/herz-kreislauf/",
+      "words": [
+       "Blutzucker"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Cholesterin / Triglyceride / HDL / LDL",
+      "url": "https://www.synlab.at/leistungen/patienten/private-leistungspakete/herz-kreislauf/",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "25-OH-Vitamin D",
+      "url": "https://www.synlab.at/leistungen/patienten/private-leistungspakete/immunabwehr-infektionen/",
+      "words": [
+       "Vitamin D"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Einblicke in die weibliche Gesundheit: Hormonstatus, Haarausfall und Estron-Metabolite.",
+      "url": "https://www.synlab.at/leistungen/patienten/private-leistungspakete/",
+      "words": [
+       "Hormonstatus"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Reduziertes Risiko dank frühzeitiger Diagnose: Arteriosklerose-Vorsorge, Herz-Check, Thrombose-Risiko und Omega-3-Index.",
+      "url": "https://www.synlab.at/leistungen/patienten/private-leistungspakete/",
+      "words": [
+       "Arteriosklerose-Vorsorge",
+       "Herz-Check"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Optimierte Leistung für Hobby- und Leistungssportler: Stoffwechsel, Nährstoffe und Mitochondrienfunktion.",
+      "url": "https://www.synlab.at/leistungen/patienten/private-leistungspakete/",
+      "words": [
+       "Hobby- und Leistungssportler"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Innovative Allergiediagnostik: ein Multiplex-Test auf 300 Allergene und ihre molekularen Komponenten.",
+      "url": "https://www.synlab.at/leistungen/patienten/private-leistungspakete/",
+      "words": [
+       "Allergiediagnostik",
+       "300 Allergene"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "Diskrete und verantwortungsvolle Vorsorge: Tests auf sexuell übertragbare Infektionen aus Blut und Urin.",
+      "url": "https://www.synlab.at/leistungen/patienten/private-leistungspakete/",
+      "words": [
+       "sexuell übertragbare Infektionen",
+       "Blut"
+      ]
+     },
+     {
+      "id": "no_appointment",
+      "quote": "Keine Terminvereinbarung notwendig",
+      "url": "https://www.synlab.at/leistungen/patienten/",
+      "words": [
+       "Keine Terminvereinbarung"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Preisliste „Vorsorge & Wohlbefinden 2026“",
+      "url": "https://www.synlab.at/leistungen/patienten/private-leistungspakete/",
+      "words": [
+       "Preisliste"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Sie können den Befund über das Portal www.onlinebefunde.synlab.at online abrufen.",
+      "url": "https://www.synlab.at/leistungen/patienten/faq-fuer-patienten/",
+      "words": [
+       "online abrufen"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

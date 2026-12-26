@@ -1,0 +1,76 @@
+{
+ "site": "sportordination.com",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.5584,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Sportordination",
+  "dexa": {
+   "status": "no",
+   "reason": "Body composition is measured with bioimpedance (BIA, seca mBCA), and no DEXA device is mentioned."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "The practice offers a sports lab with blood drawn on site on request and a separate results appointment, but does not say whether the test can be ordered alone without a doctor's decision or what it costs."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Auf Wunsch können wir die Blutabnahme auch bei uns in der Ordination durchführen.",
+    "url": "https://www.sportordination.com/sportlabor/",
+    "words": [
+     "Auf Wunsch",
+     "Blutabnahme",
+     "bei uns in der Ordination"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob der Bluttest ohne Arztgespräch und ohne ein anderes Paket möglich ist und ob er selbst bezahlt werden kann.",
+     "en": "It is open whether the blood test is possible without seeing a doctor and without another package, and whether it can be paid for privately.",
+     "vi": "Chưa rõ có thể xét nghiệm máu mà không cần gặp bác sĩ và không cần mua gói khác hay không, và có thể tự trả tiền hay không."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob nur der Bluttest gebucht werden kann und was Blutabnahme, Labor und Besprechung kosten.",
+     "en": "Ask first whether the blood test can be booked on its own and what the blood draw, the lab and the discussion of the results cost.",
+     "vi": "Nên hỏi trước xem có thể chỉ đặt xét nghiệm máu hay không, và chi phí lấy máu, phòng xét nghiệm và buổi giải thích kết quả là bao nhiêu."
+    },
+    "locations": [
+     {
+      "name": "Sportordination",
+      "street": "Alser Straße 27/1/6",
+      "postcode": "1080",
+      "city": "Wien",
+      "phone": "+43 1 2280028"
+     }
+    ],
+    "features": [
+     {
+      "id": "medical_advice",
+      "quote": "Die Besprechung der Ergebnisse der Blutuntersuchung erfolgt im Rahmen einer unserer (sport-) medizinischen Pakete, im Rahmen eines separaten Besprechungstermins oder auch auf Wunsch mittels Telemedizin.",
+      "url": "https://www.sportordination.com/sportlabor/",
+      "words": [
+       "Besprechung der Ergebnisse der Blutuntersuchung",
+       "Telemedizin"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

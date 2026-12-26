@@ -1,0 +1,101 @@
+{
+ "site": "imd-berlin.de",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.4751,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "IMD Institut für Medizinische Diagnostik Berlin-Potsdam GbR",
+  "dexa": {
+   "status": "no",
+   "reason": "This is a medical laboratory and none of its texts mention DEXA or body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Patients can order lab analyses themselves, pay for them as self-payers and book a blood draw at the lab in Berlin-Steglitz."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Bitte buchen Sie den Termin nur dann, wenn Sie einen korrekt und unmissverständlich ausgefüllten Anforderungsschein aus Ihrer Praxis mitbringen oder in dem Fall, dass Sie die Laboranalysen selbst beauftragen, kein Klärungsbedarf mehr hinsichtlich der Auswahl oder Aussagekraft der Analysen besteht.",
+    "url": "https://www.imd-berlin.de/blutentnahmen-im-labor",
+    "words": [
+     "Laboranalysen selbst beauftragen"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Bitte buchen Sie den Termin nur dann, wenn Sie einen korrekt und unmissverständlich ausgefüllten Anforderungsschein aus Ihrer Praxis mitbringen oder in dem Fall, dass Sie die Laboranalysen selbst beauftragen, kein Klärungsbedarf mehr hinsichtlich der Auswahl oder Aussagekraft der Analysen besteht.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Blutentnahme 4,20 €. Die Analysen kosten extra, ohne Auftrag eines Arztes plus 19 % Mehrwertsteuer.",
+     "en": "Blood draw €4.20. The analyses cost extra, plus 19% VAT if no doctor ordered them.",
+     "vi": "Phí lấy máu 4,20 €. Các xét nghiệm tính tiền riêng, cộng 19% thuế VAT nếu không do bác sĩ chỉ định."
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Nur mit Termin, und die Werte müssen vorher feststehen, denn vor Ort gibt es keine medizinische Beratung. Der Eingang für Patienten ist in der Siemensstraße 26a.",
+     "en": "By appointment only, and the values must be chosen beforehand, as there is no medical advice on site. The patient entrance is at Siemensstraße 26a.",
+     "vi": "Chỉ nhận khi có hẹn trước và cần chọn sẵn các chỉ số, vì tại chỗ không có tư vấn y tế. Lối vào cho bệnh nhân ở Siemensstraße 26a."
+    },
+    "locations": [
+     {
+      "name": "IMD Institut für Medizinische Diagnostik Berlin-Potsdam GbR",
+      "street": "Nicolaistraße 22",
+      "postcode": "12247",
+      "city": "Berlin",
+      "phone": "+49 30 77001-220"
+     }
+    ],
+    "features": [
+     {
+      "id": "result_online",
+      "quote": "Patienten, die eigenständig zur Blutentnahme in unser Labor kommen, erhalten eine zehnstellige Auftragsnummer mit welcher sie den Befund nach Fertigstellung online abrufen können.",
+      "url": "https://www.imd-berlin.de/fuer-patienten/faq",
+      "words": [
+       "Befund",
+       "online abrufen"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Die Kosten für die Blutentnahme betragen 4,20 € und werden Ihnen in Rechnung gestellt.",
+      "url": "https://www.imd-berlin.de/fuer-patienten/faq",
+      "words": [
+       "Kosten für die Blutentnahme",
+       "4,20 €"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Allergieschein Privat/Selbstzahler",
+      "url": "https://www.imd-berlin.de/service-kontakt/anforderungsscheine",
+      "words": [
+       "Allergieschein",
+       "Selbstzahler"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamine und Mikronährstoffe",
+      "url": "https://www.imd-berlin.de/fuer-patienten/patientenflyer",
+      "words": [
+       "Vitamine",
+       "Mikronährstoffe"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

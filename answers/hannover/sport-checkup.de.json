@@ -1,0 +1,81 @@
+{
+ "site": "sport-checkup.de",
+ "region": "hannover",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "10c62bd375bf",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.9235,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Sport & Check-up | Team Dr. Marquardt",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts never mention DEXA or DXA; body fat is measured with caliper and BIA."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "This private and self-payer practice offers its own laboratory tests such as iron status and vitamin D, but does not say whether they can be booked without seeing a doctor or having a check-up."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "In der Praxis Sport & Check-up | Team Dr. Marquardt bieten wir spezialisierte Laboruntersuchungen an, die Ihre Versorgungslage exakt bestimmen.",
+    "url": "https://www.sport-checkup.de/labor/",
+    "words": [
+     "bieten wir spezialisierte Laboruntersuchungen an"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist nicht klar, ob nur der Bluttest gebucht werden kann, ohne Arztgespräch oder Check-up.",
+     "en": "It is not clear whether the blood test can be booked on its own, without seeing a doctor or having a check-up.",
+     "vi": "Chưa rõ có thể chỉ đặt xét nghiệm máu mà không cần gặp bác sĩ hoặc khám tổng quát hay không."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob nur der Bluttest möglich ist und was er kostet. Für viele Werte nüchtern am Morgen kommen.",
+     "en": "Ask first whether only the blood test is possible and what it costs. For many values, come in the morning with an empty stomach.",
+     "vi": "Nên hỏi trước xem có thể chỉ làm xét nghiệm máu không và giá bao nhiêu. Với nhiều chỉ số, cần đến vào buổi sáng khi bụng đói."
+    },
+    "locations": [
+     {
+      "name": "Sport & Check-up | Team Dr. Marquardt",
+      "street": "Walsroder Straße 93",
+      "postcode": "30853",
+      "city": "Langenhagen",
+      "phone": "0511 51 51 70-70"
+     }
+    ],
+    "features": [
+     {
+      "id": "vitamins_minerals",
+      "quote": "vitamin-d test",
+      "url": "https://www.sport-checkup.de/labor/",
+      "words": [
+       "vitamin-d test"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Eisenstatus",
+      "url": "https://www.sport-checkup.de/labor/",
+      "words": [
+       "Eisenstatus"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

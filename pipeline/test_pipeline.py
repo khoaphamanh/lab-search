@@ -5,6 +5,7 @@ import tempfile
 from pathlib import Path
 
 import unreadable
+import verify
 from build_data import clean, has_quote, page_of, proof
 from crawl import SERVICE_LINK, Page, group, has_word, is_useless, names_city, own_links, page_key, rank
 
@@ -119,6 +120,60 @@ def test_copied_by_hand():
         saved = json.loads((pages / "wien/_third_party.json").read_text("utf-8"))["pages"]
         assert [(page["url"], page["text"], page["date"]) for page in saved] == [(post, "DEXA", "2026-05-31")]
         assert not (pages / "bern/_third_party.json").exists()
+
+
+def answer_of_the_ai():
+    """A correct answer about a blood lab with one address."""
+    empty = {"de": "", "en": "", "vi": ""}
+    offer = {
+        **{
+            "category": "blood",
+            "quote": "Bluttest ohne Überweisung",
+            "url": "https://labor.de/",
+            "words": ["Bluttest"],
+        },
+        **{"self_pay": "yes", "referral_needed": "no", "referral_quote": "ohne Überweisung"},
+        **{"medical_reason": "", "medical_reason_quote": "", "price_from": 49, "status_reason": empty, "hint": empty},
+        "price_text": {"de": "Ab 49 €", "en": "From €49", "vi": "Từ 49 €"},
+        "locations": [{"name": "Labor Süd", "street": "Weg 1", "postcode": "10115", "city": "Berlin", "phone": ""}],
+        "features": [{"id": "iron", "quote": "Ferritin", "url": "https://labor.de/", "words": ["Ferritin"]}],
+    }
+    no, yes = {"status": "no", "reason": "No scan"}, {"status": "yes", "reason": "Test for self-payers"}
+    return {"provider": "Labor", "dexa": no, "blood": yes, "offers": [offer]}
+
+
+def test_mistakes_of_the_ai():
+    pages = {"https://labor.de/": {"text": clean("Bluttest ohne Überweisung. Werte: Ferritin")}}
+    features = {"dexa": {"segmental": ""}, "blood": {"iron": ""}}
+
+    def found(change):
+        answer = answer_of_the_ai()
+        change(answer, answer["offers"][0])
+        return len(list(verify.mistakes(answer, pages, features, "DE")))
+
+    assert found(lambda answer, offer: None) == 0
+    assert found(lambda answer, offer: offer["features"][0].update(quote="Ferritin und Eisen")) == 1  # invented
+    assert found(lambda answer, offer: offer.update(url="https://labor.de/preise")) == 1  # a page that is not saved
+    assert found(lambda answer, offer: offer.update(self_pay="unclear")) == 1
+    assert found(lambda answer, offer: offer.update(referral_quote="")) == 1
+    assert found(lambda answer, offer: offer["locations"][0].update(postcode="1011")) == 1
+    assert found(lambda answer, offer: answer["blood"].update(status="unconfirmed")) == 1  # the reason is missing
+    assert found(lambda answer, offer: answer.update(offers=[])) == 1
+
+
+def test_provider_lines():
+    city, used = {"id": "berlin", "country": "DE"}, set()
+    saved = {"site": "labor.de", "region": "berlin", "checked_on": "2026-12-26", "answer": answer_of_the_ai()}
+    line = verify.review_line(saved)
+    assert (line["dexa"], line["blood"], line["reason"]) == ("no", "yes", "No scan; Test for self-payers")
+    lines = verify.provider_lines(saved, city, "https://www.labor.de/", used)
+    provider = lines["providers_base"][0]
+    assert (provider["id"], provider["status"], provider["price_from"]) == ("labor-sued", "confirmed", "49"), provider
+    assert [(row["feature"], row["locations"]) for row in lines["features"]] == [("iron", "labor-sued")]
+    assert lines["translations"] == [{"de": "Ab 49 €", "en": "From €49", "vi": "Từ 49 €"}]
+    # The same name in another city gets another id
+    again = verify.provider_lines(saved, city, "https://www.labor.de/", used)
+    assert again["features"][0]["locations"] == again["providers_base"][0]["id"] == "labor-sued-10115"
 
 
 if __name__ == "__main__":

@@ -1,0 +1,24 @@
+{
+ "site": "serenityways.com",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.0948,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Serenity Ways",
+  "dexa": {
+   "status": "no",
+   "reason": "Serenity Ways is a wellness travel advisor; its article only explains DEXA scans in general and it does no scans at a place of its own in Berlin."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Serenity Ways is a travel advisor whose article only explains blood tests and refers to other clinics' check-ups; it does no blood draws itself."
+  },
+  "offers": []
+ }
+}

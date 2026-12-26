@@ -1,0 +1,162 @@
+{
+ "site": "labor-rothen.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.574,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Labor Rothen",
+  "dexa": {
+   "status": "no",
+   "reason": "Medical laboratory; nothing in the texts points to a DEXA scan."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The Wunschlabor sells self-paid blood checks without a referral, and the blood is also taken in partner pharmacies in Zurich, Horgen and Regensdorf."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Für einen Labortest benötigst du weder eine Verordnung des Arztes, noch eine Voranmeldung. Es handelt sich um eine Selbstzahler Leistung",
+    "url": "https://www.labor-rothen.ch/wunschlabor/angebot/",
+    "words": [
+     "Labortest",
+     "weder eine Verordnung des Arztes",
+     "Selbstzahler Leistung"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Sie möchten eine Laboranalyse durchführen lassen – unkompliziert, ohne Überweisung und ohne Termin?",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Fettstoffwechsel-Check CHF 41.90, Fitness-Check CHF 94.05, Basis-Check CHF 130.60. In den Partnerapotheken können die Preise leicht anders sein.",
+     "en": "Lipid check CHF 41.90, fitness check CHF 94.05, basic check CHF 130.60. Prices at the partner pharmacies can be slightly different.",
+     "vi": "Gói kiểm tra mỡ máu CHF 41.90, gói thể thao CHF 94.05, gói cơ bản CHF 130.60. Giá tại các nhà thuốc đối tác có thể hơi khác."
+    },
+    "price_from": 41.9,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Das Labor ist in Basel, im Raum Zürich wird das Blut in Partnerapotheken abgenommen. Dort gibt es nur ausgewählte Checks, darum vorher nach Angebot, Preis und Termin fragen.",
+     "en": "The laboratory is in Basel; in the Zurich area the blood is taken in partner pharmacies. They only offer selected checks, so it is best to ask about the tests, price and appointment first.",
+     "vi": "Phòng xét nghiệm ở Basel, còn ở khu vực Zurich thì lấy máu tại các nhà thuốc đối tác. Ở đó chỉ có một số gói xét nghiệm, nên hỏi trước về gói, giá và lịch hẹn."
+    },
+    "locations": [
+     {
+      "name": "Labor Rothen – TopPharm Europaallee Apotheke",
+      "street": "Europaallee 11",
+      "postcode": "8004",
+      "city": "Zürich",
+      "phone": ""
+     },
+     {
+      "name": "Labor Rothen – TopPharm Fontana Apotheke Zürich",
+      "street": "Sihlfeldstrasse 150",
+      "postcode": "8004",
+      "city": "Zürich",
+      "phone": "044 242 68 01"
+     },
+     {
+      "name": "Labor Rothen – TopPharm Apotheke zum Erzberg",
+      "street": "Zugerstrasse 27",
+      "postcode": "8810",
+      "city": "Horgen",
+      "phone": "044 725 44 35"
+     },
+     {
+      "name": "Labor Rothen – TopPharm Zentrums Apotheke",
+      "street": "Im Zentrum 1",
+      "postcode": "8105",
+      "city": "Regensdorf",
+      "phone": "044 840 30 40"
+     }
+    ],
+    "features": [
+     {
+      "id": "cholesterol",
+      "quote": "Fettstoffwechsel-Check",
+      "url": "https://www.labor-rothen.ch/wunschlabor/blockanalysen/",
+      "words": [
+       "Fettstoffwechsel-Check"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Eisenmangel-Check",
+      "url": "https://www.labor-rothen.ch/wunschlabor/blockanalysen/",
+      "words": [
+       "Eisenmangel-Check"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamin-Check",
+      "url": "https://www.labor-rothen.ch/wunschlabor/blockanalysen/",
+      "words": [
+       "Vitamin-Check"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Fitness-Check",
+      "url": "https://www.labor-rothen.ch/wunschlabor/blockanalysen/",
+      "words": [
+       "Fitness-Check"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Inhalations-Allergie Check",
+      "url": "https://www.labor-rothen.ch/wunschlabor/blockanalysen/",
+      "words": [
+       "Allergie Check"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Gluten-Check (Zöliakie)",
+      "url": "https://www.labor-rothen.ch/wunschlabor/blockanalysen/",
+      "words": [
+       "Gluten-Check"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "Deshalb überprüfen wir im Rahmen des Sex-Checks die entnommene Blutprobe sowie die Urinprobe auch auf Syphilis-, Chlamydien-, Gonokokken- sowie Hepatitis-Erkrankungen.",
+      "url": "https://www.labor-rothen.ch/wunschlabor/faqs/",
+      "words": [
+       "Sex-Checks",
+       "Blutprobe",
+       "Syphilis-"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Endpreis CHF 130.60",
+      "url": "https://www.labor-rothen.ch/wunschlabor/blockanalysen/",
+      "words": [
+       "Endpreis CHF 130.60"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "– per Mednet Patient App",
+      "url": "https://www.labor-rothen.ch/wunschlabor/besuch/",
+      "words": [
+       "Mednet Patient App"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

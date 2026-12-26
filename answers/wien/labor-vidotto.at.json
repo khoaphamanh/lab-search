@@ -1,0 +1,197 @@
+{
+ "site": "labor-vidotto.at",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.8548,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Labor Dr. Claudia Vidotto",
+  "dexa": {
+   "status": "no",
+   "reason": "It is a medical laboratory and nothing in the texts mentions a DEXA scan or a body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The lab in 1230 Vienna states that blood can be taken without a referral, with the tests billed privately, and it lists prices for single tests."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Ja, bei uns ist eine Blutabnahme für herkömmliche Untersuchungen in der Regel ohne Überweisung möglich.",
+    "url": "https://www.labor-vidotto.at/fuer-patienten/blutabnahme/",
+    "words": [
+     "Blutabnahme",
+     "ohne Überweisung möglich"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Ja, bei uns ist eine Blutabnahme für herkömmliche Untersuchungen in der Regel ohne Überweisung möglich.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "HIV-Test 23 €, Vitamin C, Zink und Selen 48 €, Allergietest 78 € pro Panel, FOX-Test auf Nahrungsmittel-Intoleranz 220 €.",
+     "en": "HIV test €23, vitamin C, zinc and selenium €48, allergy test €78 per panel, FOX food intolerance test €220.",
+     "vi": "Xét nghiệm HIV 23 €, vitamin C, kẽm và selen 48 €, xét nghiệm dị ứng 78 € mỗi nhóm, xét nghiệm FOX về không dung nạp thực phẩm 220 €."
+    },
+    "price_from": 23,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Für andere Blutwerte vorher nach dem Preis fragen. Blutabnahme Montag bis Donnerstag bis 15 Uhr, Freitag bis 14 Uhr.",
+     "en": "Ask about the price of other blood values first. Blood is taken Monday to Thursday until 3 pm, Friday until 2 pm.",
+     "vi": "Nên hỏi trước giá của các chỉ số máu khác. Lấy máu từ thứ Hai đến thứ Năm đến 15 giờ, thứ Sáu đến 14 giờ."
+    },
+    "locations": [
+     {
+      "name": "Labor Dr. Claudia Vidotto",
+      "street": "Breitenfurter Straße 372",
+      "postcode": "1230",
+      "city": "Wien",
+      "phone": "01 869 13 76"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Sollten Sie ein großes Blutbild ohne ärztliche Zuweisung wünschen, fallen die Kosten in der Regel privat an.",
+      "url": "https://www.labor-vidotto.at/leistungen/blutuntersuchungen/",
+      "words": [
+       "großes Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Zu den häufig angeforderten und wichtigen Werten gehören die Blutzuckerwerte zur Diabetes-Diagnostik, Cholesterinwerte (Gesamt-, HDL- und LDL-Cholesterin) zur Beurteilung des Herz-Kreislauf-Risikos, Leberwerte wie GOT, GPT und Gamma-GT, Nierenwerte wie Kreatinin und Harnstoff sowie Schilddrüsenwerte (fT3, fT4, TSH).",
+      "url": "https://www.labor-vidotto.at/leistungen/blutuntersuchungen/",
+      "words": [
+       "Blutzuckerwerte"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Zu den häufig angeforderten und wichtigen Werten gehören die Blutzuckerwerte zur Diabetes-Diagnostik, Cholesterinwerte (Gesamt-, HDL- und LDL-Cholesterin) zur Beurteilung des Herz-Kreislauf-Risikos, Leberwerte wie GOT, GPT und Gamma-GT, Nierenwerte wie Kreatinin und Harnstoff sowie Schilddrüsenwerte (fT3, fT4, TSH).",
+      "url": "https://www.labor-vidotto.at/leistungen/blutuntersuchungen/",
+      "words": [
+       "Cholesterinwerte"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Zu den häufig angeforderten und wichtigen Werten gehören die Blutzuckerwerte zur Diabetes-Diagnostik, Cholesterinwerte (Gesamt-, HDL- und LDL-Cholesterin) zur Beurteilung des Herz-Kreislauf-Risikos, Leberwerte wie GOT, GPT und Gamma-GT, Nierenwerte wie Kreatinin und Harnstoff sowie Schilddrüsenwerte (fT3, fT4, TSH).",
+      "url": "https://www.labor-vidotto.at/leistungen/blutuntersuchungen/",
+      "words": [
+       "Leberwerte"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Zu den häufig angeforderten und wichtigen Werten gehören die Blutzuckerwerte zur Diabetes-Diagnostik, Cholesterinwerte (Gesamt-, HDL- und LDL-Cholesterin) zur Beurteilung des Herz-Kreislauf-Risikos, Leberwerte wie GOT, GPT und Gamma-GT, Nierenwerte wie Kreatinin und Harnstoff sowie Schilddrüsenwerte (fT3, fT4, TSH).",
+      "url": "https://www.labor-vidotto.at/leistungen/blutuntersuchungen/",
+      "words": [
+       "Nierenwerte"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Zu den häufig angeforderten und wichtigen Werten gehören die Blutzuckerwerte zur Diabetes-Diagnostik, Cholesterinwerte (Gesamt-, HDL- und LDL-Cholesterin) zur Beurteilung des Herz-Kreislauf-Risikos, Leberwerte wie GOT, GPT und Gamma-GT, Nierenwerte wie Kreatinin und Harnstoff sowie Schilddrüsenwerte (fT3, fT4, TSH).",
+      "url": "https://www.labor-vidotto.at/leistungen/blutuntersuchungen/",
+      "words": [
+       "Schilddrüsenwerte",
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Der Immun-Check untersucht ausgewählte Vitamine und Spurenelemente, darunter Selen, Zink, Vitamin C und Vitamin D.",
+      "url": "https://www.labor-vidotto.at/muedigkeit-erschoepfung-wann-ein-bluttest-sinnvoll-ist/",
+      "words": [
+       "Vitamine und Spurenelemente"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Der Anämie-Check umfasst unter anderem das Blutbild, Ferritin, einen Entzündungswert, Folsäure und Vitamin B12.",
+      "url": "https://www.labor-vidotto.at/muedigkeit-erschoepfung-wann-ein-bluttest-sinnvoll-ist/",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Neben Organ- und Stoffwechselwertenwerden, auch relevante Hormonwerte untersucht",
+      "url": "https://www.labor-vidotto.at/muedigkeit-erschoepfung-wann-ein-bluttest-sinnvoll-ist/",
+      "words": [
+       "Hormonwerte"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Ein privater Allergietest im Labor Vidotto kostet 78,- Euro pro Panel mit ca. 50 Allergenen (Nahrungsmittel- oder Inhalative Allergene).",
+      "url": "https://www.labor-vidotto.at/leistungen/allergie-screening/",
+      "words": [
+       "privater Allergietest"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Zöliakie – Privat",
+      "url": "https://www.labor-vidotto.at/leistungen/analysenverzeichnis/",
+      "words": [
+       "Zöliakie",
+       "Privat"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "Ein HIV Test kann bei uns auf Wunsch auch anonym durchgeführt werden.",
+      "url": "https://www.labor-vidotto.at/leistungen/hiv-test/",
+      "words": [
+       "HIV Test"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "freies PSA",
+      "url": "https://www.labor-vidotto.at/leistungen/analysenverzeichnis/",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "no_appointment",
+      "quote": "Für herkömmliche Blutabnahmen sind keine Termine erforderlich.",
+      "url": "https://www.labor-vidotto.at/fuer-patienten/blutabnahme/",
+      "words": [
+       "keine Termine erforderlich"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Die Kosten dafür betragen 23 Euro.",
+      "url": "https://www.labor-vidotto.at/leistungen/hiv-test/",
+      "words": [
+       "23 Euro"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Ihren Befund können Sie über die gratis Labor Vidotto App oder am PC online abrufen, oder sich diesen gegen eine Versandgebühr von 1,00 € von uns zusenden lassen.",
+      "url": "https://www.labor-vidotto.at/fuer-patienten/ihr-befund/",
+      "words": [
+       "Labor Vidotto App",
+       "online abrufen"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

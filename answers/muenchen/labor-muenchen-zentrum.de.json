@@ -1,0 +1,73 @@
+{
+ "site": "labor-muenchen-zentrum.de",
+ "region": "muenchen",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "7b33514bd702",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1019,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "SYNLAB MVZ Labor München Zentrum",
+  "dexa": {
+   "status": "no",
+   "reason": "The provider is a medical laboratory and nothing in the texts mentions a DEXA scan."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "The lab draws blood on site, offers individual health services and mentions privately requested tests, but it also asks patients to bring a doctor's referral, so it is open whether a test can be ordered without a doctor."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Der Befund über privat angeforderte Untersuchungen wird Ihnen per Post zugesandt.",
+    "url": "https://www.labor-muenchen-zentrum.de/service/fuer-patienten-1",
+    "words": [
+     "privat angeforderte Untersuchungen"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist nicht klar, ob ein Bluttest auf eigenen Wunsch ohne Überweisung möglich ist.",
+     "en": "It is not clear whether a blood test at your own wish is possible without a referral.",
+     "vi": "Chưa rõ có thể tự yêu cầu xét nghiệm máu mà không cần giấy chuyển của bác sĩ hay không."
+    },
+    "hint": {
+     "de": "Vorher anrufen und fragen, ob es ohne Überweisung geht. Blutabnahme nur mit Termin.",
+     "en": "Call first and ask if it is possible without a referral. Blood is only taken by appointment.",
+     "vi": "Nên gọi trước để hỏi có cần giấy chuyển của bác sĩ không. Chỉ lấy máu khi có hẹn trước."
+    },
+    "locations": [
+     {
+      "name": "SYNLAB MVZ Labor München Zentrum",
+      "street": "Schwanthalerstraße 115",
+      "postcode": "80339",
+      "city": "München",
+      "phone": "+49 89 54308-0"
+     }
+    ],
+    "features": [
+     {
+      "id": "price_public",
+      "quote": "Individuelle Gesundheitsleistungen im Labor (IGeL)",
+      "url": "https://www.labor-muenchen-zentrum.de/service/kostenuebersicht",
+      "words": [
+       "Individuelle Gesundheitsleistungen"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

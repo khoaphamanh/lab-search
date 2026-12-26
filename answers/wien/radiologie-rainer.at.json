@@ -1,0 +1,65 @@
+{
+ "site": "radiologie-rainer.at",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1341,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Dr. Rainer & Partner Radiologie OG",
+  "dexa": {
+   "status": "yes",
+   "reason": "The practice in Tulln offers a whole-body DEXA scan that measures muscle and fat mass as a private service for EUR 100, with a referral required."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "This is a radiology practice and nothing in the texts points to blood tests."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Ganzkörperfettmessung mittels DEXA … Der Gehalt an Muskel- und Fettmasse sowie die Verteilung des Fettgewebes wird genau ermittelt.",
+    "url": "https://www.radiologie-rainer.at/ganzkoerperfettmessung/",
+    "words": [
+     "DEXA",
+     "Muskel- und Fettmasse"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "yes",
+    "referral_quote": "Aufgrund des Strahlenschutzgesetzes, benötigen wir für die Durchführung der Untersuchung eine gültige Überweisung.",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "100 € für die Ganzkörpermessung mit Auswertung, ohne ärztlichen Befund",
+     "en": "€100 for the whole-body scan with the results sheet, without a doctor's report",
+     "vi": "100 € cho lần đo toàn thân kèm bảng kết quả, không có nhận xét của bác sĩ"
+    },
+    "price_from": 100,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Vor der Terminvereinbarung ist eine ärztliche Überweisung nötig, die Zahlung erfolgt in bar. Die Messung ist erst ab dem 20. Lebensjahr möglich, und das Ergebnis wird dort nicht besprochen.",
+     "en": "A doctor's referral is needed before booking, and payment is in cash. The scan is only possible from the age of 20, and the result is not discussed there.",
+     "vi": "Cần có giấy chuyển của bác sĩ trước khi đặt hẹn và phải trả bằng tiền mặt. Chỉ đo cho người từ 20 tuổi, và kết quả không được giải thích tại đó."
+    },
+    "locations": [
+     {
+      "name": "Dr. Rainer & Partner Radiologie OG",
+      "street": "Langenlebarner Straße 9",
+      "postcode": "3430",
+      "city": "Tulln",
+      "phone": "02272 62448"
+     }
+    ],
+    "features": []
+   }
+  ]
+ }
+}

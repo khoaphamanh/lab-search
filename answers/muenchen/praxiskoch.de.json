@@ -1,0 +1,24 @@
+{
+ "site": "praxiskoch.de",
+ "region": "muenchen",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "7b33514bd702",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.3239,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Orthopädische Praxis Werner Koch",
+  "dexa": {
+   "status": "no",
+   "reason": "The practice is in Waiblingen near Stuttgart, not in the Munich area, and its DXA device is only offered for bone density, while body composition is measured with BIA."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "The practice is in Waiblingen, not in the Munich area, and laboratory tests are only mentioned as a part of a health check, not as a self-ordered blood test."
+  },
+  "offers": []
+ }
+}

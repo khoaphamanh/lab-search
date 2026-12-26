@@ -1,0 +1,178 @@
+{
+ "site": "labor-rothen.ch",
+ "region": "bern",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa63e6942948",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.5578,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Labor Rothen",
+  "dexa": {
+   "status": "no",
+   "reason": "The website is about laboratory tests only and mentions no DEXA scan."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The Wunschlabor sells self-paid blood tests without a referral, and the blood can be taken at partner pharmacies, including Kirchenfeld Apotheke in Bern."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Sie möchten eine Laboranalyse durchführen lassen – unkompliziert, ohne Überweisung und ohne Termin?",
+    "url": "https://www.labor-rothen.ch/wunschlabor/besuch/",
+    "words": [
+     "Laboranalyse",
+     "ohne Überweisung"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Du brauchst für einen Labortest bei Wunschlabor keine ärztliche Verordnung.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Einzelne Werte ab CHF 2.30, dazu CHF 21.60 pro Auftrag. Die Blutentnahme kostet im Labor in Basel CHF 5.90. In der Apotheke in Bern können die Preise leicht anders sein.",
+     "en": "Single values from CHF 2.30, plus CHF 21.60 per order. The blood draw costs CHF 5.90 at the lab in Basel. Prices at the pharmacy in Bern may be slightly different.",
+     "vi": "Từng chỉ số từ CHF 2.30, cộng thêm CHF 21.60 cho mỗi lần đặt. Phí lấy máu tại phòng xét nghiệm ở Basel là CHF 5.90. Giá tại nhà thuốc ở Bern có thể hơi khác."
+    },
+    "price_from": 2.3,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "In Bern wird das Blut in der Kirchenfeld Apotheke entnommen, das Labor ist in Basel. Vorher in der Apotheke nach Angebot, Preis und Termin fragen.",
+     "en": "In Bern, the blood is taken at the Kirchenfeld Apotheke; the lab is in Basel. Ask the pharmacy first about available tests, price and appointment.",
+     "vi": "Ở Bern, máu được lấy tại nhà thuốc Kirchenfeld Apotheke, còn phòng xét nghiệm ở Basel. Nên hỏi nhà thuốc trước về các xét nghiệm có sẵn, giá và lịch hẹn."
+    },
+    "locations": [
+     {
+      "name": "Labor Rothen – Kirchenfeld Apotheke",
+      "street": "Thunstrasse 15",
+      "postcode": "3005",
+      "city": "Bern",
+      "phone": "031 351 17 80"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Hämatogramm V",
+      "url": "https://www.labor-rothen.ch/wunschlabor/einzelanalysen/",
+      "words": [
+       "Hämatogramm"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "HbA1c (Glycohämoglobin)",
+      "url": "https://www.labor-rothen.ch/wunschlabor/einzelanalysen/",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "LDL-Cholesterin",
+      "url": "https://www.labor-rothen.ch/wunschlabor/einzelanalysen/",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "GPT/ALAT",
+      "url": "https://www.labor-rothen.ch/wunschlabor/einzelanalysen/",
+      "words": [
+       "GPT/ALAT"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Kreatinin inkl. GFR",
+      "url": "https://www.labor-rothen.ch/wunschlabor/einzelanalysen/",
+      "words": [
+       "Kreatinin"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "TSH",
+      "url": "https://www.labor-rothen.ch/wunschlabor/einzelanalysen/",
+      "words": [
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamin D3",
+      "url": "https://www.labor-rothen.ch/wunschlabor/einzelanalysen/",
+      "words": [
+       "Vitamin D3"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Ferritin",
+      "url": "https://www.labor-rothen.ch/wunschlabor/einzelanalysen/",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Testosteron total (Blutentnahme zwischen 08:00 und 10:00 morgens)",
+      "url": "https://www.labor-rothen.ch/wunschlabor/einzelanalysen/",
+      "words": [
+       "Testosteron"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Transglutaminase IgA",
+      "url": "https://www.labor-rothen.ch/wunschlabor/einzelanalysen/",
+      "words": [
+       "Transglutaminase"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "HIV",
+      "url": "https://www.labor-rothen.ch/wunschlabor/einzelanalysen/",
+      "words": [
+       "HIV"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "Freies PSA",
+      "url": "https://www.labor-rothen.ch/wunschlabor/einzelanalysen/",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Die aufgeführten Preise sind Basispreise.",
+      "url": "https://www.labor-rothen.ch/wunschlabor/einzelanalysen/",
+      "words": [
+       "Preise"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Nach der Analyse im Wunschlabor bekommst du die Befunddaten per E-Mail zugesendet.",
+      "url": "https://www.labor-rothen.ch/wunschlabor/faqs/",
+      "words": [
+       "Befunddaten per E-Mail"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

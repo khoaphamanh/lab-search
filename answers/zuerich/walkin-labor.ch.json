@@ -1,0 +1,204 @@
+{
+ "site": "walkin-labor.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.2552,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Walk-in Labor Zürich",
+  "dexa": {
+   "status": "no",
+   "reason": "The provider is a laboratory for blood and urine tests, and nothing in the texts mentions a DEXA scan or body composition."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "People can order single values or test packages at their own wish without a doctor's order, pay by cash or card, and have the blood taken at two addresses in Zurich."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "In unserem Walk-in Labor können Sie kostengünstige Laboranalysen durchführen lassen – auf eigenen Wunsch oder auf Verordnung Ihres Hausarztes.",
+    "url": "https://walkin-labor.ch/",
+    "words": [
+     "Laboranalysen",
+     "auf eigenen Wunsch"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "In unserem Walk-in Labor können Sie kostengünstige Laboranalysen durchführen lassen – auf eigenen Wunsch oder auf Verordnung Ihres Hausarztes.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Einzelwerte ab CHF 2.90, Check Allgemein CHF 130.30. Pro Besuch kommen CHF 35 dazu (Bearbeitung CHF 27, Blutentnahme CHF 8).",
+     "en": "Single values from CHF 2.90, general check CHF 130.30. Each visit costs CHF 35 extra (processing CHF 27, blood draw CHF 8).",
+     "vi": "Từng chỉ số từ CHF 2.90, gói kiểm tra tổng quát CHF 130.30. Mỗi lần đến cộng thêm CHF 35 (phí xử lý CHF 27, lấy máu CHF 8)."
+    },
+    "price_from": 37.9,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Für viele Tests 10 bis 12 Stunden vorher nichts essen, nur Wasser trinken. Im Zollhaus wird eine Online-Buchung bevorzugt.",
+     "en": "For many tests, no food for 10 to 12 hours before, only water. The Zollhaus location prefers online booking.",
+     "vi": "Với nhiều xét nghiệm, cần nhịn ăn 10 đến 12 tiếng trước đó, chỉ uống nước. Cơ sở Zollhaus ưu tiên đặt lịch trực tuyến."
+    },
+    "locations": [
+     {
+      "name": "Walk-in Labor Albisriederplatz",
+      "street": "Albisriederstrasse 5",
+      "postcode": "8003",
+      "city": "Zürich",
+      "phone": "044 515 28 08"
+     },
+     {
+      "name": "Walk-in Labor Zollhaus",
+      "street": "Zollstrasse 115",
+      "postcode": "8005",
+      "city": "Zürich",
+      "phone": "044 515 28 00"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Hämatogramm gross (5 Pop.)",
+      "url": "https://walkin-labor.ch/einzelanalysen/",
+      "words": [
+       "Hämatogramm"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "HbA1c Glycohämoglobin",
+      "url": "https://walkin-labor.ch/einzelanalysen/",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "HDL-Cholesterin (High-Density-Lipoprotein)",
+      "url": "https://walkin-labor.ch/einzelanalysen/",
+      "words": [
+       "HDL-Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "GPT (ALAT)",
+      "url": "https://walkin-labor.ch/einzelanalysen/",
+      "words": [
+       "GPT (ALAT)"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Kreatinin",
+      "url": "https://walkin-labor.ch/einzelanalysen/",
+      "words": [
+       "Kreatinin"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "TSH basal (Thyreotropin)",
+      "url": "https://walkin-labor.ch/einzelanalysen/",
+      "words": [
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamin D (25-OH) (Calcidiol)",
+      "url": "https://walkin-labor.ch/einzelanalysen/",
+      "words": [
+       "Vitamin D"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Ferritin",
+      "url": "https://walkin-labor.ch/einzelanalysen/",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Testosteron total",
+      "url": "https://walkin-labor.ch/einzelanalysen/",
+      "words": [
+       "Testosteron"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Myokard-Marker",
+      "url": "https://walkin-labor.ch/einzelanalysen/",
+      "words": [
+       "Myokard-Marker"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Anhand der Resultate können Sie den Trainingsplan optimieren, um Ihre Kraft und Ausdauer weiter zu steigern.",
+      "url": "https://walkin-labor.ch/blockanalysen/check-sportler/",
+      "words": [
+       "Trainingsplan optimieren",
+       "Kraft und Ausdauer"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "HIV-Test",
+      "url": "https://walkin-labor.ch/einzelanalysen/",
+      "words": [
+       "HIV-Test"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "PSA (Prostata-spezifisches Antigen)",
+      "url": "https://walkin-labor.ch/einzelanalysen/",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "no_appointment",
+      "quote": "Kommen Sie mit oder ohne Voranmeldung bei uns im Walk-in Labor vorbei und lassen Sie Ihre Werte testen.",
+      "url": "https://walkin-labor.ch/",
+      "words": [
+       "ohne Voranmeldung"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Pro Auftrag/Besuch kommen einmalig die Auftragstaxe inkl. Befundzustellung von 27 CHF sowie die Kosten für die Blutentnahme von 8 CHF hinzu.",
+      "url": "https://walkin-labor.ch/einzelanalysen/",
+      "words": [
+       "27 CHF",
+       "8 CHF"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Wir senden Ihnen die Laborresultate bequem per E-Mail zu.",
+      "url": "https://walkin-labor.ch/",
+      "words": [
+       "Laborresultate",
+       "per E-Mail"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

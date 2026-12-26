@@ -1,0 +1,97 @@
+{
+ "site": "medicover-diagnostics.de",
+ "region": "muenchen",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "7b33514bd702",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1695,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Medicover Diagnostics (MVZ Martinsried)",
+  "dexa": {
+   "status": "no",
+   "reason": "The provider is a laboratory for genetics and blood tests, and nothing in the texts mentions a DEXA scan or body composition."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The website offers blood draws as a self-pay service without a doctor's referral, bookable online, at two named addresses in Martinsried and Munich."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Wenn Sie eine Untersuchung ohne ärztliche Überweisung durchführen lassen möchten, können Sie die Blutentnahme als Selbstzahlerleistung buchen.",
+    "url": "https://www.medicover-diagnostics.de/service/blutentnahme-in-martinsried-bei-muenchen-medicover-diagnostics",
+    "words": [
+     "ohne ärztliche Überweisung",
+     "Blutentnahme als Selbstzahlerleistung buchen"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Wenn Sie eine Untersuchung ohne ärztliche Überweisung durchführen lassen möchten, können Sie die Blutentnahme als Selbstzahlerleistung buchen.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Vor der Buchung anrufen und nach Preisen und passenden Werten fragen, denn das Team bei der Blutentnahme berät nicht. Für manche Werte, z. B. Blutzucker, 12 Stunden vorher nichts essen.",
+     "en": "Call before booking to ask about prices and suitable tests, because the staff at the blood draw do not give advice. For some values, such as blood sugar, do not eat for 12 hours before.",
+     "vi": "Nên gọi điện trước khi đặt lịch để hỏi giá và chọn xét nghiệm phù hợp, vì nhân viên lấy máu không tư vấn. Với một số chỉ số, ví dụ đường huyết, cần nhịn ăn 12 tiếng trước đó."
+    },
+    "locations": [
+     {
+      "name": "Medicover Diagnostics MVZ Martinsried",
+      "street": "Lochhamer Str. 29",
+      "postcode": "82152",
+      "city": "Martinsried",
+      "phone": ""
+     },
+     {
+      "name": "Medicover Diagnostics - München",
+      "street": "Tal 12",
+      "postcode": "80331",
+      "city": "München",
+      "phone": ""
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_sugar",
+      "quote": "Für bestimmte Laborwerte (z. B. Blutzucker, Blutfette, Insulin, Homocystein, Folsäure) müssen Sie 12 Stunden nüchtern sein.",
+      "url": "https://www.medicover-diagnostics.de/service/blutentnahme-in-martinsried-bei-muenchen-medicover-diagnostics",
+      "words": [
+       "Blutzucker"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Für bestimmte Laborwerte (z. B. Blutzucker, Blutfette, Insulin, Homocystein, Folsäure) müssen Sie 12 Stunden nüchtern sein.",
+      "url": "https://www.medicover-diagnostics.de/service/blutentnahme-in-martinsried-bei-muenchen-medicover-diagnostics",
+      "words": [
+       "Blutfette"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Für bestimmte Laborwerte (z. B. Blutzucker, Blutfette, Insulin, Homocystein, Folsäure) müssen Sie 12 Stunden nüchtern sein.",
+      "url": "https://www.medicover-diagnostics.de/service/blutentnahme-in-martinsried-bei-muenchen-medicover-diagnostics",
+      "words": [
+       "Folsäure"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

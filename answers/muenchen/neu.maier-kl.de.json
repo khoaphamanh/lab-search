@@ -1,0 +1,147 @@
+{
+ "site": "neu.maier-kl.de",
+ "region": "muenchen",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "7b33514bd702",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.2997,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Praxis Dr. med. Karl Ludwig Maier",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts mention no DEXA device and no body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The practice sells a separate lab check with the tests people want as a self-pay service, with its own prices and appointments, at its address in Munich."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Wir bieten Ihnen eine Bestimmung der für sie relevanten und gewünschten Labortests als Selbstzahlerleistung an.",
+    "url": "https://neu.maier-kl.de/check-ups/laborcheck/",
+    "words": [
+     "gewünschten Labortests",
+     "Selbstzahlerleistung"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Laborcheck mit Blutfetten und Blutzucker 35 €, HbA1c 12 €. Blutabnahme und Versand kosten 5 €.",
+     "en": "Lab check with blood fats and blood sugar €35, HbA1c €12. Taking the blood and shipping cost €5.",
+     "vi": "Gói xét nghiệm gồm mỡ máu và đường huyết 35 €, HbA1c 12 €. Phí lấy máu và gửi mẫu là 5 €."
+    },
+    "price_from": 12,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Spezialwerte wie Hormone oder Vitamin D rechnet das Labor extra ab. Vorher nach dem Preis fragen.",
+     "en": "The laboratory bills special values such as hormones or vitamin D separately. Ask about the price first.",
+     "vi": "Các chỉ số đặc biệt như hormone hoặc vitamin D do phòng xét nghiệm tính tiền riêng. Nên hỏi giá trước."
+    },
+    "locations": [
+     {
+      "name": "Praxis Dr. med. Karl Ludwig Maier",
+      "street": "Leonhardiweg 29",
+      "postcode": "81829",
+      "city": "München",
+      "phone": "089 423 111"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Für gewöhnliche Laboruntersuchungen (Blutbild, Leberwerte…) erfolgt die Rechnungsstellung durch uns, für Spezialwerte (z.B. Hormone, Vitamin D…) über das beauftragte Labor.",
+      "url": "https://neu.maier-kl.de/check-ups/laborcheck/",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Für gewöhnliche Laboruntersuchungen (Blutbild, Leberwerte…) erfolgt die Rechnungsstellung durch uns, für Spezialwerte (z.B. Hormone, Vitamin D…) über das beauftragte Labor.",
+      "url": "https://neu.maier-kl.de/check-ups/laborcheck/",
+      "words": [
+       "Leberwerte"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Für gewöhnliche Laboruntersuchungen (Blutbild, Leberwerte…) erfolgt die Rechnungsstellung durch uns, für Spezialwerte (z.B. Hormone, Vitamin D…) über das beauftragte Labor.",
+      "url": "https://neu.maier-kl.de/check-ups/laborcheck/",
+      "words": [
+       "Hormone"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Für gewöhnliche Laboruntersuchungen (Blutbild, Leberwerte…) erfolgt die Rechnungsstellung durch uns, für Spezialwerte (z.B. Hormone, Vitamin D…) über das beauftragte Labor.",
+      "url": "https://neu.maier-kl.de/check-ups/laborcheck/",
+      "words": [
+       "Vitamin D"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Bestimmung HbA1c",
+      "url": "https://neu.maier-kl.de/check-ups/laborcheck/",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Medizinische Bezeichnung: Cholesterin (Chol); HDL-/LDL, Triglyceride (TG)",
+      "url": "https://neu.maier-kl.de/check-ups/laborcheck/",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Medizinische Bezeichnung: Kreatinin (Krea), errechnete Filtrationsrate (GFR)",
+      "url": "https://neu.maier-kl.de/check-ups/laborcheck/",
+      "words": [
+       "Kreatinin"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Kosten: 35 EURO",
+      "url": "https://neu.maier-kl.de/check-ups/laborcheck/",
+      "words": [
+       "35 EURO"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Gerne erhalten sie einen Befundbericht in Papierform oder per E-Mail.",
+      "url": "https://neu.maier-kl.de/check-ups/laborcheck/",
+      "words": [
+       "Befundbericht",
+       "per E-Mail"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Für die Besprechung dieser Werte berechnen wir keine weiteren Kosten.",
+      "url": "https://neu.maier-kl.de/check-ups/laborcheck/",
+      "words": [
+       "Besprechung dieser Werte"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

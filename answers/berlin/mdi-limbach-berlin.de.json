@@ -1,0 +1,191 @@
+{
+ "site": "mdi-limbach-berlin.de",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.3163,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "MDI Limbach Berlin GmbH",
+  "dexa": {
+   "status": "no",
+   "reason": "This is a medical laboratory and nothing in the texts mentions a DEXA scan or a body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The laboratory sells blood test packages and single values to self-payers without a referral, with public prices and the blood draw on site at Aroser Allee in Berlin."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Ob Blutentnahme oder Urinabgabe – wir bieten Ihnen die Möglichkeit, Laboruntersuchungen als Selbstzahler in Anspruch zu nehmen.",
+    "url": "https://www.mdi-limbach-berlin.de/ihr-labor/angebote-fuer/praxen-1/",
+    "words": [
+     "Blutentnahme",
+     "Laboruntersuchungen als Selbstzahler"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Ob zur gezielten Prävention, Leistungsoptimierung oder einfach für Gewissheit – wir bieten Ihnen höchste labormedizinische Qualität direkt und ohne Überweisung",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Einzelwerte ab 13,67 € (z. B. Masern-Antikörper), Pakete ab 17,48 € (Nieren Check), allgemeine Gesundheitsvorsorge 76,34 €. Dazu kommen 4,20 € für die Blutentnahme.",
+     "en": "Single values from €13.67 (e.g. measles antibodies), packages from €17.48 (kidney check), general health check €76.34. The blood draw costs €4.20 extra.",
+     "vi": "Chỉ số lẻ từ 13,67 € (ví dụ kháng thể sởi), gói xét nghiệm từ 17,48 € (kiểm tra thận), gói sức khỏe tổng quát 76,34 €. Phí lấy máu thêm 4,20 €."
+    },
+    "price_from": 13.67,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Ein Termin ist nötig. Der Zugang zum Labor ist über die Holländerstraße, etwa bei Nummer 31. Vorher fragen, ob die 19 % Umsatzsteuer im Preis enthalten sind.",
+     "en": "An appointment is required. The entrance to the lab is on Holländerstraße, near number 31. Ask first whether the 19% VAT is included in the price.",
+     "vi": "Cần đặt lịch hẹn trước. Lối vào phòng xét nghiệm ở đường Holländerstraße, gần số 31. Nên hỏi trước xem giá đã gồm 19% thuế VAT chưa."
+    },
+    "locations": [
+     {
+      "name": "MDI Limbach Berlin GmbH",
+      "street": "Aroser Allee 68",
+      "postcode": "13407",
+      "city": "Berlin",
+      "phone": "+49 30 443364-0"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Enthaltene Analysen: Großes Blutbild, Parathormon, Cortisol, Selen, Ferritin, TSH, Folsäure, Vitamin D (25-OH), HbA1c, Zink und Holotranscobalamin.",
+      "url": "https://www.mdi-limbach-berlin.de/ihr-labor/angebote-fuer/praxen-1/",
+      "words": [
+       "Großes Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Enthaltene Analysen (aus Blut): Cholesterin, Triglyceride, HDL, LDL, Lipoprotein (a), HbA1c",
+      "url": "https://www.mdi-limbach-berlin.de/ihr-labor/angebote-fuer/praxen-1/",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Enthaltene Analysen (aus Blut): Apolipoprotein B, Blutbild (klein), Cholesterin (Gesamt), LDL-Cholesterin, HDL-Cholesterin, Lipoprotein (a), Triglyceride",
+      "url": "https://www.mdi-limbach-berlin.de/ihr-labor/angebote-fuer/praxen-1/",
+      "words": [
+       "Cholesterin (Gesamt)",
+       "LDL-Cholesterin",
+       "HDL-Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Enthaltene Analysen (aus Blut): Alkalische Phosphatase, Bilirubin (gesamt), Cholinesterase, Eiweiß-Elektrophorese, Eiweiß (Gesamt), Gamma-GT, ASAT, ALAT, Quick",
+      "url": "https://www.mdi-limbach-berlin.de/ihr-labor/angebote-fuer/praxen-1/",
+      "words": [
+       "Gamma-GT",
+       "ASAT",
+       "ALAT"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Vorsorgeuntersuchung zur frühzeitigen Überprüfung der Filter- und Ausscheidungsfunktion Ihrer Nieren.",
+      "url": "https://www.mdi-limbach-berlin.de/ihr-labor/angebote-fuer/praxen-1/",
+      "words": [
+       "Nieren"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Unser Schilddrüsen-Check umfasst die Bestimmung von TSH, fT3 und fT4.",
+      "url": "https://www.mdi-limbach-berlin.de/ihr-labor/angebote-fuer/praxen-1/",
+      "words": [
+       "Schilddrüsen-Check",
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Enthaltene Analysen (aus Blut): Holo-TC, Vitamin B1, Folsäure, Vitamin B6, Vitamin D (25-OH), Triglyceride, Magnesium, HDL, Zink, LDL, Selen, Gesamtcholesterin, Ferritin, HbA1c, Omega-3-Index",
+      "url": "https://www.mdi-limbach-berlin.de/ihr-labor/angebote-fuer/praxen-1/",
+      "words": [
+       "Vitamin B1",
+       "Vitamin D (25-OH)",
+       "Magnesium",
+       "Zink"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Enthaltene Analysen (aus Blut): Blutbild (klein), Holotranscobalamin, Calcium, Omega-3-Fettsäure, Coenzym Q10, Selen, Eisen, Vitamin D (25-OH), Eiweiß (gesamt), Zink, Ferritin",
+      "url": "https://www.mdi-limbach-berlin.de/ihr-labor/angebote-fuer/praxen-1/",
+      "words": [
+       "Eisen",
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Mit unserem Hormoncheck können Sie Ihre Hormonwerte besser verstehen und eventuelle Ungleichgewichte identifizieren.",
+      "url": "https://www.mdi-limbach-berlin.de/ihr-labor/angebote-fuer/praxen-1/",
+      "words": [
+       "Hormoncheck",
+       "Hormonwerte"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Unser Heart & Longevity Check analysiert für Sie bekannte Risikofaktoren wie Blutfette und Entzündungsmarker mittels moderner Labordiagnostik.",
+      "url": "https://www.mdi-limbach-berlin.de/ihr-labor/angebote-fuer/praxen-1/",
+      "words": [
+       "Heart & Longevity Check",
+       "Risikofaktoren"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Speziell entwickelt für sportlich aktive Menschen, Wiedereinsteiger oder ambitionierte Athleten",
+      "url": "https://www.mdi-limbach-berlin.de/ihr-labor/angebote-fuer/praxen-1/",
+      "words": [
+       "sportlich aktive Menschen",
+       "Athleten"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Ermöglicht den verlässlichen Nachweis spezifischer Antikörper bei Verdacht auf eine Glutenunverträglichkeit.",
+      "url": "https://www.mdi-limbach-berlin.de/ihr-labor/angebote-fuer/praxen-1/",
+      "words": [
+       "Antikörper",
+       "Glutenunverträglichkeit"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Preis: 76,34 € (zzgl. 4,20 € für die venöse Blutentnahme)",
+      "url": "https://www.mdi-limbach-berlin.de/ihr-labor/angebote-fuer/praxen-1/",
+      "words": [
+       "Preis: 76,34 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Einfach Termin vereinbaren, Blutentnahme durchführen lassen und Befunde online abrufen.",
+      "url": "https://www.mdi-limbach-berlin.de/ihr-labor/angebote-fuer/praxen-1/",
+      "words": [
+       "Befunde online abrufen"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "site": "a-labs-switzerland.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.341,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "A-Labs Switzerland AG",
+  "dexa": {
+   "status": "no",
+   "reason": "The provider is a medical laboratory and nothing in the texts mentions a DEXA scan or body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The walk-in lab in Adliswil sells single values and blood test packages to private persons without a doctor's order, paid on site, with the blood taken there."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Nein! Bei A-Labs Switzerland AG brauchst du für Laboranalysen keine ärztliche Verordnung.",
+    "url": "https://www.a-labs-switzerland.ch/faqs/",
+    "words": [
+     "Laboranalysen",
+     "keine ärztliche Verordnung"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Nein! Bei A-Labs Switzerland AG brauchst du für Laboranalysen keine ärztliche Verordnung.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Mindestens CHF 50. Beispiele: Eisenstatus CHF 30.70, Check-up Allgemein CHF 179.70. Dazu kommen meist CHF 16.60 Auftragspauschale, CHF 5.90 Blutentnahme und 8.1% MWST.",
+     "en": "At least CHF 50. Examples: iron status CHF 30.70, general check-up CHF 179.70. Usually plus CHF 16.60 order fee, CHF 5.90 for the blood draw and 8.1% VAT.",
+     "vi": "Tối thiểu CHF 50. Ví dụ: xét nghiệm sắt CHF 30.70, gói kiểm tra tổng quát CHF 179.70. Thường cộng thêm CHF 16.60 phí yêu cầu, CHF 5.90 phí lấy máu và 8.1% thuế VAT."
+    },
+    "price_from": 50,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Das Labor bietet keine ärztliche Beratung an. Von 8:15 bis 9:00 Uhr nur mit Reservation; für manche Tests muss man nüchtern sein.",
+     "en": "The lab does not offer medical advice. From 8:15 to 9:00 only with a reservation; some tests require fasting.",
+     "vi": "Phòng xét nghiệm không có tư vấn của bác sĩ. Từ 8:15 đến 9:00 chỉ nhận khách đặt lịch trước; một số xét nghiệm cần nhịn ăn."
+    },
+    "locations": [
+     {
+      "name": "A-Labs Switzerland AG",
+      "street": "Kilchbergstrasse 6",
+      "postcode": "8134",
+      "city": "Adliswil",
+      "phone": "+41 44 442 00 09"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Hämatogramm gross (5 Pop.)",
+      "url": "https://www.a-labs-switzerland.ch/product-category/vorsorge-check-ups/",
+      "words": [
+       "Hämatogramm"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "HbA1c",
+      "url": "https://www.a-labs-switzerland.ch/product-category/vorsorge-check-ups/",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Cholesterin",
+      "url": "https://www.a-labs-switzerland.ch/product-category/vorsorge-check-ups/",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "ALT (GPT)",
+      "url": "https://www.a-labs-switzerland.ch/product-category/vorsorge-check-ups/",
+      "words": [
+       "ALT (GPT)"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Kreatinin + GfR",
+      "url": "https://www.a-labs-switzerland.ch/product-category/vorsorge-check-ups/",
+      "words": [
+       "Kreatinin"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "TSH basal (Thyreoidea-stimulierendes Hormon)",
+      "url": "https://www.a-labs-switzerland.ch/product-category/vorsorge-check-ups/",
+      "words": [
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamin D (25-OH)",
+      "url": "https://www.a-labs-switzerland.ch/product-category/vorsorge-check-ups/",
+      "words": [
+       "Vitamin D"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Mit dem Eisenstatus erhalten Sie einen Überblick über Ihren Eisenhaushalt, um Eisenmangel und Überschusssituationen rasch zu erkennen.",
+      "url": "https://www.a-labs-switzerland.ch/eisenstatus-blutuntersuchung/",
+      "words": [
+       "Eisenstatus"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Der Check-up Ultimate Mann baut auf dem Check-up Plus auf und ergänzt ein umfassendes kardiovaskuläres Risikoprofil, den männlichen Hormonstatus sowie Spurenelemente und erweiterte Vitamine – die umfassendste Vorsorgestufe.",
+      "url": "https://www.a-labs-switzerland.ch/product-category/vorsorge-check-ups/",
+      "words": [
+       "Hormonstatus"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Der Check-up Ultimate Frau baut auf dem Check-up Plus auf und ergänzt ein umfassendes kardiovaskuläres Risikoprofil, den weiblichen Hormonstatus sowie Spurenelemente und erweiterte Vitamine – die umfassendste Vorsorgestufe.",
+      "url": "https://www.a-labs-switzerland.ch/product-category/vorsorge-check-ups/",
+      "words": [
+       "kardiovaskuläres Risikoprofil"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Sport Elite Frau",
+      "url": "https://www.a-labs-switzerland.ch/warenkorb/",
+      "words": [
+       "Sport Elite"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Allergien & Unverträglichkeiten",
+      "url": "https://www.a-labs-switzerland.ch/walk-in/",
+      "words": [
+       "Allergien"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "Sexuell übertragbare Krankheiten",
+      "url": "https://www.a-labs-switzerland.ch/walk-in/",
+      "words": [
+       "Sexuell übertragbare Krankheiten"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "PSA, gesamt",
+      "url": "https://www.a-labs-switzerland.ch/checkupprostata/",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "no_appointment",
+      "quote": "Du kannst einfach zu den Öffnungszeiten vorbeikommen.",
+      "url": "https://www.a-labs-switzerland.ch/faqs/",
+      "words": [
+       "einfach zu den Öffnungszeiten vorbeikommen"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Zu den angegebenen Preisen kommen jeweils CHF 16.60 Auftragspauschale und CHF 5.90 für die Blutentnahme hinzu (sofern notwendig).",
+      "url": "https://www.a-labs-switzerland.ch/walk-in/",
+      "words": [
+       "angegebenen Preisen",
+       "CHF 5.90"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Sie erhalten einen leicht verständlichen Labor-Befund per secure Email.",
+      "url": "https://www.a-labs-switzerland.ch/walk-in/",
+      "words": [
+       "Labor-Befund",
+       "per secure Email"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

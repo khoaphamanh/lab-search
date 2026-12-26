@@ -1,0 +1,236 @@
+{
+ "site": "avimedical.com",
+ "region": "muenchen",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "7b33514bd702",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.591,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "avi Medical",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts only mention a bone density measurement for osteoporosis and never a DEXA scan of body fat, muscle or body composition."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Self-payers can book blood test packages online at public prices, with the blood taken at the avi practices in Munich as the first appointment and no referral needed."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Laborwerte, Blutabnahme und ein ärztlicher Termin, in dem Ihre Ärztin oder Ihr Arzt die Ergebnisse mit Ihnen bespricht.",
+    "url": "https://www.avimedical.com/labs/avi-labortests/",
+    "words": [
+     "Laborwerte",
+     "Blutabnahme"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Erweiterte Diagnostik, Vitamin-Checks und Spezial-Sprechstunden direkt in der Hausarztpraxis – ohne Überweisung, ohne Wartezeit, mit demselben Team, das Sie bereits kennt.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Pakete von 123 € bis 323 €, mit Laborwerten, Blutabnahme und Arztgespräch. Für Privatversicherte 136 € bis 366 €.",
+     "en": "Packages from €123 to €323, including lab values, blood draw and a talk with a doctor. For privately insured people €136 to €366.",
+     "vi": "Các gói từ 123 € đến 323 €, gồm xét nghiệm, lấy máu và buổi trao đổi với bác sĩ. Với người có bảo hiểm tư nhân: 136 € đến 366 €."
+    },
+    "price_from": 123,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Es gibt zwei Termine: zuerst die Blutabnahme, dann das Arztgespräch. Für manche Pakete muss man nüchtern oder morgens kommen.",
+     "en": "There are two appointments: first the blood draw, then the talk with the doctor. Some packages require fasting or coming in the morning.",
+     "vi": "Có hai buổi hẹn: trước tiên là lấy máu, sau đó là trao đổi với bác sĩ. Một số gói cần nhịn ăn hoặc đến vào buổi sáng."
+    },
+    "locations": [
+     {
+      "name": "avi Medical München Hauptbahnhof",
+      "street": "Luisenstraße 1",
+      "postcode": "80333",
+      "city": "München",
+      "phone": "+49 89 1250 1939 0"
+     },
+     {
+      "name": "avi Medical München Bogenhausen",
+      "street": "Prinzregentenstraße 91",
+      "postcode": "81677",
+      "city": "München",
+      "phone": "+49 89 1250 3212 0"
+     },
+     {
+      "name": "avi Medical München Hofstatt",
+      "street": "Hackenstraße 2",
+      "postcode": "80331",
+      "city": "München",
+      "phone": "+49 89 1250 1454 0"
+     },
+     {
+      "name": "avi Medical München Schwabing",
+      "street": "Herzogstraße 60",
+      "postcode": "80803",
+      "city": "München",
+      "phone": "+49 89 1250 1455 0"
+     },
+     {
+      "name": "avi Medical München Elisabethplatz",
+      "street": "Elisabethplatz 1",
+      "postcode": "80796",
+      "city": "München",
+      "phone": ""
+     },
+     {
+      "name": "avi Medical München Rotkreuzplatz",
+      "street": "Nymphenburger Str. 166",
+      "postcode": "80634",
+      "city": "München",
+      "phone": ""
+     },
+     {
+      "name": "avi Medical München Sendlinger Tor",
+      "street": "Maistraße 1",
+      "postcode": "80337",
+      "city": "München",
+      "phone": ""
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Acht Werte zu roten und weißen Blutkörperchen, Blutplättchen und Hämoglobin.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/longevity/",
+      "words": [
+       "roten und weißen Blutkörperchen"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "HbA1c (Langzeitblutzucker)",
+      "url": "https://www.avimedical.com/labs/avi-labortests/longevity/",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Die Summe aller Cholesterinanteile im Blut.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/longevity/",
+      "words": [
+       "Cholesterinanteile"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "GPT (Leberwert)",
+      "url": "https://www.avimedical.com/labs/avi-labortests/longevity/",
+      "words": [
+       "Leberwert"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Zeigen, wie gut Ihre Nieren das Blut filtern.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/longevity/",
+      "words": [
+       "Nieren"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "TSH (Schilddrüse)",
+      "url": "https://www.avimedical.com/labs/avi-labortests/longevity/",
+      "words": [
+       "TSH",
+       "Schilddrüse"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Eisen, Vitamin B12, Vitamin D, Schilddrüse, Cortisol und Entzündung – häufige Ursachen für Müdigkeit.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/energie-erschoepfung/",
+      "words": [
+       "Vitamin B12",
+       "Vitamin D"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Zeigt, wie gut Ihre Eisenspeicher gefüllt sind.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/energie-erschoepfung/",
+      "words": [
+       "Eisenspeicher"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Untersuchung und die Hormone, die Zyklus, Kinderwunsch und Wechseljahre prägen, u. a. Estradiol, Progesteron, FSH und LH.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/hormon-begleitung-frau/",
+      "words": [
+       "Hormone",
+       "Estradiol",
+       "Progesteron"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Blutfette, Lipoprotein (a), Apo B, Homocystein, Entzündungswert, Blutzucker und Niere.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/herz-gefaesse/",
+      "words": [
+       "Lipoprotein (a)",
+       "Apo B",
+       "Homocystein"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Für ambitionierten Sport, zur Trainingssteuerung und bei Übertraining.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/",
+      "words": [
+       "Sport",
+       "Trainingssteuerung"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Bei Blähungen, Durchfall oder Verdacht auf Zöliakie oder eine Unverträglichkeit.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/",
+      "words": [
+       "Zöliakie"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Die Pakete kosten zwischen 123 € und 323 €, für Privatversicherte zwischen 136 € und 366 €, weil die Laborwerte dort mit dem Satz 1,15 abgerechnet werden.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/",
+      "words": [
+       "zwischen 123 € und 323 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Ihren Befund sehen Sie in der avi App, sobald das Labor alle Werte geliefert hat.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/",
+      "words": [
+       "Befund",
+       "avi App"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Ihre Ärztin oder Ihr Arzt bespricht die Ergebnisse mit Ihnen.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/",
+      "words": [
+       "Arzt bespricht die Ergebnisse"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

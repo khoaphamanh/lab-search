@@ -1,0 +1,65 @@
+{
+ "site": "orthopaedie-schlachtensee.berlin",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.0972,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Praxis für Orthopädie & Unfallchirurgie - Shahed Alidousti und Dr. med. Christian Otto",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The practice offers a DXA body composition analysis of muscle and fat at its address, but only as an addition to its sports medicine care, and its general self-payer hours are not linked to this scan."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "The texts only mention laboratory tests as a possible part of the osteoporosis diagnostics, not a blood test that people can order themselves."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Im Rahmen der sportmedizinischen Betreuung bieten wir zusätzlich eine DXA-gestützte … Diese ermöglicht eine präzise und objektive Beurteilung von Muskel-, Fett- und Knochenanteilen.",
+    "url": "https://www.orthopaedie-schlachtensee.berlin/leistungen/",
+    "words": [
+     "DXA-gestützte",
+     "Muskel-, Fett- und Knochenanteilen"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob man den Scan einzeln buchen und selbst bezahlen kann.",
+     "en": "It is open whether the scan can be booked on its own and paid for privately.",
+     "vi": "Chưa rõ có thể đặt riêng lần quét này và tự trả tiền hay không."
+    },
+    "hint": {
+     "de": "Vorher nach dem Preis fragen und ob der Scan ohne weitere Untersuchung möglich ist. Die Praxis hat eine Sprechstunde für Selbstzahler.",
+     "en": "Ask first about the price and whether the scan is possible without another examination. The practice has consultation hours for self-payers.",
+     "vi": "Nên hỏi trước về giá và liệu có thể quét mà không cần khám thêm hay không. Phòng khám có giờ khám dành cho người tự trả tiền."
+    },
+    "locations": [
+     {
+      "name": "Praxis für Orthopädie & Unfallchirurgie - Shahed Alidousti und Dr. med. Christian Otto",
+      "street": "Breisgauer Str. 3",
+      "postcode": "14129",
+      "city": "Berlin",
+      "phone": "+49 30 80109955"
+     }
+    ],
+    "features": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "site": "vitalcheck.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.6719,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Vitalcheck",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts only describe blood tests and STI samples; no DEXA scan or body composition measurement is mentioned."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Blood test packages and single tests can be booked online without a referral, are paid by the customer, and the blood is drawn at listed addresses in and around Zurich."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Du kannst deinen Health Checkup direkt online buchen und an einem Vitalcheck-Standort in der Schweiz Blut abnehmen lassen – ganz ohne Überweisung.",
+    "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+    "words": [
+     "direkt online buchen",
+     "Blut abnehmen lassen",
+     "ohne Überweisung"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Du kannst deinen Health Checkup direkt online buchen und an einem Vitalcheck-Standort in der Schweiz Blut abnehmen lassen – ganz ohne Überweisung.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Einzelne Allergietests ab CHF 31.60. Health Checkup Basic (48 Werte) CHF 219, Premium (61 Werte) CHF 379, STI-Test CHF 229, Allergietest ALEX CHF 399.",
+     "en": "Single allergy tests from CHF 31.60. Health Checkup Basic (48 values) CHF 219, Premium (61 values) CHF 379, STI test CHF 229, ALEX allergy test CHF 399.",
+     "vi": "Xét nghiệm dị ứng lẻ từ CHF 31.60. Gói Health Checkup Basic (48 chỉ số) CHF 219, Premium (61 chỉ số) CHF 379, xét nghiệm STI CHF 229, xét nghiệm dị ứng ALEX CHF 399."
+    },
+    "price_from": 31.6,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Den Test zuerst online bestellen und einen Termin am Entnahmeort buchen. Ein Arztgespräch ist nur beim STI-Test mit auffälligem Resultat inbegriffen.",
+     "en": "Order the test online first and book an appointment at the blood draw location. A talk with a doctor is only included for the STI test if the result is positive.",
+     "vi": "Cần đặt xét nghiệm trực tuyến trước và đặt lịch hẹn tại điểm lấy máu. Chỉ xét nghiệm STI có kết quả bất thường mới bao gồm tư vấn với bác sĩ."
+    },
+    "locations": [
+     {
+      "name": "Vitalcheck – Zürich Albisriederplatz Walk-in Labor",
+      "street": "Albisriederstrasse 5",
+      "postcode": "8003",
+      "city": "Zürich",
+      "phone": ""
+     },
+     {
+      "name": "Vitalcheck – Zürich HB Walk-in Labor",
+      "street": "Zollstrasse 115",
+      "postcode": "8005",
+      "city": "Zürich",
+      "phone": ""
+     },
+     {
+      "name": "Vitalcheck – Zürich Sihlcity Unilabs",
+      "street": "Giesshübelstrasse 15",
+      "postcode": "8045",
+      "city": "Zürich",
+      "phone": ""
+     },
+     {
+      "name": "Vitalcheck – Zürich Stadelhofen Medisyn",
+      "street": "Gottfried-Keller-Strasse 7",
+      "postcode": "8001",
+      "city": "Zürich",
+      "phone": ""
+     },
+     {
+      "name": "Vitalcheck – Winterthur Neuwiesen Medisyn",
+      "street": "Strickerstrasse 3",
+      "postcode": "8400",
+      "city": "Winterthur",
+      "phone": ""
+     },
+     {
+      "name": "Vitalcheck – Zürich Dübendorf Unilabs",
+      "street": "Ringstrasse 12",
+      "postcode": "8600",
+      "city": "Dübendorf",
+      "phone": ""
+     },
+     {
+      "name": "Vitalcheck – Horgen See-Spital Unilabs",
+      "street": "Asylstrasse 19",
+      "postcode": "8810",
+      "city": "Horgen",
+      "phone": ""
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Das grosse Blutbild zeigt, wie es um deine Abwehr steht – und ob Entzündungen oder Infekte im Anmarsch sind.",
+      "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+      "words": [
+       "grosse Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Glucose (nüchtern)HbA1c (Langzeitblutzucker)",
+      "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+      "words": [
+       "HbA1c (Langzeitblutzucker)"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "CholesterinLDL-CholesterinHDL-CholesterinNon-HDL-CholesterinTriglycerideLipoprotein (a)",
+      "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Ein Checkup macht deine wichtigsten Blutwerte aus Herz, Stoffwechsel, Leber, Nieren und mehr sichtbar – und gibt dir Hinweise auf dein Wohlbefinden und deinen Lebensstil.",
+      "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Ein Checkup macht deine wichtigsten Blutwerte aus Herz, Stoffwechsel, Leber, Nieren und mehr sichtbar – und gibt dir Hinweise auf dein Wohlbefinden und deinen Lebensstil.",
+      "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+      "words": [
+       "Nieren"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "TSHFreies T4 (fT4)",
+      "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-premium/",
+      "words": [
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamin D (25-OH)Vitamin B12 (Holotranscobalamin)Folsäure",
+      "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-premium/",
+      "words": [
+       "Vitamin D",
+       "Vitamin B12"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "EisenTransferrinTransferrinsättigungFerritin",
+      "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+      "words": [
+       "Eisen",
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Testosteron ·Cholesterin ·HbA1c ·Östradiol ·Cortisol",
+      "url": "https://www.vitalcheck.ch/de/",
+      "words": [
+       "Testosteron",
+       "Östradiol",
+       "Cortisol"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Diese Werte geben Aufschluss über dein Risiko für Herzinfarkt, Schlaganfall und Arteriosklerose – oft lange bevor Beschwerden auftreten.",
+      "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+      "words": [
+       "Risiko für Herzinfarkt, Schlaganfall und Arteriosklerose"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Der ALEX Allergie-Bluttest prüft mit einer einzigen Blutentnahme fast 300 Allergene – Pollen, Tierhaare, Hausstaub, Schimmel, Lebensmittel und mehr.",
+      "url": "https://www.vitalcheck.ch/de/shop/package/package-ALEX/",
+      "words": [
+       "Allergie-Bluttest",
+       "fast 300 Allergene"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "Der komplette STI-Test auf die 6 wichtigsten Geschlechtskrankheiten – diskret, ohne Arzttermin, ärztlich begleitet.",
+      "url": "https://www.vitalcheck.ch/de/shop/packages/",
+      "words": [
+       "STI-Test",
+       "Geschlechtskrankheiten"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Checkup Basic buchen · CHF 219.00 Checkup Premium buchen · CHF 379.00",
+      "url": "https://www.vitalcheck.ch/de/shop/package/package-checkup-plus/",
+      "words": [
+       "CHF 219.00",
+       "CHF 379.00"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Du erhältst eine Benachrichtigung per E-Mail und kannst die Ergebnisse online einsehen und herunterladen.",
+      "url": "https://www.vitalcheck.ch/de/",
+      "words": [
+       "Ergebnisse online einsehen"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Unsere Ärztin oder unser Arzt ruft dich persönlich an und erklärt dir das Resultat – dieses Erstgespräch ist kostenlos und im Preis inbegriffen.",
+      "url": "https://www.vitalcheck.ch/de/shop/package/package-sti/",
+      "words": [
+       "Ärztin oder unser Arzt",
+       "erklärt dir das Resultat"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

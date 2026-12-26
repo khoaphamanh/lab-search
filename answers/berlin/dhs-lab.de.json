@@ -1,0 +1,75 @@
+{
+ "site": "dhs-lab.de",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.7971,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "DHS - Diagnostic HealthCare Solutions GmbH",
+  "dexa": {
+   "status": "no",
+   "reason": "The laboratory offers only PCR, stool and blood tests; nothing in the texts points to a DEXA scan."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "People can order special blood tests (M371, ME/CFS and Long COVID panels) themselves as self-payers without a referral, with the blood taken at DHS in Berlin."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Sie können direkt über unseren Webshop ein Blutabnahme-Set bestellen oder einen Termin zur Blutentnahme in unserem DHS-Standort in Berlin vereinbaren.",
+    "url": "https://dhs-lab.de/leistungen/hodenkrebs-m371/",
+    "words": [
+     "Termin zur Blutentnahme",
+     "DHS-Standort in Berlin"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Sie können die Untersuchung auch ohne vorherige ärztliche Verordnung in Auftrag geben.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Anti-Spike-Antikörper 150 €, Autophagie-Panel 180 €, Microclot-Test 190 €, M371-Test (Hodenkrebs) 460 €",
+     "en": "Anti-spike antibodies €150, autophagy panel €180, microclot test €190, M371 test (testicular cancer) €460",
+     "vi": "Kháng thể kháng protein gai 150 €, gói xét nghiệm tự thực bào 180 €, xét nghiệm vi cục máu đông 190 €, xét nghiệm M371 (ung thư tinh hoàn) 460 €"
+    },
+    "price_from": 150,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Nur Spezialtests zu Hodenkrebs, ME/CFS und Long COVID, keine üblichen Blutwerte. Ein bestätigter Termin ist nötig; bei ME/CFS und Long COVID geht der Befund nur an eine Arztpraxis, die vorher genannt werden muss.",
+     "en": "Only special tests for testicular cancer, ME/CFS and Long COVID, no common blood values. A confirmed appointment is needed; for ME/CFS and Long COVID the result goes only to a doctor who must be named beforehand.",
+     "vi": "Chỉ có xét nghiệm chuyên biệt về ung thư tinh hoàn, ME/CFS và Long COVID, không có các chỉ số máu thông thường. Cần có lịch hẹn đã được xác nhận; với ME/CFS và Long COVID, kết quả chỉ được gửi cho bác sĩ đã được ghi tên từ trước."
+    },
+    "locations": [
+     {
+      "name": "DHS - Diagnostic HealthCare Solutions GmbH",
+      "street": "Nazarethkirchstraße 50, Aufgang 2",
+      "postcode": "13347",
+      "city": "Berlin",
+      "phone": "+49 30 28690892"
+     }
+    ],
+    "features": [
+     {
+      "id": "price_public",
+      "quote": "Die Kosten für die M371-Analyse betragen derzeit insgesamt 460,00 Euro.",
+      "url": "https://dhs-lab.de/leistungen/hodenkrebs-m371/",
+      "words": [
+       "Kosten",
+       "460,00 Euro"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "site": "nordlab.de",
+ "region": "hannover",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "10c62bd375bf",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.558,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Nordlab",
+  "dexa": {
+   "status": "no",
+   "reason": "Nordlab is a medical laboratory and nothing in the texts mentions a DEXA body composition scan."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "The lab offers self-pay (IGeL) blood profiles and takes blood on site, but the texts refer to the treating doctor and do not say whether people can order without one."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Bisher ist es gelungen, gestiegene Kosten für Logistik, Energie und Personal weitgehend zu kompensieren, sodass die Preise für Individuelle Gesundheitsleistungen für Selbstzahler stabil gehalten werden konnten.",
+    "url": "https://www.nordlab.de/index.php/de/21-aktuelles/345-preiserhoehung-fuer-individuelle-gesundheitsleistungen",
+    "words": [
+     "Individuelle Gesundheitsleistungen",
+     "Selbstzahler"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob die Bluttests für Selbstzahler direkt im Labor bestellt werden können oder nur über einen Arzt.",
+     "en": "It is open whether self-payers can order the blood tests directly at the lab or only through a doctor.",
+     "vi": "Chưa rõ người tự trả tiền có thể đặt xét nghiệm máu trực tiếp tại phòng xét nghiệm hay chỉ qua bác sĩ."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob es ohne Arzt geht und was es kostet; ab 1. Januar 2027 steigen die Preise. In Hameln Blutentnahme ohne Termin, in Hildesheim nur mit Termin.",
+     "en": "Ask first whether it works without a doctor and what it costs; prices go up from 1 January 2027. Blood is taken without an appointment in Hameln, but only with an appointment in Hildesheim.",
+     "vi": "Nên hỏi trước xem có cần bác sĩ không và giá bao nhiêu; giá sẽ tăng từ ngày 1/1/2027. Ở Hameln lấy máu không cần hẹn, ở Hildesheim phải hẹn trước."
+    },
+    "locations": [
+     {
+      "name": "Nordlab Hameln",
+      "street": "Falkestraße 10",
+      "postcode": "31785",
+      "city": "Hameln",
+      "phone": "05151 95300"
+     },
+     {
+      "name": "Nordlab Hildesheim",
+      "street": "Hinterer Brühl 21",
+      "postcode": "31134",
+      "city": "Hildesheim",
+      "phone": "05121 93630"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Kleines Blutbild, y-GT, GPT, CDT",
+      "url": "https://www.nordlab.de/index.php/de/informationen/individuelle-gesundheitsleistungen/igel-profil",
+      "words": [
+       "Kleines Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Alk. Phosphatase, Bilirubin, Calcium, Cholesterin, Eisen, y-GT, Gesamteiweiß, Glukose, GOT, GPT, Harnsäure, Harnstoff, Kalium, Kreatinin, LDH, Natrium, Triglyceride",
+      "url": "https://www.nordlab.de/index.php/de/informationen/individuelle-gesundheitsleistungen/igel-profil",
+      "words": [
+       "Glukose"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Cholesterin, HDL, LDL, Triglyceride",
+      "url": "https://www.nordlab.de/index.php/de/informationen/individuelle-gesundheitsleistungen/igel-profil",
+      "words": [
+       "Cholesterin",
+       "HDL",
+       "LDL"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Alk. Phosphatase, Bilirubin, y-GT, GOT, GPT",
+      "url": "https://www.nordlab.de/index.php/de/informationen/individuelle-gesundheitsleistungen/igel-profil",
+      "words": [
+       "y-GT",
+       "GOT",
+       "GPT"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Calcium, Harnsäure, Harnstoff, Kalium, Kreatinin, Natrium",
+      "url": "https://www.nordlab.de/index.php/de/informationen/individuelle-gesundheitsleistungen/igel-profil",
+      "words": [
+       "Harnstoff",
+       "Kreatinin"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Östradiol, Progesteron, LH, FSH, DHEA-S, TSH",
+      "url": "https://www.nordlab.de/index.php/de/informationen/individuelle-gesundheitsleistungen/igel-profil",
+      "words": [
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Biotin, Ferritin, Folsäure, Selen, TSH, Vitamin B12, Zink",
+      "url": "https://www.nordlab.de/index.php/de/informationen/individuelle-gesundheitsleistungen/igel-profil",
+      "words": [
+       "Folsäure",
+       "Selen",
+       "Vitamin B12",
+       "Zink"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Biotin, Ferritin, Folsäure, Selen, TSH, Vitamin B12, Zink",
+      "url": "https://www.nordlab.de/index.php/de/informationen/individuelle-gesundheitsleistungen/igel-profil",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Testosteron, DHEA-S, SHBG, TSH",
+      "url": "https://www.nordlab.de/index.php/de/informationen/individuelle-gesundheitsleistungen/igel-profil",
+      "words": [
+       "Testosteron",
+       "DHEA-S"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Lp(a), Homocystein, ultrasensitives CRP, ApoA, ApoB, Lipidelektrophorese",
+      "url": "https://www.nordlab.de/index.php/de/informationen/individuelle-gesundheitsleistungen/igel-profil",
+      "words": [
+       "Lp(a)",
+       "Homocystein",
+       "ApoB"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "können damit ihre Laborbefunde sicher und datenschutzkonform digital abrufen.",
+      "url": "https://www.nordlab.de/index.php/de/",
+      "words": [
+       "Laborbefunde",
+       "digital abrufen"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

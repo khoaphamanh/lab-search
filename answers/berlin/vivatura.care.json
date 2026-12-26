@@ -1,0 +1,188 @@
+{
+ "site": "vivatura.care",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.8001,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "vivatura",
+  "dexa": {
+   "status": "no",
+   "reason": "Nothing in the texts mentions a DEXA scan or any body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "People choose single values or test packages online, pay for them themselves and book a venous blood draw at the Berlin station, with no doctor involved."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Professionelle venöse Blutentnahme durch medizinisches Fachpersonal an unseren Abnahmestationen. Wähle Deinen Standort und buche online einen Termin.",
+    "url": "https://www.vivatura.care/bluttest/berlin",
+    "words": [
+     "venöse Blutentnahme",
+     "an unseren Abnahmestationen",
+     "buche online einen Termin"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Einzelne Laborwerte und viele Testpakete ab 20,50 €, inklusive Mehrwertsteuer und Basispreis für die Blutabnahme (17,50 €).",
+     "en": "Single lab values and many test packages from €20.50, including VAT and the base price for the blood draw (€17.50).",
+     "vi": "Xét nghiệm từng chỉ số và nhiều gói xét nghiệm từ 20,50 €, đã gồm thuế VAT và giá cơ bản cho việc lấy máu (17,50 €)."
+    },
+    "price_from": 20.5,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Nur mit online gebuchtem Termin, Lichtbildausweis mitbringen. Für manche Tests ist es nötig, nüchtern zu kommen.",
+     "en": "Only with an appointment booked online; a photo ID is needed. Some tests require fasting beforehand.",
+     "vi": "Chỉ nhận khách đã đặt lịch hẹn trực tuyến, cần mang giấy tờ tùy thân có ảnh. Một số xét nghiệm cần nhịn ăn trước."
+    },
+    "locations": [
+     {
+      "name": "vivatura Berlin",
+      "street": "Reichartstraße 2, Aufgang H",
+      "postcode": "10829",
+      "city": "Berlin",
+      "phone": "+49 521 73069944"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Großes Blutbild",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Großes Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "HbA1c",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Cholesterin",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leber Basic",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Niere",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Niere"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüse",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Schilddrüse"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamine und Nährstoffe Basis",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Vitamine und Nährstoffe"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Ferritin (Eisen-Depot)",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Testosteron",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Testosteron"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Herz und Stoffwechsel Basis",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "Herz und Stoffwechsel"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Sport Performance & Regeneration",
+      "url": "https://www.vivatura.care/bluttest/berlin",
+      "words": [
+       "Sport Performance"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "HIV",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "HIV"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "PSA",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar?profile=einzelparameter",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "ab 20,50 €",
+      "url": "https://www.vivatura.care/bluttest/berlin",
+      "words": [
+       "20,50 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Die meisten Ergebnisse stehen innerhalb weniger Werktage in Deinem persönlichen vivatura-Konto zur Verfügung.",
+      "url": "https://www.vivatura.care/bluttest/berlin",
+      "words": [
+       "Ergebnisse",
+       "vivatura-Konto"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

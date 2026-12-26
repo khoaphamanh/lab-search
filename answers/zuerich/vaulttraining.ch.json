@@ -1,0 +1,101 @@
+{
+ "site": "vaulttraining.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.5344,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "VAULT Personal Training Zürich",
+  "dexa": {
+   "status": "yes",
+   "reason": "The studio sells a dual-energy X-ray absorptiometry scan that measures fat and lean mass for CHF 235, without membership, at its own address in Zurich."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Blood markers are only mentioned as an add-on to the scan through the partner Labology, not as a separate test with a blood draw at the studio."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "It is a dual-energy X-ray absorptiometry scan. … the software separates fat from lean tissue in each part of your body.",
+    "url": "https://vaulttraining.ch/science-based-body-composition-scan/",
+    "words": [
+     "dual-energy X-ray absorptiometry",
+     "fat",
+     "lean tissue"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "personal",
+    "medical_reason_quote": "A body composition scan uses ionising radiation, so under the Swiss Radiation Protection Ordinance every scan has to be individually justified, for example to follow a training block, a rehabilitation or a risk of losing muscle.",
+    "price_text": {
+     "de": "CHF 235 pro Scan, mit Besprechung durch einen Coach",
+     "en": "CHF 235 per scan, with the results explained by a coach",
+     "vi": "CHF 235 mỗi lần quét, gồm cả buổi huấn luyện viên giải thích kết quả"
+    },
+    "price_from": 235,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Vor dem Scan ist ein kurzes Formular mit einem persönlichen Grund nötig, zum Beispiel ein Trainingsblock. Nur ab 18 Jahren und nicht bei einer Schwangerschaft.",
+     "en": "A short form with a personal reason is needed before the scan, for example a training block. Only from age 18 and not during pregnancy.",
+     "vi": "Trước khi quét cần điền một mẫu ngắn với lý do cá nhân, ví dụ để theo dõi một giai đoạn tập luyện. Chỉ dành cho người từ 18 tuổi và không dành cho người mang thai."
+    },
+    "locations": [
+     {
+      "name": "VAULT Personal Training Zürich",
+      "street": "Brandschenkestrasse 150",
+      "postcode": "8002",
+      "city": "Zürich",
+      "phone": "+41 78 337 73 77"
+     }
+    ],
+    "features": [
+     {
+      "id": "visceral_fat",
+      "quote": "Visceral fat is the fat inside the belly, around the organs, and the scan estimates it from the image.",
+      "url": "https://vaulttraining.ch/science-based-body-composition-scan/",
+      "words": [
+       "Visceral fat"
+      ]
+     },
+     {
+      "id": "segmental",
+      "quote": "The scan measures each arm and each leg separately, so you see if one side carries more lean mass than the other.",
+      "url": "https://vaulttraining.ch/science-based-body-composition-scan/",
+      "words": [
+       "each arm and each leg separately"
+      ]
+     },
+     {
+      "id": "bone_density",
+      "quote": "Bone density … Measured, whole body",
+      "url": "https://vaulttraining.ch/science-based-body-composition-scan/",
+      "words": [
+       "Bone density",
+       "Measured"
+      ]
+     },
+     {
+      "id": "result_explained",
+      "quote": "A coach goes through your report with you and explains each number in relation to your training.",
+      "url": "https://vaulttraining.ch/science-based-body-composition-scan/",
+      "words": [
+       "coach",
+       "explains each number"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

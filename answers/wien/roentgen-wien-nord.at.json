@@ -1,0 +1,24 @@
+{
+ "site": "roentgen-wien-nord.at",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.2238,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Röntgen Wien Nord - Doz.Drs. Grampp, Herneth und Partner",
+  "dexa": {
+   "status": "no",
+   "reason": "The DEXA device is only described for bone density at the hip and spine for osteoporosis, with no mention of body fat, muscle or body composition."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "This is a radiology institute and nothing in the texts offers a blood test; reviews only mention that patients must bring blood results for an MRI."
+  },
+  "offers": []
+ }
+}

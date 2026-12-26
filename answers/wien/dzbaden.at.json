@@ -1,0 +1,75 @@
+{
+ "site": "dzbaden.at",
+ "region": "wien",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "165c1c17e4d8",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.0701,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Diagnose Zentrum Baden",
+  "dexa": {
+   "status": "yes",
+   "reason": "The practice in Baden offers a whole-body DXA scan measuring body fat and muscle mass as a private service at its own address."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "The radiology practice offers only imaging, and nothing in the texts mentions blood tests."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Die Ganzkörperfettmessung ist ein spezielles Verfahren zur Bestimmung von Körperfett, Muskelmasse und eingeschränkt der Knochendichte. … Die Untersuchung erfolgt mit der DXA-Methode (Dual-Energy-X-Ray Absorptiometry)",
+    "url": "https://www.dzbaden.at/ganzkoerperfettmessung/",
+    "words": [
+     "Körperfett",
+     "Muskelmasse",
+     "DXA-Methode"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "no",
+    "medical_reason_quote": "Für alle, die es genau wissen wollen",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Termin nötig, vorher 4 Stunden nüchtern bleiben. Der Preis steht nicht auf der Website, am besten vorher danach fragen.",
+     "en": "Appointment needed, no food for 4 hours before the scan. The price is not on the website, so it is best to ask first.",
+     "vi": "Cần đặt lịch hẹn và nhịn ăn 4 tiếng trước khi đo. Trang web không ghi giá, nên hỏi giá trước."
+    },
+    "locations": [
+     {
+      "name": "Diagnose Zentrum Baden",
+      "street": "Elisabethstraße 3",
+      "postcode": "2500",
+      "city": "Baden",
+      "phone": "02252 48149"
+     }
+    ],
+    "features": [
+     {
+      "id": "bone_density",
+      "quote": "Die Ganzkörperfettmessung ist ein spezielles Verfahren zur Bestimmung von Körperfett, Muskelmasse und eingeschränkt der Knochendichte.",
+      "url": "https://www.dzbaden.at/ganzkoerperfettmessung/",
+      "words": [
+       "Knochendichte"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

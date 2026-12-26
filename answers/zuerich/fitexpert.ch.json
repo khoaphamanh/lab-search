@@ -1,0 +1,65 @@
+{
+ "site": "fitexpert.ch",
+ "region": "zuerich",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "39d276a192c2",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1026,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "FitExpert",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The training studio sells a DEXA scan that measures bone, fat and muscle mass at a public price of CHF 275, but the texts do not say where the scan is done."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "No blood test is offered; only lactate is measured from the earlobe as part of an endurance test."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Wir bestimmen die Knochen-, Fett- und Muskelmasse mit Bioimpedanz oder dem wissenschaftlichen Goldstandard: DEXA-Scan.",
+    "url": "https://fitexpert.ch/de/testing/",
+    "words": [
+     "Fett- und Muskelmasse",
+     "DEXA-Scan"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "DEXA-Scan: CHF 275 (60 Minuten)",
+     "en": "DEXA scan: CHF 275 (60 minutes)",
+     "vi": "Chụp DEXA: 275 CHF (60 phút)"
+    },
+    "price_from": 275,
+    "status_reason": {
+     "de": "Es ist nicht klar, wo der Scan gemacht wird, im Trainingsstudio oder an einem anderen Ort.",
+     "en": "It is not clear where the scan is done, at the training studio or at another place.",
+     "vi": "Chưa rõ việc chụp được thực hiện ở đâu, tại phòng tập hay ở một nơi khác."
+    },
+    "hint": {
+     "de": "Vorher fragen, wo der Scan gemacht wird. Das Studio misst auch mit Bioimpedanz, darum ausdrücklich den DEXA-Scan verlangen.",
+     "en": "Ask first where the scan is done. The studio also measures with bioimpedance, so ask explicitly for the DEXA scan.",
+     "vi": "Nên hỏi trước việc chụp được thực hiện ở đâu. Phòng tập cũng đo bằng trở kháng điện sinh học, vì vậy cần nói rõ là muốn chụp DEXA."
+    },
+    "locations": [
+     {
+      "name": "FitExpert",
+      "street": "Zürichbergstrasse 20",
+      "postcode": "8032",
+      "city": "Zürich",
+      "phone": "+41 79 293 36 22"
+     }
+    ],
+    "features": []
+   }
+  ]
+ }
+}

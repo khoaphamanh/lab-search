@@ -982,5 +982,90 @@
   "lng": 8.589804,
   "postcode": "8810",
   "house_number": "19"
+ },
+ "Marburger Straße 12, 10789 Berlin": {
+  "lat": 52.502059,
+  "lng": 13.336655,
+  "postcode": "10789",
+  "house_number": "12"
+ },
+ "Clayallee 225A, 14195 Berlin": {
+  "lat": 52.449121,
+  "lng": 13.268694,
+  "postcode": "14195",
+  "house_number": "225A"
+ },
+ "Reichartstraße 2, 10829 Berlin": {
+  "lat": 52.472122,
+  "lng": 13.365708,
+  "postcode": "10829",
+  "house_number": "2"
+ },
+ "Dr. Karl Lueger Platz 2, 1010 Wien": {
+  "lat": 48.211751,
+  "lng": 16.358311,
+  "postcode": "1010",
+  "house_number": "2"
+ },
+ "Gablenzgasse 3/4, 1150 Wien": {
+  "lat": 48.20711,
+  "lng": 16.313378,
+  "postcode": "1150",
+  "house_number": null
+ },
+ "Kürschnergasse 6 B, 1210 Wien": {
+  "lat": 48.265955,
+  "lng": 16.44909,
+  "postcode": "1210",
+  "house_number": "6B"
+ },
+ "Langobardenstraße 103 B, 1220 Wien": {
+  "lat": 48.219617,
+  "lng": 16.466534,
+  "postcode": "1220",
+  "house_number": "103B"
+ },
+ "Alser Straße 27/1/6, 1080 Wien": {
+  "lat": 48.214951,
+  "lng": 16.350631,
+  "postcode": "1080",
+  "house_number": null
+ },
+ "Mariahilfer Str. 82, 1070 Wien": {
+  "lat": 48.19813,
+  "lng": 16.347956,
+  "postcode": "1070",
+  "house_number": "82"
+ },
+ "Kohlrainstrasse 6b, 8700 Küsnacht": {
+  "lat": 47.320751,
+  "lng": 8.579704,
+  "postcode": "8700",
+  "house_number": null
+ },
+ "Im Zentrum 1, 8105 Regensdorf": null,
+ "Bederstrasse 4, 8002 Zürich": {
+  "lat": 47.365178,
+  "lng": 8.531121,
+  "postcode": "8002",
+  "house_number": "4"
+ },
+ "Effingerstrasse 45, 3008 Bern": {
+  "lat": 46.945739,
+  "lng": 7.430068,
+  "postcode": "3008",
+  "house_number": "45"
+ },
+ "Hinterer Brühl 21, 31134 Hildesheim": {
+  "lat": 52.147225,
+  "lng": 9.949034,
+  "postcode": "31134",
+  "house_number": "21"
+ },
+ "Habsburgergasse 5, 1010 Wien": {
+  "lat": 48.208165,
+  "lng": 16.368486,
+  "postcode": "1010",
+  "house_number": "5"
  }
 }

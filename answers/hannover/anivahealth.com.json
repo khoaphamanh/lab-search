@@ -1,0 +1,198 @@
+{
+ "site": "anivahealth.com",
+ "region": "hannover",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "10c62bd375bf",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 1.1394,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Aniva",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts only describe blood and genetic tests and never mention a DEXA scan or a body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "People book and pay for the blood test themselves (199 € per year) without a prescription or doctor's visit, and the blood is drawn at Günther-Wagner-Allee 5 in Hanover."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Starte einfach deine Mitgliedschaft und buche deinen Bluttest-Termin online.",
+    "url": "https://anivahealth.com/de/locations/hannover",
+    "words": [
+     "buche deinen Bluttest-Termin online"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Du brauchst weder ein Rezept noch einen Arztbesuch.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "199 € pro Jahr: ein Bluttest mit über 100 Werten, Blutabnahme, Ergebnisse in der App und Gesundheitsplan. Zusätzliche Tests kosten extra.",
+     "en": "199 € per year: one blood test with over 100 values, blood draw, results in the app and a health plan. Additional tests cost extra.",
+     "vi": "199 € mỗi năm: một lần xét nghiệm máu với hơn 100 chỉ số, lấy máu, kết quả trong ứng dụng và kế hoạch sức khỏe. Xét nghiệm thêm tính phí riêng."
+    },
+    "price_from": 199,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Den Test gibt es nur mit einer Jahresmitgliedschaft, der Termin wird online gebucht. Vor dem großen Test 10–12 Stunden nichts essen.",
+     "en": "The test is only available with a yearly membership, and the appointment is booked online. No food for 10–12 hours before the main test.",
+     "vi": "Xét nghiệm chỉ có khi đăng ký thành viên theo năm, lịch hẹn được đặt trực tuyến. Nhịn ăn 10–12 tiếng trước xét nghiệm chính."
+    },
+    "locations": [
+     {
+      "name": "Aniva Hannover",
+      "street": "Günther-Wagner-Allee 5",
+      "postcode": "30177",
+      "city": "Hannover",
+      "phone": ""
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "ALT, AST, GGT, Kreatinin, eGFR, großes Blutbild.",
+      "url": "https://anivahealth.com/de/use-cases/build-your-own-blood-test",
+      "words": [
+       "großes Blutbild"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "ALT, AST, GGT, Kreatinin, eGFR, großes Blutbild.",
+      "url": "https://anivahealth.com/de/use-cases/build-your-own-blood-test",
+      "words": [
+       "ALT",
+       "AST",
+       "GGT"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "ALT, AST, GGT, Kreatinin, eGFR, großes Blutbild.",
+      "url": "https://anivahealth.com/de/use-cases/build-your-own-blood-test",
+      "words": [
+       "Kreatinin",
+       "eGFR"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Glukose, HbA1c, Insulin, HOMA-IR, Harnsäure.",
+      "url": "https://anivahealth.com/de/use-cases/build-your-own-blood-test",
+      "words": [
+       "Glukose",
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Gesamt- und LDL-Cholesterin, HDL, Triglyceride, ApoB, Lp(a), Non-HDL.",
+      "url": "https://anivahealth.com/de/use-cases/build-your-own-blood-test",
+      "words": [
+       "LDL-Cholesterin",
+       "HDL"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüse (TSH, freies T4), Testosteron, Cortisol, Estradiol, DHEA-S.",
+      "url": "https://anivahealth.com/de/use-cases/build-your-own-blood-test",
+      "words": [
+       "Schilddrüse",
+       "TSH"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Schilddrüse (TSH, freies T4), Testosteron, Cortisol, Estradiol, DHEA-S.",
+      "url": "https://anivahealth.com/de/use-cases/build-your-own-blood-test",
+      "words": [
+       "Testosteron",
+       "Cortisol",
+       "Estradiol"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamin D, B12, Folat, Ferritin, Eisen, Magnesium, Zink und mehr.",
+      "url": "https://anivahealth.com/de/use-cases/build-your-own-blood-test",
+      "words": [
+       "Vitamin D",
+       "B12",
+       "Magnesium",
+       "Zink"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Vitamin D, B12, Folat, Ferritin, Eisen, Magnesium, Zink und mehr.",
+      "url": "https://anivahealth.com/de/use-cases/build-your-own-blood-test",
+      "words": [
+       "Ferritin",
+       "Eisen"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Diese erweiterten Marker gelten als Goldstandard zur Einschätzung des Herz-Kreislauf-Risikos und werden bei Routine-Check-ups selten getestet.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Einschätzung des Herz-Kreislauf-Risikos"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Über dein Core Panel als Basis hinaus kannst du zusätzliche Diagnostik dazubuchen, etwa erweiterte Hormon-Panels, Omega-Fettsäure-Profile sowie Tests auf Umweltgifte, Geschlechtskrankheiten, Allergien und mehr.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Allergien"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "Über dein Core Panel als Basis hinaus kannst du zusätzliche Diagnostik dazubuchen, etwa erweiterte Hormon-Panels, Omega-Fettsäure-Profile sowie Tests auf Umweltgifte, Geschlechtskrankheiten, Allergien und mehr.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Geschlechtskrankheiten"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Ein zweites Core Panel kostet zum Beispiel 239,20 €.",
+      "url": "https://anivahealth.com/de/locations/hannover",
+      "words": [
+       "239,20 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Etwa 10 Tage später erhältst du die ersten Ergebnisse deines Core Panels in unserer App, während einige Zusatzpanels länger dauern.",
+      "url": "https://anivahealth.com/de/locations/hannover",
+      "words": [
+       "Ergebnisse",
+       "in unserer App"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Wir bieten außerdem optionale kostenpflichtige Beratungsgespräche mit einem Arzt an, wenn du eine tiefere medizinische Einordnung möchtest.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Beratungsgespräche mit einem Arzt"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "site": "meinelaborwerte.com",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.1067,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Meine Laborwerte",
+  "dexa": {
+   "status": "no",
+   "reason": "The website only offers laboratory tests and never mentions a DEXA scan or a body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "People choose and order single values or packages themselves without seeing a doctor, pay by invoice, and can have the blood taken in the lab at Neue Bergstr. 6a in Berlin."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Blutabnahme in unserem Labor – 15 €",
+    "url": "https://www.meinelaborwerte.com/",
+    "words": [
+     "Blutabnahme",
+     "in unserem Labor",
+     "15 €"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Kein Arztbesuch, kein Wartezimmer",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Einzelne Werte ab 2,01 €, dazu 15 € für die Blutabnahme im Labor. Hausbesuch statt Labor: 25 € oder 50 €, je nach Bezirk.",
+     "en": "Single values from €2.01, plus €15 for the blood draw in the lab. Home visit instead of the lab: €25 or €50, depending on the district.",
+     "vi": "Từng chỉ số từ 2,01 €, cộng thêm 15 € tiền lấy máu tại phòng xét nghiệm. Lấy máu tại nhà thay vì tại phòng xét nghiệm: 25 € hoặc 50 €, tùy quận."
+    },
+    "price_from": 17.01,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Die Tests werden online angefragt, danach wird ein Termin vereinbart. Die Blutabnahme ist im Labor oder zu Hause möglich, bezahlt wird per Rechnung.",
+     "en": "The tests are requested online, then an appointment is arranged. The blood can be taken in the lab or at home, and payment is by invoice.",
+     "vi": "Yêu cầu xét nghiệm được gửi qua mạng, sau đó hẹn lịch. Có thể lấy máu tại phòng xét nghiệm hoặc tại nhà, thanh toán theo hóa đơn."
+    },
+    "locations": [
+     {
+      "name": "Meine Laborwerte",
+      "street": "Neue Bergstr. 6a",
+      "postcode": "13585",
+      "city": "Berlin",
+      "phone": "030 23592753"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Blutbild groß automatisiert",
+      "url": "https://www.meinelaborwerte.com/",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "HbA1c % (Haemoglobin A1c)",
+      "url": "https://www.meinelaborwerte.com/",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "LDL-Cholesterin",
+      "url": "https://www.meinelaborwerte.com/",
+      "words": [
+       "LDL-Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leberwerte",
+      "url": "https://www.meinelaborwerte.com/",
+      "words": [
+       "Leberwerte"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Nierenfunktion",
+      "url": "https://www.meinelaborwerte.com/",
+      "words": [
+       "Nierenfunktion"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüsenfunktion",
+      "url": "https://www.meinelaborwerte.com/",
+      "words": [
+       "Schilddrüsenfunktion"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamin D (25-OH-Chol_calcif.)",
+      "url": "https://www.meinelaborwerte.com/",
+      "words": [
+       "Vitamin D"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Ferritin",
+      "url": "https://www.meinelaborwerte.com/",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Testosteron",
+      "url": "https://www.meinelaborwerte.com/",
+      "words": [
+       "Testosteron"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Herz-Kreislauf",
+      "url": "https://www.meinelaborwerte.com/",
+      "words": [
+       "Herz-Kreislauf"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Allergie",
+      "url": "https://www.meinelaborwerte.com/",
+      "words": [
+       "Allergie"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "Ak: HIV 1+2 p24",
+      "url": "https://www.meinelaborwerte.com/",
+      "words": [
+       "HIV"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "PSA",
+      "url": "https://www.meinelaborwerte.com/",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Blutabnahme in unserem Labor – 15 €",
+      "url": "https://www.meinelaborwerte.com/",
+      "words": [
+       "15 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Die Befundergebnisse werden Dir in der Regel taggleich per E-Mail zugesandt.",
+      "url": "https://www.meinelaborwerte.com/",
+      "words": [
+       "Befundergebnisse",
+       "per E-Mail"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "verständlicher, laborärztlicher Befundbericht",
+      "url": "https://www.meinelaborwerte.com/",
+      "words": [
+       "laborärztlicher Befundbericht"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

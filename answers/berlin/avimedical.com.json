@@ -1,0 +1,272 @@
+{
+ "site": "avimedical.com",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.686,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "avi medical",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts name no DEXA or body composition scan, only a bone density measurement as part of osteoporosis care."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Blood test packages with public prices can be chosen and booked online by self-payers, with the blood taken in the avi practices, including 12 open ones in Berlin."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Eine Untersuchung und Befundbesprechung mit Ihrer Ärztin oder Ihrem Arzt, die Blutabnahme in Ihrer avi Praxis, 50 Biomarker und die Begleitung im Care Plan – alles im Paketpreis von 133 €.",
+    "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
+    "words": [
+     "Blutabnahme in Ihrer avi Praxis",
+     "50 Biomarker",
+     "Paketpreis von 133 €"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Pakete von 123 € bis 323 €, mit Blutabnahme, Laborwerten und Arztgespräch. Basis-Check: 133 €. Für Privatversicherte 136 € bis 366 €.",
+     "en": "Packages from €123 to €323, including the blood draw, lab values and a talk with a doctor. Basic check: €133. For privately insured people €136 to €366.",
+     "vi": "Các gói từ 123 € đến 323 €, gồm lấy máu, các chỉ số xét nghiệm và buổi trao đổi với bác sĩ. Gói cơ bản: 133 €. Người có bảo hiểm tư nhân trả từ 136 € đến 366 €."
+    },
+    "price_from": 123,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Es gibt zwei Termine: zuerst die Blutabnahme, dann das Arztgespräch. Für manche Pakete muss man nüchtern oder morgens kommen.",
+     "en": "There are two appointments: first the blood draw, then the talk with the doctor. Some packages require fasting or a morning visit.",
+     "vi": "Có hai buổi hẹn: lấy máu trước, sau đó trao đổi với bác sĩ. Một số gói cần nhịn ăn hoặc đến vào buổi sáng."
+    },
+    "locations": [
+     {
+      "name": "avi medical Berlin Alt Treptow",
+      "street": "Elsenstraße 87",
+      "postcode": "12435",
+      "city": "Berlin",
+      "phone": ""
+     },
+     {
+      "name": "avi medical Berlin Am Friedrichshain",
+      "street": "Greifswalder Straße 207",
+      "postcode": "10405",
+      "city": "Berlin",
+      "phone": ""
+     },
+     {
+      "name": "avi medical Berlin Charlottenburg",
+      "street": "Goethestraße 42",
+      "postcode": "10627",
+      "city": "Berlin",
+      "phone": "+49 30 678179930"
+     },
+     {
+      "name": "avi medical Berlin Friedrichsfelde",
+      "street": "Einbecker Str. 119",
+      "postcode": "10315",
+      "city": "Berlin",
+      "phone": ""
+     },
+     {
+      "name": "avi medical Berlin Kurfürstendamm",
+      "street": "Kurfürstendamm 96",
+      "postcode": "10709",
+      "city": "Berlin",
+      "phone": ""
+     },
+     {
+      "name": "avi medical Berlin Lichtenberg",
+      "street": "Möllendorffstraße 47",
+      "postcode": "10367",
+      "city": "Berlin",
+      "phone": "+49 30 5199 9828 0"
+     },
+     {
+      "name": "avi medical Berlin Moabit",
+      "street": "Turmstraße 65 (Zugang über Gotzkowskystraße 1)",
+      "postcode": "10551",
+      "city": "Berlin",
+      "phone": ""
+     },
+     {
+      "name": "avi medical Berlin Pankow",
+      "street": "Berliner Straße 112a",
+      "postcode": "13189",
+      "city": "Berlin",
+      "phone": "+49 30 519999450"
+     },
+     {
+      "name": "avi medical Berlin Prenzlauer Berg",
+      "street": "Schönhauser Allee 137",
+      "postcode": "10437",
+      "city": "Berlin",
+      "phone": ""
+     },
+     {
+      "name": "avi medical Berlin Rosa-Luxemburg-Platz",
+      "street": "Torstraße 35",
+      "postcode": "10119",
+      "city": "Berlin",
+      "phone": "+4930519999440"
+     },
+     {
+      "name": "avi medical Berlin Spittelmarkt",
+      "street": "Wallstraße 16",
+      "postcode": "10179",
+      "city": "Berlin",
+      "phone": ""
+     },
+     {
+      "name": "avi medical Berlin Wedding",
+      "street": "Müllerstraße 36",
+      "postcode": "13353",
+      "city": "Berlin",
+      "phone": "+49 30 754447300"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Blutbild (8 Werte) (GOÄ 3550)",
+      "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "HbA1c (Langzeitblutzucker) (GOÄ 3561)",
+      "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "LDL-Cholesterin (GOÄ 3564H1)",
+      "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
+      "words": [
+       "LDL-Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "GPT (Leberwert)",
+      "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
+      "words": [
+       "Leberwert"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Kreatinin (inkl. GFR) (GOÄ 3585H1)",
+      "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
+      "words": [
+       "Kreatinin"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "TSH (Schilddrüse)",
+      "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
+      "words": [
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamin D, Vitamin B12, Zink, Omega-3-Index und weitere Nährstoffe, die oft knapp werden.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/mikronaehrstoffe-ernaehrung/",
+      "words": [
+       "Vitamin D",
+       "Vitamin B12",
+       "Zink"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Zeigt, wie gut Ihre Eisenspeicher gefüllt sind.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
+      "words": [
+       "Eisenspeicher"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Untersuchung und die Hormone, die Zyklus, Kinderwunsch und Wechseljahre prägen, u. a. Estradiol, Progesteron, FSH und LH.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/hormon-begleitung-frau/",
+      "words": [
+       "Hormone",
+       "Estradiol"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Blutfette, Lipoprotein (a), Apo B, Homocystein, Entzündungswert, Blutzucker und Niere. Auf Wunsch mit Ruhe-EKG.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/herz-gefaesse/",
+      "words": [
+       "Lipoprotein (a)",
+       "Apo B",
+       "Homocystein"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Für ambitionierten Sport, zur Trainingssteuerung und bei Übertraining.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/",
+      "words": [
+       "Sport",
+       "Trainingssteuerung"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Bei Blähungen, Durchfall oder Verdacht auf Zöliakie oder eine Unverträglichkeit.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/",
+      "words": [
+       "Zöliakie"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Die Pakete kosten zwischen 123 € und 323 €, für Privatversicherte zwischen 136 € und 366 €, weil die Laborwerte dort mit dem Satz 1,15 abgerechnet werden.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/",
+      "words": [
+       "zwischen 123 € und 323 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Ihren Befund sehen Sie in der avi App, sobald das Labor alle Werte geliefert hat.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/",
+      "words": [
+       "Befund",
+       "avi App"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Laborwerte, Blutabnahme und ein ärztlicher Termin, in dem Ihre Ärztin oder Ihr Arzt die Ergebnisse mit Ihnen bespricht.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/",
+      "words": [
+       "ärztlicher Termin",
+       "Ergebnisse mit Ihnen bespricht"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

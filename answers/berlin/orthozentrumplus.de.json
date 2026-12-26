@@ -1,0 +1,74 @@
+{
+ "site": "orthozentrumplus.de",
+ "region": "berlin",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "fa6cb4837009",
+ "checked_on": "2026-12-26",
+ "tries": 1,
+ "cost_usd": 0.7453,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "orthozentrum plus",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The practice has a DXA device and says whole-body scans are possible, but it only mentions bone density and not body fat or muscle."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Blood values are only tested as part of the osteoporosis diagnostics, and nothing points to a blood test that people can order themselves."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Die Zwei-Spektren-Röntgenabsorption (DXA) misst die Knochendichte im Bereich der Lendenwirbelsäule (L1-L4) und am Oberschenkelhalsknochen. Ganzkörper-Messungen sind ebenfalls möglich.",
+    "url": "https://orthozentrumplus.de/leistungen/diagnostik/knochendichtemessung-bei-osteoporose.html",
+    "words": [
+     "DXA",
+     "Ganzkörper-Messungen"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Ganzkörper-Messungen mit DXA sind möglich, aber es steht nicht da, ob auch Körperfett und Muskeln gemessen werden.",
+     "en": "Whole-body DXA scans are possible, but the website does not say whether body fat and muscle are measured too.",
+     "vi": "Có thể đo toàn thân bằng DXA, nhưng trang web không ghi rõ có đo cả mỡ và cơ hay không."
+    },
+    "hint": {
+     "de": "Vorher anrufen und fragen, ob Körperfett und Muskeln gemessen werden. Auch nach dem Preis für Selbstzahler fragen.",
+     "en": "Call first and ask whether body fat and muscle are measured. Also ask about the price for self-payers.",
+     "vi": "Nên gọi trước để hỏi có đo mỡ và cơ hay không. Cũng nên hỏi giá khi tự trả tiền."
+    },
+    "locations": [
+     {
+      "name": "orthozentrum plus Kaiserdamm",
+      "street": "Kaiserdamm 26",
+      "postcode": "14057",
+      "city": "Berlin",
+      "phone": "030 308 30 67 25"
+     }
+    ],
+    "features": [
+     {
+      "id": "bone_density",
+      "quote": "Die Zwei-Spektren-Röntgenabsorption (DXA) misst die Knochendichte im Bereich der Lendenwirbelsäule (L1-L4) und am Oberschenkelhalsknochen.",
+      "url": "https://orthozentrumplus.de/leistungen/diagnostik/knochendichtemessung-bei-osteoporose.html",
+      "words": [
+       "Knochendichte"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
