@@ -1,7 +1,8 @@
 """Find candidates for a city with Serper (Google Maps and Google Search): python search.py berlin
 
-Needs SERPER_API_KEY in the environment or in .env. Only the person who collects the data needs a key, not the users
-of the app. Every answer is saved in search/<city>/, so a second run costs nothing.
+Needs SERPER_API_KEY in the environment or in .env. Only the person who collects the data needs a key, not the
+users of the app. The queries are in data/queries.json. Every answer is saved in search/<city>/, so a second run costs
+nothing.
 A hit is only a candidate. Whether it offers the service is decided by the reviewer, who reads its website.
 Adds the tips in data/leads.csv and writes data/candidates.csv, one line per website and region.
 """
@@ -16,39 +17,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MAX_CREDITS = 160  # per city, stop before a typo gets expensive
-# Country of the search and its usual word for a referral
-COUNTRIES = {"DE": ("Germany", "Überweisung"), "AT": ("Austria", "Zuweisung"), "CH": ("Switzerland", "Überweisung")}
-
-# {city} and {referral} are filled in for each city.
-# Maps finds places. For DEXA it also looks for everybody who may have the device.
-MAPS_QUERIES = [
-    "Blutlabor Selbstzahler",
-    "Direktlabor",
-    "Medizinisches Labor",
-    "Blutuntersuchung ohne {referral}",
-    "DEXA Körperfettmessung",
-    "Knochendichtemessung DXA",
-    "Radiologie",
-    "Sportmedizin",
-]
-# Search finds pages that name the service
-WEB_QUERIES = [
-    "DEXA Körperfettmessung {city}",
-    "DXA Körperzusammensetzung {city}",
-    "DEXA Body Composition Scan {city}",
-    "DEXA Scan Körperfett Selbstzahler {city} Preis",
-    "Ganzkörper DXA Muskelmasse viszerales Fett {city}",
-    "Knochendichtemessung DXA Selbstzahler {city}",
-    "Osteologie DXA Ganzkörpermessung {city}",
-    "Sportmedizin DXA Körperanalyse {city}",
-    "Orthopädie DXA Körperzusammensetzung Privatpraxis {city}",
-    "Blutuntersuchung Selbstzahler ohne {referral} {city}",
-    "Direktlabor {city} Blutabnahme",
-    "Bluttest selbst zahlen {city} Labor Preisliste",
-    "Blutabnahme ohne Arzt {city} Selbstzahler Termin",
-    "großes Blutbild Selbstzahler {city} Praxis Kosten",
-    "Labor Wunschleistung Selbstauftrag Blutentnahme {city}",
-]
+# What is sent to Serper. {city} and {referral} are filled in for each city, a referral has another name in Austria.
+# "maps" finds places, for DEXA also everybody who may have the device. "search" finds pages that name the service.
+QUERIES = json.loads((ROOT / "data/queries.json").read_text("utf-8"))
 # Portals, magazines and shops: not providers, so they are no candidates. third_party.py reads what portals say.
 THIRD_PARTIES = frozenset((ROOT / "data/third_parties.txt").read_text("utf-8").split())
 ENDINGS = ("de", "at", "ch", "com", "org", "net", "health", "info")
@@ -79,7 +50,7 @@ def ask(kind, body, folder):
             sys.exit(f"{spent} credits used, limit is {MAX_CREDITS}")
         request = urllib.request.Request(
             f"https://google.serper.dev/{kind}",
-            data=json.dumps({"hl": "de", **body}).encode(),
+            data=json.dumps({"hl": QUERIES["language"], **body}).encode(),
             headers={"X-API-KEY": api_key(), "Content-Type": "application/json", "User-Agent": "lab-search/0.1"},
         )
         with urllib.request.urlopen(request, timeout=30) as response:
@@ -112,11 +83,11 @@ def main():
     folder = ROOT / "search" / city["id"]
     folder.mkdir(parents=True, exist_ok=True)
     sites, no_website = {}, {}
-    country, referral = COUNTRIES[city["country"]]
-    words = {"city": city["label"]["de"], "referral": referral}
+    country = QUERIES["countries"][city["country"]]
+    words = {"city": city["label"]["de"], "referral": country["referral"]}
     gl = city["country"].lower()
 
-    for query in (text.format(**words) for text in MAPS_QUERIES):
+    for query in (text.format(**words) for text in QUERIES["maps"]):
         for lat, lng in points(city):
             for place in ask("maps", {"gl": gl, "q": query, "ll": f"@{lat},{lng},12z"}, folder).get("places", []):
                 inside = all(
@@ -134,9 +105,9 @@ def main():
                 entry["urls"].append(place["website"])
                 entry["queries"].append("maps: " + query)
 
-    for query in (text.format(**words) for text in WEB_QUERIES):
+    for query in (text.format(**words) for text in QUERIES["search"]):
         for page in (1, 2):
-            body = {"gl": gl, "q": query, "location": f"{city['label']['en']}, {country}"}
+            body = {"gl": gl, "q": query, "location": f"{city['label']['en']}, {country['name']}"}
             for hit in ask("search", {**body, "page": page}, folder).get("organic", []):
                 site = host(hit["link"])
                 if is_third_party(site):

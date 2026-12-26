@@ -1,0 +1,44 @@
+{
+  "language": "de",
+  "countries": {
+    "DE": {
+      "name": "Germany",
+      "referral": "Überweisung"
+    },
+    "AT": {
+      "name": "Austria",
+      "referral": "Zuweisung"
+    },
+    "CH": {
+      "name": "Switzerland",
+      "referral": "Überweisung"
+    }
+  },
+  "maps": [
+    "Blutlabor Selbstzahler",
+    "Direktlabor",
+    "Medizinisches Labor",
+    "Blutuntersuchung ohne {referral}",
+    "DEXA Körperfettmessung",
+    "Knochendichtemessung DXA",
+    "Radiologie",
+    "Sportmedizin"
+  ],
+  "search": [
+    "DEXA Körperfettmessung {city}",
+    "DXA Körperzusammensetzung {city}",
+    "DEXA Body Composition Scan {city}",
+    "DEXA Scan Körperfett Selbstzahler {city} Preis",
+    "Ganzkörper DXA Muskelmasse viszerales Fett {city}",
+    "Knochendichtemessung DXA Selbstzahler {city}",
+    "Osteologie DXA Ganzkörpermessung {city}",
+    "Sportmedizin DXA Körperanalyse {city}",
+    "Orthopädie DXA Körperzusammensetzung Privatpraxis {city}",
+    "Blutuntersuchung Selbstzahler ohne {referral} {city}",
+    "Direktlabor {city} Blutabnahme",
+    "Bluttest selbst zahlen {city} Labor Preisliste",
+    "Blutabnahme ohne Arzt {city} Selbstzahler Termin",
+    "großes Blutbild Selbstzahler {city} Praxis Kosten",
+    "Labor Wunschleistung Selbstauftrag Blutentnahme {city}"
+  ]
+}

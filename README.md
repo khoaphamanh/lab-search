@@ -6,78 +6,30 @@ It is a web app with a map. It shows where you can get a **DEXA body composition
 
 ## Installation
 
-There are two ways: with uv or with Docker. All data is already in the repository, so you need no API key. The map pictures come from OpenStreetMap, so you need an internet connection.
-
-First download the project:
+All data is in the repository, so the app needs no API key. The map pictures come from OpenStreetMap, so it needs an internet connection.
 
 ```bash
 git clone https://github.com/khoaphamanh/lab-search.git
 cd lab-search
 ```
 
-### Way 1: uv
-
-[uv](https://docs.astral.sh/uv/) is a tool that installs Python, creates the virtual environment and downloads the libraries. You do not need to install Python first.
-
-**Step 1: install uv** (only once per computer)
+**With [uv](https://docs.astral.sh/uv/getting-started/installation/)** (0.14.0 or newer), the browser opens by itself:
 
 ```bash
-curl -LsSf https://astral.sh/uv/install.sh | sh     # macOS and Linux
-brew install uv                                     # or macOS with Homebrew
-```
-
-```powershell
-powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"     # Windows
-```
-
-Open a new terminal and check it: `uv --version` must print a version number.
-
-**Step 2: create the environment and download the libraries**
-
-Run this in the folder `lab-search`:
-
-```bash
-uv sync
-```
-
-uv reads three files and creates the folder `.venv` from them:
-
-| File | What uv takes from it |
-|---|---|
-| `.python-version` | the Python version, 3.13. If it is missing on your computer, uv downloads it |
-| `pyproject.toml` | the libraries the project needs: Flask for the app, a few more for collecting data and checking the code |
-| `uv.lock` | the exact version of each library, so that everybody gets the same environment |
-
-`.venv` is the virtual environment. The libraries are only in there and do not change the rest of your computer. You do not have to activate it, because `uv run` uses it by itself.
-
-**Step 3: run the app**
-
-```bash
+uv sync --locked
 uv run app.py
 ```
 
-The browser opens http://127.0.0.1:8000 by itself. Stop the app with `Ctrl+C`. If port 8000 is taken, use another one: `PORT=8001 uv run app.py` (macOS and Linux).
+**With Docker**, then open http://127.0.0.1:8000:
 
-If you forget step 2, `uv run` does it for you.
+```bash
+docker build -t lab-search .
+docker run --rm -p 8000:8000 lab-search
+```
 
-### Way 2: Docker
+If port 8000 is taken, use `PORT=8001 uv run app.py` or `-p 8001:8000`.
 
-Docker runs the app in a container with its own Python, so you need neither Python nor uv on your computer.
-
-1. Install [Docker](https://docs.docker.com/get-started/get-docker/) and start it.
-2. Build the image. Docker follows the `Dockerfile`: it takes Python 3.13, installs the versions from `uv.lock` and copies the app and the data.
-
-   ```bash
-   docker build -t lab-search .
-   ```
-
-3. Run the app, then open http://127.0.0.1:8000 yourself:
-
-   ```bash
-   docker run --rm -p 8000:8000 lab-search
-   ```
-
-Stop it with `Ctrl+C`. If port 8000 is taken, use `-p 8001:8000` and open http://127.0.0.1:8001.
+**Versions:** both ways use Python 3.13.18 (`.python-version`, `Dockerfile`) and the exact library versions in `uv.lock`, such as Flask 3.1.3. I use uv 0.14.0.
 
 ## Structure
 
@@ -96,6 +48,7 @@ lab-search/
 ├── data/
 │   ├── providers.json      the finished data, the app reads only this file and catalog.json
 │   ├── catalog.json        cities, categories and services, the filters are built from it
+│   ├── queries.json        the search queries that are sent to Serper
 │   └── *.csv, ...          the tables behind it, see "Collect the data again"
 ├── pipeline/               collects the data, not needed to run the app
 │   ├── search.py           1. finds websites with Serper
@@ -104,12 +57,12 @@ lab-search/
 │   ├── build_data.py       4. checks the quotes, adds coordinates, writes providers.json
 │   ├── unreadable.py       lists websites that could not be read, imports text copied by hand
 │   └── test_pipeline.py    tests
+├── search/<city>/          the unchanged answers from Serper, one file per request
+├── pages/<city>/           the saved texts, one file per website, plus profiles and reviews
 ├── docs/screenshots/       pictures for this README
 ├── pyproject.toml, uv.lock, .python-version     environment for uv
 └── Dockerfile, .dockerignore                    environment for Docker
 ```
-
-Three more places exist only on the computer that collects the data: `search/` (answers from Serper), `pages/` (saved texts of websites, profiles and reviews) and `.env` (the Serper key). They are not in the repository, because they contain texts of other people or a secret.
 
 ## Tasks
 
@@ -154,10 +107,12 @@ I use [Serper](https://serper.dev/signup) (the link leads to the free sign-up). 
 - **Speed:** 1 to 2 seconds per search, according to Serper.
 - **This project:** about 150 credits per city and 1,136 in total, so the free credits were enough.
 
-**What is searched?** `search.py` sends 23 fixed search queries for each city: 8 to Google Maps, each at 5 points of the city, and 15 to Google Search, 2 result pages each. Some examples:
+**What is searched?** All queries are in [`data/queries.json`](data/queries.json). `search.py` fills in the city and the local word for a referral and sends 23 queries for each city: 8 to Google Maps, each at 5 points of the city, and 15 to Google Search, 2 result pages each. Some examples:
 
 - Maps: `Blutlabor Selbstzahler`, `Direktlabor`, `DEXA Körperfettmessung`, `Radiologie`
 - Search: `DEXA Scan Körperfett Selbstzahler Berlin Preis`, `Blutuntersuchung Selbstzahler ohne Überweisung Berlin`
+
+**What comes back?** The unchanged answers are in [`search/`](search/), one file per request. `searchParameters` at the top of each file shows exactly what was sent. The Google reviews are in `search/<city>/reviews/`.
 
 **Which cities?** Berlin, Munich and Hanover (Germany), Vienna and Salzburg (Austria), Zurich and Bern (Switzerland), with some places around them.
 
@@ -395,7 +350,7 @@ Example: `/api/providers?region=wien&category=blood&status=confirmed&feature=iro
 
 ## Collect the data again
 
-Only the search and the Google reviews need a key from [Serper](https://serper.dev), as `SERPER_API_KEY=...` in the file `.env`. The app never reads this file, and neither the repository nor the Docker image contains it.
+Only the search and the Google reviews need a key from [Serper](https://serper.dev), as `SERPER_API_KEY=...` in the file `.env`. Create this file yourself in the folder `lab-search`. The app never reads this file, and neither the repository nor the Docker image contains it.
 
 ```bash
 uv run pipeline/search.py wien             # about 150 Serper credits per city, a second run is free
@@ -418,7 +373,7 @@ The most important tables are explained under [Data verification](#where-the-res
 
 - **New city:** add it to `data/catalog.json` with country, names and bounds, then run the steps above. All cities except Berlin were added this way.
 - **Unreadable websites:** `uv run pipeline/unreadable.py pages list` lists them. Open the page in a browser, copy its text into `manual.txt` and run `uv run pipeline/unreadable.py pages import`. A post on Instagram works the same way, with city and date: `URL: https://www.instagram.com/p/... wien 2026-05-31`.
-- `pages/`, `search/` and `manual.txt` are not in the repository, because they contain texts of other people. After a fresh clone, run the search and the crawler before `build_data.py`.
+- **Already saved:** `search/` and `pages/` are in the repository, so `build_data.py` works right after a clone. The scripts skip what is already saved. For fresh data, delete the folder of the city first.
 
 ## Check the code
 
