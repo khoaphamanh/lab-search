@@ -99,22 +99,15 @@ The hardest part is the data: there is no central list of such providers. So the
 1. **Collect the data:** find the websites of possible providers and save their texts. See [Search engine](#search-engine).
 2. **Check the data:** read these texts and decide whether a provider really offers the service. See [Data verification](#data-verification).
 
-## Search engine
+### Search engine
 
-I use [Serper](https://serper.dev/signup) (the link leads to the free sign-up). Serper is not a search engine of its own. It is an API that returns the results of Google Search, Google Maps and Google reviews as data that a program can read.
+I use [Serper](https://serper.dev/signup) to find possible providers. It is an API that returns the results of Google Search, Google Maps and Google reviews as data.
 
-- **Price:** 2,500 free searches without a credit card, then $50 for 50,000 credits, which is $1 per 1,000 (December 2026). A web search costs 1 credit, a Maps search 3.
-- **Speed:** 1 to 2 seconds per search, according to Serper.
-- **This project:** about 150 credits per city and 1,136 in total, so the free credits were enough.
-
-**What is searched?** All queries are in [`data/queries.json`](data/queries.json). `search.py` fills in the city and the local word for a referral and sends 23 queries for each city: 8 to Google Maps, each at 5 points of the city, and 15 to Google Search, 2 result pages each. Some examples:
-
-- Maps: `Blutlabor Selbstzahler`, `Direktlabor`, `DEXA Körperfettmessung`, `Radiologie`
-- Search: `DEXA Scan Körperfett Selbstzahler Berlin Preis`, `Blutuntersuchung Selbstzahler ohne Überweisung Berlin`
+**What is searched?** All queries are in [`data/queries.json`](data/queries.json). `search.py` fills in the city and the local word for a referral and sends 23 queries for each city: 8 to Google Maps, each at 5 points of the city, and 15 to Google Search, 2 result pages each.
 
 **What comes back?** The unchanged answers are in [`search/`](search/), one file per request. `searchParameters` at the top of each file shows exactly what was sent. The Google reviews are in `search/<city>/reviews/`.
 
-**Which cities?** Berlin, Munich and Hanover (Germany), Vienna and Salzburg (Austria), Zurich and Bern (Switzerland), with some places around them.
+**Which cities?** Berlin, Munich and Hanover (Germany), Vienna and Salzburg (Austria), Zurich and Bern (Switzerland).
 
 **What is used from the results?** Only these three sources can prove an offer:
 
@@ -122,19 +115,17 @@ I use [Serper](https://serper.dev/signup) (the link leads to the free sign-up). 
 |---|---|---|
 | The provider's own website, up to 16 relevant pages | `crawl.py` | `pages/<city>/<website>.json` |
 | Its profile on a booking portal: Doctolib, Jameda or OneDoc | `third_party.py` | `pages/<city>/_third_party.json` |
-| Google reviews, only of places that were unconfirmed or had no website of their own | `third_party.py` | the same file |
+| Google reviews, only of places that were unconfirmed or had no website of their own | `third_party.py` | `pages/<city>/_third_party.json` |
 
 The own website comes first: if the sources disagree, it decides. A review counts only if a customer describes exactly this service. Magazines, directories and shops prove nothing. The crawler respects robots.txt and does not get around blocks.
 
 Almost all websites were found this way. Only 11 came from tips (`data/leads.csv`).
 
-**Is it automatic?** Searching and saving are. You start each script by hand, once per city, and it does the rest. Deciding is a separate step, see below. The commands are in [Collect the data again](#collect-the-data-again).
-
-## Data verification
+### Data verification
 
 The data is quite small and consists of normal text, and every website words its offer differently. Fixed rules or keywords would misunderstand many sentences, so an AI (Claude Opus 5.6, called "the reviewer" below) reads the saved texts. It does two things.
 
-### 1. Decide: yes, no or unconfirmed
+#### 1. Decide: yes, no or unconfirmed
 
 - **Yes:** everything needed is written in the source. The app shows it as confirmed.
 - **Unconfirmed:** nothing speaks against it, but one point is open. A phone call could answer it. The app hides these providers until you switch them on, and says why they are unconfirmed.
@@ -150,7 +141,7 @@ It must always be a real place in the region where the test is done. Articles, d
 
 A website that could not be read is **unknown**, not "no". The app does not show it either, but "no" would claim that the provider does not offer the service, and nobody knows that. These 77 entries stay on a list, so they can be checked later.
 
-### 2. Collect the details
+#### 2. Collect the details
 
 For each provider, the AI also looks for:
 
@@ -160,7 +151,7 @@ For each provider, the AI also looks for:
 - **Price**, if it is public.
 - **Single services**, for example visceral fat, thyroid, iron, results online or no appointment needed.
 
-### Where the results are saved
+#### Where the results are saved
 
 | File in `data/` | Content |
 |---|---|
