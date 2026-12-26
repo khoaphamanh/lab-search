@@ -1,0 +1,78 @@
+{
+ "searchParameters": {
+  "q": "Blutlabor Selbstzahler",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.75,13.0975,12z",
+  "engine": "google"
+ },
+ "ll": "@47.8097375,13.0294794,18.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Medilab Dr. Mustafa, Dr. Richter Labor für medizinisch-chemische und mikrobiologische Diagnostik",
+   "address": "Strubergasse 20, 5020 Salzburg, Österreich",
+   "latitude": 47.8097832,
+   "longitude": 13.032025599999999,
+   "rating": 3.7,
+   "ratingCount": 158,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Chemielabor",
+    "Labor"
+   ],
+   "website": "http://www.medilab.at/",
+   "phoneNumber": "+43 662 2205",
+   "openingHours": {
+    "Donnerstag": "07:30–12:00, 13:00–16:00",
+    "Freitag": "07:30–12:00, 13:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–12:00, 13:00–16:00",
+    "Dienstag": "07:30–12:00, 13:00–16:00",
+    "Mittwoch": "07:30–12:00, 13:00–16:00"
+   },
+   "bookingLinks": [
+    "https://www.medilab.at/termin/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whz1Xwlvq8YJoou_joUH8MC8sIpDYFqfijdYNbBK45Tymd43stMGeEaV-evCU6GuVkZL3TQbqea9YVcpFIW8rzjWDvS-sNUBQLe7K--UAKO0lIz59DKXOs5gkvPo984PBJLhjZtLHkoy4id",
+   "cid": "9158544178497041172",
+   "fid": "0x47769073b9f4b341:0x7f19af680309b314",
+   "placeId": "ChIJQbP0uXOQdkcRFLMJA2ivGX8"
+  },
+  {
+   "position": 2,
+   "title": "Medilab GmbH",
+   "address": "Strubergasse 20, 5020 Salzburg, Österreich",
+   "latitude": 47.8096919,
+   "longitude": 13.0320831,
+   "rating": 5,
+   "ratingCount": 5,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.medilab.at/kontakt/#termin"
+   ],
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=EGJFy4Z_qlUDVPAzC81Uhw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=31.163223&pitch=0&thumbfov=100",
+   "cid": "2507703232840121435",
+   "fid": "0x47769073ea455555:0x22cd26cdcb88bc5b",
+   "placeId": "ChIJVVVF6nOQdkcRW7yIy80mzSI"
+  }
+ ],
+ "credits": 3
+}

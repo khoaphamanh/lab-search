@@ -1,0 +1,598 @@
+{
+ "searchParameters": {
+  "q": "Sportmedizin",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.4275,9.6425,12z",
+  "engine": "google"
+ },
+ "ll": "@52.4272532,9.6424972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Sport & Check-Up | Team Dr. Marquardt & Kollegen",
+   "address": "Walsroder Str. 93, 30853 Langenhagen, Deutschland",
+   "latitude": 52.4386997,
+   "longitude": 9.735272,
+   "rating": 4.9,
+   "ratingCount": 248,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Kardiologe",
+    "Chiropraktiker",
+    "Internist",
+    "Physiotherapiezentrum",
+    "Sportmediziner"
+   ],
+   "website": "http://www.sport-checkup.de/",
+   "phoneNumber": "+49 511 51517070",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://termin.samedi.de/b/dr-med-matthias-marquardt/google?utm_campaign=google_appointment_redirect&utm_source=google&utm_medium=reserve&rwg_token=ALcMQYZIf9diXo8p9728PnAz-kqKzieii06xrgzlpXzIgYs_q-ytqDNLBX-s22Fl7g7Yw_g0MMIQcxiDB5tzecEESw_sxgCHQg%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiHLyjeO0WnOELD3WGJJlYEO5W5Qyqypgol5xaPEfSUHFZYcdXquDpiunnym529SGCLpwNvdV-P8A-n5ZAKtlrZmScujP4Ju9xZprCQqiPWpdW7zte2YB6AxK58MR40e2qJGTxU8Q",
+   "cid": "13589651585731377326",
+   "fid": "0x47b07356c581ca79:0xbc98241dbcd7b8ae",
+   "placeId": "ChIJecqBxVZzsEcRrrjXvB0kmLw"
+  },
+  {
+   "position": 2,
+   "title": "Sportärzte im Podbipark",
+   "address": "Lister Str. 15, 30163 Hannover-Vahrenwald-List, Deutschland",
+   "latitude": 52.3905731,
+   "longitude": 9.7513801,
+   "rating": 4.6,
+   "ratingCount": 70,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Orthopäde"
+   ],
+   "website": "http://www.sportaerzte-im-podbipark.de/",
+   "phoneNumber": "+49 511 54315595",
+   "openingHours": {
+    "Donnerstag": "08:00–13:00, 15:00–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00, 15:00–18:00",
+    "Dienstag": "08:00–13:00",
+    "Mittwoch": "08:00–15:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/gemeinschaftspraxis/hannover/sportaerzte-im-podbipark?pid=practice-268027&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYb8aK27ozHLTStuSUk8APgpDIThvHMTWj0JeZgit66l4_RrdmJJMwG0ppKnlOhbLElN3UcYvEuZBGcZJPtxGsQrzkk-TQ%3D%3D",
+    "https://www.doctolib.de/gemeinschaftspraxis/hannover/sportaerzte-im-podbipark?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=qI5o0qFCDTvnHWtANtRH4g&cb_client=search.gws-prod.grass&w=80&h=92&yaw=110.8552&pitch=0&thumbfov=100",
+   "cid": "1507487823059797292",
+   "fid": "0x41653bd22cfb67e7:0x14ebac3024b4c52c",
+   "placeId": "ChIJ52f7LNI7ZUERLMW0JDCs6xQ"
+  },
+  {
+   "position": 3,
+   "title": "SportPraxis Prof. Dr. Karsten Knobloch",
+   "address": "Heiligerstraße 3, 30159 Hannover, Deutschland",
+   "latitude": 52.3742394,
+   "longitude": 9.7353463,
+   "rating": 5,
+   "ratingCount": 23,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner"
+   ],
+   "website": "http://www.sportpraxis-knobloch.de/",
+   "phoneNumber": "+49 511 8970890",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgL7gOMiEhnL2UceoXZcaWBGpGcmU6OrGfW7wLsk-JpmGRGKqUDRPDbX8IiD7jJx5XaZnjHOYvw8heV04qvTgg67nfuzIp7wQg2KvmOpPFjQVsAJSLg4_x9Pc53hyTbTnAPClFzdw",
+   "cid": "17109475016055143709",
+   "fid": "0x47b074ba8c00cffd:0xed7110e091633d1d",
+   "placeId": "ChIJ_c8AjLp0sEcRHT1jkeAQce0"
+  },
+  {
+   "position": 4,
+   "title": "SPINE + SPORT - Prof. Dr. med. Axel Partenheimer",
+   "address": "Herrenhäuser Kirchweg 38, 30167 Nord, Deutschland",
+   "latitude": 52.3907635,
+   "longitude": 9.7063078,
+   "rating": 4.9,
+   "ratingCount": 40,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Orthopäde",
+    "Personal Trainer",
+    "Physiotherapeut",
+    "Sportmediziner",
+    "Chirurg"
+   ],
+   "website": "http://www.spine-sport.de/",
+   "phoneNumber": "+49 511 87813878",
+   "openingHours": {
+    "Donnerstag": "09:00–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WijtBGBG2p-JGm-J2WcpmmB5tXW5QJNPvwVsLl-75UsaauQ392viyxrjmiJpqDbPuZ-Lz08fmGvFbBYgIwyYsEKNSC03PVnHsZiAhftgJvn5Da2FkSc_20FaLhE-dc2ww_qtphOErEx-rm2",
+   "cid": "15348421508785824094",
+   "fid": "0x47b0737e09c5070d:0xd5008c0af624e15e",
+   "placeId": "ChIJDQfFCX5zsEcRXuEk9gqMANU"
+  },
+  {
+   "position": 5,
+   "title": "Medizinische Hochschule Hannover (MHH) Institut für Sportmedizin",
+   "address": "Carl-Neuberg-Straße 1, 30625 Hannover, Deutschland",
+   "latitude": 52.384265,
+   "longitude": 9.8063019,
+   "rating": 4.2,
+   "ratingCount": 9,
+   "type": "Universität",
+   "types": [
+    "Universität"
+   ],
+   "website": "https://www.mhh.de/institute-zentren-forschungseinrichtungen/institut-fuer-sportmedizin",
+   "phoneNumber": "+49 511 5325499",
+   "openingHours": {
+    "Donnerstag": "10:00–21:00",
+    "Freitag": "10:00–21:00",
+    "Samstag": "10:00–21:00",
+    "Sonntag": "10:00–21:00",
+    "Montag": "10:00–21:00",
+    "Dienstag": "10:00–21:00",
+    "Mittwoch": "10:00–21:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=yX1r6onNnX_h29fQac-oCg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=251.4432&pitch=0&thumbfov=100",
+   "cid": "2588294879224683348",
+   "fid": "0x47b00c83ca3e6511:0x23eb787ab2265b54",
+   "placeId": "ChIJEWU-yoMMsEcRVFsmsnp46yM"
+  },
+  {
+   "position": 6,
+   "title": "Herr Andreas Japtok",
+   "address": "Lister Str. 15, 30163 Hannover-Vahrenwald-List, Deutschland",
+   "latitude": 52.390778399999995,
+   "longitude": 9.7512531,
+   "rating": 4,
+   "ratingCount": 38,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Sportmediziner"
+   ],
+   "website": "http://www.sportaerzte-im-podbipark.de/",
+   "phoneNumber": "+49 511 54315595",
+   "openingHours": {
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/orthopadie/hannover/andreas-japtok-hannover?pid=practice-268027&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYaKLQdZHxNcQHvx5oiHCRzuL7u_ygfHks4QFD0YLfMGQzDqQtSwngg3LuT725IR4eoyOtMooasF_-4xH5DAdw3PBdZrHA%3D%3D",
+    "https://www.doctolib.de/orthopadie/hannover/andreas-japtok-hannover?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ioCtHThG6C1poG5ezl_gjA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=76.865456&pitch=0&thumbfov=100",
+   "cid": "91313613982053483",
+   "fid": "0x47b0735413dabd6f:0x144693f848eb46b",
+   "placeId": "ChIJb73aE1RzsEcRa7SOhD9pRAE"
+  },
+  {
+   "position": 7,
+   "title": "Dr. Denise Freiling",
+   "address": "Lister Str. 15, 30163 Hannover-Vahrenwald-List, Deutschland",
+   "latitude": 52.390569799999994,
+   "longitude": 9.751208499999999,
+   "rating": 5,
+   "ratingCount": 7,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner"
+   ],
+   "website": "http://www.sportaerzte-im-podbipark.de/",
+   "phoneNumber": "+49 511 54315595",
+   "bookingLinks": [
+    "https://www.doctolib.de/orthopadie/hannover/denise-freiling?pid=practice-268027&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYZeamOmTjRemwd3T64SkzdjzBOG1l9t6wTzrFy88pn--vUOcMi3RZRLPCxZnPZQNnPGCPV4emysdScplJhyVRu_-ltLTA%3D%3D",
+    "https://www.doctolib.de/orthopadie/hannover/denise-freiling?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=BvO3tsbfJilw2iidQSqOkg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=90.37912&pitch=0&thumbfov=100",
+   "cid": "10502253690832192881",
+   "fid": "0x47b0735413cdafc3:0x91bf8016a7168571",
+   "placeId": "ChIJw6_NE1RzsEcRcYUWpxaAv5E"
+  },
+  {
+   "position": 8,
+   "title": "Knie & Sport Praxis Dr. Lars Hagemann",
+   "address": "im Erdgeschoss der Paracelsus-Klinik am Silbersee, Oertzeweg 24, 30851 Langenhagen, Deutschland",
+   "latitude": 52.4338439,
+   "longitude": 9.757866199999999,
+   "rating": 4.8,
+   "ratingCount": 46,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "https://knieundsport.de/",
+   "phoneNumber": "+49 511 7794222",
+   "openingHours": {
+    "Donnerstag": "08:00–13:00, 14:30–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00, 14:30–18:00",
+    "Dienstag": "08:00–13:00, 14:30–18:00",
+    "Mittwoch": "08:00–13:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WilAg78ZfQWH5FfTc4Xf58nabU0dpQqnGzr1WG3hwScClEgqgbvkyPos3j4MViUd6YYtzbkfyueY_qfZdgD-j-gTY7-N3ndmQpAWGeCE1B-D3jWdweZeSJE8FT0NV9CoxXC56_G1g",
+   "cid": "14564703889674034422",
+   "fid": "0x47b073bb15b26909:0xca20390542c55cf6",
+   "placeId": "ChIJCWmyFbtzsEcR9lzFQgU5IMo"
+  },
+  {
+   "position": 9,
+   "title": "Praxis Markus Othmer",
+   "address": "Lister Str. 15, 30163 Hannover, Deutschland",
+   "latitude": 52.3906651,
+   "longitude": 9.7512133,
+   "rating": 4.6,
+   "ratingCount": 59,
+   "type": "Allgemeinmediziner",
+   "types": [
+    "Allgemeinmediziner",
+    "Sportmediziner"
+   ],
+   "website": "https://www.doctolib.de/allgemeinmedizin/hannover/markus-othmer?utm_source=google-maps&utm_campaign=google-maps",
+   "phoneNumber": "+49 511 72747825",
+   "openingHours": {
+    "Donnerstag": "08:15–12:30",
+    "Freitag": "08:15–12:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:15–12:00, 15:30–18:00",
+    "Dienstag": "08:15–12:30, 15:30–18:00",
+    "Mittwoch": "08:15–12:30"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/allgemeinmedizin/hannover/markus-othmer?pid=practice-614584&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYpA4tJZTqCwwjx2v6O8TflUtZ2MxylwcUe3igS5ITjndF03IeG4jtG7CdX5L1ctGcfWiyeE9zW1EMRmtBkL7MLfQSF6w%3D%3D",
+    "https://www.doctolib.de/allgemeinmedizin/hannover/markus-othmer?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=qI5o0qFCDTvnHWtANtRH4g&cb_client=search.gws-prod.grass&w=80&h=92&yaw=88.42799&pitch=0&thumbfov=100",
+   "cid": "11392744432497635928",
+   "fid": "0x47b0735413cdafc3:0x9e1b28b333d4b258",
+   "placeId": "ChIJw6_NE1RzsEcRWLLUM7MoG54"
+  },
+  {
+   "position": 10,
+   "title": "Sportsclinic Germany",
+   "address": "Bertastraße 10, 30159 Hannover, Deutschland",
+   "latitude": 52.3717877,
+   "longitude": 9.7468883,
+   "rating": 4.5,
+   "ratingCount": 8,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik"
+   ],
+   "website": "http://www.g-o-hannover.de/",
+   "phoneNumber": "+49 511 7005250",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=FTv6FXkOLCQ48SOZ_8eqGg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=9.029967&pitch=0&thumbfov=100",
+   "cid": "14398853186413140873",
+   "fid": "0x47b074ad29a72ddb:0xc7d300af45281b89",
+   "placeId": "ChIJ2y2nKa10sEcRiRsoRa8A08c"
+  },
+  {
+   "position": 11,
+   "title": "Dr. Kregehr",
+   "address": "Lister Str. 15, 30163 Hannover-Vahrenwald-List, Deutschland",
+   "latitude": 52.390569799999994,
+   "longitude": 9.751208499999999,
+   "rating": 1,
+   "ratingCount": 2,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner"
+   ],
+   "website": "http://www.sportaerzte-im-podbipark.de/",
+   "phoneNumber": "+49 511 54315595",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=BvO3tsbfJilw2iidQSqOkg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=90.37912&pitch=0&thumbfov=100",
+   "cid": "4187472830047981071",
+   "fid": "0x47b0735413dabd6f:0x3a1ce45a4d9c0e0f",
+   "placeId": "ChIJb73aE1RzsEcRDw6cTVrkHDo"
+  },
+  {
+   "position": 12,
+   "title": "Dr. Ralf Lindschulten",
+   "address": "Sodenstraße 12, 30161 Hannover, Deutschland",
+   "latitude": 52.3825046,
+   "longitude": 9.7394255,
+   "rating": 4.9,
+   "ratingCount": 19,
+   "type": "Personal Trainer",
+   "types": [
+    "Personal Trainer"
+   ],
+   "phoneNumber": "+49 511 70011210",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–17:00",
+    "Samstag": "09:00–17:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjpWLXilr708NuvoQcbeaWZzFzOry3LGUJmRsa9jSZLHNPSHKPstvIhH7XbWt43QNsiCJmGl7rIKhb3cZkt-y-vXkYTvXxWBGxGgsDO1rAcLLWjl2Qijw3n4E1MlIjYLRV1hWHcpbMxg21q",
+   "cid": "16195923703986135159",
+   "fid": "0x47b00b4d9e9e0741:0xe0c37acc916c2077",
+   "placeId": "ChIJQQeenk0LsEcRdyBskcx6w-A"
+  },
+  {
+   "position": 13,
+   "title": "Dr. med. Babak Zargar Amini",
+   "address": "Kurt-Schumacher-Straße, am Hauptbahnhof 7, 30159 Hannover, Deutschland",
+   "latitude": 52.3767341,
+   "longitude": 9.737457,
+   "rating": 3.8,
+   "ratingCount": 45,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Orthopädische Klinik",
+    "Orthopäde",
+    "Sportmedizinische Klinik"
+   ],
+   "website": "https://www.occ-hannover.de/",
+   "phoneNumber": "+49 511 315707",
+   "openingHours": {
+    "Donnerstag": "08:30–17:30",
+    "Freitag": "08:30–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–17:30",
+    "Dienstag": "08:30–17:30",
+    "Mittwoch": "08:30–17:30"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/orthopadie/hannover/babak-zargar-amini?pid=practice-118414&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYaLPvkfKQScoJTeoNSLueehsqZ2szdlVggm5PWCJRyjpKTZF4-oJVwQNryB9Dk0iMxQM8lkOvwL_mxMrxo-WrwJC4jA9Q%3D%3D",
+    "https://www.doctolib.de/orthopadie/hannover/babak-zargar-amini"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgl4ZAyeJixuBRU1LNBHGBrgGgWmDGVlExK5FsVn8NW5WZaBzDJhlx451aM8yMEhX3THTeInv3JENYpsdf_wlSf4zxz09zY_DuPDDavCxfK6eNior8S3VgXdPYC6ASkm8Li7lhTFQ",
+   "cid": "17068018488422767959",
+   "fid": "0x47b075ca265355ef:0xecddc8628e3d1d57",
+   "placeId": "ChIJ71VTJsp1sEcRVx09jmLI3ew"
+  },
+  {
+   "position": 14,
+   "title": "Dr. med. Tina Zailskas, Orthopädie am Alten Rathaus",
+   "address": "Karmarschstraße 40, 30159 Hannover, Deutschland",
+   "latitude": 52.371493799999996,
+   "longitude": 9.7366183,
+   "rating": 3.9,
+   "ratingCount": 224,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Akupunkteur",
+    "Chiropraktiker",
+    "Arzt",
+    "Naturheilpraktiker",
+    "Osteopath",
+    "Sportmediziner"
+   ],
+   "website": "https://www.doctolib.de/einzelpraxis/hannover/orthopaedie-am-alten-rathaus-dr-tina-zailskas",
+   "phoneNumber": "+49 511 3068181",
+   "openingHours": {
+    "Donnerstag": "09:00–14:00, 15:00–18:30",
+    "Freitag": "09:00–14:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–14:00, 15:00–18:30",
+    "Dienstag": "09:00–16:00",
+    "Mittwoch": "09:00–14:00, 15:00–18:30"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/einzelpraxis/hannover/orthopaedie-am-alten-rathaus-dr-tina-zailskas?pid=practice-747549&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYa6aNVn2lwoLaCvVdCrvZJ8yDiESuBIIMvvsWaTfGfdDyYDx56x_aQmES6bv55da_F1skr3eLl6rZ-33u24YtS647TLDw%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiz3SgbH1bX8UsWyRICVcPvKvxpjet3LlI9yySC635uPy-XN-n7OOfmcDKf7rbHTrpFncelY6wmV-xpZ8OcsO4WXl6Ewpengag8-4z09UXuiGOfoNHi3hjS-EKj3eHJGAlbU5dpzLeTzTin",
+   "cid": "15388447358781811042",
+   "fid": "0x47b074b0b1d12ef5:0xd58ebf5760fce962",
+   "placeId": "ChIJ9S7RsbB0sEcRYun8YFe_jtU"
+  },
+  {
+   "position": 15,
+   "title": "Facharztpraxis für Orthopädie Dr. Dietzek & Dr. Klages Hannover",
+   "address": "Hildesheimer Str. 102-104, 30173 Hannover-Südstadt-Bult, Deutschland",
+   "latitude": 52.3579819,
+   "longitude": 9.7518893,
+   "rating": 4.9,
+   "ratingCount": 154,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://orthopaedie-suedstadt-hannover.de/",
+   "phoneNumber": "+49 511 808525",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 15:00–17:00",
+    "Dienstag": "08:00–12:00, 15:00–17:00",
+    "Mittwoch": "08:00–12:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJpyCZ6DMLsEcRg7wLzrkcRLA/mid/%2Fg%2F1td7s779?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d77851.22744149156!2d9.6425!3d52.4275!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgGDcwljClx_JXMMzr4OUvKwz4dgzV55QH1NyDLVGwOGaCNap67MbbRe7PVD4oHsxQHoGd0jqKsJJq8gjSpa5SN0Rc7-pCGuxz6wQu1s2RHjPSYniVeG0rvXKW6epoksMP-5Gja",
+   "cid": "12701308433443044483",
+   "fid": "0x47b00b33e89920a7:0xb0441cb9ce0bbc83",
+   "placeId": "ChIJpyCZ6DMLsEcRg7wLzrkcRLA"
+  },
+  {
+   "position": 16,
+   "title": "Prof. Dr. med. Mathias Wellmann, Schulterspezialist und Sporttraumatologe",
+   "address": "Luisenstraße 10/11, 30159 Hannover, Deutschland",
+   "latitude": 52.3747,
+   "longitude": 9.7404701,
+   "rating": 4.9,
+   "ratingCount": 60,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Orthopädische Klinik",
+    "Radiologe",
+    "Sportmediziner",
+    "Chirurg"
+   ],
+   "website": "https://www.orthoprofis.de/",
+   "phoneNumber": "+49 511 8998800",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/orthopadie/hannover/mathias-wellmann?pid=practice-156887&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYY6PvOXmUfCXYpwXS7dkI9PYtT7XWfJHixZ7DHhufUIZcU157MRn_xgeVtPg20Uq2OvbBotn-vgvtI2-1lAebgcxoS-lg%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhhNtfN8EVtuDavY5rW8FwhsE5TiMQdAp5iY7WY2QBUWcesd7Uwm4DA5oKF0MhSvo6DnA0tAa3NEzBCMUFwy3PTA1am__QC3AL9MylnQDjV57nJ6u3y-YNZabF8Y2b-_bBrVjLcvA",
+   "cid": "7407880613125079753",
+   "fid": "0x47b00b9d4da9b6c7:0x66ce142b43d2c2c9",
+   "placeId": "ChIJx7apTZ0LsEcRycLSQysUzmY"
+  },
+  {
+   "position": 17,
+   "title": "sportkardiologie-drkohlmann",
+   "address": "Ostpassage 7, 30853 Langenhagen, Deutschland",
+   "latitude": 52.4392,
+   "longitude": 9.7422001,
+   "rating": 5,
+   "ratingCount": 3,
+   "type": "Kardiologe",
+   "types": [
+    "Kardiologe",
+    "Sportmediziner"
+   ],
+   "website": "http://sportkardiologie-drkohlmann.de/",
+   "phoneNumber": "+49 176 76032351",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh3hdnmWR1heVpqTcEvL46cNk4Hiu17zjRlI4sG2-peKx6T6BQeiom2pzS_dGkNCG5B-6Eu0xThohavZINxmGeNOEzMsi2gzUsNdkUgFFQnH3YmxA8bqOJiEs0lL4iJKt-KIjzk",
+   "cid": "15052795984536386569",
+   "fid": "0x47b072e7b603558d:0xd0e64631deb7bc09",
+   "placeId": "ChIJjVUDtudysEcRCby33jFG5tA"
+  },
+  {
+   "position": 18,
+   "title": "Praxis Dr. Assassi",
+   "address": "Eichstraße 9, 30855 Langenhagen-Krähenwinkel, Deutschland",
+   "latitude": 52.4604156,
+   "longitude": 9.742754099999999,
+   "rating": 4.5,
+   "ratingCount": 70,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis"
+   ],
+   "website": "http://dr-assassi.de/",
+   "phoneNumber": "+49 511 772088",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 16:00–18:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 15:00–18:00",
+    "Dienstag": "08:00–12:00, 15:00–18:00",
+    "Mittwoch": "08:00–12:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg3M2hJ_gL8TRDsdgj81-Swe-9M0OCY_x0oxHHgDD581uIOahYQxesI0fmmAr_mStGZqBcC_J7cP-7P3KAEpb6CIaso4msJ1-xby42itF3yGXT0hj-08vkFvZqpRJIqcf5Xad3s",
+   "cid": "17235791976810450131",
+   "fid": "0x47b07290eea39d01:0xef31d57bd8508cd3",
+   "placeId": "ChIJAZ2j7pBysEcR04xQ2HvVMe8"
+  },
+  {
+   "position": 19,
+   "title": "Orthopädie Zentrum Hannover",
+   "address": "Joachimstraße 1, 30159 Hannover, Deutschland",
+   "latitude": 52.375158799999994,
+   "longitude": 9.742525299999999,
+   "rating": 4.6,
+   "ratingCount": 499,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://www.orthopaedie-zentrum-hannover.de/",
+   "phoneNumber": "+49 511 70052070",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–19:00",
+    "Dienstag": "07:30–13:00",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJOeiNylVzsEcRy1XVdvz0AUk/mid/%2Fg%2F12qgy64mr?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d77851.22744149156!2d9.6425!3d52.4275!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjZxvty3nozy0a9nN79yL1s-t5R29iSnVXLlP7bStQh_8rAimcJewIK3A5DbzzbEqdS6nhD-oH9dm-QVPFB-Dr5Nuo8gFbQHva8Ulmf8nMEcsgEeruNZE63haTb7lPzmLVAeSg_Bkgm26A",
+   "cid": "5260755204908078539",
+   "fid": "0x47b07355ca8de839:0x4901f4fc76d555cb",
+   "placeId": "ChIJOeiNylVzsEcRy1XVdvz0AUk"
+  },
+  {
+   "position": 20,
+   "title": "Herr Dr. med. Axel Hofmann",
+   "address": "Theaterstraße 16, 30159 Hannover, Deutschland",
+   "latitude": 52.374001799999995,
+   "longitude": 9.7422497,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "phoneNumber": "+49 511 30033700",
+   "openingHours": {
+    "Donnerstag": "09:00–12:00, 14:00–18:00",
+    "Freitag": "07:30–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:00",
+    "Dienstag": "07:30–18:00",
+    "Mittwoch": "07:30–16:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=6u4gY7_48nLW2QioSSJYYQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=321.52707&pitch=0&thumbfov=100",
+   "cid": "16821991870716308422",
+   "fid": "0x47b074b1a2862673:0xe973b87acc8debc6",
+   "placeId": "ChIJcyaGorF0sEcRxuuNzHq4c-k"
+  }
+ ],
+ "credits": 3
+}

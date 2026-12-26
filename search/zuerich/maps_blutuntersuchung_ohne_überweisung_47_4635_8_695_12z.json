@@ -1,0 +1,44 @@
+{
+ "searchParameters": {
+  "q": "Blutuntersuchung ohne Überweisung",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.4635,8.695,12z",
+  "engine": "google"
+ },
+ "ll": "@47.4001239,8.6028776,18.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Unilabs Dübendorf - Labor für Medizinische Analytik",
+   "address": "Ringstrasse 12, 8600 Dübendorf, Schweiz",
+   "latitude": 47.4001239,
+   "longitude": 8.6054525,
+   "rating": 1.6,
+   "ratingCount": 120,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "https://unilabs.ch/de?utm_campaign=websiteclick&utm_medium=organic&utm_source=partoo",
+   "phoneNumber": "+41 58 864 58 58",
+   "openingHours": {
+    "Donnerstag": "07:30–18:30",
+    "Freitag": "07:30–18:30",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:30",
+    "Dienstag": "07:30–18:30",
+    "Mittwoch": "07:30–18:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjAK7jNDOIvPrMatI98yhw9fmEJVtzHzrtzAbcIUoUXSa79lrA4TGYp6IQO_ZNb1KWyupNcNlSbbebWGE8KQ1bKfvI60Ss0NR-Vg7nrFKnq-ROibo3spoAHOOpftS-oHA8UyQVo",
+   "cid": "17473298715460488509",
+   "fid": "0x479aa1074a15418f:0xf27da09aad4fcd3d",
+   "placeId": "ChIJj0EVSgehmkcRPc1PrZqgffI"
+  }
+ ],
+ "credits": 3
+}

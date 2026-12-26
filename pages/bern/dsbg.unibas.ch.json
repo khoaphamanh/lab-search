@@ -1,0 +1,9 @@
+{
+ "site": "dsbg.unibas.ch",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://dsbg.unibas.ch/de/ambulatorium/sportmedizinische-untersuchung/koerperzusammensetzung/: <urlopen error timed out>",
+  "https://dsbg.unibas.ch/: <urlopen error timed out>"
+ ]
+}

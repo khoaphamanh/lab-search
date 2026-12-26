@@ -1,0 +1,81 @@
+{
+ "searchParameters": {
+  "q": "DXA Körperzusammensetzung Salzburg",
+  "gl": "at",
+  "hl": "de",
+  "type": "search",
+  "page": 1,
+  "location": "Salzburg, Austria",
+  "engine": "google"
+ },
+ "searchInformation": {
+  "showingResultsFor": "DEXA Körperzusammensetzung Salzburg"
+ },
+ "organic": [
+  {
+   "title": "Knochendichte-/ Fettmessung (DEXA)",
+   "link": "https://diagnostikum.at/de/service/dexamessung/",
+   "displayedLink": "https://diagnostikum.at › service › dexamessung",
+   "snippet": "Messung der Knochendichte und damit Vorbeugung der Osteoporose · Messung des Fettanteils und der Muskelmasse im Körper · Zuverlässige Daten als Grundlage für ...",
+   "position": 1
+  },
+  {
+   "title": "DEXA Scan (DXA Bodyscan): Körperfett & Muskeln messen",
+   "link": "https://www.chaimowicz.at/dxa-bodyscan/",
+   "displayedLink": "https://www.chaimowicz.at › dxa-bodyscan",
+   "snippet": "DEXA Scan in Kössen: präzise Messung von Muskel-, Fett- und Knochenanteil mit dem DXA Bodyscan. Ideal für Prävention, Training und Osteoporose-Vorsorge.",
+   "position": 2
+  },
+  {
+   "title": "DEXA — Knochendichte, TBS & Körperanalyse",
+   "link": "https://www.doringer.at/leistungen/dexa",
+   "displayedLink": "https://www.doringer.at › Leistungen",
+   "snippet": "Die DEXA-Messung bestimmt die Knochendichte mit sehr geringer Strahlendosis — deutlich niedriger als ein normales Röntgen. Sie ist der Standard zur Diagnose und ...",
+   "position": 3
+  },
+  {
+   "title": "Körperfettmessung Salzburg | BIA Messung - POWER4YOU",
+   "link": "https://www.powerforyou.at/leistungen/koerperfettmessung-salzburg",
+   "displayedLink": "https://www.powerforyou.at › leistungen › koerperfettme...",
+   "snippet": "Körperfettmessung in Salzburg bei POWER4YOU: Präzise Bioimpedanzanalyse von Körperfett, Muskelmasse, Körperwasser und Körperzusammensetzung – in nur 15 ...",
+   "position": 4
+  },
+  {
+   "title": "Knochendichte — Röntgen Mirabell Salzburg",
+   "link": "https://www.roentgen-mirabell.at/knochendichte",
+   "displayedLink": "https://www.roentgen-mirabell.at › knochendichte",
+   "snippet": "Bei der DXA-Methode werden 2 sehr schwache Röntgenimpulse durch den zu untersuchenden Knochen gesendet, um deren Schwächung zu messen (poröser Knochen lässt ...",
+   "position": 5
+  },
+  {
+   "title": "BIA-Messung | Analyse der Körperzusammensetzung",
+   "link": "https://www.salvida.at/leistungen/bia-messung/",
+   "displayedLink": "https://www.salvida.at › Leistungen",
+   "snippet": "Die BIA-Messung analysiert Ihre Körperzusammensetzung und bestimmt Werte wie Muskelmasse, Körperfett und Wasseranteil.",
+   "position": 6
+  },
+  {
+   "title": "Ambulanz für Knochendichte und Osteoporose",
+   "link": "https://salk.at/campus-lkh/ambulanz-fuer-knochendichte-und-osteoporose",
+   "displayedLink": "https://salk.at › campus-lkh › ambulanz-fuer-knochendi...",
+   "snippet": "Wir bieten Diagnose und Behandlung von Erkrankungen des Knochenstoffwechsels wie Osteopenie und Osteoporose.",
+   "position": 7
+  },
+  {
+   "title": "Knochendichtemessung | BIOGENA Österreich",
+   "link": "https://biogena.com/de-at/knochendichtemessung",
+   "displayedLink": "https://biogena.com › de-at › knochendichtemessung",
+   "snippet": "Mit modernster Technik – per Röntgen (DEXA-Messung) oder Ultraschall – werden Dichte und Stabilität gemessen, meist an der Lendenwirbelsäule oder am ...",
+   "position": 8
+  },
+  {
+   "title": "Bodyscan & 3D Analyse Insights",
+   "link": "https://sportssupport.at/services/bodyscan-3d-analyse-insights/",
+   "displayedLink": "https://sportssupport.at › services",
+   "snippet": "Magermasse: Der Körper lässt sich in zwei Kompartimente einteilen: Fettmasse und Fettfreie Masse (FFM) oder auch Magermasse (Lean Body Mass) ...",
+   "date": "20.10.2023",
+   "position": 9
+  }
+ ],
+ "credits": 1
+}

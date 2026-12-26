@@ -1,0 +1,10 @@
+{
+ "site": "refubium.fu-berlin.de",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://refubium.fu-berlin.de/handle/fub188/3355: <urlopen error timed out>",
+  "https://refubium.fu-berlin.de/bitstream/handle/fub188/9682/2011_08_04_eDiss_CvBerghes.pdf?sequence=1: <urlopen error timed out>",
+  "https://refubium.fu-berlin.de/: <urlopen error timed out>"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "searchParameters": {
+  "q": "Direktlabor",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@46.989,7.5235,12z",
+  "engine": "google"
+ },
+ "ll": "@46.989,7.5235,12z",
+ "places": [],
+ "credits": 3
+}

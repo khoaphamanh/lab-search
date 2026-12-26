@@ -1,0 +1,201 @@
+{
+ "searchParameters": {
+  "q": "Blutlabor Selbstzahler",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@46.948,7.447,12z",
+  "engine": "google"
+ },
+ "ll": "@46.9350871,7.3645999,14.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "MCL-Dr Risch - Niederwangen",
+   "address": "Freiburgstrasse 634, 3172 Niederwangen bei Bern, Schweiz",
+   "latitude": 46.921034999999996,
+   "longitude": 7.369418,
+   "rating": 3.7,
+   "ratingCount": 15,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.mcl.ch/",
+   "phoneNumber": "+41 31 328 78 78",
+   "openingHours": {
+    "Donnerstag": "07:00–18:00",
+    "Freitag": "07:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–18:00",
+    "Dienstag": "07:00–18:00",
+    "Mittwoch": "07:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WikGYQVqv_Dv2BOPEmed9rC9rPPhEk-bCfPmWnYI1oZkyD1vOy24oxnFU4zGkdyeQhRT2veyZ79TLTCsWl7190nv1bQZo2XLCSdkD420CywGr-KX5py1BVpNvAGGbi5xdLMasby9A",
+   "cid": "298564579425822047",
+   "fid": "0x478e38ca33a2ec31:0x424b6e73330a55f",
+   "placeId": "ChIJMeyiM8o4jkcRX6UwM-e2JAQ"
+  },
+  {
+   "position": 2,
+   "title": "Unilabs Mittelland, Labor",
+   "address": "Murtenstrasse 143A, 3008 Bern, Schweiz",
+   "latitude": 46.949154,
+   "longitude": 7.409852,
+   "rating": 3.8,
+   "ratingCount": 14,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor",
+    "Forschungsinstitut"
+   ],
+   "website": "http://www.unilabs.ch/DE/Pages/Home.aspx",
+   "phoneNumber": "+41 58 864 54 54",
+   "openingHours": {
+    "Donnerstag": "07:30–18:30",
+    "Freitag": "07:30–18:30",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:30",
+    "Dienstag": "07:30–18:30",
+    "Mittwoch": "07:30–18:30"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Xf_HDbP7FS7qQxhlflfmfQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=163.83524&pitch=0&thumbfov=100",
+   "cid": "12654761712309835395",
+   "fid": "0x478e390e61e7ab65:0xaf9ebebac3711683",
+   "placeId": "ChIJZavnYQ45jkcRgxZxw7q-nq8"
+  },
+  {
+   "position": 3,
+   "title": "Medics Labor AG",
+   "address": "Südbahnhofstrasse 14C, 3001 Bern, Schweiz",
+   "latitude": 46.9353945,
+   "longitude": 7.4306404,
+   "rating": 4.1,
+   "ratingCount": 23,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "http://www.medics.ch/",
+   "phoneNumber": "+41 31 372 20 02",
+   "openingHours": {
+    "Donnerstag": "07:30–18:30",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:30",
+    "Dienstag": "07:30–18:30",
+    "Mittwoch": "07:30–18:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhCmSaoPmHG3KNxqv9nf4HFteFFYV-mWrCSB8T_emYeIxl7CC2xsl61s2kjWsY7-VcwJ_3VTbpaNBkUv_6Ty4BmJMT4-qtMC2zLxM0y43A6eZaK65SgAmszEFDcW5AL7fYTrgg8sg",
+   "cid": "17740698809920210329",
+   "fid": "0x478e39b2ff4e361f:0xf6339f92c87d4599",
+   "placeId": "ChIJHzZO_7I5jkcRmUV9yJKfM_Y"
+  },
+  {
+   "position": 4,
+   "title": "Dr. Risch Liebefeld (MCL-Dr. Risch)",
+   "address": "Freiburgstrasse 634, 3172 Niederwangen bei Bern, Schweiz",
+   "latitude": 46.9210527,
+   "longitude": 7.3697037,
+   "rating": 2.4,
+   "ratingCount": 20,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "http://www.mcl-risch.ch/",
+   "phoneNumber": "+41 31 328 78 78",
+   "openingHours": {
+    "Donnerstag": "07:30–18:00",
+    "Freitag": "07:30–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:00",
+    "Dienstag": "07:30–18:00",
+    "Mittwoch": "07:30–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiGpWodDpsg01ri9zlzGXkeo6MP-ExY7DEChVXyT2Nc5SF8r7DaABzmymUC02HVIedZ2u1O7lRqFAYk6GD1HC2XblFr44gUMOAKgkspWXnnhoxP_xP8OnUiiqSeI_VAV475fMw42ebJHms0",
+   "cid": "402936571747664123",
+   "fid": "0x478e38548dca284b:0x59784ad5a0880fb",
+   "placeId": "ChIJSyjKjVQ4jkcR-4AIWq2ElwU"
+  },
+  {
+   "position": 5,
+   "title": "Medizinische Laboranalysen",
+   "address": "Effingerstrasse 45, 3008 Bern, Schweiz",
+   "latitude": 46.9457033,
+   "longitude": 7.4301343,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "isUnclaimedListing": true,
+   "cid": "4734775473407165495",
+   "fid": "0x478e39bace8021a3:0x41b54d3507aa8437",
+   "placeId": "ChIJoyGAzro5jkcRN4SqBzVNtUE"
+  },
+  {
+   "position": 6,
+   "title": "Universitäres Zentrum für Labormedizin",
+   "address": "Rosenbühlgasse 27, 3010 Bern, Schweiz",
+   "latitude": 46.9482079,
+   "longitude": 7.424025299999999,
+   "type": "Universitätsklinikum",
+   "types": [
+    "Universitätsklinikum"
+   ],
+   "website": "https://zlm.insel.ch/de/",
+   "phoneNumber": "+41 31 632 22 01",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgU9zzOKddSEtjM_70Qb6WGSf1E2AgAhDq7lCZ7NYtScj8N-m2TTV8VHX-an3d1dqUHrrLTeKJqPafDkZbO-ZjGaMp7RBvFnLQiQuikzlJW-xaX9MUxY-NjHoETmkAxR0UeUjBYmg",
+   "cid": "10243503740550812786",
+   "fid": "0x478e39a45d8eb6b9:0x8e283c612eea9472",
+   "placeId": "ChIJubaOXaQ5jkcRcpTqLmE8KI4"
+  },
+  {
+   "position": 7,
+   "title": "MCL-Dr Risch - Bern",
+   "address": "Spitalgasse 30, 3011 Bern, Schweiz",
+   "latitude": 46.948003299999996,
+   "longitude": 7.4421827,
+   "rating": 3.9,
+   "ratingCount": 11,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.mcl.ch/",
+   "phoneNumber": "+41 26 429 94 90",
+   "openingHours": {
+    "Donnerstag": "07:30–17:30",
+    "Freitag": "07:30–17:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–17:30",
+    "Dienstag": "07:30–17:30",
+    "Mittwoch": "07:30–17:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiXSAepluFUi9m6flqdOXUrU1jtbNUVTCtbRZT9U0KTlrexjAWRtOEFHwJn6pYDelJEwf8CRV6u6gt_1WvqENEyHZ4No5TnAnu1fj3wWasnRY6Hk3iSDhAdt_k7XFddQyb6wtBI",
+   "cid": "5270502847136757942",
+   "fid": "0x478e39b8aaa87091:0x4924966a474578b6",
+   "placeId": "ChIJkXCoqrg5jkcRtnhFR2qWJEk"
+  }
+ ],
+ "credits": 3
+}

@@ -1,0 +1,78 @@
+{
+ "searchParameters": {
+  "q": "DXA Körperzusammensetzung Berlin",
+  "gl": "de",
+  "hl": "de",
+  "type": "search",
+  "page": 1,
+  "location": "Berlin, Germany",
+  "engine": "google"
+ },
+ "organic": [
+  {
+   "title": "3D-Körperanalyse Berlin-Mitte | Körpermessung per 3D-Scan",
+   "link": "https://mein.laborberlin.com/services/3d-korperanalyse/",
+   "displayedLink": "https://mein.laborberlin.com › services",
+   "snippet": "Moderne 3D-Körperanalyse bei Labor Berlin: Exakte Körpermessung per 3D-Scan zur Analyse von Haltung, Umfängen und Körperform – jetzt Termin buchen.",
+   "position": 1
+  },
+  {
+   "title": "Diagnostik der Körperzusammensetzung: Zentrum für Muskel",
+   "link": "https://zmk.charite.de/leistungen/diagnostik_der_koerperzusammensetzung/",
+   "displayedLink": "https://zmk.charite.de › leistungen › diagnostik_der_ko...",
+   "snippet": "Mittels DXA lässt sich zusätzlich die Ganzkörperzusammensetzung bestimmen, d.h. es wird quantifiziert, wieviel Knochenmasse, Fettmasse und Muskelmasse im ...",
+   "position": 2
+  },
+  {
+   "title": "Körperfettmessung Berlin",
+   "link": "https://www.radiologie-eins.de/koerperfettmessung-berlin/",
+   "displayedLink": "https://www.radiologie-eins.de › koerperfettmessung-be...",
+   "snippet": "Eine ausführliche Körperanalyse gibt Ihnen einen Überblick über die Zusammensetzung Ihres Gewichts und hilft Ihnen bei der Bestimmung der passenden Strategie.",
+   "position": 3
+  },
+  {
+   "title": "Körperanalyse und Knochendichtemessung in Berlin",
+   "link": "https://orthopaedie-in-berlin.com/koerperanalyse-knochendichtemessung-berlin/",
+   "displayedLink": "https://orthopaedie-in-berlin.com › koerperanalyse-kno...",
+   "snippet": "Körperanalyse & Knochendichtemessung in Berlin: InBody 580, DXA und moderne Diagnostik zur Früherkennung von Risiken und optimalen Therapieplanung.",
+   "position": 4
+  },
+  {
+   "title": "DXA Knochendichtemessung Berlin",
+   "link": "https://anthronuk.de/mvz/dxa-knochendichtemessung/",
+   "displayedLink": "https://anthronuk.de › mvz › dxa-knochendichtemessung",
+   "snippet": "Die DXA-Methode im MVZ AnthroNUK gilt als Goldstandard zur Messung der Knochendichte und zur Osteoporose-Früherkennung.",
+   "position": 5
+  },
+  {
+   "title": "Freie Universität Berlin: Startseite",
+   "link": "https://www.fu-sport.de/angebote/aktueller_zeitraum/_Koerperanalyse_-_BodyCheck.html",
+   "displayedLink": "https://www.fu-sport.de › _Koerperanalyse_-_BodyCheck",
+   "snippet": "Du wolltest schon immer mal wissen, wie viel Körperfett oder Muskelmasse du besitzt? Ab jetzt kannst du bei uns deine Körperzusammensetzung analysieren ...",
+   "position": 6
+  },
+  {
+   "title": "Weiß jemand, wo ich in Berlin einen DEXA-Scan machen ...",
+   "link": "https://www.reddit.com/r/berlin/comments/1arbf6j/does_anyone_know_where_i_can_get_a_dexa_scan_to/?tl=de",
+   "displayedLink": "Ca. 10 Kommentare  ·  vor 2 Jahren",
+   "snippet": "DEXA ist ein Knochendichtemessungstest, \"Kochendichtemessung\". Sehr Standard. In Deutschland ist die Abkürzung DXA gebräuchlicher als DEXA ( ...",
+   "date": "vor 2 Jahren",
+   "position": 7
+  },
+  {
+   "title": "Knochendichtemessung | Freie Termine",
+   "link": "https://policum.berlin/vorsorge-und-gesundheitsleistungen/knochendichtemessung-berlin",
+   "displayedLink": "https://policum.berlin › knochendichtemessung-berlin",
+   "snippet": "Eine Knochendichtemessung am Policum Berlin kann wichtige Informationen über den Zustand Ihrer Knochenstruktur sowie Aufschluss über eine mögliche Osteoporose- ...",
+   "position": 8
+  },
+  {
+   "title": "Knochendichtemessung - Medico Leo Ihr Facharztzentrum",
+   "link": "https://medicoleo.de/knochendichtemessung/",
+   "displayedLink": "https://medicoleo.de › knochendichtemessung",
+   "snippet": "Im Facharztzentrum MEDICO LEOPOLDPLATZ messen wir die Knochendichte mittels der Dexa-Messung, einem radiographischen Messverfahren, welches als einziges ...",
+   "position": 9
+  }
+ ],
+ "credits": 1
+}

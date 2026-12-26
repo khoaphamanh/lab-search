@@ -1,0 +1,527 @@
+{
+ "searchParameters": {
+  "q": "Medizinisches Labor",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.405,13.14,12z",
+  "engine": "google"
+ },
+ "ll": "@52.4047531,13.1399972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "IMD Institut für Medizinische Diagnostik Berlin-Potsdam GbR",
+   "address": "Nicolaistraße 22, 12247 Berlin-Bezirk Steglitz-Zehlendorf, Deutschland",
+   "latitude": 52.4430725,
+   "longitude": 13.3341888,
+   "rating": 4.2,
+   "ratingCount": 203,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.imd-berlin.de/",
+   "phoneNumber": "+49 30 77001322",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/labor/berlin/imd-institut-fuer-medizinische-diagnostik-berlin-berlin/booking/motives?specialityId=3819&telehealth=false&placeId=practice-140547&pid=practice-140547&utm_source=imd-institut-fuer-medizinische-diagnostik-berlin-berlin-website-button&utm_medium=referral&utm_campaign=website-button&utm_content=custom"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjnFaNwnZd_nVWzY0dTl8j51P5v_XQ2SzXycGXGNpacu7t-0i7HkLnTW9VvZ03L972-ekkcbqZG7rsxCA5uX--dkM0UQ5qa2PcAJEoLjvM4E9JfQ22uaZL5p8ZxjjiyECJi18RiP08Xmy0",
+   "cid": "7616730798950081886",
+   "fid": "0x47a85a94df42fe15:0x69b4104e7532655e",
+   "placeId": "ChIJFf5C35RaqEcRXmUydU4QtGk"
+  },
+  {
+   "position": 2,
+   "title": "SYNLAB MVZ Berlin",
+   "address": "Reichartstraße 2/Aufgang H, 10829 Berlin, Deutschland",
+   "latitude": 52.4721341,
+   "longitude": 13.365692099999999,
+   "rating": 3.5,
+   "ratingCount": 15,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.synlab.de/lab/berlin",
+   "phoneNumber": "+49 30 4611230",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:30",
+    "Dienstag": "08:00–17:30",
+    "Mittwoch": "08:00–17:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj8_1sHQcF7AX9JJhZVIDevuw_wiIHhw_2egdLiRGBqaJpd4qVbN_BN-3zaZg5ndazrtJ49aVTJsnK48HiXkycjfeGkwQl3j4oHj1xulSIdJwtXOvXUqBQASNYZmmvceXJeC197",
+   "cid": "5669506247336743723",
+   "fid": "0x47a84e959b6d3f19:0x4eae21e4c45d532b",
+   "placeId": "ChIJGT9tm5VOqEcRK1NdxOQhrk4"
+  },
+  {
+   "position": 3,
+   "title": "vivatura Blutabnahme und Bluttests Berlin",
+   "address": "Reichartstraße 2/Aufgang H, 10829 Berlin, Deutschland",
+   "latitude": 52.4721341,
+   "longitude": 13.365692099999999,
+   "rating": 1,
+   "ratingCount": 1,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.vivatura.care/bluttest/berlin",
+   "phoneNumber": "+49 521 73069944",
+   "openingHours": {
+    "Donnerstag": "08:00–17:30",
+    "Freitag": "08:00–17:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:30",
+    "Dienstag": "08:00–17:30",
+    "Mittwoch": "08:00–17:30"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=KpLXM5JxSL_KXuvkwkFXbA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=276.07388&pitch=0&thumbfov=100",
+   "cid": "10847459317876847569",
+   "fid": "0x47a85117b3c9b0e3:0x9689eac6fd8cf3d1",
+   "placeId": "ChIJ47DJsxdRqEcR0fOM_cbqiZY"
+  },
+  {
+   "position": 4,
+   "title": "Labor Potsdam",
+   "address": "Charlottenstraße 72, 14467 Potsdam, Deutschland",
+   "latitude": 52.4001758,
+   "longitude": 13.0651934,
+   "rating": 5,
+   "ratingCount": 3,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "http://laborpotsdam.de/",
+   "phoneNumber": "+49 331 24137085",
+   "openingHours": {
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet",
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=XV2gvu8ywdQZt5HtgdbgOw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=352.57428&pitch=0&thumbfov=100",
+   "cid": "14376297880061723712",
+   "fid": "0x47a8f5dc5d769fd3:0xc782dec0c647c440",
+   "placeId": "ChIJ0592Xdz1qEcRQMRHxsDegsc"
+  },
+  {
+   "position": 5,
+   "title": "IMD Labor Potsdam",
+   "address": "Friedrich-Ebert-Straße 33, 14469 Potsdam, Deutschland",
+   "latitude": 52.4044276,
+   "longitude": 13.0591235,
+   "rating": 4.5,
+   "ratingCount": 59,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "http://www.imd-potsdam.de/",
+   "phoneNumber": "+49 331 280950",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhIO1qnqa6kahx8KKPahvPeGxt76FahxpKDq3mk7CdYu0AXzgg_hvyXnFUlJO892LLGe8OgRBFsh-V6a8ax-FFQzFblCM49Dp53Pz0ke1kv5zwQVGZZ1_2T1O-BbgMNmnIj1CLq",
+   "cid": "10479425975492061837",
+   "fid": "0x47a8f5d9ec71e5e1:0x916e6666ff34aa8d",
+   "placeId": "ChIJ4eVx7Nn1qEcRjao0_2ZmbpE"
+  },
+  {
+   "position": 6,
+   "title": "my-lab International",
+   "address": "Rudower Ch 29, 12489 Berlin-Bezirk Treptow-Köpenick, Deutschland",
+   "latitude": 52.4289424,
+   "longitude": 13.5285279,
+   "rating": 4.6,
+   "ratingCount": 11,
+   "type": "Labor",
+   "types": [
+    "Labor",
+    "Biochemisches Labor",
+    "Chemielabor",
+    "Berater für Lebensmittel und Getränke"
+   ],
+   "website": "https://my-lab.com/",
+   "phoneNumber": "+49 30 233215800",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhhuUoEEtU9l1j3_xOAGGru0FA2fUYDWB9VE9riWes02EEkdAur2qS5wAqGSB6Gzgeoh_XeRrzTUCg-bbiPcFftidw7ALQBzkUAERVkq86Ot3P8nZdNG_u5JFJLyjrOlD6l0ig",
+   "cid": "100900878347679309",
+   "fid": "0x47a8463af1c6f609:0x16678d07370364d",
+   "placeId": "ChIJCfbG8TpGqEcRTTZwc9B4ZgE"
+  },
+  {
+   "position": 7,
+   "title": "ATOS Labor Berlin",
+   "address": "Am Stichkanal 2-4, 14167 Berlin, Deutschland",
+   "latitude": 52.4166046,
+   "longitude": 13.2852394,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.atos-labor.de/",
+   "phoneNumber": "+49 30 54713134",
+   "openingHours": {
+    "Donnerstag": "08:00–20:00",
+    "Freitag": "08:00–20:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–20:00",
+    "Dienstag": "08:00–20:00",
+    "Mittwoch": "08:00–20:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=t6y-xGFdyUSsvv-4nfzKGg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=233.73108&pitch=0&thumbfov=100",
+   "cid": "5985981156809802589",
+   "fid": "0x47a85b434b8476b1:0x53127a25a3d4835d",
+   "placeId": "ChIJsXaES0NbqEcRXYPUoyV6ElM"
+  },
+  {
+   "position": 8,
+   "title": "K-Medical",
+   "address": "Körnerstraße 16, 12169 Berlin, Deutschland",
+   "latitude": 52.4601313,
+   "longitude": 13.329362399999999,
+   "rating": 5,
+   "ratingCount": 9,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.randori-probemonat.de/Startseite",
+   "phoneNumber": "+49 30 54848246",
+   "openingHours": {
+    "Donnerstag": "16:00–20:00",
+    "Freitag": "16:00–20:00",
+    "Samstag": "09:00–15:00",
+    "Sonntag": "10:00–16:00",
+    "Montag": "16:00–20:00",
+    "Dienstag": "16:00–20:00",
+    "Mittwoch": "16:00–20:00"
+   },
+   "bookingLinks": [
+    "https://www.k-medical.de/testzentrum/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh6IDPsylBMnTt0LTJh6BXRdhmdZr9hzZ1nAVNKR8kop9uy-N5H6NffOhaT9tWRc4NItMd4qYLOXp6WNKtQwV9Qbmh5DyUdAPJ3JjXexRQy_yJqqpkK2oX17lTb1IUAS-cYNZ4tQzhJX4-F",
+   "cid": "13835057465384999947",
+   "fid": "0x47a84f5e124842bf:0xbfffff76a7639c0b",
+   "placeId": "ChIJv0JIEl5PqEcRC5xjp3b__78"
+  },
+  {
+   "position": 9,
+   "title": "IHP Labor Berlin",
+   "address": "Siemensstraße 27, 12247 Berlin-Bezirk Steglitz-Zehlendorf, Deutschland",
+   "latitude": 52.4429479,
+   "longitude": 13.333087899999999,
+   "rating": 3,
+   "ratingCount": 2,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.ihp-labor.de/",
+   "phoneNumber": "+49 30 56040870",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhICI_TFyECbV1-dwMPYpxYaHvRHA8MG6RioNtE80KvG_0TClw-MXCDgy_uS5HHi5ew0V9nE4kxLxWqWyyhxOJEjdqqy3ogNt35uuvRnQpfc_QFJqaCIszSOeEZ7K2ZklSseHg-",
+   "cid": "1816850618586405120",
+   "fid": "0x47a85b4b97b89b43:0x1936c002f2ca9900",
+   "placeId": "ChIJQ5u4l0tbqEcRAJnK8gLANhk"
+  },
+  {
+   "position": 10,
+   "title": "vetevo Labor",
+   "address": "Seehof DE, Schillerstraße 20, 14513 Teltow, Deutschland",
+   "latitude": 52.405044399999994,
+   "longitude": 13.2925493,
+   "rating": 5,
+   "ratingCount": 1302,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "https://vetevo.de/",
+   "phoneNumber": "+49 30 120848232",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi5Ry-oKr7IsW5eI2lTLk_RyiuNRI7ONULxHF5TYdxGHKtfmUsJWkB4Y3euN5aShsZBoIo7SAye-yZ2EXhwGgubz5GTVv-p0Gmbvt7AtP5oyu4SwOcXZQgD8MeUlp9klM-4pehn",
+   "cid": "17520242455048518539",
+   "fid": "0x47a8f542e54aa803:0xf32467afc7e27b8b",
+   "placeId": "ChIJA6hK5UL1qEcRi3vix69nJPM"
+  },
+  {
+   "position": 11,
+   "title": "Sanimeus-Labor GmbH",
+   "address": "Teerofendamm 5, 14532 Kleinmachnow, Deutschland",
+   "latitude": 52.407110499999995,
+   "longitude": 13.184790999999999,
+   "rating": 5,
+   "ratingCount": 21,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.sanimeus.de/",
+   "phoneNumber": "+49 33203 328870",
+   "openingHours": {
+    "Donnerstag": "08:00–16:30",
+    "Freitag": "08:00–16:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:30",
+    "Dienstag": "08:00–16:30",
+    "Mittwoch": "08:00–16:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhiyxM1WYtfAsIWCPymWCAy0QszmB9HG9DIwNswHSuky3e9Vv5XWJwwFCf_09bOP5gh_T_9YIeyGyshJzLW9p3aSOksMMfnbjsjqcy-LLzO2609gpxjFABfIrleeY6EMkwszeL4rQ",
+   "cid": "15752119795164275185",
+   "fid": "0x47a859a3d9301f9b:0xda9ac57ed22a61f1",
+   "placeId": "ChIJmx8w2aNZqEcR8WEq0n7Fmto"
+  },
+  {
+   "position": 12,
+   "title": "Torino Style GmbH",
+   "address": "Karl-Marx-Straße 169, 12043 Berlin, Deutschland",
+   "latitude": 52.474950899999996,
+   "longitude": 13.4402464,
+   "rating": 4.8,
+   "ratingCount": 78,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Diagnose-Center",
+    "Labor"
+   ],
+   "website": "http://torinostylegmbh.de/",
+   "phoneNumber": "+49 176 84182789",
+   "openingHours": {
+    "Donnerstag": "10:00–20:00",
+    "Freitag": "10:00–20:00",
+    "Samstag": "10:00–20:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "10:00–20:00",
+    "Dienstag": "10:00–20:00",
+    "Mittwoch": "10:00–20:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjb7jJsFjKwtJ7wtu4O6wbh5q_MyEbLF__DyfGSrc1IFUYg6B-1SzULomoqUrHEGEEephl9e0VixuwZKj1C8kiofdoD_3kTDFXUWQz4wNjaoNcPO1AFpdSDcyYljIx2zWCHXY8",
+   "cid": "8284603640685103009",
+   "fid": "0x47a84fa1c1c6aa33:0x72f8d31e13f187a1",
+   "placeId": "ChIJM6rGwaFPqEcRoYfxEx7T-HI"
+  },
+  {
+   "position": 13,
+   "title": "Institut für Mikrobiologie, Immunologie und Laboratoriumsmedizin | Helios Klinikum Emil von Behring",
+   "address": "Walterhöferstraße 11, 14165 Berlin-Bezirk Steglitz-Zehlendorf, Deutschland",
+   "latitude": 52.4229373,
+   "longitude": 13.2540091,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.helios-gesundheit.de/standorte-angebote/kliniken/berlin-zehlendorf/leistungen/fachbereiche/laboratoriumsmedizin/",
+   "phoneNumber": "+49 30 81021431",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=aOw0IKgT_3Y3nM7IDZz_5Q&cb_client=search.gws-prod.grass&w=80&h=92&yaw=80.32732&pitch=0&thumbfov=100",
+   "cid": "11124728146096201976",
+   "fid": "0x47a85bce5bfe1d0f:0x9a62f94ebadaa0f8",
+   "placeId": "ChIJDx3-W85bqEcR-KDauk75Ypo"
+  },
+  {
+   "position": 14,
+   "title": "Mikrobiologisches Labor Dr. Th. Bernhard GmbH",
+   "address": "Dürerstraße 19B, 12203 Berlin-Bezirk Steglitz-Zehlendorf, Deutschland",
+   "latitude": 52.4375952,
+   "longitude": 13.3055814,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+49 30 8334300",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=dGEYQl0yObdIHBLWbNHRwA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=327.6707&pitch=0&thumbfov=100",
+   "cid": "7691356840745253812",
+   "fid": "0x47a85af7cb121521:0x6abd304bcd643bb4",
+   "placeId": "ChIJIRUSy_daqEcRtDtkzUswvWo"
+  },
+  {
+   "position": 15,
+   "title": "Laboklin GmbH & Co. KG Standort Berlin",
+   "address": "Goerzallee 299, 14167 Berlin, Deutschland",
+   "latitude": 52.4115299,
+   "longitude": 13.27882,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+49 30 80195652",
+   "openingHours": {
+    "Donnerstag": "10:00–18:00",
+    "Freitag": "10:00–18:00",
+    "Samstag": "12:00–15:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "10:00–18:00",
+    "Dienstag": "10:00–18:00",
+    "Mittwoch": "10:00–18:00"
+   },
+   "cid": "7606065016087790462",
+   "fid": "0x47a85bd2bfc91053:0x698e2bd55e70437e",
+   "placeId": "ChIJUxDJv9JbqEcRfkNwXtUrjmk"
+  },
+  {
+   "position": 16,
+   "title": "Laborbetreuung IMD GmbH",
+   "address": "Siemensstraße 27, 12247 Berlin-Bezirk Steglitz-Zehlendorf, Deutschland",
+   "latitude": 52.4428808,
+   "longitude": 13.3329344,
+   "rating": 4.8,
+   "ratingCount": 19,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+49 30 77001250",
+   "openingHours": {
+    "Donnerstag": "08:00–15:00",
+    "Freitag": "08:00–15:00",
+    "Samstag": "09:00–14:00",
+    "Sonntag": "10:00–13:00",
+    "Montag": "08:00–15:00",
+    "Dienstag": "08:00–15:00",
+    "Mittwoch": "08:00–15:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=BNUwTy2ZrNJ8dGYGvgm87g&cb_client=search.gws-prod.grass&w=80&h=92&yaw=329.30212&pitch=0&thumbfov=100",
+   "cid": "18125178848194630491",
+   "fid": "0x47a85a9529f939b9:0xfb8992219110935b",
+   "placeId": "ChIJuTn5KZVaqEcRW5MQkSGSifs"
+  },
+  {
+   "position": 17,
+   "title": "LABOR STABER Potsdam",
+   "address": "Wetzlarer Str. 34, 14482 Potsdam-Babelsberg, Deutschland",
+   "latitude": 52.382309,
+   "longitude": 13.1173488,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labor-staber.de/",
+   "phoneNumber": "+49 331 70491012",
+   "isUnclaimedListing": true,
+   "cid": "8032041912726087354",
+   "fid": "0x47a85f4196cf6d07:0x6f778b90651666ba",
+   "placeId": "ChIJB23PlkFfqEcRumYWZZCLd28"
+  },
+  {
+   "position": 18,
+   "title": "Dr. med. Ferdinand Hugo Facharzt f. Laboratoriumsmed.",
+   "address": "Nicolaistraße 22, 12247 Berlin-Bezirk Steglitz-Zehlendorf, Deutschland",
+   "latitude": 52.443720199999994,
+   "longitude": 13.3339056,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+49 30 770010",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=zfPDN029v5bglBe9Bvuxcw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=258.49933&pitch=0&thumbfov=100",
+   "cid": "4880296982407437912",
+   "fid": "0x47a85a94df42fe15:0x43ba4c3fa2ce5e58",
+   "placeId": "ChIJFf5C35RaqEcRWF7Ooj9MukM"
+  },
+  {
+   "position": 19,
+   "title": "BKC",
+   "address": "Hindenburgdamm, 12203 Berlin, Deutschland",
+   "latitude": 52.4420925,
+   "longitude": 13.3155608,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=0B4NKrnwBVZwjCY0DRPTJQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=250.68492&pitch=0&thumbfov=100",
+   "cid": "5183944833062065447",
+   "fid": "0x47a85bcc00f5015d:0x47f1125c25e2d527",
+   "placeId": "ChIJXQH1AMxbqEcRJ9XiJVwS8Uc"
+  },
+  {
+   "position": 20,
+   "title": "Berater Das Labor. GmbH",
+   "address": "Schiffbauergasse 15, 14467 Potsdam-Nördliche Vorstadt, Deutschland",
+   "latitude": 52.403777399999996,
+   "longitude": 13.0739516,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "https://www.daslabor.com/",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh8LT9SFaUsxczqKci_QHb--1t2NPVH-eGSZXUQu2-F7597_Qcx3YWMWdOWX42BLEw7SsKRqPBOk4iy6ZlhhDJedpLsmSYdmg9mEobruH7bYE-gaeIgE_hbslsBW8ZW3mkd4TA1",
+   "cid": "16803629362234405643",
+   "fid": "0x47a8f51f2e3ff493:0xe9327be0214e330b",
+   "placeId": "ChIJk_Q_Lh_1qEcRCzNOIeB7Muk"
+  }
+ ],
+ "credits": 3
+}

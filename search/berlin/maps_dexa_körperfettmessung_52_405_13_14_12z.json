@@ -1,0 +1,47 @@
+{
+ "searchParameters": {
+  "q": "DEXA Körperfettmessung",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.405,13.14,12z",
+  "engine": "google"
+ },
+ "ll": "@52.449767,13.2663537,18.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Radiologie-Eins",
+   "address": "Clayallee 225A, 14195 Berlin, Deutschland",
+   "latitude": 52.449766999999994,
+   "longitude": 13.268928599999999,
+   "rating": 4.2,
+   "ratingCount": 9,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Diagnose-Center",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Arztpraxis"
+   ],
+   "website": "https://www.radiologie-eins.de/",
+   "phoneNumber": "+49 30 81003733",
+   "openingHours": {
+    "Donnerstag": "07:30–18:30",
+    "Freitag": "07:30–18:30",
+    "Samstag": "09:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:30",
+    "Dienstag": "07:30–18:30",
+    "Mittwoch": "07:30–18:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgcalFFj3z1idYRsijT6PXnwyz_T8pY7xXfGClfvwoH9b3MAYYlieCYZBCaE4x4tLtTssdAnIzNchy6EXdCZO2j_OIqui-ZIWviE3782GgzPT2e-WSkB2um4E-mEwmoaYaXzlWzFi5xzFL4",
+   "cid": "4988627651172431898",
+   "fid": "0x47a85a3d8ee2e69d:0x453b2a6af8d2f81a",
+   "placeId": "ChIJnebijj1aqEcRGvjS-GoqO0U"
+  }
+ ],
+ "credits": 3
+}

@@ -1,0 +1,15 @@
+{
+ "searchParameters": {
+  "q": "Direktlabor",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@48.28,16.26,12z",
+  "engine": "google"
+ },
+ "ll": "@48.28,16.26,12z",
+ "places": [],
+ "credits": 3
+}

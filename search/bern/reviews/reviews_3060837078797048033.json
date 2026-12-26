@@ -1,0 +1,83 @@
+{
+ "searchParameters": {
+  "cid": "3060837078797048033"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 6 Jahren",
+   "isoDate": "2020-09-15T09:50:50.310Z",
+   "likes": 0,
+   "user": {
+    "name": "Christa",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIpW3w9cEf1ee8sZiFwemxphPwQdGDgz1eYcaP-o2Z2x3lqYA=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/104182722285203761936/reviews?hl=de",
+    "reviews": 3,
+    "photos": 1
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURDcE1tSndBRRAB!2m1!1s0x0:0x2a7a471b2d0ad8e1!3m1!1s2@1:CIHM0ogKEICAgIDCpMmJwAE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURDcE1tSndBRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 6 Jahren",
+   "isoDate": "2020-02-14T17:10:41.338Z",
+   "likes": 0,
+   "user": {
+    "name": "Cuno Wuethrich",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXf9TdiDRZWElgO2Vhi6cdYjF_TuhX5Qx5XLJm60Q7EAQ1nfFbf=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/114971600801728272660/reviews?hl=de",
+    "reviews": 5,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNzcTZDWEhREAE!2m1!1s0x0:0x2a7a471b2d0ad8e1!3m1!1s2@1:CIHM0ogKEICAgICsq6CXHQ%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNzcTZDWEhREAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 7 Jahren",
+   "isoDate": "2019-10-19T08:19:27.679Z",
+   "likes": 0,
+   "user": {
+    "name": "Jürg Blaser",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVLZ8Cx-Ao2cTJ5aQA20PjxlzAeMgCQV39fA40axIQcNGirJln-Ag=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/111239820524287782136/reviews?hl=de",
+    "reviews": 0,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUQwMEp1RzNnRRAB!2m1!1s0x0:0x2a7a471b2d0ad8e1!3m1!1s2@1:CIHM0ogKEICAgID00JuG3gE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUQwMEp1RzNnRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 9 Jahren",
+   "isoDate": "2017-12-06T09:14:28.394Z",
+   "likes": 0,
+   "user": {
+    "name": "Thomas Schär",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXZioN2WSxRwzB5kG6gOOpjAKSHopxd-QsiuIrWxMSZ4aWBPaRMTA=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/110997809847607894942/reviews?hl=de",
+    "reviews": 35,
+    "photos": 32
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURBcVktVnRnRRAB!2m1!1s0x0:0x2a7a471b2d0ad8e1!3m1!1s2@1:CIHM0ogKEICAgIDAqY-VtgE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURBcVktVnRnRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 9 Jahren",
+   "isoDate": "2017-06-05T10:53:59.970Z",
+   "likes": 0,
+   "user": {
+    "name": "Flore Nydegger",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJcGvtQ0d2uLR77IlGEufA6RlP-OSi99Oz3U5CuTNJnyOZGdw=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/116747097898284166977/reviews?hl=de",
+    "reviews": 0,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNRb01TTE9BEAE!2m1!1s0x0:0x2a7a471b2d0ad8e1!3m1!1s2@1:CIHM0ogKEICAgICQoMSLOA%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNRb01TTE9BEAE"
+  }
+ ],
+ "credits": 1
+}

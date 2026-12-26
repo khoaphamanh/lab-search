@@ -1,0 +1,75 @@
+{
+ "searchParameters": {
+  "q": "Knochendichtemessung DXA",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@48.13,16.485,12z",
+  "engine": "google"
+ },
+ "ll": "@48.2007947,16.3323573,15.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Diagnosehaus 3",
+   "address": "in der Rochus Passage, Landstraßer Hauptstraße 71, 1030 Wien, Österreich",
+   "latitude": 48.201155,
+   "longitude": 16.39351,
+   "rating": 4.4,
+   "ratingCount": 362,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Mammographie-Service",
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://www.diagnosehaus.at/",
+   "phoneNumber": "+43 1 7138018",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhZrZ-uQ0dHwF5T_W8TeMNWE6XkPJS2VlM7JiOwkFy_E4DK_TwYZNHPmYKx2SGMFiNkPXM1ycXFLyugYnM8J2DQF8_MvwcT_cepX4egg3tcnUoAGsrxYzbtYfsFtAPDswQjbBdjGg",
+   "cid": "7378321261140186590",
+   "fid": "0x476d07669b536315:0x6665101850f915de",
+   "placeId": "ChIJFWNTm2YHbUcR3hX5UBgQZWY"
+  },
+  {
+   "position": 2,
+   "title": "Radiologicum Penzing",
+   "address": "Kuefsteingasse 15-19, 1140 Wien, Österreich",
+   "latitude": 48.2004381,
+   "longitude": 16.3124042,
+   "rating": 4.4,
+   "ratingCount": 554,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Mammographie-Service"
+   ],
+   "website": "https://www.radiologicum.wien/standorte/radiologie-1140-wien-radiologicum-penzing",
+   "phoneNumber": "+43 1 9825588",
+   "openingHours": {
+    "Donnerstag": "07:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjWSgVaq04IFGcxol1pZMyz-pulHO5EqV3PZojbGwwLvaxzfLWWPp_GbQ2apeBa6c40u-IxvTT0GVds5NULMSRqksyRsijol2oZ_KKnmYEczySJpxjRJIrdp5UJ0erB-PLi40w",
+   "cid": "1932479103761190807",
+   "fid": "0x476d0801b20c5c71:0x1ad18b81938d0f97",
+   "placeId": "ChIJcVwMsgEIbUcRlw-Nk4GL0Ro"
+  }
+ ],
+ "credits": 3
+}

@@ -1,0 +1,79 @@
+{
+ "searchParameters": {
+  "q": "DEXA Body Composition Scan Wien",
+  "gl": "at",
+  "hl": "de",
+  "type": "search",
+  "page": 1,
+  "location": "Vienna, Austria",
+  "engine": "google"
+ },
+ "organic": [
+  {
+   "title": "Body Composition / DXA Body-Scan Wien",
+   "link": "https://www.radiologiewaehring.at/unsere-leistungen/body-composition-dxa-body-scan/",
+   "displayedLink": "https://www.radiologiewaehring.at › unsere-leistungen",
+   "snippet": "Der DXA Bodyscan ist eine wissenschaftlich fundierte Methode zur Analyse der Körpergewebszusammensetzung. Diese Analyse ist besonders ...",
+   "date": "03.07.2026",
+   "position": 1
+  },
+  {
+   "title": "Knochendichte-/ Fettmessung (DEXA)",
+   "link": "https://diagnostikum.at/de/service/dexamessung/",
+   "displayedLink": "https://diagnostikum.at › service › dexamessung",
+   "snippet": "DEXA Scan eignet sich für: Messung der Knochendichte und damit Vorbeugung der Osteoporose; Messung des Fettanteils und der Muskelmasse im Körper; Zuverlässige ...",
+   "position": 2
+  },
+  {
+   "title": "Neues Gerät zur DEXA-Messung",
+   "link": "https://www.rudolfinerhaus.at/news/neues-geraet-zur-dexa-messung/",
+   "displayedLink": "https://www.rudolfinerhaus.at › news › neues-geraet-zu...",
+   "snippet": "Hierbei wird der gesamte Körper über eine Scandauer von ca. 6 Minuten abgefahren, um die Muskel-Fett-Verteilung messen zu können. Dies ist besonders zielführend ...",
+   "position": 3
+  },
+  {
+   "title": "DEXA Scan (DXA Bodyscan): Körperfett & Muskeln messen",
+   "link": "https://www.chaimowicz.at/dxa-bodyscan/",
+   "displayedLink": "https://www.chaimowicz.at › dxa-bodyscan",
+   "snippet": "DEXA Scan in Kössen: präzise Messung von Muskel-, Fett- und Knochenanteil mit dem DXA Bodyscan. Ideal für Prävention, Training und Osteoporose-Vorsorge.",
+   "position": 4
+  },
+  {
+   "title": "3D Bodyscan Wien",
+   "link": "https://longevity-wien.at/pages/3d-bodyscan-wien",
+   "displayedLink": "https://longevity-wien.at › pages › 3d-bodyscan-wien",
+   "snippet": "Mit unserem 3D Bodyscan bekommst du millimetergenaue Messungen und eine präzise Analyse deiner Haltung. Die hochmoderne Technologie zeigt dir genau, wo du ...",
+   "position": 5
+  },
+  {
+   "title": "Fettvermessung, Frauenärztin Dr. Gruber, Wien",
+   "link": "https://www.frauenaerztin-gruber.at/de/medizinischer-ratgeber/fettvermessung.html",
+   "displayedLink": "https://www.frauenaerztin-gruber.at › fettvermessung",
+   "snippet": "Seit Einführung der Dual Energy X-ray Absorptiometrie (DEXA) ist es möglich die Fettmenge, Muskel- und Knochenmasse quantitativ zu erfassen. Der Densitometrie ...",
+   "position": 6
+  },
+  {
+   "title": "Ganzkörperfettmessung - DZ Baden",
+   "link": "https://www.dzbaden.at/ganzkoerperfettmessung/",
+   "displayedLink": "https://www.dzbaden.at › ganzkoerperfettmessung",
+   "snippet": "Die Ganzkörperfettmessung ist ein spezielles Verfahren zur Bestimmung von Körperfett, Muskelmasse und eingeschränkt der Knochendichte.",
+   "position": 7
+  },
+  {
+   "title": "DEXA Scan: Was Knochendichte und ...",
+   "link": "https://wiener-privatklinik.com/blog/dexa-scan/",
+   "displayedLink": "https://wiener-privatklinik.com › Blog",
+   "snippet": "Ein DEXA Scan ist eine niedrig dosierte Röntgenuntersuchung, mit der vor allem die Knochenmineraldichte bestimmt werden kann!",
+   "date": "15.10.2026",
+   "position": 8
+  },
+  {
+   "title": "Knochendichte",
+   "link": "https://www.dzmed22.at/page/knochendichte",
+   "displayedLink": "https://www.dzmed22.at › page › knochendichte",
+   "snippet": "Die Dexa-Methode ist die derzeit beste Untersuchungsmethode zur Diagnose der Osteoporose. FRAX: Dieser Wert zeigt die Wahrscheinlichkeit einer Fraktur in ...",
+   "position": 9
+  }
+ ],
+ "credits": 1
+}

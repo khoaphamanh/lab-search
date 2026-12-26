@@ -1,0 +1,629 @@
+{
+ "searchParameters": {
+  "q": "Sportmedizin",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.605,13.59,12z",
+  "engine": "google"
+ },
+ "ll": "@52.6047536,13.5899972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Zentrum für Sportmedizin & Sport-Gesundheitspark Berlin e.V. - Hohenschönhausen",
+   "address": "Fritz-Lesch-Straße 29, 13053 Bezirk Lichtenberg, Deutschland",
+   "latitude": 52.541957599999996,
+   "longitude": 13.473304299999999,
+   "rating": 4.5,
+   "ratingCount": 45,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Sportverein"
+   ],
+   "website": "http://www.sportgesundheitspark.de/",
+   "phoneNumber": "+49 30 72626720",
+   "openingHours": {
+    "Donnerstag": "10:00–12:30, 13:30–19:00",
+    "Freitag": "08:00–12:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:45, 13:45–17:00",
+    "Dienstag": "10:00–12:30, 13:30–19:00",
+    "Mittwoch": "08:00–12:45, 13:45–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgcBzMsXy9nxx7MYWEHezg_PTBFQltaydz1YnhmGQG0HX_kofVU1bynj19LPf3j8o_KUod_5q21Mu6DLZDX3JiQcZ_adQ4cnoqARRlrgXchp2mSz4P9peTZF7X4QzUkup9IP4Lokg",
+   "cid": "4657173405193911793",
+   "fid": "0x47a84dd3c01df9e1:0x40a19a8989fabdf1",
+   "placeId": "ChIJ4fkdwNNNqEcR8b36iYmaoUA"
+  },
+  {
+   "position": 2,
+   "title": "SportOrtho Berlin - Privatpraxis für Orthopädie & Sportmedizin Dr. med. Martin Hölzemann",
+   "address": "Kollwitzstraße 52, 10405 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.53469,
+   "longitude": 13.4166869,
+   "rating": 4.8,
+   "ratingCount": 40,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Akupunkteur",
+    "Sportmediziner"
+   ],
+   "website": "http://www.sport-ortho-berlin.de/",
+   "phoneNumber": "+49 30 44013939",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/teilfachgebiet-orthopaedie/berlin/martin-hoelzemann-berlin?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg4JNRYaqyb8W93qWXtOPGvx_8UnmQZbQr0jIZdc21RvEVo5bXxxDP3z-Vd7wzBgfzEM64DBSXI5Jy3dk6Z0eK9ersR3bZ8EeoO11KFTNUm4t8xqAbohyP-EKF2zy4ZvUmG7SMA7g",
+   "cid": "10896864181475182392",
+   "fid": "0x47a84f7bf6911409:0x9739703d2e818738",
+   "placeId": "ChIJCRSR9ntPqEcROIeBLj1wOZc"
+  },
+  {
+   "position": 3,
+   "title": "Dr. Dirk Calmez & D. Ewald",
+   "address": "Christburger Str. 50, 10405 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.537068899999994,
+   "longitude": 13.4236685,
+   "rating": 3.2,
+   "ratingCount": 258,
+   "type": "Chirurg",
+   "types": [
+    "Chirurg"
+   ],
+   "website": "http://www.praxis-calmez-ewald.de/",
+   "phoneNumber": "+49 30 4427696",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhIIMCugq4BeseBFNpWzTr_cAk2akHiDBnQh2aiTsn318LSNjka9NOzxxe-zfp2DoalacwbLewYf6HIf0u56-_MGzQDALA6-ewv_yxw-fwPHs0NgvJZHcxhqN-HgBKeS_E_HVQXMQ",
+   "cid": "10876175066682735189",
+   "fid": "0x47a84e06c67b59e3:0x96efef994495ba55",
+   "placeId": "ChIJ41l7xgZOqEcRVbqVRJnv75Y"
+  },
+  {
+   "position": 4,
+   "title": "Dr. med. Hannelore Frenzel",
+   "address": "Damerowstraße 7-8, 13187 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.5721664,
+   "longitude": 13.4169969,
+   "rating": 4.3,
+   "ratingCount": 42,
+   "type": "Internist",
+   "types": [
+    "Internist"
+   ],
+   "website": "http://innere-medizin-pankow.de/",
+   "phoneNumber": "+49 30 47538935",
+   "openingHours": {
+    "Donnerstag": "08:00–15:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00",
+    "Dienstag": "10:00–18:00",
+    "Mittwoch": "08:00–13:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/innere-medizin-internist/berlin/hannelore-frenzel?utm_source=google&utm_medium=organic&utm_term=innere-medizin-internist&utm_content=berlin&utm_campaign=google-maps-termin-button"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj1277zq6V2Uj8rI2c1NU4Ahl8-141c2NUTjdcvhKapguxd3pYexPyyoEkJPt3XirGQtPSANC-7ETbJb4rAiKMjkniGOritNR2ZtMCKTP3JqJBxucdsAGznr-3doJafxrJT-vrT9b3j2r8t",
+   "cid": "11335028468656519108",
+   "fid": "0x47a85270291afb95:0x9d4e1c56313637c4",
+   "placeId": "ChIJlfsaKXBSqEcRxDc2MVYcTp0"
+  },
+  {
+   "position": 5,
+   "title": "Herr Dr. med. Ahmad Ali Issavand",
+   "address": "Fennstraße 3, 13347 Berlin, Deutschland",
+   "latitude": 52.5415639,
+   "longitude": 13.368864499999999,
+   "rating": 2.6,
+   "ratingCount": 244,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.issavand.de/",
+   "phoneNumber": "+49 30 3975022",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhZnDODPWSBP884Rj_n1V-XdGUwJC3arNv2LItnMjNYhvpqLl-ruqt0JUKkuiJP6FOBluM4ZCfyKWWb8q2CWx-TGocDRonk1lXkoYL1rJKJr13nkOyUs6tp2AHXnNR34FL70BI",
+   "cid": "4093172142147312668",
+   "fid": "0x47a85185e1b5ce07:0x38cdde6071371c1c",
+   "placeId": "ChIJB8614YVRqEcRHBw3cWDezTg"
+  },
+  {
+   "position": 6,
+   "title": "Medio Berlin Mitte / Dr. med. A. A. Issavand",
+   "address": "Fennstraße 3, 13347 Berlin, Deutschland",
+   "latitude": 52.5415937,
+   "longitude": 13.3689147,
+   "rating": 3,
+   "ratingCount": 25,
+   "type": "Ärztehaus",
+   "types": [
+    "Ärztehaus"
+   ],
+   "website": "https://medio-berlin-mitte.de/",
+   "phoneNumber": "+49 30 3975022",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/einzelpraxis/berlin/mvz-medio-berlin-mitte?pid=practice-375682&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYJwQjAhR99tYR72HMAi6-H5_XX4yB3LGf79KxLZEvK2AbV1gf4-EgCN1ovA_sgZi361TztEax1T9KRkUYt2lloO5JaJw%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjDiX5qwMA4hZW4bYSZIQyi-W0_OWxSLcLhaXQtdUglXE9alJ4u4eXXQwqbjG-QzCDFuS2EcVXWNpUGTqr_lapEuscFIQoOmw-2U9hU2ZL9SQIxzVZQe61oN3WTUTvemRkwyFIL",
+   "cid": "5468372240433161918",
+   "fid": "0x47a85185e1097935:0x4be38f947aa026be",
+   "placeId": "ChIJNXkJ4YVRqEcRviagepSP40s"
+  },
+  {
+   "position": 7,
+   "title": "Dipl. med. Khuvilai Nyandag",
+   "address": "Schönhauser Allee 118/Aufgang A, 3. Stock, 10437 Berlin, Deutschland",
+   "latitude": 52.5492218,
+   "longitude": 13.4130494,
+   "rating": 4,
+   "ratingCount": 94,
+   "type": "Allgemeinmediziner",
+   "types": [
+    "Allgemeinmediziner"
+   ],
+   "website": "http://www.akupunktur-arzt-berlin.de/",
+   "phoneNumber": "+49 30 4498727",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 14:00–17:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 14:00–17:00",
+    "Dienstag": "08:00–12:00",
+    "Mittwoch": "08:00–12:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJuRvmwANSqEcRgErExuc_8VM/mid/%2Fg%2F1tht0h41?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d77537.36468071486!2d13.59!3d52.605!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjx0CyELg_qmL8hk91s_4IEgscgoPyAOKrSKxuAfY7mCIizpWr2-tLmtFmGg0ZPl4fVaMGHp4UDM0xmdodwcZxc3VxB-7gBYLAmRLVzi2OfisNNLlhvooJSsKgg61xY14GRh3oS",
+   "cid": "6048686039240034944",
+   "fid": "0x47a85203c0e61bb9:0x53f13fe7c6c44a80",
+   "placeId": "ChIJuRvmwANSqEcRgErExuc_8VM"
+  },
+  {
+   "position": 8,
+   "title": "Tagesklinik Esplanade",
+   "address": "Esplanade 15, 13187 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.557401899999995,
+   "longitude": 13.410594,
+   "rating": 4.5,
+   "ratingCount": 169,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik",
+    "Orthopädische Klinik"
+   ],
+   "website": "http://www.tagesklinik-esplanade.de/",
+   "phoneNumber": "+49 30 4466790",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJfedIFg5SqEcRCmZ_GRAACA0/mid/%2Fg%2F1tk4q5h1?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d77537.36468071486!2d13.59!3d52.605!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgTWE9xNxbw1Q3bpzBkfEtX7mKaurhdZQBPLirgaAVrd-wlbM5pIfR1PBYXOBvGtkuC2O-csLXvyZnWDzUwcqy75BDS7KY0e-cWwkMK7RMxtQpHRbaCeXrljRlF3yFIqlJZ7D-30lgM7C4",
+   "cid": "939000591454004746",
+   "fid": "0x47a8520e1648e77d:0xd080010197f660a",
+   "placeId": "ChIJfedIFg5SqEcRCmZ_GRAACA0"
+  },
+  {
+   "position": 9,
+   "title": "Dr. med. Uta Stege",
+   "address": "Stargarder Str. 12, 10437 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.5467885,
+   "longitude": 13.4169124,
+   "rating": 4.1,
+   "ratingCount": 55,
+   "type": "Hausarzt",
+   "types": [
+    "Hausarzt"
+   ],
+   "website": "https://www.hausarztpraxis-berlin.de/",
+   "phoneNumber": "+49 30 44737730",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "13:00–18:00",
+    "Dienstag": "08:00–12:00",
+    "Mittwoch": "13:00–18:00"
+   },
+   "bookingLinks": [
+    "https://home.cgm-life.de/portal//#/?institution=013000430"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgnl7WnNEXEkk_xrUNKIzFzDFpvFOkgJq7eDb-uONdOuJsBZQ0O7-ZWwypmR_NxNtmIWQDedJgy9bbZSStXutNKoyHZXIUIfk5mdQALZxSiPhMqaYhlbY85maSkhRRoahL_Y5qKmg",
+   "cid": "1567720856230886178",
+   "fid": "0x47a85200ce63ffff:0x15c1a9d0069cfb22",
+   "placeId": "ChIJ__9jzgBSqEcRIvucBtCpwRU"
+  },
+  {
+   "position": 10,
+   "title": "Privat-Praxis für Orthopädie Berlin Prenzlauer Berg | Dr. med. Oleg Surminski",
+   "address": "Danziger Str. 64, 10435 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.5392606,
+   "longitude": 13.4221329,
+   "rating": 4.4,
+   "ratingCount": 28,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Orthopädische Klinik",
+    "Orthopäde"
+   ],
+   "website": "https://www.orthopaedie-prenzlauerberg.de/",
+   "phoneNumber": "+49 30 44351930",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhY_convAe5vLJTecRPFsLVqQrwLEO0cFNFf77Zi-LzXjCzIX9uLpTbfCjvSRqlGczjCKfjcJ_DA0clDPfLij_Dfa-xEg8Ckv8LrXEsJlKrc3cUF85Gkx-OS3mpXDGulh6ZpxnI",
+   "cid": "7765522228765924636",
+   "fid": "0x47a84e00c5acc0db:0x6bc4ad52d4fe1d1c",
+   "placeId": "ChIJ28CsxQBOqEcRHB3-1FKtxGs"
+  },
+  {
+   "position": 11,
+   "title": "Medineo Berlin – Praxis für Allgemein- und Schmerzmedizin",
+   "address": "Schönhauser Allee 48, 10437 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.5421565,
+   "longitude": 13.412659699999999,
+   "rating": 4.3,
+   "ratingCount": 106,
+   "type": "Allgemeinmediziner",
+   "types": [
+    "Allgemeinmediziner",
+    "Hausarzt",
+    "Sportmediziner"
+   ],
+   "website": "https://www.medineo.berlin/",
+   "phoneNumber": "+49 30 75764630",
+   "openingHours": {
+    "Donnerstag": "08:00–13:30",
+    "Freitag": "07:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–15:00",
+    "Dienstag": "08:00–13:30",
+    "Mittwoch": "08:00–15:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi8doDcY8ewPi9-YB0J7j7DCnJMxGcjzlkFqwhqL-XIqsKA_K3KP5bWMrbIWKkrgAw0vjLR1Ixa458K9FltyHsBn1f1TQt6nbV2DuLZxvxtQI4r-0d1JxAv8AwBa5rcle2lLoMZzw",
+   "cid": "1951542304204058885",
+   "fid": "0x47a84dff4f93068b:0x1b154562ce3af105",
+   "placeId": "ChIJiwaTT_9NqEcRBfE6zmJFFRs"
+  },
+  {
+   "position": 12,
+   "title": "Herr Dr. med. Johannes Michels",
+   "address": "Fennstraße 3, 13347 Berlin, Deutschland",
+   "latitude": 52.5415886,
+   "longitude": 13.3689178,
+   "rating": 3.2,
+   "ratingCount": 82,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Physiotherapiezentrum",
+    "Chirurg",
+    "Röntgenlabor"
+   ],
+   "website": "http://www.dr-michels-berlin.de/",
+   "phoneNumber": "+49 30 3975022",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=6NkgsPDNjDK4xQguYBnZ5Q&cb_client=search.gws-prod.grass&w=80&h=92&yaw=316.01465&pitch=0&thumbfov=100",
+   "cid": "6385815838550678436",
+   "fid": "0x47a851125ef49543:0x589ef9abf1e05ba4",
+   "placeId": "ChIJQ5X0XhJRqEcRpFvg8av5nlg"
+  },
+  {
+   "position": 13,
+   "title": "Sport-Gesundheitspark Berlin e.V. Berlin-Wedding",
+   "address": "Reinickendorfer Str. 61, 13347 Berlin, Deutschland",
+   "latitude": 52.5547342,
+   "longitude": 13.365600599999999,
+   "rating": 4.3,
+   "ratingCount": 59,
+   "type": "Sportverein",
+   "types": [
+    "Sportverein"
+   ],
+   "website": "http://www.sport-gesundheitspark.de/",
+   "phoneNumber": "+49 30 45083550",
+   "openingHours": {
+    "Donnerstag": "10:00–13:00",
+    "Freitag": "10:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "10:00–13:00, 14:00–17:00",
+    "Dienstag": "10:00–13:00",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjM4abLz-de02XKLI9sdP0jRHh6vxymvYy-9d93V52hW4KAhCIMooStTQB9p13rSGMiBsMsA0558U_dO7Xcb8d-yzWskhErqWxjRrALeAWJWC3cmUNiocJfNKCDBzM99Gs9lh0p",
+   "cid": "18343177775172997659",
+   "fid": "0x47a8522ccc28e60b:0xfe900f000d06d21b",
+   "placeId": "ChIJC-YozCxSqEcRG9IGDQAPkP4"
+  },
+  {
+   "position": 14,
+   "title": "Resonanz in Bewegung",
+   "address": "Berliner Allee 22, 13088 Berlin, Deutschland",
+   "latitude": 52.5477152,
+   "longitude": 13.4502135,
+   "rating": 5,
+   "ratingCount": 57,
+   "type": "Zentrum für Schmerztherapie",
+   "types": [
+    "Zentrum für Schmerztherapie"
+   ],
+   "website": "https://rib.berlin/",
+   "phoneNumber": "+49 172 6409690",
+   "openingHours": {
+    "Donnerstag": "10:00–22:00",
+    "Freitag": "10:00–22:00",
+    "Samstag": "10:00–22:00",
+    "Sonntag": "10:00–22:00",
+    "Montag": "10:00–22:00",
+    "Dienstag": "10:00–22:00",
+    "Mittwoch": "10:00–22:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh-rL-h00cxDr7v4-nlwL29-U7t08Dnpu2gcrSiTTk5mqua0LGQFu_W9PWLU8WC-dy3d3vSoktFc8Tnxvc_QzJ78k-X5YIpHtbQNuf2P2JZwSctL9mbmAuyaPd8_Zi3psmVQASvUg",
+   "cid": "13004723607081822045",
+   "fid": "0x47a84d4f769e6a7b:0xb47a0f37fa3fa75d",
+   "placeId": "ChIJe2qedk9NqEcRXac_-jcPerQ"
+  },
+  {
+   "position": 15,
+   "title": "Dr. med. Tarek Raslan",
+   "address": "Prinzenallee 90/6 Etage, 13357 Berlin, Deutschland",
+   "latitude": 52.5527326,
+   "longitude": 13.381563799999999,
+   "rating": 4.2,
+   "ratingCount": 239,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Arzt"
+   ],
+   "website": "http://www.arthropraxis-berlin.de/",
+   "phoneNumber": "+49 30 49915110",
+   "openingHours": {
+    "Donnerstag": "08:00–13:00, 15:00–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00, 15:00–18:00",
+    "Dienstag": "08:00–13:00, 15:00–18:00",
+    "Mittwoch": "08:00–12:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi0f2-sIdbRb_H9uvaUOxnZG4cq8F-FzlAdlUJfYQAJPrudCpLkaTbh3Je6YdIx_WOAZXmI9ln5hf_kux5U_M0bbCdS-2mgZ22arYg7sdQhwz36BdcsklvE2HJM6nHaND0dsTSSXXPQQZk",
+   "cid": "9811720879294260774",
+   "fid": "0x47a8522442314eb3:0x882a3c27ad9e2626",
+   "placeId": "ChIJs04xQiRSqEcRJiaerSc8Kog"
+  },
+  {
+   "position": 16,
+   "title": "Dr. med. Bernhard A. Strasser - Facharzt für Allgemeinmedizin",
+   "address": "Fichtelbergstraße 22, 12685 Berlin-Bezirk Marzahn-Hellersdorf, Deutschland",
+   "latitude": 52.536831,
+   "longitude": 13.553339699999999,
+   "rating": 4.2,
+   "ratingCount": 90,
+   "type": "Allgemeinmediziner",
+   "types": [
+    "Allgemeinmediziner"
+   ],
+   "website": "http://www.allgemeinarzt-marzahn.de/",
+   "phoneNumber": "+49 30 5453084",
+   "openingHours": {
+    "Donnerstag": "08:00–11:00, 15:00–19:00",
+    "Freitag": "08:00–12:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–11:00, 12:00–16:00",
+    "Dienstag": "08:00–12:00",
+    "Mittwoch": "09:00–12:00, 13:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJ_2MtqPpLqEcRHJH5bGBCS20/mid/%2Fg%2F1tj90krk?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d77537.36468071486!2d13.59!3d52.605!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WimhFYyKPifjY22FXPhp6RXGHMQ7IISiHStzQlSVxEtke1mHW8g1PIarbpKUidfRhatYu0Jf5AbpGBPziadxLH_Kuvh0o9Rff8tywaD4nx8dET2aY6l0z1m94xIRhl-rgJXSG789-z1sE8",
+   "cid": "7875461355300032796",
+   "fid": "0x47a84bfaa82d63ff:0x6d4b42606cf9911c",
+   "placeId": "ChIJ_2MtqPpLqEcRHJH5bGBCS20"
+  },
+  {
+   "position": 17,
+   "title": "ORTHOPÄDIE und UNFALLCHIRURGIE. Fr. Arzu Koch. [Privatsprechstunde n.V. Dr. med. Matthias Matthiessen*]",
+   "address": "Rathaus-Center Pankow, Breite Str. 20/AUFGANG B, 13187 Berlin, Deutschland",
+   "latitude": 52.570203899999996,
+   "longitude": 13.4040062,
+   "rating": 3.6,
+   "ratingCount": 39,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Akupunkteur",
+    "Chiropraktiker",
+    "Rheumatologe",
+    "Sportmediziner"
+   ],
+   "website": "https://www.orthopaediepankow.de/impressum/",
+   "phoneNumber": "+49 30 49913845",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–17:00",
+    "Dienstag": "08:30–15:00",
+    "Mittwoch": "08:30–14:30"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/orthopadie/berlin/arzu-koch-d8a5fdbf-3ea8-4294-96d6-bc660f99c1fd?pid=practice-274005&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYZ8Sxe0MsmsKCopN9NrMC_DH4gjD-9TG97PaH6RsEV7CIGxpXoAGosyTX9vJ_mVmpZRJCN_RV4aBjh7epydbJ-mmN4IrA%3D%3D",
+    "https://www.jameda.de/berlin/aerzte/orthopaeden/dr-matthias-matthiessen/uebersicht/80100006_1/?utm_medium=GMB_APPOINTMENT&utm_source=GMB_APPOINTMENT&utm_campaign=GMB_APPOINTMENT"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjJxSZjytbOeccjrH_zZnKDUDKrKQfytt4k2YeLyWcC3ZMVIt7VfqvrIpW8m3QdFEZUCKCKkSimIDK5vewLHficDZUwHLdmTwep06c1O6nJSv2lTeduk0Qle_BXg3Hv2xYC7QzRfA",
+   "cid": "4844212174680524370",
+   "fid": "0x47a8526bd0ce9f15:0x433a194ea0748652",
+   "placeId": "ChIJFZ_O0GtSqEcRUoZ0oE4ZOkM"
+  },
+  {
+   "position": 18,
+   "title": "Dr. med. Andreas Erben",
+   "address": "Schönstraße 9, 13086 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.5537984,
+   "longitude": 13.4511527,
+   "rating": 3.6,
+   "ratingCount": 52,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://www.praxis-dr-erben.de/",
+   "phoneNumber": "+49 30 960609480",
+   "openingHours": {
+    "Donnerstag": "09:00–12:00, 14:00–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–12:00, 14:00–18:00",
+    "Dienstag": "09:00–12:00, 14:00–18:00",
+    "Mittwoch": "08:00–13:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJjRPVh-lNqEcR4Iwawg8YywY/mid/%2Fg%2F1hc3wthyr?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d77537.36468071486!2d13.59!3d52.605!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPXddhHLKedDXJoqDm7o5yjpe9HMmmZqqzoNYhA4V0kgpu_yemHfsagj8f47aT9CoX6ubiqQmY0S6Z7yC9u72tR2N2Ocy_rNka0wCsaItTPh9oiXACTANQgrfl8nczffzyy5uW",
+   "cid": "489511440459926752",
+   "fid": "0x47a84de987d5138d:0x6cb180fc21a8ce0",
+   "placeId": "ChIJjRPVh-lNqEcR4Iwawg8YywY"
+  },
+  {
+   "position": 19,
+   "title": "Herr Dr. med. Gunter Frenzel",
+   "address": "Esplanade 15, 13187 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.5574745,
+   "longitude": 13.410591199999999,
+   "rating": 3.5,
+   "ratingCount": 60,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://www.knie-arzt.com/vita",
+   "phoneNumber": "+49 30 4466790",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/orthopadie/berlin/gunter-frenzel-berlin?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjlgPt3o4uamQPutBGG9Q0k8PVmdTcr2vX9wACfjS_1Q8KkjIlUDLiLcA6NYQ8jx6TWEebZvzBBwAOVDPwCLK78gig3Bht53FYptT-jm_VSxcTOqgYUUwrrKQ06Yg2la4mKrD8",
+   "cid": "5745792434296346482",
+   "fid": "0x47a8520e1648e77d:0x4fbd27c6c75c5772",
+   "placeId": "ChIJfedIFg5SqEcRcldcx8YnvU8"
+  },
+  {
+   "position": 20,
+   "title": "Orthopädie Pankow",
+   "address": "Neumannstraße 13, 13189 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.5609677,
+   "longitude": 13.4225481,
+   "rating": 4.4,
+   "ratingCount": 107,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Arztpraxis"
+   ],
+   "website": "https://orthopaedie-pankow.de/",
+   "phoneNumber": "+49 30 4770070",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://app.arzt-direkt.de/orthopaedie-pankow/booking"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgtU4GyxKmVBdYayab_yJWJXqXBfm4INrBYFhj0ExNdloGsrxdns5BSP7MeXG_N1qIkiCN6IjnOgFLNAP1T4fUuyYp9ni1R5ZpCq3UrsGTsiNR4_uTxZyLE_n_6vk3rVwwsheo",
+   "cid": "10515471708161350665",
+   "fid": "0x47a8520adfe3f4f9:0x91ee75ce22a09c09",
+   "placeId": "ChIJ-fTj3wpSqEcRCZygIs517pE"
+  }
+ ],
+ "credits": 3
+}

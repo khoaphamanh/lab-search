@@ -1,0 +1,77 @@
+{
+ "searchParameters": {
+  "q": "DEXA Körperfettmessung Zürich",
+  "gl": "ch",
+  "hl": "de",
+  "type": "search",
+  "page": 1,
+  "location": "Zurich, Switzerland",
+  "engine": "google"
+ },
+ "organic": [
+  {
+   "title": "Tests & Diagnostik - Zürich",
+   "link": "https://www.training-and-diagnostics.ch/angebote/tests-diagnostik.html",
+   "displayedLink": "https://www.training-and-diagnostics.ch › angebote › test...",
+   "snippet": "Die Ganzkörperbeurteilung mit DXA bietet eine einzigartige Möglichkeit zur nicht-invasiven Messung von mageren und fetten Gewebekomponenten, einschliesslich dem ...",
+   "position": 1
+  },
+  {
+   "title": "Körperscan Zürich · Fett & Muskeln messen | VAULT",
+   "link": "https://vaulttraining.ch/de/science-based-body-composition-scan/",
+   "displayedLink": "https://vaulttraining.ch › science-based-body-compositi...",
+   "snippet": "Körperzusammensetzung messen in Zürich-Enge: Fett, Muskeln und viszerales Fett, Zone für Zone. Ein Coach erklärt dir die Resultate am selben Tag.",
+   "position": 2
+  },
+  {
+   "title": "Körperfettmessung",
+   "link": "https://www.schulthess-klinik.ch/de/koerperfettmessung",
+   "displayedLink": "https://www.schulthess-klinik.ch › koerperfettmessung",
+   "snippet": "Messung der Körperzusammensetzung (Bioimpedanzanalyse) CHF 75.–. Exakte Bestimmung von Wasserhaushalt, Muskelmasse und Fettmasse.",
+   "position": 3
+  },
+  {
+   "title": "Osteodensitometrie (DEXA) - MRI Zürich",
+   "link": "https://www.mri-roentgen.ch/de/angebot/osteodensitometrie-dexa/",
+   "displayedLink": "https://www.mri-roentgen.ch › angebot › osteodensitom...",
+   "snippet": "Die Diagnose einer Osteoporose (Knochenschwund) oder deren Vorstufe (Osteopenie) erfolgt unter anderem durch eine Knochendichtemessung (Osteodensitometrie).",
+   "position": 4
+  },
+  {
+   "title": "Viszerales Fett verstehen: Mit DEXA-Scans Körperfett ...",
+   "link": "https://www.ayun.ch/de-ch/insights/understanding-visceral-fat-dexa-scan-and-body-fat",
+   "displayedLink": "https://www.ayun.ch › de-ch › insights › understanding...",
+   "snippet": "Die Messung erfasst nicht nur die Knochendichte zur Osteoporose-Früherkennung, sondern analysiert gleichzeitig die Verteilung von mageren Muskeln und dem ...",
+   "position": 5
+  },
+  {
+   "title": "Körperfettmessung",
+   "link": "https://www.sportclinic.ch/htm/353/en/Location/717/Seebahnstrasse/Seebahnstrasse.htm/de/735/Angebote/K%C3%B6rperfettmessung/K%C3%B6rperfettmessung-SportClinic-Z%C3%BCrich.htm?ID=19483",
+   "displayedLink": "https://www.sportclinic.ch › ... › Körperfettmessung",
+   "snippet": "Bei der Körperfettmessung wird der Anteil des körpereigenen Fettes im Verhältnis zur Gesamtmasse des Körpers bestimmt. · Standorte der SportClinic Zürich.",
+   "position": 6
+  },
+  {
+   "title": "Körperanalyse & Messung — Zürich West & Kloten",
+   "link": "https://halle41.ch/angebote/koerperanalyse",
+   "displayedLink": "https://halle41.ch › Angebote",
+   "snippet": "3D-Scan in Zürich. Der Styku-Scanner erstellt in 40 Sekunden ein 3D-Abbild und misst Umfang/Volumen von Brust, Taille, Hüfte, Schenkel, Wade und Bizeps.",
+   "position": 7
+  },
+  {
+   "title": "DEXA-Scan + ärztliche Beratung",
+   "link": "https://eatbyalex.com/de/products/body-composition-dexa-scan-consultation?srsltid=AY6E9636qAeGTwqY1hwmuX2WOVsHmQGaf3jlLKjHbkzDqt_b0oA6sHpO",
+   "displayedLink": "https://eatbyalex.com › products › body-composition-d...",
+   "snippet": "Dieses schnelle und nicht-invasive Präzisionsverfahren liefert exakte Messwerte zu Körperfett, Muskelmasse, Knochendichte, Ruheumsatz und Skelettmuskelmasse.",
+   "position": 8
+  },
+  {
+   "title": "Testing - FitExpert",
+   "link": "https://fitexpert.ch/de/testing/",
+   "displayedLink": "https://fitexpert.ch › testing",
+   "snippet": "Wir bestimmen die Knochen-, Fett- und Muskelmasse mit Bioimpedanz oder dem wissenschaftlichen Goldstandard: DEXA-Scan. ... Zürichbergstrasse 20, 8032 Zuerich ...",
+   "position": 9
+  }
+ ],
+ "credits": 1
+}

@@ -1,0 +1,72 @@
+{
+ "searchParameters": {
+  "q": "Direktlabor",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@48.13,16.485,12z",
+  "engine": "google"
+ },
+ "ll": "@48.1956145,16.3180344,15.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "IHR LABOR 1040 - Medizinisch-diagnostisches Laboratorium mit Mikrobiologie",
+   "address": "Operngasse 17/21, 1040 Wien, Österreich",
+   "latitude": 48.1980709,
+   "longitude": 16.366441299999998,
+   "rating": 4.1,
+   "ratingCount": 201,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://ihrlabor.at/",
+   "phoneNumber": "+43 1 5875387",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WieyTl48AvRP22oE-HS0TkcPToJ9uYnrSn_y_GGD6qbTJGNlvx0yzQvxKA7frHQCjz66J-zgkqcSMSamv8eXC0o9cCzFuYRdp1g3C8EWEj5rOYJPOeyret89TrHG0Z7t_Ev4cP1",
+   "cid": "15550215270724125804",
+   "fid": "0x476d0783942d49ff:0xd7cd7666705dc46c",
+   "placeId": "ChIJ_0ktlIMHbUcRbMRdcGZ2zdc"
+  },
+  {
+   "position": 2,
+   "title": "IHR LABOR 1140 - Medizinisch-diagnostisches Laboratorium mit Mikrobiologie",
+   "address": "Linzer Str. 73, 1140 Wien, Österreich",
+   "latitude": 48.1931618,
+   "longitude": 16.3108271,
+   "rating": 4.8,
+   "ratingCount": 267,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://ihrlabor.at/",
+   "phoneNumber": "+43 1 9826464",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgq6g7oApV-EFSpLokbDq9E4dNThc0dRgXX3w1N7uIuOMZwBaEPAC9TvLahZ9RvKOz3pSm8bgCYD8Ogf18UlJqqR9IBSNoS6idMn0SCXNWs1I47HYTJkKNKdxnpPTHCORdXem8C8w",
+   "cid": "8012866509797624001",
+   "fid": "0x476da7fde4d67089:0x6f336ba2fd1c88c1",
+   "placeId": "ChIJiXDW5P2nbUcRwYgc_aJrM28"
+  }
+ ],
+ "credits": 3
+}

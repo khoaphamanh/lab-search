@@ -1,0 +1,76 @@
+{
+ "searchParameters": {
+  "q": "Blutuntersuchung ohne Überweisung",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.605,13.59,12z",
+  "engine": "google"
+ },
+ "ll": "@52.5545153,13.3786275,15.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "MVZ Laboratoriumsmedizin Berlin – Privatdozent Dr. med. Olav A. Gressner | Dres. med. Wisplinghoff und Kollegen",
+   "address": "Ostseestraße 111, 10409 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.5461083,
+   "longitude": 13.4438441,
+   "rating": 4.7,
+   "ratingCount": 112,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.wisplinghoff.de/das-labor/standort-berlin-mpu",
+   "phoneNumber": "+49 30 400064863",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–15:00",
+    "Dienstag": "08:00–15:00",
+    "Mittwoch": "08:00–15:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi-bISpxgvWp0_eT0Ad0GaGdLOd_e2HclfzYhuMtA92msRDgqL6f_QWVk4mV8m43xTJLVbp28tuuCqzvSBaV7jK47gBy3EBf4pcP0xtB38Qk1y6QQaRZq-6BFUWmS9HpXAO9H7_GmQviEhk",
+   "cid": "5581977750000293278",
+   "fid": "0x47a84de68e09da0b:0x4d772b3064e6d59e",
+   "placeId": "ChIJC9oJjuZNqEcRntXmZDArd00"
+  },
+  {
+   "position": 2,
+   "title": "MDI Limbach Berlin GmbH",
+   "address": "Aroser Allee 68, 13407 Berlin-Bezirk Reinickendorf, Deutschland",
+   "latitude": 52.562925899999996,
+   "longitude": 13.354610399999999,
+   "rating": 4.2,
+   "ratingCount": 179,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.mdi-limbach-berlin.de/",
+   "phoneNumber": "+49 30 4433640",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–15:30",
+    "Dienstag": "08:00–15:30",
+    "Mittwoch": "08:00–15:30"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/labor/berlin/testzentrum-limbach-berlin?pid=practice-142896&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYakAYrwerXGMANu-P4gPd_i-AfM7oSWzXb2070F6urMdQBb-mkVBzgTWGaV3OVZRwmMinoXVRc97exv6Kred0WSrAooyw%3D%3D",
+    "https://www.mdi-limbach-berlin.de/metanavigation/kontakt/oeffnungszeiten/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi2_TrialZPvx1KuAvUi5yvhYZSvONIXdVQWTXEI-ytSFZb1Wye7YwEsPYgNdt7L_gOy3E0dbJhJeSOTcBuHdfopVQtlbpc0U8la5sGLn_PiD9U41As_5HISBt57ki6l5_08Rfy_w",
+   "cid": "16484255063400992226",
+   "fid": "0x416523989bed831d:0xe4c3d6a490f34de2",
+   "placeId": "ChIJHYPtm5gjZUER4k3zkKTWw-Q"
+  }
+ ],
+ "credits": 3
+}

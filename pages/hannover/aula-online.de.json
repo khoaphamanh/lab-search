@@ -1,0 +1,8 @@
+{
+ "site": "aula-online.de",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "http://aula-online.de/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aula-online.de'. (_ssl.c:1035)>"
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "searchParameters": {
+  "q": "Sportmedizin",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.75,13.0975,12z",
+  "engine": "google"
+ },
+ "ll": "@47.7497458,13.0974969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Institut f Sportmedizin d Landes Salzburg",
+   "address": "Lindhofstraße 20, 5020 Salzburg, Österreich",
+   "latitude": 47.804579999999994,
+   "longitude": 13.03126,
+   "rating": 4.8,
+   "ratingCount": 8,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik",
+    "Krankenhaus"
+   ],
+   "website": "https://salk.at/",
+   "phoneNumber": "+43 57 2552 3200",
+   "openingHours": {
+    "Donnerstag": "07:30–16:00",
+    "Freitag": "07:30–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–16:00",
+    "Dienstag": "07:30–16:00",
+    "Mittwoch": "07:30–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WinJNDJZ5tvKPpxTmOTEQN1jbHaJK1PcXx4N7YuuVcQ_6BvC1HOykaY2keGchqabTG_W6IU6M8FwRWaA1uVVIFlgtSW8EGEUjio7RS4-o_ZhaiZO_DJXcvH_ahgvY8C0MrKwNRw",
+   "cid": "5793035356411903544",
+   "fid": "0x4776906e75a9dbb5:0x5064fef6be35be38",
+   "placeId": "ChIJtdupdW6QdkcROL41vvb-ZFA"
+  },
+  {
+   "position": 2,
+   "title": "Sportmed-Plus Praxisgemeinschaft Salzburg",
+   "address": "Alpenstraße 95-97, 5020 Salzburg, Österreich",
+   "latitude": 47.775972499999995,
+   "longitude": 13.06949,
+   "rating": 4.7,
+   "ratingCount": 25,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Arzt",
+    "Handchirurg",
+    "Ergotherapeut",
+    "Orthopäde",
+    "Physiotherapeut",
+    "Chirurg"
+   ],
+   "website": "http://sportmed-plus.com/",
+   "phoneNumber": "+43 662 262010",
+   "openingHours": {
+    "Donnerstag": "09:00–18:30",
+    "Freitag": "09:00–18:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–18:30",
+    "Dienstag": "09:00–18:30",
+    "Mittwoch": "09:00–18:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiRn4FbFPjmvze_wdlWdcaX4CB5KCN3WDrFGzI_hXVnd6d-v9pgLc_-Cwod6air4tDNTO1SD9eJcgJ-EDhOhULK0D8-DLTu4tnUoMmnWJqpFXy03a6moFOnyKw_aSyo1FCDhqNeeQ",
+   "cid": "555568260556200792",
+   "fid": "0x477690de985f58c3:0x7b5c663b2ef1b58",
+   "placeId": "ChIJw1hfmN6QdkcRWBvvsmPGtQc"
+  },
+  {
+   "position": 3,
+   "title": "Sportmedizin Salzburg",
+   "address": "Franz-Josef-Straße 21, 5020 Salzburg, Österreich",
+   "latitude": 47.8072185,
+   "longitude": 13.047020799999999,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Kardiologe",
+    "Ärztehaus"
+   ],
+   "phoneNumber": "+43 662 908245",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj0AP9uOcicDbY2od-gbxHqE3qhLiZ_ppRkS1UJQfIUFFdtyFZ46BkOYez5gtsLXVhs2n77pKYTznJczP2Kv-RICJT2J_qpJsH-5q5oUiropInJEE9hr4V89SIVlVC24aEsbP5rNw",
+   "cid": "11801993964256801707",
+   "fid": "0x4776907c66079195:0xa3c91afb18d4b3ab",
+   "placeId": "ChIJlZEHZnyQdkcRq7PUGPsayaM"
+  },
+  {
+   "position": 4,
+   "title": "Sportmedizin Berchtesgadener Land",
+   "address": "Liebigstraße 2, 83435 Bad Reichenhall, Deutschland",
+   "latitude": 47.7259922,
+   "longitude": 12.877137999999999,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner"
+   ],
+   "website": "https://www.sportmedizin-bgl.de/",
+   "phoneNumber": "+49 8651 965020",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgsRIlQJ3ibSOkHfQyZh1Y35jnUqMKngsvSE8ov5CO3hcgSJJonoZL9VlPuoX8ycLVAlbJ0_2m2ZOtpXD4AvP5vDJY9JvdWEqrn9xCdh0-nmRCwP9xE_aMS8WrW4IRKRv_YAkBRMFOd2VJe",
+   "cid": "2204245690871422903",
+   "fid": "0x8ba2ed49a0e93545:0x1e970dc6fa139fb7",
+   "placeId": "ChIJRTXpoEntoosRt58T-sYNlx4"
+  },
+  {
+   "position": 5,
+   "title": "Dr. med. Clemens von Zerssen - Orthopädie und Spezielle Unfallchirurgie | healthlab Salzburg",
+   "address": "Alpenstraße 99, 5020 Salzburg, Österreich",
+   "latitude": 47.775351699999995,
+   "longitude": 13.069974,
+   "rating": 5,
+   "ratingCount": 6,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://www.ortho-zerssen.at/?fokus=fuss",
+   "phoneNumber": "+43 676 4117901",
+   "openingHours": {
+    "Donnerstag": "08:00–19:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.appointmed.com/booking/2387219-healthlab/user/2394843-dr-med-clemens-von-zerssen"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjx9n7SQrqoVoS6cI6jcwcsG0wEnSAm-7ooJaskgBRYhim-17Q1NO6YXYNKHGvOQH2noXgQTZwybNPyogEJnHTwRrRWTa7G1zS-B7GJ3sohfZSVxx5hZ1Bgx2i5xT3MdaYlCphm",
+   "cid": "16402897106160350448",
+   "fid": "0x47769162f7a02157:0xe3a2cc0303f874f0",
+   "placeId": "ChIJVyGg92KRdkcR8HT4AwPMouM"
+  },
+  {
+   "position": 6,
+   "title": "Dr. Thomas Sinnißbichler, MAS, IGIA Ambulanz für Sportmedizin",
+   "address": "Aigner Str. 29, 5026 Salzburg, Österreich",
+   "latitude": 47.7939085,
+   "longitude": 13.0723863,
+   "rating": 4.6,
+   "ratingCount": 54,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner"
+   ],
+   "website": "http://www.drsinnissbichler.at/",
+   "phoneNumber": "+43 664 3370808",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "16:00–19:00",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WheweEoyw45poaMe5DX2Cr8k0T7wLKi4pk9ik6LJe2qI5XiMZifZ2KrJzPSN4Yb5im55iWSWhU8YJ_iGePWm52J5oq6LbljQodL1WpYRoX4McRZKbBq5Fw_Cd1gFkbBTj9u3vpZnVsYvNcs",
+   "cid": "12125472001261117123",
+   "fid": "0x47769e2d51ec824f:0xa846548aa91d1ec3",
+   "placeId": "ChIJT4LsUS2edkcRwx4dqYpURqg"
+  },
+  {
+   "position": 7,
+   "title": "Priv.-Doz. DDr. Fabian Plachel - Orthopädie und Sportmedizin I healthlab Salzburg",
+   "address": "Alpenstraße 99, 5020 Salzburg, Österreich",
+   "latitude": 47.775351699999995,
+   "longitude": 13.069974,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://www.healthlab.at/",
+   "phoneNumber": "+43 662 422960",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "13:00–19:00",
+    "Mittwoch": "13:00–19:00"
+   },
+   "bookingLinks": [
+    "https://www.appointmed.com/booking/2387219-healthlab"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhOodjwVSggzggxa7gGeHzXdVnqHAyvVGGZpDKpODcvCej7wDZGXgtDs6BrN6wvGHPgxk3xVL943idMZZoYlP9gp9pfQgJ7EfkzZxEj_Oct1cAM2PCKFZ10LgGtlLAOCskWMHyB",
+   "cid": "10783616059119873233",
+   "fid": "0x477691ca836740a9:0x95a719abf609acd1",
+   "placeId": "ChIJqUBng8qRdkcR0awJ9qsZp5U"
+  },
+  {
+   "position": 8,
+   "title": "Praxis Dr. Marion Reinitzhuber - Physikalische Medizin, Osteopathie & Akupunktur",
+   "address": "Hellbrunner Str. 11A, 5020 Salzburg, Österreich",
+   "latitude": 47.7953669,
+   "longitude": 13.057988199999999,
+   "rating": 4.6,
+   "ratingCount": 29,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Akupunkteur",
+    "Osteopath",
+    "Arzt für Schmerztherapie",
+    "Sportmediziner",
+    "Yogalehrer"
+   ],
+   "website": "https://www.praxis-reinitzhuber.at/",
+   "phoneNumber": "+43 662 841841",
+   "openingHours": {
+    "Donnerstag": "07:30–19:00",
+    "Freitag": "07:30–13:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–19:00",
+    "Dienstag": "07:30–19:00",
+    "Mittwoch": "07:30–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj3_enmtF0MdP5a-B83Mc_TXagKlvXOnaNAwLNF5nVSpzTlSlxu5og_onDAxLRp_Tv_yI_uabVUCKu3qozKBSOdB2Rhu_nmZW3jwraujAkDDb_7r6Oh7ze8K5bKPidNQkZ7zUdlOzs67HD8",
+   "cid": "6428481641031140257",
+   "fid": "0x47764d9cee1a8cf1:0x59368dfe32c803a1",
+   "placeId": "ChIJ8Ywa7pxNdkcRoQPIMv6NNlk"
+  },
+  {
+   "position": 9,
+   "title": "Sports &Therapie bei HP Thomas Wenzl",
+   "address": "Andreas-Hofer-Straße 21, 5020 Salzburg, Österreich",
+   "latitude": 47.8214407,
+   "longitude": 13.0436771,
+   "rating": 5,
+   "ratingCount": 251,
+   "type": "Masseur",
+   "types": [
+    "Masseur"
+   ],
+   "website": "http://www.thomaswenzl.at/",
+   "phoneNumber": "+43 664 1418498",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WircZQrd9mNNTFLm0T_ugbu3UWBA6i-0KEF6sakD-DaR6OgTFJqqyWE0QwPrzDENMQj_TrNRwPN6l6ISAlj6TSlsubnSGp9DGhR31pSnTe0rk6cqwwq5MbGAdvanz3Y6KGzjQk",
+   "cid": "6169539879470201704",
+   "fid": "0x47769a9b19e7eba3:0x559e9bd52f6d7b68",
+   "placeId": "ChIJo-vnGZuadkcRaHttL9WbnlU"
+  },
+  {
+   "position": 10,
+   "title": "Universitäts und Landessportzentrum Salzburg/Rif",
+   "address": "Hartmannweg 4/6, 5400 Hallein, Österreich",
+   "latitude": 47.721672,
+   "longitude": 13.070825,
+   "rating": 4.7,
+   "ratingCount": 440,
+   "type": "Sportplatz",
+   "types": [
+    "Sportplatz"
+   ],
+   "website": "https://www.ulsz-rif.at/",
+   "phoneNumber": "+43 6245 87035",
+   "openingHours": {
+    "Donnerstag": "07:00–22:00",
+    "Freitag": "07:00–22:00",
+    "Samstag": "07:00–22:00",
+    "Sonntag": "07:00–22:00",
+    "Montag": "07:00–22:00",
+    "Dienstag": "07:00–22:00",
+    "Mittwoch": "07:00–22:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjGHQEYciD0rpAT2S7CwpDP2HvR3tWcwkSNmTLoRosCNZvdtKQmGH9K1Ul45WMDosoxXcdkepTLB_Aw3GUq9eIHRmcVSPfHzXzqjVPu5PHk-Ffz9_APUJ4Ml72wkQ5E_6T5H_65",
+   "cid": "6569812883700200628",
+   "fid": "0x4776940882d342b3:0x5b2caa0265bc34b4",
+   "placeId": "ChIJs0LTggiUdkcRtDS8ZQKqLFs"
+  },
+  {
+   "position": 11,
+   "title": "ORTHOCHECK – Orthopädie & Unfallchirurgie in Salzburg – Dozent Dr. M. Moursy",
+   "address": "Auerspergstraße 2, 5020 Salzburg, Österreich",
+   "latitude": 47.8066592,
+   "longitude": 13.040190599999999,
+   "rating": 5,
+   "ratingCount": 93,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Chirurg",
+    "Chirurgische Klinik"
+   ],
+   "website": "https://www.orthopaede-salzburg.com/",
+   "phoneNumber": "+43 660 1111670",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:30–16:00",
+    "Dienstag": "14:00–19:00",
+    "Mittwoch": "08:00–12:00"
+   },
+   "bookingLinks": [
+    "https://www.orthopaede-salzburg.com/kontakt/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjqIbnr-qBnWBMsgFk9qzI-o2RLhaG1Lfoxmo1PRAkk64_PPhxWDVxaZ5UGsGZ7WfgOz5OnVAj2pjeFyha021nSFd9lLmOcZg8HbqVmFKL4F0ppEaLaN80vWe5u5RoRTGqUH53SOA",
+   "cid": "5755074969081863130",
+   "fid": "0x477691be581e0fc9:0x4fde223153dddbda",
+   "placeId": "ChIJyQ8eWL6RdkcR2tvdUzEi3k8"
+  },
+  {
+   "position": 12,
+   "title": "Dr. med. univ. Christian Lang",
+   "address": "Schallmooser Hauptstraße 51/3. Stock, 5020 Salzburg, Österreich",
+   "latitude": 47.8070831,
+   "longitude": 13.0560802,
+   "rating": 5,
+   "ratingCount": 60,
+   "type": "Chirurgische Klinik",
+   "types": [
+    "Chirurgische Klinik",
+    "Orthopäde"
+   ],
+   "website": "https://www.christian-lang.at/",
+   "phoneNumber": "+43 662 231039",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgUr5vUMxp-W5vibe49Q-PyyDlg20lGJ4bnHm9fToEhSuyW7zHjEMRiHcCgtKUCOLdK0E4VsglFc8rCF-0l64qL4nI3r-NAuL8nfOAi5TL8qYy-IVbRgiyd_T6C197YZCwD87GrNZppoBeC",
+   "cid": "4061129235453930317",
+   "fid": "0x47769086de82a5d3:0x385c0785da2f6b4d",
+   "placeId": "ChIJ06WC3oaQdkcRTWsv2oUHXDg"
+  },
+  {
+   "position": 13,
+   "title": "Dr. Förster Holger",
+   "address": "Innsbrucker Bundesstraße 75, 5020 Salzburg, Österreich",
+   "latitude": 47.8002913,
+   "longitude": 13.0125914,
+   "rating": 3.8,
+   "ratingCount": 79,
+   "type": "Kinderarzt",
+   "types": [
+    "Kinderarzt"
+   ],
+   "website": "https://www.dr-foerster.at/",
+   "phoneNumber": "+43 662 434560",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 16:00–18:00",
+    "Dienstag": "08:00–12:00",
+    "Mittwoch": "08:00–12:00, 16:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhAWtixbcep7B1H-I00fPSNPljOxYMh1KtIS0TtER0WVigSsIQdaqVY0ln4PGLSTqpUOEA6Tpuxz3SWMx30JiiupjHHDN5OjQa9I7H624H33Mz2pkpIqfh11hyoIfKq6PmLAWrNYo2qMws",
+   "cid": "10717707500882285329",
+   "fid": "0x47769003a8d5efcd:0x94bcf22feca0d311",
+   "placeId": "ChIJze_VqAOQdkcREdOg7C_yvJQ"
+  },
+  {
+   "position": 14,
+   "title": "Ordination Dr. Gundobert Korn Orthopädie & Unfallchirurgie",
+   "address": "Alpenstraße 99, 5020 Salzburg, Österreich",
+   "latitude": 47.713251799999995,
+   "longitude": 13.3457683,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://ortho-korn.at/",
+   "phoneNumber": "+43 699 17375676",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "13:30–16:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh8Y6VpSBazYLeV04HINDsTGNqPAgnsxQsUTKc7xe0-eBNLErVB0s3irRdcEKyA1SszcT4PObR3pH4K_B3nHTARPGdqFOxQpKJVfLjI7I_OdPy673IWi_Ml3mFtnrQ6qRW2FRoXmE2Z6wFE",
+   "cid": "11387382447318555412",
+   "fid": "0x611d46d3b821fb2b:0x9e081c00bdf0db14",
+   "placeId": "ChIJK_shuNNGHWERFNvwvQAcCJ4"
+  },
+  {
+   "position": 15,
+   "title": "Sportzentrum Rif",
+   "address": "Hartmannweg 4/6, 5400 Hallein, Österreich",
+   "latitude": 47.7210725,
+   "longitude": 13.0700849,
+   "rating": 4.7,
+   "ratingCount": 356,
+   "type": "Sportplatz",
+   "types": [
+    "Sportplatz",
+    "Sportstadion"
+   ],
+   "website": "http://www.sportzentrumrif.at/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=7078431042201383801",
+   "phoneNumber": "+43 6245 87035",
+   "openingHours": {
+    "Donnerstag": "07:00–22:00",
+    "Freitag": "07:00–22:00",
+    "Samstag": "07:00–22:00",
+    "Sonntag": "07:00–20:30",
+    "Montag": "07:00–22:00",
+    "Dienstag": "07:00–22:00",
+    "Mittwoch": "07:00–22:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg21nmOQnDFZhTbdHqnQBHurgFO_pbxLnkfV2Olm7yOxR6t9udcn4100k2KSo56ACNz1l5JSq5fMBwHCUC8gDRooHFQdIBccWHnYvv7PRX7FhQii6dHutAgvx3k458O6Khv52rYDA",
+   "cid": "862475923791054316",
+   "fid": "0x4776940882d342b3:0xbf8214878e485ec",
+   "placeId": "ChIJs0LTggiUdkcR7IXkeEgh-As"
+  },
+  {
+   "position": 16,
+   "title": "Med & Safe Consult",
+   "address": "Sparkassenstraße 6/13, 5020 Salzburg, Österreich",
+   "latitude": 47.810894399999995,
+   "longitude": 13.0285128,
+   "rating": 5,
+   "ratingCount": 2,
+   "type": "Gesundheit und Sicherheit am Arbeitsplatz",
+   "types": [
+    "Gesundheit und Sicherheit am Arbeitsplatz"
+   ],
+   "website": "https://www.med-safe-consult.com/",
+   "phoneNumber": "+43 699 13266076",
+   "openingHours": {
+    "Donnerstag": "09:00–19:00",
+    "Freitag": "09:00–19:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–19:00",
+    "Dienstag": "09:00–19:00",
+    "Mittwoch": "09:00–19:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bCKqPYAzYqZp6vxWDK5-Zg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=105.32777&pitch=0&thumbfov=100",
+   "cid": "17428979531114158226",
+   "fid": "0x4776915c30fc57e1:0xf1e02c8a759d1892",
+   "placeId": "ChIJ4Vf8MFyRdkcRkhiddYos4PE"
+  },
+  {
+   "position": 17,
+   "title": "Mick Med GmbH Medizin- & Sportprodukte",
+   "address": "Hammerauer Str. 52, 5020 Salzburg, Österreich",
+   "latitude": 47.7617518,
+   "longitude": 13.0070479,
+   "type": "Gesundheitsberater",
+   "types": [
+    "Gesundheitsberater"
+   ],
+   "website": "https://www.mick-med.at/",
+   "phoneNumber": "+43 660 6372767",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh662vOWbQJ3dFaXHSmKXER5R5K3Ybvg7wOfiFzwaGRIwmScMkLPIvXa6Nlw4-QTgXXlMYikAZYhiHNLo3qNcowLx4ZK1xReh31oyUM1HxUNZvGk0UWX39NwF32FuxnAg2JHE0GnA",
+   "cid": "7178525138607215018",
+   "fid": "0x47769189186bb5e5:0x639f3e9481e511aa",
+   "placeId": "ChIJ5bVrGImRdkcRqhHlgZQ-n2M"
+  }
+ ],
+ "credits": 3
+}

@@ -1,0 +1,655 @@
+{
+ "searchParameters": {
+  "q": "Radiologie",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.51,13.38,12z",
+  "engine": "google"
+ },
+ "ll": "@52.5097534,13.3799972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Evidia MVZ Radiologie am Rosa-Luxemburg-Platz",
+   "address": "Torstraße 35, 10119 Berlin, Deutschland",
+   "latitude": 52.528361399999994,
+   "longitude": 13.412456299999999,
+   "rating": 3.5,
+   "ratingCount": 400,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Diagnose-Center",
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://evidia.de/standorte/diagnostikum-berlin-mitte",
+   "phoneNumber": "+49 30 666660",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJdx2_oR1OqEcR0a8N9_RT57s/mid/%2Fg%2F1th6cw9l?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DRadiologie%26pb%3D!4m9!1m3!1d77705.44031645177!2d13.38!3d52.51!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgYWn0wUyie5EjAXubJ3H_JPQhwoXEZ4Uo_5-7Ry8f8TAMRFlaVLbYKdbQuv9tSwbDT75HpBTywu-zjsIjCoPVctlsXV6MEdlUkRCSI4SDafFX2me2RGL5IwKpJOgx1O3CEjNLEOzYgGlo",
+   "cid": "13539883116294680529",
+   "fid": "0x47a84e1da1bf1d77:0xbbe753f4f70dafd1",
+   "placeId": "ChIJdx2_oR1OqEcR0a8N9_RT57s"
+  },
+  {
+   "position": 2,
+   "title": "MVZ Radiologie Tempelhof GMBH",
+   "address": "Mariendorfer Damm 26, 12109 Berlin-Bezirk Tempelhof-Schöneberg, Deutschland",
+   "latitude": 52.4506911,
+   "longitude": 13.3845215,
+   "rating": 3.6,
+   "ratingCount": 248,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.diagnostik-berlin.de/",
+   "phoneNumber": "+49 30 705500900",
+   "openingHours": {
+    "Donnerstag": "09:00–18:00",
+    "Freitag": "09:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "09:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/berlin/evidia-mvz-radiologie-tempelhof?pid=practice-771094&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYrEfJ-Zoipc3KDGkcWrqi8iNUk2XgSP31QfR-AYwRXeljGRO2v3hs3fIXzY0ERLDgeJZeND4Xfyg_qz6X6Oxz1GmDt8Q%3D%3D"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whqz0m7AO7z77USRPXQMa250lJMBPm0cRp_CkTHijllxBsGi6nO6Ggz4u1lT7lMeaGzpRw5WXutq3I4EPVx30se-EIcCUd2THqQTHuiu7TIgYpwyvI669DSq176u61lcoYSXF_pog",
+   "cid": "14490548614683838954",
+   "fid": "0x47a84550fa3b3cab:0xc918c530dac249ea",
+   "placeId": "ChIJqzw7-lBFqEcR6knC2jDFGMk"
+  },
+  {
+   "position": 3,
+   "title": "MVZ an der Evangelischen Elisabeth Klinik",
+   "address": "Lützowstraße 24, 10785 Berlin, Deutschland",
+   "latitude": 52.5039028,
+   "longitude": 13.364210499999999,
+   "rating": 4.5,
+   "ratingCount": 296,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Diagnose-Center",
+    "Sanitätshaus",
+    "Röntgenlabor"
+   ],
+   "website": "https://www.johannesstift-diakonie.de/medizinische-versorgung/mvz-an-der-evangelischen-elisabeth-klinik/",
+   "phoneNumber": "+49 30 2506240",
+   "openingHours": {
+    "Donnerstag": "08:00–20:00",
+    "Freitag": "08:00–20:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–20:00",
+    "Dienstag": "08:00–20:00",
+    "Mittwoch": "08:00–20:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJ07khjQpRqEcRbDQLNBCE_Eo/mid/%2Fg%2F11jn_ss98q?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DRadiologie%26pb%3D!4m9!1m3!1d77705.44031645177!2d13.38!3d52.51!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WicTzd5eBtYnmt2jL5xHiU7gNFGDVwhiGaxBJRkTkekILBgptcEv03qNhj9_oJf210zHz0ZWEJJ0borMK_OMw0f4jE5r5p4PQhjaQsMsLd4SwMzJeVjHlJetoVO5ChYsEFAZhF1Bw",
+   "cid": "5403338858065245292",
+   "fid": "0x47a8510a8d21b9d3:0x4afc8410340b346c",
+   "placeId": "ChIJ07khjQpRqEcRbDQLNBCE_Eo"
+  },
+  {
+   "position": 4,
+   "title": "MVZ Radiologie Kapweg",
+   "address": "Kapweg 3, 13405 Berlin, Deutschland",
+   "latitude": 52.5622216,
+   "longitude": 13.3297537,
+   "rating": 4.7,
+   "ratingCount": 193,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Mammographie-Service",
+    "Kernspintomografiezentrum"
+   ],
+   "website": "https://radiologie-kapweg.de/",
+   "phoneNumber": "+49 30 4548820",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "06:30–19:30",
+    "Dienstag": "06:30–19:30",
+    "Mittwoch": "06:30–19:30"
+   },
+   "bookingLinks": [
+    "https://www.radiologie-kapweg.de/Termin-buchen"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgelzXG8Dqj3Rr1uiCt3SypDi1kqvyu1TGHig7bu-fSCYHOubmXxf_oRqid9t4Bk0oc8WadMMvL1fDv9wfLpEHk_1ONqNP6WsmXacHa04AHM2EYKmMPheaL8tNQqkZwX1dhWrlBO35ezF0",
+   "cid": "6509130197729635353",
+   "fid": "0x47a853e61bc52fbf:0x5a55136d90716c19",
+   "placeId": "ChIJvy_FG-ZTqEcRGWxxkG0TVVo"
+  },
+  {
+   "position": 5,
+   "title": "Evidia MVZ Radiologie am Europa Center",
+   "address": "Nürnberger Str. 67, 10787 Berlin-Bezirk Tempelhof-Schöneberg, Deutschland",
+   "latitude": 52.504343999999996,
+   "longitude": 13.340916,
+   "rating": 3.5,
+   "ratingCount": 275,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://evidia.de/standorte/radiologie-europacenter-berlin",
+   "phoneNumber": "+49 30 2149810",
+   "openingHours": {
+    "Donnerstag": "08:00–19:00",
+    "Freitag": "08:00–15:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–14:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJMTnk_lRQqEcRJlypDNjHw_g/mid/%2Fg%2F1tvw3zcs?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DRadiologie%26pb%3D!4m9!1m3!1d77705.44031645177!2d13.38!3d52.51!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh15gN7cu-Kz9HcNZlz-PnaY-Fibo49MBsjg5TNedsMXnSVUrFXbk8fS9Sg9ooJ-4KAxBRrGkf6d-08pvIHUjt2fqNe25HlpVfm7f1WWRdq8whXGOVwvi1f3t2A1R8d2TGSTGvW",
+   "cid": "17925390672603995174",
+   "fid": "0x47a85054fee43931:0xf8c3c7d80ca95c26",
+   "placeId": "ChIJMTnk_lRQqEcRJlypDNjHw_g"
+  },
+  {
+   "position": 6,
+   "title": "Radiologie am Kurfürstendamm 37",
+   "address": "Kurfürstendamm 37, 10719 Berlin, Deutschland",
+   "latitude": 52.5023664,
+   "longitude": 13.322879799999999,
+   "rating": 3.6,
+   "ratingCount": 217,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arztpraxis"
+   ],
+   "website": "https://radiologie-kudamm.de/",
+   "phoneNumber": "+49 30 8892050",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://termine.radiologie-kudamm.de/portal/planer.html"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjlxh6bFJAG2V4HgBs3xDEgKf8TT0qPLL_rtrvdpo3xg81_M5igylwFgfkFkIvgvWAq3oBElgl37o0YHvdcodJA7oE5DgrXc_VK3viMUbG2iVmahK0beRXgqT7A-CLNfuwec5_7Bw",
+   "cid": "15218586799194127624",
+   "fid": "0x47a850fb6b619ad1:0xd333480ff56a3d08",
+   "placeId": "ChIJ0Zpha_tQqEcRCD1q9Q9IM9M"
+  },
+  {
+   "position": 7,
+   "title": "Die Radionauten - Praxis für Radiologie - Dr. Konstanze Schütze",
+   "address": "Allee der Kosmonauten 47, 12681 Berlin-Bezirk Marzahn-Hellersdorf, Deutschland",
+   "latitude": 52.526224199999994,
+   "longitude": 13.533998899999998,
+   "rating": 4.6,
+   "ratingCount": 190,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arztpraxis"
+   ],
+   "website": "https://dieradionauten.de/",
+   "phoneNumber": "+49 30 5429111",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjFsEllIk2M6uKpw58ELlowtd95uMQH5doJdrZEMStP84hZGN6kzlBP0tVMfXODLDBDhnOjvG4ZEYpdjbxXrjaJ6Yv_hqgZUaVOxob15OWs5saLV_aZr-RfeIdwbFJeu_cHgAcaiA",
+   "cid": "8992739881849871459",
+   "fid": "0x47a8495525aeb9c3:0x7ccca146e7265c63",
+   "placeId": "ChIJw7muJVVJqEcRY1wm50ahzHw"
+  },
+  {
+   "position": 8,
+   "title": "MVZ Radiologie Wilmersdorf",
+   "address": "Mainzer Str. 15, 10715 Berlin-Bezirk Charlottenburg-Wilmersdorf, Deutschland",
+   "latitude": 52.4797083,
+   "longitude": 13.3273238,
+   "rating": 3.8,
+   "ratingCount": 66,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologie-wilmersdorf.de/",
+   "phoneNumber": "+49 30 8200830",
+   "openingHours": {
+    "Donnerstag": "08:30–17:30",
+    "Freitag": "08:30–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–17:30",
+    "Dienstag": "08:30–17:30",
+    "Mittwoch": "08:30–17:30"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjudfQa7lFhC8FvEpYSqpzd5hLMKZzxsmP3gnSwqlMcSbJwluKJqEHo3T_yutt_rE-al-EmKBFN0knuB-rJfU63gZxOkWfqKQPzTcv8EaJPeiByMwWzsWCdIlNbYtALgPV_7ll6",
+   "cid": "5666431051123122417",
+   "fid": "0x47a85062467c6a65:0x4ea33504da6fe0f1",
+   "placeId": "ChIJZWp8RmJQqEcR8eBv2gQ1o04"
+  },
+  {
+   "position": 9,
+   "title": "Evidia Radiologie am Potsdamer Platz",
+   "address": "Eichhornstraße 2, 10785 Berlin, Deutschland",
+   "latitude": 52.506219099999996,
+   "longitude": 13.374227699999999,
+   "rating": 3.7,
+   "ratingCount": 103,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Diagnose-Center",
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://evidia.de/standorte/diagnostikum-berlin-potsdamer-platz",
+   "phoneNumber": "+49 30 25925555",
+   "openingHours": {
+    "Donnerstag": "08:00–20:00",
+    "Freitag": "08:00–20:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–20:00",
+    "Dienstag": "08:00–20:00",
+    "Mittwoch": "08:00–20:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJi0iUoctRqEcRDTOg4dSldkQ/mid/%2Fg%2F1thw5rvt?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DRadiologie%26pb%3D!4m9!1m3!1d77705.44031645177!2d13.38!3d52.51!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjWpxYTTXvcW38f2fjJOWIc0uiM3cRLKNFOeXWob-oWg2jLy1UrWNznclRwHknodU8UU7l1wFkJ7O1dNubLxtS74YDaNyIBRvRQywM9IzpTRJc5wejgBZRMMAS3XYcBHiC8dFCrQ0d-jss",
+   "cid": "4933312775567979277",
+   "fid": "0x47a851cba194488b:0x4476a5d4e1a0330d",
+   "placeId": "ChIJi0iUoctRqEcRDTOg4dSldkQ"
+  },
+  {
+   "position": 10,
+   "title": "Ihre-Radiologen.de - MVZ Charlottenburg",
+   "address": "Sana Paulinenkrankenhaus, Dickensweg 25, 14055 Berlin-Bezirk Charlottenburg-Wilmersdorf, Deutschland",
+   "latitude": 52.5077277,
+   "longitude": 13.2340577,
+   "rating": 4.9,
+   "ratingCount": 120,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://www.ihre-radiologen.de/standorte/berlin-charlottenburg",
+   "phoneNumber": "+49 30 3229130",
+   "openingHours": {
+    "Donnerstag": "07:00–20:00",
+    "Freitag": "07:00–20:00",
+    "Samstag": "09:00–16:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–20:00",
+    "Dienstag": "07:00–20:00",
+    "Mittwoch": "07:00–20:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/berlin/ihre-radiologen?pid=practice-73839&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYaIAyDZtPs-Xyf-1Y8QmkH-ztjJE7X_1OXlvhStGmK2w35ysn4TRfGJ1iilzFY6Ns9RToY4n9VxQPao9O-dMZsnllHBIg%3D%3D",
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/berlin/ihre-radiologen?pid=practice-73839&utm_medium=referral&utm_campaign=website-button&utm_content=option-1&utm_term=ihre-radiologen&utm_source=ihre-radiologen-website-button"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhY7LXAZxXl5zwzoHkvG_ywUaoNoZuhr5Ju1dZ4Qn6NvlIzH4HIXg_q-FNPnIhtuaKW6rx4CBWaBJ1ygIr7BIx7rfdSo0wePVEmurmeieL5KlX5oEYu4oPckAigqvoPR_2Wymo",
+   "cid": "17347085369531882167",
+   "fid": "0x47a857107b81f6ff:0xf0bd3a3c1b52dab7",
+   "placeId": "ChIJ__aBexBXqEcRt9pSGzw6vfA"
+  },
+  {
+   "position": 11,
+   "title": "Ihre-Radiologen.de - MVZ Tempelhof",
+   "address": "Joseph Kliniken Berlin - St. Joseph Krankenhaus Berlin Tempelhof, Wüsthoffstraße 15, 12101 Berlin, Deutschland",
+   "latitude": 52.478744999999996,
+   "longitude": 13.372162,
+   "rating": 4.8,
+   "ratingCount": 125,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.ihre-radiologen.de/standorte/berlin-tempelhof",
+   "phoneNumber": "+49 30 3229130",
+   "openingHours": {
+    "Donnerstag": "07:00–20:00",
+    "Freitag": "07:00–20:00",
+    "Samstag": "08:00–16:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–20:00",
+    "Dienstag": "07:00–20:00",
+    "Mittwoch": "07:00–20:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/berlin/ihre-radiologen?pid=practice-73840&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYaNaImH0wsgqtHhqLWn1Fx4y9Hp-WU6jfk6OhXbYA-WqQJnjXosCZ8ALj0InTvqKjcJxPYFzR4Rv7ATibCEJiA-28-Kmg%3D%3D",
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/berlin/ihre-radiologen?pid=practice-73840&utm_medium=referral&utm_campaign=website-button&utm_content=option-1&utm_term=ihre-radiologen&utm_source=ihre-radiologen-website-button"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgY3wLMA2fd2i_z5QfMFhyjgrdCVu8gg8e5TDhb-eBYEIKUD7z2-f94QFDO8cnr9SYMZl01vYCpJ1vejyrWe1IWiirJFx_BdAMn1mXMfrHXKnGGvqtQNwAsKKkfJ99HCRJyZmRa",
+   "cid": "720221723454167573",
+   "fid": "0x47a85a30f8e73871:0x9febdd772015a15",
+   "placeId": "ChIJcTjn-DBaqEcRFVoBcte9_gk"
+  },
+  {
+   "position": 12,
+   "title": "Regina Amthor-Al Quazi Fachärztin für Radiologie",
+   "address": "Spreehöfe in Berlin- Schöneweide, Edisonstraße 63, 12459 Berlin, Deutschland",
+   "latitude": 52.461029499999995,
+   "longitude": 13.512747,
+   "rating": 4.7,
+   "ratingCount": 151,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.roentgen-berlin.com/",
+   "phoneNumber": "+49 30 5351625",
+   "openingHours": {
+    "Donnerstag": "08:00–19:00",
+    "Freitag": "08:00–14:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–19:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/berlin/regina-amthor-al-quazi?pid=practice-310871&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYamCvflGwv6Ao9G9gQatmhFie_HpF9shYR8hd7Be4yxBEx1hofjIDDCOc5zpSl4LYxt8KiUaNLcInDMzHBA4N5OZDvqqg%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjAVyWTK5_ZjrSy4zoWclUEyxYrvt8_DRqFdJ97aPAV5f1GaNbtqtRK96PHwFvs7oQhJVP-IBZXLpqEZrvLRy4C_cJlL3Eybyn99tv3KDAdhEjBsvzao8WTHLX2tlUfjnf_lNH_Pg",
+   "cid": "5603716700787612432",
+   "fid": "0x47a848b707d6f25d:0x4dc466a64c5e9b10",
+   "placeId": "ChIJXfLWB7dIqEcREJteTKZmxE0"
+  },
+  {
+   "position": 13,
+   "title": "Conradia Radiologie - MRT Schöneberg",
+   "address": "Bozener Str. 17, 10825 Berlin, Deutschland",
+   "latitude": 52.4870105,
+   "longitude": 13.3382802,
+   "rating": 4.5,
+   "ratingCount": 92,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.conradia.de/standort-radiologie/berlin-mrt-schoeneberg/",
+   "phoneNumber": "+49 30 9711615",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/berlin/conradia-radiologie-berlin?pid=practice-172604&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYaTv9N3cJx6OwVD9r0QyjGblGwGhj7vAsOgsQwQRpcfXb5aUmMqpit0SNGn-syXWHBDGB0v-X08i5CFTpSPPfAafztOJg%3D%3D",
+    "https://www.conradia.de/terminvereinbarung/terminvergabe-berlin/",
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/berlin/conradia-radiologie-berlin?pid=practice-172604"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjR2eq6BjyhS8pfsykiRL9Ce8nU1aU6DKOQ8IzCRopLCK8hWWXHue0ygQ9NvANiXJesaj4IKV1vQcPy17NzXvAIR_wB52XPg7VzWCtoZNvXKKQeZU1hWo7eUtsNxcoLu_E6yJ4",
+   "cid": "5043751784310718176",
+   "fid": "0x47a8505dbdcdf807:0x45ff01865f153ee0",
+   "placeId": "ChIJB_jNvV1QqEcR4D4VX4YB_0U"
+  },
+  {
+   "position": 14,
+   "title": "Ihre-Radiologen.de - MVZ Neukölln",
+   "address": "Rollbergstraße 60, 12053 Berlin-Bezirk Neukölln, Deutschland",
+   "latitude": 52.4789375,
+   "longitude": 13.4295323,
+   "rating": 4.8,
+   "ratingCount": 249,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.ihre-radiologen.de/standorte/berlin-neukoelln",
+   "phoneNumber": "+49 30 3229130",
+   "openingHours": {
+    "Donnerstag": "07:00–20:00",
+    "Freitag": "07:00–20:00",
+    "Samstag": "08:00–16:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–20:00",
+    "Dienstag": "07:00–20:00",
+    "Mittwoch": "07:00–20:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/berlin/ihre-radiologen?pid=practice-90119&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYay3YNNMCFmf-xin_ujGOatP48EJsx9v3_HBfzu2qmD59xPVfmtOlqmYFB_UMqsYdxTJJRkjcu8WJx_PF4V_vuW25-LJA%3D%3D",
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/berlin/ihre-radiologen?pid=practice-90119&speciality_id=1291&utm_medium=referral&utm_campaign=website-button&utm_content=option-1&utm_term=ihre-radiologen&utm_source=ihre-radiologen-website-button"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhTEkc2a0JyY-eTggYdD_BzYJQh-T-9stAvqw0o0y7IgzevbnONHdZ_zkYONAge61-eUrP8TnyiOp_AZnOl0SUthVLbgYnMMtFFwzm2YfuHHoJchihB5EKpqqUzqJEBYyTeAsfdTg",
+   "cid": "9781652257827965815",
+   "fid": "0x47a84f0a26661d03:0x87bf68e7303bcb77",
+   "placeId": "ChIJAx1mJgpPqEcRd8s7MOdov4c"
+  },
+  {
+   "position": 15,
+   "title": "MVZ BeRaNuk GmbH - Radiologie",
+   "address": "Nürnberger Str. 18, 10789 Berlin, Deutschland",
+   "latitude": 52.5021929,
+   "longitude": 13.3381157,
+   "rating": 3.8,
+   "ratingCount": 83,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "https://beranuk.de/kontakt",
+   "phoneNumber": "+49 30 21459181200",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/berlin/gemeinschaftspraxis-beranuk?pid=practice-171657&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYZTLseKONJonOMm_9gKcIYZ3CksqSE6iDsbf8JI1Kft9nwOHQrVSmLGGwpynMUUg0AsNt9HR3zBTHQLHyO5i-MZ7YTHVA%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiNkJ-piJGJhh6SDoqzlgRv2CjI-zvNphwtXTLn302chj0Ckew1_GoFzvxyMIjnU55F6U9bQtrR7iU5rxAkkKU2lpPYc42qzrJwDYQARsVDopXw-x8H3HXTlyp--i5tKJhW1cGlBxZGZhA",
+   "cid": "7602236791468015039",
+   "fid": "0x47a850fd295bffff:0x698092155ddb3dbf",
+   "placeId": "ChIJ__9bKf1QqEcRvz3bXRWSgGk"
+  },
+  {
+   "position": 16,
+   "title": "MVZ Radiologie Wilmersdorf",
+   "address": "Hohenzollerndamm 28A, 10713 Berlin-Bezirk Charlottenburg-Wilmersdorf, Deutschland",
+   "latitude": 52.4917192,
+   "longitude": 13.317175299999999,
+   "rating": 3.1,
+   "ratingCount": 83,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologie-wilmersdorf.de/",
+   "phoneNumber": "+49 30 8200830",
+   "openingHours": {
+    "Donnerstag": "08:30–17:30",
+    "Freitag": "08:30–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–17:30",
+    "Dienstag": "08:30–17:30",
+    "Mittwoch": "08:30–17:30"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhIrXp-A0fXLWtLhE2tniASTuiZs9Vr3euvwmCBq-TL2JAtiXCvPEeuD2pKZXj1LMyS6Q5o6WOjaPvulgAVS2diM8JMzKdvPEi2O2Nj_v0v8Se51NfQHgp5cSgHmektGvaWSC0dZg",
+   "cid": "11691984983668420002",
+   "fid": "0x47a850f241b10623:0xa242466556c1eda2",
+   "placeId": "ChIJIwaxQfJQqEcRou3BVmVGQqI"
+  },
+  {
+   "position": 17,
+   "title": "Radiologie Berlin Schöneberg | MRT | CT | Prof. Dr. med. Durmuş Dr. med. Bress",
+   "address": "Eisenacher Str. 60-61, 10823 Berlin, Deutschland",
+   "latitude": 52.4849128,
+   "longitude": 13.3523521,
+   "rating": 4.8,
+   "ratingCount": 157,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt"
+   ],
+   "website": "https://www.radiologie3.de/",
+   "phoneNumber": "+49 30 863224950",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–19:30",
+    "Dienstag": "07:30–19:30",
+    "Mittwoch": "07:30–19:30"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/praxis/berlin-schöneberg/die-radiologie-berlin?pid=practice-111569&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYb2BCyDErzSBR6lgcMH9c3mnDDVYUXdpFR0Z8ZDMI6y7yIG186ZNiK8h0HpK2rxS2tVaqskSt4abBaMtjBjAJPLogWE1A%3D%3D",
+    "https://www.doctolib.de/praxis/berlin-schoeneberg/die-radiologie-berlin?pid=practice-193033"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhCT68IltRexMV-Ta7cipesiD2_i1KQf7HWBQPgHtsq3VmpbIcL_--JzGUo6bTqqkwsczO3zBzE5qduH5GSZL2a9en7Y5pgoCmRIr4Xitpa2-6nBvUl7fXBU6FA-hIYBFojows1",
+   "cid": "5508711197408707398",
+   "fid": "0x47a85041c20f884f:0x4c72dfa5cbc34346",
+   "placeId": "ChIJT4gPwkFQqEcRRkPDy6Xfckw"
+  },
+  {
+   "position": 18,
+   "title": "Conradia Radiologie Berlin Friedrichshain",
+   "address": "Landsberger Allee 44, 10249 Berlin, Deutschland",
+   "latitude": 52.5238448,
+   "longitude": 13.4399375,
+   "rating": 3.6,
+   "ratingCount": 63,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.conradia.de/radiologie-berlin-friedrichshain/",
+   "phoneNumber": "+49 30 42108730",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–13:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/berlin/conradia-radiologien-berlin-teil-der-med360-standort-friedrichshain?pid=practice-309789&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYPMHNJWV0ozPSbRwPNmoEXyixjdCRxrRUToRlDDujKEdpeRa01CKXsBa2A-OexZnsYBJyWRJRpUi3aIgYMae-ucHd2Gg%3D%3D",
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/berlin/conradia-radiologien-berlin-teil-der-med360-standort-friedrichshain/booking/places?telehealth=false&specialityId=1291&pid=NO_PREFERENCE&speciality_ids%5B%5D=1291&source=external_referral"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjZrFD9lEXq8SCT174jh1SitFHq2eSF40xZQJ2J21dBPKGMjHjRHmfClMJwlyMisWoLasOsufstZWmsjJ0M68EOxDXTkyL2a-zrjl0FjPHClKh7WjC1wzPBrAKQIwccL7wXvCda",
+   "cid": "13179334534720095876",
+   "fid": "0x47a84e6cb70e52a3:0xb6e666eea6078684",
+   "placeId": "ChIJo1IOt2xOqEcRhIYHpu5m5rY"
+  },
+  {
+   "position": 19,
+   "title": "Radiologie: CT-MRTinstitut Berlin, Privatärztliches Institut",
+   "address": "Schloßstraße 34, 12163 Berlin-Bezirk Steglitz-Zehlendorf, Deutschland",
+   "latitude": 52.4578219,
+   "longitude": 13.3209509,
+   "rating": 4.8,
+   "ratingCount": 86,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Diagnose-Center",
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "http://www.ct-mrtinstitut.de/",
+   "phoneNumber": "+49 30 992888921",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–19:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/privatpraxis/berlin/ct-mrt-institut-berlin?pid=practice-68581&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYbAlPYkN1ih_Kg-a3r-VBQ0OT8kShaz1h4vh1HcXcxxZSJFJJ7ZBSM8olVWS8NM8zE0x3JiEPvDczVNH3j81qo0_CKfWg%3D%3D",
+    "https://www.doctolib.de/privatpraxis/berlin/ct-mrt-institut-berlin?utm_source=google&utm_medium=organic&utm_term=privatpraxis&utm_content=berlin&utm_campaign=google-maps-termin-button"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh9SHIVmdBJhtRcwJuX_duB7h_-oeZDZKYEp9jb0z6Ehs720pRfB3fnWCNPp1y31CunaKs_4nrd79tel2BLmvSr1H63atsTeoHpTNALaV_aSpGTFNZ7XwretwA-5O4wwYn3Ul9vTA",
+   "cid": "16389994894044113446",
+   "fid": "0x47a85a8686c08d6d:0xe374f584a9f72a26",
+   "placeId": "ChIJbY3AhoZaqEcRJir3qYT1dOM"
+  },
+  {
+   "position": 20,
+   "title": "Radiologie Berlin Schöneberg | 3T MRT | Prof. Dr. med. Tahir Durmuş Dr. med. Michael Bress",
+   "address": "Richard-von-Weizsäcker-Platz 3, 10827 Berlin, Deutschland",
+   "latitude": 52.4863232,
+   "longitude": 13.3571858,
+   "rating": 4.8,
+   "ratingCount": 170,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt"
+   ],
+   "website": "https://www.radiologie3.de/",
+   "phoneNumber": "+49 30 863224950",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–18:00",
+    "Dienstag": "09:00–18:00",
+    "Mittwoch": "09:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/praxis/berlin-schöneberg/die-radiologie-berlin?pid=practice-193033&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYbpfoyP9QV7aPyHBzwnFS_d_93SmOgBVLv7geJBXB4iNWyFT0mUeYHEZt-amItot1rn1LwFovBpvZ3MMW4_zlt12d77SA%3D%3D",
+    "https://www.doctolib.de/praxis/berlin-schoeneberg/die-radiologie-berlin?pid=practice-193033"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjsgAPn-1KLrdq7dNQ1ZFp7wppgdsTbpRzx1d-QWmleEfsMTPrUav0wtn0PVHsLRPG3mi57wFk9LJTqIc15ioTNEr2SP2ieF1TKkogN5esprWBulpi3agOzN-1dEj5v2kK1XxCk",
+   "cid": "14994196047166163801",
+   "fid": "0x47a85041c3404d2f:0xd01615dcbbe7cb59",
+   "placeId": "ChIJL01Aw0FQqEcRWcvnu9wVFtA"
+  }
+ ],
+ "credits": 3
+}

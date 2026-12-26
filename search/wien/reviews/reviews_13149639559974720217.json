@@ -1,0 +1,23 @@
+{
+ "searchParameters": {
+  "cid": "13149639559974720217"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor einem Jahr",
+   "isoDate": "2025-08-15T00:13:44.390Z",
+   "likes": 0,
+   "user": {
+    "name": "Fatma Ahmed",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJMVerbJslXvG9whg2Q6PsOUCUaSpePx9RyjswuwbnQcpdSKg=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/112238396078945953600/reviews?hl=de",
+    "reviews": 244,
+    "photos": 4370
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pGeFpWODBSVjlIVWpGdmQxQjFOamh0YXpaUlVIYxAB!2m1!1s0x0:0xb67ce78290b792d9!3m1!1s2@1:CAIQACodChtycF9oOjFxZV80RV9HUjFvd1B1NjhtazZRUHc%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGeFpWODBSVjlIVWpGdmQxQjFOamh0YXpaUlVIYxAB"
+  }
+ ],
+ "credits": 1
+}

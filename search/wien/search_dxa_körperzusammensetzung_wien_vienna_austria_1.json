@@ -1,0 +1,78 @@
+{
+ "searchParameters": {
+  "q": "DXA Körperzusammensetzung Wien",
+  "gl": "at",
+  "hl": "de",
+  "type": "search",
+  "page": 1,
+  "location": "Vienna, Austria",
+  "engine": "google"
+ },
+ "organic": [
+  {
+   "title": "Body Composition / DXA Body-Scan Wien",
+   "link": "https://www.radiologiewaehring.at/unsere-leistungen/body-composition-dxa-body-scan/",
+   "displayedLink": "https://www.radiologiewaehring.at › unsere-leistungen",
+   "snippet": "Der DXA Bodyscan ist eine wissenschaftlich fundierte Methode zur Analyse der Körpergewebszusammensetzung. Diese Analyse ist besonders ...",
+   "date": "03.07.2026",
+   "position": 1
+  },
+  {
+   "title": "Knochendichte (DEXA) in Wien 13",
+   "link": "https://www.dzh.at/knochendichte",
+   "displayedLink": "https://www.dzh.at › knochendichte",
+   "snippet": "Mit der DEXA-Methode messen wir die Dichte Ihrer Knochen an Wirbelsäule und Hüfte. So lässt sich eine Osteoporose erkennen und ihr Verlauf kontrollieren.",
+   "position": 2
+  },
+  {
+   "title": "DEXA Scan (DXA Bodyscan): Körperfett & Muskeln messen",
+   "link": "https://www.chaimowicz.at/dxa-bodyscan/",
+   "displayedLink": "https://www.chaimowicz.at › dxa-bodyscan",
+   "snippet": "DEXA Scan in Kössen: präzise Messung von Muskel-, Fett- und Knochenanteil mit dem DXA Bodyscan. Ideal für Prävention, Training und Osteoporose-Vorsorge.",
+   "position": 3
+  },
+  {
+   "title": "DEXA / Knochendichtemessung",
+   "link": "https://www.diagnosehaus.at/service/digitale-zuweisermappe/dexa-informationen",
+   "displayedLink": "https://www.diagnosehaus.at › dexa-informationen",
+   "snippet": "Gewichtslimit = 130 kg · Messung am Handgelenk ohne Gewichtslimit · Wird generell erst bei Patient:innen ab 20 Jahren gemacht.",
+   "position": 4
+  },
+  {
+   "title": "Neues Gerät zur DEXA-Messung",
+   "link": "https://www.rudolfinerhaus.at/news/neues-geraet-zur-dexa-messung/",
+   "displayedLink": "https://www.rudolfinerhaus.at › news › neues-geraet-zu...",
+   "snippet": "Außerdem kann das neue Gerät einen Full-Body-Scan durchführen, der die Fett- und Muskelzusammensetzung des Körpers misst. Hierbei wird der gesamte Körper über ...",
+   "position": 5
+  },
+  {
+   "title": "Fettvermessung, Frauenärztin Dr. Gruber, Wien",
+   "link": "https://www.frauenaerztin-gruber.at/de/medizinischer-ratgeber/fettvermessung.html",
+   "displayedLink": "https://www.frauenaerztin-gruber.at › fettvermessung",
+   "snippet": "Seit Einführung der Dual Energy X-ray Absorptiometrie (DEXA) ist es möglich die Fettmenge, Muskel- und Knochenmasse quantitativ zu erfassen. Der Densitometrie ...",
+   "position": 6
+  },
+  {
+   "title": "Knochendichte",
+   "link": "https://www.dzmed22.at/page/knochendichte",
+   "displayedLink": "https://www.dzmed22.at › page › knochendichte",
+   "snippet": "Im Unterschied zum Body-Mass Index wird bei dem Skelettmuskelindex nur die Muskelmasse bestimmt und der Fettanteil extra ausgewiesen. Die Ganzkörper DEXA ...",
+   "position": 7
+  },
+  {
+   "title": "Ganzkörperfettmessung - DZ Baden",
+   "link": "https://www.dzbaden.at/ganzkoerperfettmessung/",
+   "displayedLink": "https://www.dzbaden.at › ganzkoerperfettmessung",
+   "snippet": "Die Ganzkörperfettmessung ist ein spezielles Verfahren zur Bestimmung von Körperfett, Muskelmasse und eingeschränkt der Knochendichte.",
+   "position": 8
+  },
+  {
+   "title": "Knochendichte (Dexa) - Wien",
+   "link": "https://www.diagnosehaus18.at/knochendichte",
+   "displayedLink": "https://www.diagnosehaus18.at › knochendichte",
+   "snippet": "Die moderne DEXA-Technologie ermöglicht eine exakte Messung der Knochendichte bei minimaler Strahlenbelastung. So lassen sich Veränderungen erkennen, bevor ...",
+   "position": 9
+  }
+ ],
+ "credits": 1
+}

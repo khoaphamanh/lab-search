@@ -1,0 +1,24 @@
+{
+ "searchParameters": {
+  "cid": "14209292222250054675"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 3 Wochen",
+   "isoDate": "2026-12-02T09:29:46.261Z",
+   "snippet": "Eine klare Empfehlung an alle! Der heutige Besuch (02.12.2026) hat nur bestätigt, warum dieses Unternehmen so gute Bewertungen hat.",
+   "likes": 0,
+   "user": {
+    "name": "Sean Taylor",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocI8c2jJxv4dHa7R987Q0-a6lXh78pbykCpMzdKwleNPXcvZag=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/108672708163530536719/reviews?hl=de",
+    "reviews": 25,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21OUWVIQkpkRzFIUkZKWlNHeHNUVWROZURaVU1tYxAB!2m1!1s0x0:0xc5318bfdf8ef7413!3m1!1s2@1:CAIQACodChtycF9oOmNQeHBJdG1HRFJZSGxsTUdNeDZUMmc%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21OUWVIQkpkRzFIUkZKWlNHeHNUVWROZURaVU1tYxAB"
+  }
+ ],
+ "credits": 1
+}

@@ -1,0 +1,9 @@
+{
+ "site": "sciencedirect.com",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://www.sciencedirect.com/science/article/pii/S000390982500548X: <urlopen error _ssl.c:1018: The handshake operation timed out>",
+  "https://www.sciencedirect.com/: HTTP Error 403: Forbidden"
+ ]
+}

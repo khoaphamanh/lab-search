@@ -1,0 +1,517 @@
+{
+ "searchParameters": {
+  "q": "Radiologie",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.75,13.0975,12z",
+  "engine": "google"
+ },
+ "ll": "@47.7497458,13.0974969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Radiologisches Zentrum Alte Saline",
+   "address": "Alte Saline 1, 83435 Bad Reichenhall, Deutschland",
+   "latitude": 47.72146,
+   "longitude": 12.877091,
+   "rating": 4,
+   "ratingCount": 55,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.radiag.de/",
+   "phoneNumber": "+49 8651 965180",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–13:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WinCKZHsLTDbbiMv8eZlWFrQ7b6u8X3WGPqGWgBQv82fMWNzVF-vnqJcezxKNmQgZe2qalYyV0aFZ097EbjloHmtTdz11m5-GI4qzdRN7hem97JMGwhZDaqxUSK4Wvl6SsE1FgJ",
+   "cid": "7679238573355180701",
+   "fid": "0x47768c6798ffba63:0x6a9222cbce50229d",
+   "placeId": "ChIJY7r_mGeMdkcRnSJQzssikmo"
+  },
+  {
+   "position": 2,
+   "title": "Röntgeninstitut Dr. Meissnitzer & Dr. Kubin",
+   "address": "Schallmooser Hauptstraße 51, 5020 Salzburg, Österreich",
+   "latitude": 47.807069999999996,
+   "longitude": 13.05618,
+   "rating": 4,
+   "ratingCount": 71,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologie-salzburg.at/",
+   "phoneNumber": "+43 662 90080",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "bookingLinks": [
+    "https://termin.azs.at/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WimDHFLeUUkofwiOYStRdo0U1ND9AilusK8Ihx-rUkYa5dC5hdz6j9VW8NifqqoG_2t6SFKs2qBXkwtwugsY_e5mrxk1wnsJ3OrKKdiPgIMTTelNnObLpJOsT93ekPwffu19MvAtQ",
+   "cid": "8808283799668167400",
+   "fid": "0x47769086de82a5d3:0x7a3d4f72900c92e8",
+   "placeId": "ChIJ06WC3oaQdkcR6JIMkHJPPXo"
+  },
+  {
+   "position": 3,
+   "title": "Radiologie Doringer",
+   "address": "Innsbrucker Bundesstraße 83a, 5020 Salzburg, Österreich",
+   "latitude": 47.7987162,
+   "longitude": 13.0092976,
+   "rating": 4.6,
+   "ratingCount": 305,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.doringer.at/",
+   "phoneNumber": "+43 50 994",
+   "openingHours": {
+    "Donnerstag": "07:30–18:00",
+    "Freitag": "07:30–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:00",
+    "Dienstag": "07:30–18:00",
+    "Mittwoch": "07:30–18:00"
+   },
+   "bookingLinks": [
+    "https://patient-portal.miranext.ai/patient-booking?c_Id=3"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg3UKdk-4yV5LE8dncStlA1w5xaquDmbda7jA-96PNBBkMw9NhKJctfag4RUdZEcbEB9AoEL_Yo228XBPMMc8yuEA9YjGf7oDFdUs538roiXsdppKSCbXSSyzg1G5dDxX5yirU1",
+   "cid": "11267615689685118126",
+   "fid": "0x47769017e70c5fd5:0x9c5e9cc5794cacae",
+   "placeId": "ChIJ1V8M5xeQdkcRrqxMecWcXpw"
+  },
+  {
+   "position": 4,
+   "title": "RADIOOZ Radiologische Gemeinschaftspraxis Graber | Deißler",
+   "address": "Riedelstraße 5, 83435 Bad Reichenhall, Deutschland",
+   "latitude": 47.728851,
+   "longitude": 12.8723932,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.radiooz.de/",
+   "phoneNumber": "+49 8654 2772",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj4QZG-NYpTh8STVDtaTAvMbooUTgltTbCjNP5driTGFmmylsqTyz5OZCufODPTL2faMLuyUmmF1b8FzmHPE_xwMKIG8eYJLY7vePT3fMyqLBYEJsIzWhiNr7pHh5U0XySuASGaDDsNbpU",
+   "cid": "4654552887604011935",
+   "fid": "0x47768dfd88dd293f:0x40984b30bde7e39f",
+   "placeId": "ChIJPyndiP2NdkcRn-PnvTBLmEA"
+  },
+  {
+   "position": 5,
+   "title": "Röntgen Mirabell",
+   "address": "Haydnstraße 1, 5020 Salzburg, Österreich",
+   "latitude": 47.806347699999996,
+   "longitude": 13.0456147,
+   "rating": 4.5,
+   "ratingCount": 129,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Röntgenlabor"
+   ],
+   "website": "https://www.roentgen-mirabell.at/",
+   "phoneNumber": "+43 662 875782",
+   "openingHours": {
+    "Donnerstag": "07:00–16:00",
+    "Freitag": "07:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–16:00",
+    "Dienstag": "07:00–16:00",
+    "Mittwoch": "07:00–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhKaCgiGVBIaqMMv3ibyTFNabDUusaQ8Eg0Gb4bjTRajJhAK1P_aBNM0pXqV-7EOaLXQN7dSDTipT8T7YVdE7WtesbD9C5mfIxO265pk8rVzo17Ybeqt8YDaZRsCmE74-ke2ahW3zkRpU6K",
+   "cid": "3475394906733005816",
+   "fid": "0x4776907c847cab47:0x303b15411605cbf8",
+   "placeId": "ChIJR6t8hHyQdkcR-MsFFkEVOzA"
+  },
+  {
+   "position": 6,
+   "title": "Radiologie Doringer | Dr. Lassner, Prof. Dr. Prokesch Fachärzte für Radiologie",
+   "address": "Salzachtalstraße 5, 5400 Hallein, Österreich",
+   "latitude": 47.682811699999995,
+   "longitude": 13.100342699999999,
+   "rating": 4.9,
+   "ratingCount": 29,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt"
+   ],
+   "website": "http://www.doringer.at/",
+   "phoneNumber": "+43 50 994",
+   "openingHours": {
+    "Donnerstag": "07:30–16:00",
+    "Freitag": "07:30–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–16:00",
+    "Dienstag": "07:30–16:00",
+    "Mittwoch": "07:30–13:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiWhaBnUVt_ioJI1bCAospt0G4JfF-t6A19nlCEcOt6XEsIwDiAXEKRsfeKFkmx-Xc-vY-O24UFE0riVjt-8Kag8E9_Ml7SWMJCh1OAa2on_pTrDnegEqGoTMh_LmeopB_r1qb4",
+   "cid": "9948180474725410580",
+   "fid": "0x477695b5c0c8826f:0x8a0f096f1d7c2714",
+   "placeId": "ChIJb4LIwLWVdkcRFCd8HW8JD4o"
+  },
+  {
+   "position": 7,
+   "title": "Joachim Heinrich Kroker Facharzt für Radiologie Nuklearmedizin",
+   "address": "Goethestraße 2, 83435 Bad Reichenhall, Deutschland",
+   "latitude": 47.7294991,
+   "longitude": 12.8703994,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiag.de/",
+   "phoneNumber": "+49 8651 966188",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–13:00"
+   },
+   "isUnclaimedListing": true,
+   "cid": "5495464414145200896",
+   "fid": "0x47768c6de4f8d267:0x4c43cfc4b8ecc300",
+   "placeId": "ChIJZ9L45G2MdkcRAMPsuMTPQ0w"
+  },
+  {
+   "position": 8,
+   "title": "My Diagnostic MRI",
+   "address": "Schallmooser Hauptstraße 41, 5020 Salzburg, Österreich",
+   "latitude": 47.806909999999995,
+   "longitude": 13.054829999999999,
+   "rating": 4,
+   "ratingCount": 20,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.mydiagnostic.at/",
+   "phoneNumber": "+43 662 870357",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WidB66WME3R-9pOv6up9R9SJGDBQmMyvC7n0Lpwlqp-TFjdqokOC0hqyqKTMiKDaL07-Ijxbi07P3W0xfe-zb5SVaNh-w2FRL1fofMZ8EISI1pwIJlExeFJn6OrGQgqFhgEh5Q7",
+   "cid": "12084210993398254945",
+   "fid": "0x47769087181dd731:0xa7b3bddfa45f8d61",
+   "placeId": "ChIJMdcdGIeQdkcRYY1fpN-9s6c"
+  },
+  {
+   "position": 9,
+   "title": "DZS - Diagnosezentrum Salzburg - Ambulatorium für Digitale Diagnostik Dr Irnberger GesmbH",
+   "address": "Berchtesgadner Str. 66a, 5020 Salzburg, Österreich",
+   "latitude": 47.7721856,
+   "longitude": 13.040663499999999,
+   "rating": 4.6,
+   "ratingCount": 169,
+   "type": "Häuslicher Pflegedienst",
+   "types": [
+    "Häuslicher Pflegedienst",
+    "Radiologe"
+   ],
+   "website": "https://m.diagnosezentrum-sbg.at/",
+   "phoneNumber": "+43 662 825790",
+   "openingHours": {
+    "Donnerstag": "07:30–19:00",
+    "Freitag": "07:30–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–19:00",
+    "Dienstag": "07:30–19:00",
+    "Mittwoch": "07:30–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whyman3fZBrV2pC9YGNBFx7auUgMgbSJu_NVUvsvw2CfoS23L37VFOiy_kgXe5FOATCmKCmTpdRz9G66AiVrlxY7TJppd9bmxg0-48WxzMb-eSVu-RiqtljzChiTC51KfraRAp59xC8pTk",
+   "cid": "6872555386372401048",
+   "fid": "0x47769101a0fd4efb:0x5f6038b627eca798",
+   "placeId": "ChIJ-079oAGRdkcRmKfsJ7Y4YF8"
+  },
+  {
+   "position": 10,
+   "title": "Dr. med. Klaus Kubin - Institut für CT/MRI",
+   "address": "Schallmooser Hauptstraße 51, 5020 Salzburg, Österreich",
+   "latitude": 47.807069999999996,
+   "longitude": 13.05618,
+   "rating": 3.9,
+   "ratingCount": 140,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.azs.at/",
+   "phoneNumber": "+43 662 90080",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "bookingLinks": [
+    "https://termin.azs.at/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjce3igern9a23DiIv_NSe7HniJGU6i8qFIQaQTUaGBX9JSSkCM0JTMPYxpwtfh5UhOBW3VCoiR7fHVZS0gksMazSxKQ34kSclEupZpEKF4yuaSbk_7sPZFVzuV4Z9L5gt4my4",
+   "cid": "16539430057733465193",
+   "fid": "0x47769086de82a5d3:0xe587dc02029f2469",
+   "placeId": "ChIJ06WC3oaQdkcRaSSfAgLch-U"
+  },
+  {
+   "position": 11,
+   "title": "Klein Ewald Dr.",
+   "address": "Kaltenbachstraße 14, 4820 Bad Ischl, Österreich",
+   "latitude": 47.7090758,
+   "longitude": 13.616563699999999,
+   "rating": 4.3,
+   "ratingCount": 42,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://badischl.salzkammergut.at/oesterreich-poi/detail/106071/dr-ewald-klein.html",
+   "phoneNumber": "+43 6132 23588",
+   "openingHours": {
+    "Donnerstag": "07:30–15:00",
+    "Freitag": "07:30–12:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–16:30",
+    "Dienstag": "07:30–15:00",
+    "Mittwoch": "12:30–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhWNOC00rTj2vn4NKNMtS1wuroLqwPjPjFbRS_vTgY1ftBJkmNy5OwFZ0LfYD5BjTLkw3ad0rj3X1x5_MWGO7MZD9Gr4mkbTc9gHEkWKQecKMe5dZAAHWniRwMObaTSy9F00hOS",
+   "cid": "13011572495126699262",
+   "fid": "0x47714d2718c52427:0xb492643efd451cfe",
+   "placeId": "ChIJJyTFGCdNcUcR_hxF_T5kkrQ"
+  },
+  {
+   "position": 12,
+   "title": "Wahlarztordination Radiologie Prim. Mag. DDr. Klaus Buttinger, MBA",
+   "address": "Gartenstraße 9, 4820 Bad Ischl, Österreich",
+   "latitude": 47.7103281,
+   "longitude": 13.613981599999999,
+   "rating": 4.6,
+   "ratingCount": 9,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologie-buttinger.at/",
+   "phoneNumber": "+43 6132 24214",
+   "bookingLinks": [
+    "https://kalender.radiologie-buttinger.at/pat/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj1myaxFg-Uc425w2TEcXzYIc8FmxorUrx0PVdN2ZAeGaXtC4eHsI08-ZfOcM4w0QBnsAN2QmZgjMfByspGy19L7M1yqc7dRuikVi9EmZ0ecvu7slbpMZSFe2VTXAEX_2BBaRCx",
+   "cid": "9937439139663218906",
+   "fid": "0x47714d3e60d98dd1:0x89e8e03f28b088da",
+   "placeId": "ChIJ0Y3ZYD5NcUcR2oiwKD_g6Ik"
+  },
+  {
+   "position": 13,
+   "title": "Radiologie Netzwerk Gmbh",
+   "address": "Schallmooser Hauptstraße 41, 5020 Salzburg, Österreich",
+   "latitude": 47.8069142,
+   "longitude": 13.0548413,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid",
+   "cid": "8321847158683626546",
+   "fid": "0x4776908719bf89b7:0x737d23e6586e6c32",
+   "placeId": "ChIJt4m_GYeQdkcRMmxuWOYjfXM"
+  },
+  {
+   "position": 14,
+   "title": "AZS Schallmoos",
+   "address": "Schallmooser Hauptstraße 51, 5020 Salzburg, Österreich",
+   "latitude": 47.8070113,
+   "longitude": 13.0559418,
+   "rating": 4.5,
+   "ratingCount": 23,
+   "type": "Ärztehaus",
+   "types": [
+    "Ärztehaus"
+   ],
+   "website": "https://www.azs.at/",
+   "phoneNumber": "+43 662 9008",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WipHzWlxrTH9jMa5sFuW3dzbern6wG3PjsOqEUqw91HH1fY2Qn_HPVJ9VNEcJ5n_wwOU98SnU5zpTejc1mGAboX7NvgjeRFjJi6Fz0mp6YEIDedSmpZAzlrFSXki_yaL0lV_5jl",
+   "cid": "1877313556283527349",
+   "fid": "0x477691eeece52ba9:0x1a0d8ebba64e10b5",
+   "placeId": "ChIJqSvl7O6RdkcRtRBOpruODRo"
+  },
+  {
+   "position": 15,
+   "title": "Radiologin Wörther-Madl",
+   "address": "Salzachtalstraße 5, 5400 Hallein, Österreich",
+   "latitude": 47.6827778,
+   "longitude": 13.100383599999999,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://www.woerther-radiologie.at/",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=JaPGOPiyFM6WW14lcZRBiw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=19.969328&pitch=0&thumbfov=100",
+   "cid": "11822503567984392479",
+   "fid": "0x477694fe099c3e61:0xa411f85b557f791f",
+   "placeId": "ChIJYT6cCf6UdkcRH3l_VVv4EaQ"
+  },
+  {
+   "position": 16,
+   "title": "Dr. med. Hermann Leipold Facharzt für Radiologie",
+   "address": "Alte Saline 1, 83435 Bad Reichenhall, Deutschland",
+   "latitude": 47.730336099999995,
+   "longitude": 12.881587999999999,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "phoneNumber": "+49 8651 965180",
+   "isUnclaimedListing": true,
+   "cid": "12214879060599575884",
+   "fid": "0x47768c6de4f8d267:0xa983f7c9d565154c",
+   "placeId": "ChIJZ9L45G2MdkcRTBVl1cn3g6k"
+  },
+  {
+   "position": 17,
+   "title": "Vera",
+   "address": "Innsbrucker Bundesstraße 83/a, 5020 Salzburg, Österreich",
+   "latitude": 47.798883,
+   "longitude": 13.009518499999999,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.vera.care/",
+   "phoneNumber": "+43 662 821919",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=G_jVj9aaXu1Pj5jxAJOklw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=110.137115&pitch=0&thumbfov=100",
+   "cid": "15210922335769516014",
+   "fid": "0x47769017e4edf5a1:0xd3180d460198d7ee",
+   "placeId": "ChIJofXt5BeQdkcR7teYAUYNGNM"
+  },
+  {
+   "position": 18,
+   "title": "OMR Dr. Hubert Kubin",
+   "address": "Schallmooser Hauptstraße 51, 5020 Salzburg, Österreich",
+   "latitude": 47.807033999999994,
+   "longitude": 13.0559814,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.azs.at/",
+   "phoneNumber": "+43 662 8746010",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=0zDDvtUZbaIcNt6wJyrgJA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=322.72842&pitch=0&thumbfov=100",
+   "cid": "3647815796129491467",
+   "fid": "0x47769086de82a5d3:0x329fa523be5b6a0b",
+   "placeId": "ChIJ06WC3oaQdkcRC2pbviOlnzI"
+  },
+  {
+   "position": 19,
+   "title": "Röntgen Institut",
+   "address": "Schallmooser Hauptstraße 51, 5020 Salzburg, Österreich",
+   "latitude": 47.807033999999994,
+   "longitude": 13.0559814,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://www.radiologie-salzburg.at/informationen1/adresse/",
+   "phoneNumber": "+43 662 9008",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=0zDDvtUZbaIcNt6wJyrgJA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=322.72842&pitch=0&thumbfov=100",
+   "cid": "15477235534419623701",
+   "fid": "0x47769086dee55555:0xd6ca2fb776227f15",
+   "placeId": "ChIJVVXl3oaQdkcRFX8idrcvytY"
+  },
+  {
+   "position": 20,
+   "title": "Dr. Stevanovic Vlado",
+   "address": "Schallmooser Hauptstraße 41, 5020 Salzburg, Österreich",
+   "latitude": 47.806931,
+   "longitude": 13.0548679,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.dr-stevanovic.at/",
+   "phoneNumber": "+43 650 3011191",
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7Q_wbWsi3dVQ1_-61vivyw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=158.13701&pitch=0&thumbfov=100",
+   "cid": "13858723777273696762",
+   "fid": "0x4776916b99445619:0xc05413d948a891fa",
+   "placeId": "ChIJGVZEmWuRdkcR-pGoSNkTVMA"
+  }
+ ],
+ "credits": 3
+}

@@ -1,0 +1,54 @@
+{
+ "searchParameters": {
+  "cid": "4773124174346390129"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 7 Jahren",
+   "isoDate": "2019-08-22T13:58:56.964Z",
+   "snippet": "Ärzteteam Praxis Dr Montagne und\nMühle ausgezeichnet. Nehmen sich für die Patienten reichlich Zeit!",
+   "likes": 1,
+   "user": {
+    "name": "Marcel Kuster",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjU2wmqHQfn0aTRc-1Yvb-TCY2uYWdfLJ2o6iPS6k4Uhw3xHEbsL=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/101040439900084599088/reviews?hl=de",
+    "reviews": 99,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURVbHBuRGF3EAE!2m1!1s0x0:0x423d8b25c0bf0a71!3m1!1s2@1:CIHM0ogKEICAgIDUlpnDaw%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSURVbHBuRGF3EAE"
+  },
+  {
+   "rating": 2,
+   "date": "Bearbeitet: vor 4 Jahren",
+   "isoDate": "2022-05-08T13:22:34.749Z",
+   "likes": 0,
+   "user": {
+    "name": "Mihailo",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJ0kptZgSWdaG66laMQIYMw427li3jjVENE2n9R2jukOK3lfvhD=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/113181154987525351441/reviews?hl=de",
+    "reviews": 14,
+    "photos": 11
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUQwcEpuV3RBRRAB!2m1!1s0x0:0x423d8b25c0bf0a71!3m1!1s2@1:CIHM0ogKEICAgID0pJnWtAE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUQwcEpuV3RBRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 7 Jahren",
+   "isoDate": "2019-08-14T21:07:40.886Z",
+   "likes": 0,
+   "user": {
+    "name": "Cordula Ly",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXnREmKqsLr1lSHEA4-h77ilxOTm1GiHtmbnqxJx85ChBXI_fYccQ=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/117456700254934880298/reviews?hl=de",
+    "reviews": 5,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURVNUxhY1lREAE!2m1!1s0x0:0x423d8b25c0bf0a71!3m1!1s2@1:CIHM0ogKEICAgIDU5LacYQ%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSURVNUxhY1lREAE"
+  }
+ ],
+ "credits": 1
+}

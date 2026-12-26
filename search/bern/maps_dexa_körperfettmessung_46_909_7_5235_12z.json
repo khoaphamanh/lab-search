@@ -1,0 +1,48 @@
+{
+ "searchParameters": {
+  "q": "DEXA Körperfettmessung",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@46.909,7.5235,12z",
+  "engine": "google"
+ },
+ "ll": "@46.934686,7.3871072,18.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Radiologycheck.com",
+   "address": "Berner Technologiepark, Morgenstrasse 129, 3018 Bern, Schweiz",
+   "latitude": 46.934686,
+   "longitude": 7.3896821,
+   "rating": 5,
+   "ratingCount": 55,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Röntgenlabor"
+   ],
+   "website": "http://www.radiologycheck.com/",
+   "phoneNumber": "+41 79 528 18 75",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "08:00–17:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "bookingLinks": [
+    "https://book.timify.com/?accountId=650a0ac27c7bd2a8ceef09b1&hideCloseButton=true"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Widz3hl-lZDyKAZLffVnQJsOjmmt7NdhuPu8CvUqEEzkyK5ugyaYdIGlwjiLBTmsWT3jq7uBzz6Ms-Zi1gQ9auQ9C3gH0lv3hMWRs74VXgjHzqR82IAU1HPuwbL1Xbg_lAPkMC9",
+   "cid": "5811576939355078211",
+   "fid": "0x2a957d28ca4091:0x50a6de6f6f1c7e43",
+   "placeId": "ChIJkUDKKH2VKgARQ34cb2_eplA"
+  }
+ ],
+ "credits": 3
+}

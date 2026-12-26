@@ -1,0 +1,9 @@
+{
+ "site": "1820.ch",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://1820.ch/ch/de/c/medizinische-dienstleistungen/bern: HTTP Error 403: Forbidden",
+  "https://1820.ch/: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>"
+ ]
+}

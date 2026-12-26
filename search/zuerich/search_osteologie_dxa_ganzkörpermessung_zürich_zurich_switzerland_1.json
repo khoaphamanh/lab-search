@@ -1,0 +1,81 @@
+{
+ "searchParameters": {
+  "q": "Osteologie DXA Ganzkörpermessung Zürich",
+  "gl": "ch",
+  "hl": "de",
+  "type": "search",
+  "page": 1,
+  "location": "Zurich, Switzerland",
+  "engine": "google"
+ },
+ "searchInformation": {
+  "showingResultsFor": "Osteologie DEXA Ganzkörpermessung Zürich"
+ },
+ "organic": [
+  {
+   "title": "Osteodensitometrie (DEXA) - MRI Zürich",
+   "link": "https://www.mri-roentgen.ch/de/angebot/osteodensitometrie-dexa/",
+   "displayedLink": "https://www.mri-roentgen.ch › angebot › osteodensitom...",
+   "snippet": "Die Diagnose einer Osteoporose (Knochenschwund) oder deren Vorstufe (Osteopenie) erfolgt unter anderem durch eine Knochendichtemessung (Osteodensitometrie).",
+   "position": 1
+  },
+  {
+   "title": "Osteoporose-Sprechstunde | Stadtspital Zürich",
+   "link": "https://www.stadt-zuerich.ch/stadtspital/de/leistungsangebot/rheumatologie/ambulatorium/osteoporose-sprechstunde.html",
+   "displayedLink": "https://www.stadt-zuerich.ch › stadtspital › ambulatorium",
+   "snippet": "Die Rheumatologie im Stadtspital Zürich bietet in Zusammenarbeit mit dem Institut für Radiologie Knochendichtemessungen (DEXA) an.",
+   "position": 2
+  },
+  {
+   "title": "Knochendichtemessung (DEXA)",
+   "link": "https://spitalzollikerberg.ch/de/fachbereiche/radiologie/knochendichtemessung",
+   "displayedLink": "https://spitalzollikerberg.ch › fachbereiche › radiologie",
+   "snippet": "Die DEXA Messung erlaubt es, die Dichte (Festigkeit) des Skeletts zu bestimmen, indem sie Fett und Muskulatur davon separieren kann. Medizinische Fachkraft ...",
+   "position": 3
+  },
+  {
+   "title": "DEXA Knochendichtemessung",
+   "link": "https://www.aerztezentrum-limmatfeld.ch/Angebot/Radiologie-Institut/DEXA-Knochendichtemessung/index.html",
+   "displayedLink": "https://www.aerztezentrum-limmatfeld.ch › Angebot",
+   "snippet": "Die Knochendichtemessung (Osteodensitometrie) dient zur Bestimmung der Dichte beziehungsweise des Kalksalzgehalts des Knochens. Dieses Verfahren ermöglicht, das ...",
+   "position": 4
+  },
+  {
+   "title": "Knochendichtemessung | Zürich, Hirslanden | Adipositas und ...",
+   "link": "https://www.asz-hirslanden.ch/Knochendichtemessung.htm",
+   "displayedLink": "https://www.asz-hirslanden.ch › Knochendichtemessung",
+   "snippet": "Die Knochendichtemessung wird nur in bestimmten Fällen von der Krankenkasse übernommen und muss allenfalls selbst bezahlt werden (Kosten um CHF 90.-).",
+   "position": 5
+  },
+  {
+   "title": "Tests & Diagnostik - Zürich",
+   "link": "https://www.training-and-diagnostics.ch/angebote/tests-diagnostik.html",
+   "displayedLink": "https://www.training-and-diagnostics.ch › angebote › test...",
+   "snippet": "Die Ganzkörperbeurteilung mit DXA bietet eine einzigartige Möglichkeit zur nicht-invasiven Messung von mageren und fetten Gewebekomponenten, einschliesslich dem ...",
+   "position": 6
+  },
+  {
+   "title": "Osteoporose Abklärung / Therapie - Uster",
+   "link": "https://gynosense.ch/de/dienstleistungen/osteoporose.php",
+   "displayedLink": "https://gynosense.ch › dienstleistungen › osteoporose",
+   "snippet": "Die Knochendichtemessung (DXA-Osteodensitometrie) an der Lendenwirbelsäule und an den Oberschenkelknochen, die wir Ihnen hier in der gynosense anbieten ...",
+   "position": 7
+  },
+  {
+   "title": "Osteologie in Zürich",
+   "link": "https://www.proactivemedicine.ch/medizin/osteologie",
+   "displayedLink": "https://www.proactivemedicine.ch › medizin › osteologie",
+   "snippet": "Osteologie im Zentrum für Proaktive Medizin in Zürich: fachärztliche Abklärung, Behandlung und Vorsorge. Krankenkassen anerkannt, Termin online buchen.",
+   "position": 8
+  },
+  {
+   "title": "Radiologische Diagnostik der Osteoporose",
+   "link": "https://gesundheitswelt-zollikerberg.ch/de/aktuelles-news/osteoporose",
+   "displayedLink": "https://gesundheitswelt-zollikerberg.ch › aktuelles-news",
+   "snippet": "Im Spital Zollikerberg setzen wir auf modernste DXA-Technologie in Kombination mit strukturierter Bildanalyse und interdisziplinärer Befundung.",
+   "date": "16.07.2025",
+   "position": 9
+  }
+ ],
+ "credits": 1
+}

@@ -1,0 +1,157 @@
+{
+ "searchParameters": {
+  "q": "Knochendichtemessung DXA",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.605,13.59,12z",
+  "engine": "google"
+ },
+ "ll": "@52.5462701,13.3920896,14.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Evidia MVZ Radiologie Greifswalder Straße",
+   "address": "Greifswalder Str. 136 - 138, 10409 Berlin, Deutschland",
+   "latitude": 52.54626,
+   "longitude": 13.44552,
+   "rating": 4.1,
+   "ratingCount": 235,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Diagnose-Center",
+    "Radiologe"
+   ],
+   "website": "https://evidia.de/standorte/diagnostikum-berlin-prenzlauer-berg",
+   "phoneNumber": "+49 30 666660",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–14:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJOxWCHZ8hZUERqwsFwU57PI0/mid/%2Fg%2F11b73jp968?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d77537.36468071486!2d13.59!3d52.605!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhMLrpJ1-F1ysOM7ERT8kDcW3CGjw2KvIE7W2aUc79g9AW38WNZ9kaEn9j6sIBz5Vt9ShjEm-BTC944fSYlRFNGjpbeNwne5KPoiRn1GyZjsuK1wOFbUkxbdQ3gp3h0bMBi9E0wga_97XPF",
+   "cid": "10177144836126477227",
+   "fid": "0x4165219f1d82153b:0x8d3c7b4ec1050bab",
+   "placeId": "ChIJOxWCHZ8hZUERqwsFwU57PI0"
+  },
+  {
+   "position": 2,
+   "title": "Abdomensonografie Berlin",
+   "address": "Gartenstraße 1, 13088 Berlin, Deutschland",
+   "latitude": 52.5509906,
+   "longitude": 13.4680468,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://praxis-auskunft.de/abdomensonografie-berlin/",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=InZbI6RE_2D_miBwTJaLXQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=114.705765&pitch=0&thumbfov=100",
+   "cid": "3165719490971363956",
+   "fid": "0x47a84da9d67cd05b:0x2beee51ab5e0ea74",
+   "placeId": "ChIJW9B81qlNqEcRdOrgtRrl7is"
+  },
+  {
+   "position": 3,
+   "title": "Hoforthopäden MVZ Hohenschönhausen",
+   "address": "Konrad-Wolf-Straße 13, 13055 Bezirk Lichtenberg, Deutschland",
+   "latitude": 52.5472081,
+   "longitude": 13.497715099999999,
+   "rating": 3.8,
+   "ratingCount": 81,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "https://www.hoforthopaeden.de/standorte/praxis-hsh/",
+   "phoneNumber": "+49 30 9864271",
+   "openingHours": {
+    "Donnerstag": "08:00–19:00",
+    "Freitag": "08:00–14:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–19:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/berlin/hoforthopaeden-mvz-hohenschoenhausen?pid=practice-155818&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYbaTaOWD-kr4AerER3mEkwzsMZIYT1_lRf6awX12ftbaL5CqGVemyLA1I4C2R-XaJbN5s1lRkHKvzjnNux41Nsk6znNfg%3D%3D",
+    "http://www.doctolib.de/praxis/berlin/hoforthopaeden-mvz-hohenschoenhausen?utm_campaign=google-maps&utm_content=berlin&utm_medium=organic&utm_source=google&utm_term=praxis"
+   ],
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=cb3B2ogsAkhGs45NbGHgNA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=302.69196&pitch=0&thumbfov=100",
+   "cid": "16409737890171459280",
+   "fid": "0x47a84d2a12712553:0xe3bb19ab28f016d0",
+   "placeId": "ChIJUyVxEipNqEcR0BbwKKsZu-M"
+  },
+  {
+   "position": 4,
+   "title": "Herr Dr. med. Ahmad Ali Issavand",
+   "address": "Fennstraße 3, 13347 Berlin, Deutschland",
+   "latitude": 52.5415639,
+   "longitude": 13.368864499999999,
+   "rating": 2.6,
+   "ratingCount": 244,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.issavand.de/",
+   "phoneNumber": "+49 30 3975022",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhZnDODPWSBP884Rj_n1V-XdGUwJC3arNv2LItnMjNYhvpqLl-ruqt0JUKkuiJP6FOBluM4ZCfyKWWb8q2CWx-TGocDRonk1lXkoYL1rJKJr13nkOyUs6tp2AHXnNR34FL70BI",
+   "cid": "4093172142147312668",
+   "fid": "0x47a85185e1b5ce07:0x38cdde6071371c1c",
+   "placeId": "ChIJB8614YVRqEcRHBw3cWDezTg"
+  },
+  {
+   "position": 5,
+   "title": "Frau Dr. med. Silke Möbus",
+   "address": "Konrad-Wolf-Straße 13, 13055 Bezirk Lichtenberg, Deutschland",
+   "latitude": 52.5472081,
+   "longitude": 13.497715099999999,
+   "rating": 3.4,
+   "ratingCount": 23,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://www.hoforthopaeden.de/silke-moebus/",
+   "phoneNumber": "+49 30 9864271",
+   "openingHours": {
+    "Donnerstag": "08:00–13:30",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "13:30–19:00",
+    "Dienstag": "13:30–19:00",
+    "Mittwoch": "08:00–13:30"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=cb3B2ogsAkhGs45NbGHgNA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=302.69196&pitch=0&thumbfov=100",
+   "cid": "6175085193966073615",
+   "fid": "0x47a84d5574528a4d:0x55b24f44541f370f",
+   "placeId": "ChIJTYpSdFVNqEcRDzcfVERPslU"
+  }
+ ],
+ "credits": 3
+}

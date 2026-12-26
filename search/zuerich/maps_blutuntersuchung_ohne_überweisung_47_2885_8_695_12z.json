@@ -1,0 +1,130 @@
+{
+ "searchParameters": {
+  "q": "Blutuntersuchung ohne Überweisung",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.2885,8.695,12z",
+  "engine": "google"
+ },
+ "ll": "@47.2882455,8.6949969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Labor Veritas AG",
+   "address": "Engimattstrasse 11, 8002 Zürich, Schweiz",
+   "latitude": 47.3598863,
+   "longitude": 8.5250801,
+   "rating": 4.6,
+   "ratingCount": 10,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "https://laborveritas.ch/",
+   "phoneNumber": "+41 44 283 29 30",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–17:00",
+    "Freitag": "08:00–12:00, 13:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:00",
+    "Dienstag": "08:00–12:00, 13:00–17:00",
+    "Mittwoch": "08:00–12:00, 13:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgRXeQ6ZEh9HlCSonw3OYpFqIFHNbCDg8fCe9YE-_gYyDjW6_ojf6G70LgHSu5GmF8QaeNeYuPD6RcBRiiQMjmmitaBgF5Z-0oAsiwI195t60XHQarqeSJlRkkc8rcW-Q9u8DJ5",
+   "cid": "2161958378616486066",
+   "fid": "0x479009f066160f03:0x1e00d1b0d89d78b2",
+   "placeId": "ChIJAw8WZvAJkEcRsnid2LDRAB4"
+  },
+  {
+   "position": 2,
+   "title": "LAB TO GO",
+   "address": "Falkenstrasse 14, 8008 Zürich, Schweiz",
+   "latitude": 47.3649111,
+   "longitude": 8.5477628,
+   "rating": 4.7,
+   "ratingCount": 23,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "https://labtogo.ch/",
+   "phoneNumber": "+41 44 250 50 00",
+   "openingHours": {
+    "Donnerstag": "07:30–17:00",
+    "Freitag": "07:30–17:00",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–17:00",
+    "Dienstag": "07:30–17:00",
+    "Mittwoch": "07:30–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhGvAXOqgooktPWTbjd27kziAJp8dnNxEI6MIRV7TiQPIXk-TjbRjmZYQrkvSj1AYp9eodWGxHiMqPUld0WNxo3KgxkizeY_8TJXjShVNtgFwVLu0w3xZkkAg4ns9PIXqBoLx3JUg",
+   "cid": "11679473330365077148",
+   "fid": "0x479aa7d5a798b6b5:0xa215d31d0c0f169c",
+   "placeId": "ChIJtbaYp9WnmkcRnBYPDB3TFaI"
+  },
+  {
+   "position": 3,
+   "title": "A-Labs Switzerland AG",
+   "address": "Kilchbergstrasse 6, 8134 Adliswil, Schweiz",
+   "latitude": 47.312085499999995,
+   "longitude": 8.5280156,
+   "rating": 4.8,
+   "ratingCount": 51,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "https://a-labs-switzerland.ch/",
+   "phoneNumber": "+41 44 442 00 09",
+   "openingHours": {
+    "Donnerstag": "08:00–13:00, 14:00–17:00",
+    "Freitag": "08:00–13:00, 14:00–17:00",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00, 14:00–17:00",
+    "Dienstag": "08:00–13:00, 14:00–17:00",
+    "Mittwoch": "08:00–13:00, 14:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgSUdFZSIX4hDxCf7ajdGAIZTZgP1obx6yu1oU0dKGtuq03L_Ql3L4ZC48E3hPIjGEHxwRoIp3xH3mRdwUTGsluDHHgTerDQ-8PvB5BdBLtKw5nyTrsVZORaZYv6Q3bpkuECQAX",
+   "cid": "10871392929981129552",
+   "fid": "0x479aa71c14631739:0x96def2454d37e350",
+   "placeId": "ChIJORdjFBynmkcRUOM3TUXy3pY"
+  },
+  {
+   "position": 4,
+   "title": "Analytica",
+   "address": "Falkenstrasse 14, 8008 Zürich, Schweiz",
+   "latitude": 47.364925899999996,
+   "longitude": 8.5477943,
+   "rating": 3.9,
+   "ratingCount": 85,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "http://www.analytica.ch/",
+   "phoneNumber": "+41 44 250 50 50",
+   "openingHours": {
+    "Donnerstag": "07:30–17:00",
+    "Freitag": "07:30–17:00",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–17:00",
+    "Dienstag": "07:30–17:00",
+    "Mittwoch": "07:30–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjqbqFY8x7MUDny3w29QFzI8iLlWvBAFFlaq2UURZn4nlcZ8cvSnWRHtu2muWSh5tD1uxen-46J9kYR9ZJdOTQQi3t674rJF7ZiqtSAufCOSXLlSdMTVt1y6thxT90CoUvIzIGYWC9p1wsC",
+   "cid": "2371444012274497327",
+   "fid": "0x479aa75315875b45:0x20e90fc3c459372f",
+   "placeId": "ChIJRVuHFVOnmkcRLzdZxMMP6SA"
+  }
+ ],
+ "credits": 3
+}

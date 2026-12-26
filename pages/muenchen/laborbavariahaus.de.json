@@ -1,0 +1,15 @@
+{
+ "site": "laborbavariahaus.de",
+ "pages": [
+  {
+   "url": "https://www.laborbavariahaus.de/",
+   "title": "MVZ Labor Bavariahaus - Karlstrasse 46",
+   "text": "MVZ Labor Bavariahaus\nKarlstrasse 46\n80333 München\nTel.:+49 89 54 32 17 0\nHOME\nÖFFNUNGSZEITEN\nÄRZTE\nQUALITÄTSMANAGMENT\nIMPRESSUM\nDATENSCHUTZ\nLEISTUNGSVERZEICHNIS\nMVZ Labor Bavariahaus\nDas MVZ Labor Bavariahaus (MVZ) wurde im Jahr 2010 als erstes der von der Bavaria Health Services GmbH (BHS) betriebenen Medizinischen Versorgungszentren gegründet. Es nimmt mit einem umfangreichen labordiagnostischen Methodenspektrum an der kassenärztlichen Versorgung teil.\nIm privatärztlichen Bereich hält das MVZ eine Vielzahl labordiagnostischer Methoden vor, die über die Bedürfnisse der vertragsärztlichen Versorgung hinausgehen und als Spezialdiagnostik zu bezeichnen sind. Diese spezielle komplementäre Labordiagnostik wird durch die Lab4more GmbH und die mit ihr zusammenarbeitenden Fachrichtungen (Orthomolekulare Medizin, Umweltmedizin, Naturheilkunde, Präventive Medizin u.a.) geprägt und ständig weiterentwickelt.\nDas MVZ Labor Bavariahaus fördert die Ausbildung von hochqualifiziertem Personal in der Labormedizin und ist seit 2017 als Ausbildungsstätte der Dualen Hochschule Baden-Württemberg für den Studiengang Medizintechnische Wissenschaften zugelassen.\n© Labor Bavariahaus"
+  }
+ ],
+ "contact": [],
+ "errors": [
+  "https://www.laborbavariahaus.de/Leistungsverzeichnis.html: HTTP Error 404: Not Found",
+  "https://www.laborbavariahaus.de/impressum.html: HTTP Error 404: Not Found"
+ ]
+}

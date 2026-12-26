@@ -1,0 +1,78 @@
+{
+ "searchParameters": {
+  "q": "DEXA Body Composition Scan Bern",
+  "gl": "ch",
+  "hl": "de",
+  "type": "search",
+  "page": 1,
+  "location": "Bern, Switzerland",
+  "engine": "google"
+ },
+ "organic": [
+  {
+   "title": "Knochendichtemessung (DEXA)",
+   "link": "https://www.berner-rheumazentrum.ch/unsere-angebote/knochendichtemessung-dexa/",
+   "displayedLink": "https://www.berner-rheumazentrum.ch › unsere-angebote",
+   "snippet": "Mit der Knochendichteuntersuchung (Osteodensitometrie/DEXA) messen wir mittels eines Röntgenapparats mit schwacher Strahlung die Dichte des Knochens. ... Kontakt.",
+   "position": 1
+  },
+  {
+   "title": "Osteoporose und Osteodensitometrie | Bern",
+   "link": "https://www.osteorheumabern.ch/Osteoporose-und-Osteodensitometrie.htm",
+   "displayedLink": "https://www.osteorheumabern.ch › Osteoporose-und-Ost...",
+   "snippet": "Die Knochendichtemessung (DXA) erlaubt eine frühzeitige Diagnose und Risikobeurteilung. Uns stehen heute eine Vielzahl wirksamer und gut verträglicher ...",
+   "position": 2
+  },
+  {
+   "title": "Körperanalyse, Body Scan und Körperfett-Messung",
+   "link": "https://www.bernaqua.ch/de-ch/fitness/koerperanalyse-body-scan-und-koerperfett-messung",
+   "displayedLink": "https://www.bernaqua.ch › de-ch › fitness › koerperanal...",
+   "snippet": "In gerade einmal 90 Sekunden misst der Mescan Herzratenvariabilität, Körperzusammensetzung und Stoffwechsel. Mit anderen Worten: alles. Dieser 360-Grad-Blick ...",
+   "position": 3
+  },
+  {
+   "title": "Viszerales Fett verstehen: Mit DEXA-Scans Körperfett ...",
+   "link": "https://www.ayun.ch/de-ch/insights/understanding-visceral-fat-dexa-scan-and-body-fat",
+   "displayedLink": "https://www.ayun.ch › de-ch › insights › understanding...",
+   "snippet": "‍DEXA-Scans liefern präzise Daten zur Verteilung von Knochen-, Muskel- und Fettgewebe im Körper. Diese detaillierte Analyse geht weit über die Aussagekraft ...",
+   "position": 4
+  },
+  {
+   "title": "Körperanalyse bei Let's Go Fitness",
+   "link": "https://www.letsgofitness.ch/de/analyse-corporelle/",
+   "displayedLink": "https://www.letsgofitness.ch › analyse-corporelle",
+   "snippet": "Ein klarer Orientierungspunkt,um Ihr Training gezielt anzupassen · Fortschritte über die Zeit hinweg sichtbar machen · Trainingspotenzial gezielt erkennen.",
+   "position": 5
+  },
+  {
+   "title": "Die Methoden zur Bestimmung der Körperzusammensetzung",
+   "link": "https://www.update-fitness.ch/koerperzusammensetzung/",
+   "displayedLink": "https://www.update-fitness.ch › Wissen",
+   "snippet": "Dual-Energy X-ray Absroptiometry (DEXA) – Messung. Während bei herkömmlichen digitalen Röntgenverfahren lediglich eine Röntgenquelle eingesetzt ...",
+   "date": "21.07.2017",
+   "position": 6
+  },
+  {
+   "title": "Fettmessung BIA - Bern",
+   "link": "https://orchimed.ch/bia-koerperstrukturanalyse/",
+   "displayedLink": "https://orchimed.ch › bia-koerperstrukturanalyse",
+   "snippet": "Die BIA-Messung liefert absolute (in kg oder Liter) und prozentuale Werte, die Ihre persönlichen Messwerte mit Normwerten vergleichen. Diese Analyse gibt ...",
+   "position": 7
+  },
+  {
+   "title": "Körperanalyse (InBody 270)",
+   "link": "https://hmsag.ch/check/individuelle-checks/koerperanalyse",
+   "displayedLink": "https://hmsag.ch › ... › Individuelle Gesundheits-Checks",
+   "snippet": "Präzise Analyse der Körperzusammensetzung mit dem InBody 270, einschliesslich Muskel-Fett-Verteilung und Muskelverteilung. Erfahren Sie mehr!",
+   "position": 8
+  },
+  {
+   "title": "DEXA-Scan in Stans: Körperfett & Muskelmasse",
+   "link": "https://www.dexalife.ch/ganzkoerpermessung",
+   "displayedLink": "https://www.dexalife.ch › ganzkoerpermessung",
+   "snippet": "DEXA-Scan in Stans: Muskelmasse, Körperfett und viszerales Fett präzise messen, Sarkopenie früh erkennen. Befund innert 10 Arbeitstagen.",
+   "position": 9
+  }
+ ],
+ "credits": 1
+}

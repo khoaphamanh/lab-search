@@ -1,0 +1,9 @@
+{
+ "site": "abnehmen.com",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://www.abnehmen.com/threads/388271-dxa-scan-zur-koerperfettmessung-wo: HTTP Error 403: Forbidden",
+  "https://www.abnehmen.com/: HTTP Error 403: Forbidden"
+ ]
+}

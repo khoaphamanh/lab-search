@@ -1,0 +1,44 @@
+{
+ "searchParameters": {
+  "q": "DEXA Körperfettmessung",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.377,8.54,12z",
+  "engine": "google"
+ },
+ "ll": "@47.3713396,8.5199975,18.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Training and Diagnostics",
+   "address": "Seebahnstrasse 89, 8003 Zürich, Schweiz",
+   "latitude": 47.3713396,
+   "longitude": 8.5225724,
+   "rating": 5,
+   "ratingCount": 20,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik"
+   ],
+   "website": "http://www.training-and-diagnostics.ch/",
+   "phoneNumber": "+41 43 928 70 77",
+   "openingHours": {
+    "Donnerstag": "08:00–17:30",
+    "Freitag": "08:00–17:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:30",
+    "Dienstag": "08:00–17:30",
+    "Mittwoch": "08:00–17:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhjsGt2USOLHr8Q-8m1-slR-cHAAUrBf3MV02AkHpn5EIRwlME0Qso0RnIk9xh_EGgzA8poVnHdkR5ohAWxk5tQxl0A-FwlpF4ecwB3OGC1uvYN7QETINz_vhm8BlyZYGAWT1-PfA",
+   "cid": "9215832455869915048",
+   "fid": "0x47900a1e913e5e0b:0x7fe536ca81a45fa8",
+   "placeId": "ChIJC14-kR4KkEcRqF-kgco25X8"
+  }
+ ],
+ "credits": 3
+}

@@ -1,0 +1,614 @@
+{
+ "searchParameters": {
+  "q": "Sportmedizin",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@48.0785,11.6875,12z",
+  "engine": "google"
+ },
+ "ll": "@48.0782461,11.6874969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Sportmedizin Sinz - Dr.Sebastian Sinz",
+   "address": "Salzsenderzeile 2, 83512 Wasserburg am Inn, Deutschland",
+   "latitude": 48.0612646,
+   "longitude": 12.2336092,
+   "rating": 5,
+   "ratingCount": 12,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.sportmedizin-sinz.de/",
+   "phoneNumber": "+49 160 90179327",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhZSgjaRNCaG9NOuW4b31bBtL7jaZBwgmLuL7wtVvvEZ_2CPwl8YOda0r8WH3k235YXmxS-6W-0k5B59MjDhGaSujOkZZB2ZW4m6bDadIQQnsSMr3rS2gETi1WVhB-WzmmMgBdg3kMUeLHy",
+   "cid": "15084765731188438596",
+   "fid": "0x477607829aec8727:0xd157da828f78f644",
+   "placeId": "ChIJJ4fsmoIHdkcRRPZ4j4LaV9E"
+  },
+  {
+   "position": 2,
+   "title": "Sportorthopädie Dr. Coy Denner",
+   "address": "Rosenheimer Str. 30, 81669 München-Au-Haidhausen, Deutschland",
+   "latitude": 48.1302202,
+   "longitude": 11.5908752,
+   "rating": 4.7,
+   "ratingCount": 24,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Arzt für Schmerztherapie"
+   ],
+   "website": "http://www.drdenner.de/",
+   "phoneNumber": "+49 89 63858599",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "18:00–20:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhffIYZcbnZEwWRi_on3d3B_VlrPAMFvV4ziTnseyueBukF2uMj38XFUoTGCezoiCQD6OAIjhxbDC-6lR5Rzwb73JHyca-rGHdV4CBkobGlSaa-jk5fS0yubyIWzK-0QSCt6o2A",
+   "cid": "11213884740994680392",
+   "fid": "0x479ddf24dd735adb:0x9b9fb8c21b294648",
+   "placeId": "ChIJ21pz3STfnUcRSEYpG8K4n5s"
+  },
+  {
+   "position": 3,
+   "title": "MW - Praxis für Orthopädie und Sportmedizin",
+   "address": "Dienerstraße 12, 80331 München, Deutschland",
+   "latitude": 48.138592499999994,
+   "longitude": 11.577321399999999,
+   "rating": 4.3,
+   "ratingCount": 62,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Alternativmediziner",
+    "Orthopäde",
+    "Osteopath",
+    "Physiotherapiezentrum",
+    "Sportmediziner",
+    "Chirurg"
+   ],
+   "website": "https://www.mw-ortho.de/",
+   "phoneNumber": "+49 89 45238590",
+   "openingHours": {
+    "Donnerstag": "08:30–12:30, 14:30–18:00",
+    "Freitag": "08:30–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–12:30, 14:30–18:00",
+    "Dienstag": "08:30–12:30, 14:30–18:00",
+    "Mittwoch": "08:30–13:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgt-mCJfIYAi1dZKM72RGPO4f6le4CaI-ZPVdKEnL3eSgrDdFpsrPfgSAi17D3pxBt_ny_gqwmgQFavPL4lWMpdhY6QfpciVWY1yoF4_at6scmRg59gmNsgunvSD3_i42JbffwNZw",
+   "cid": "12391635173310721859",
+   "fid": "0x479e758b6989ce1b:0xabf7ee89536bef43",
+   "placeId": "ChIJG86JaYt1nkcRQ-9rU4nu96s"
+  },
+  {
+   "position": 4,
+   "title": "ZFOS – Zentrum für Orthopädie & Sportmedizin München",
+   "address": "Nymphenburger Str. 110, 80636 München, Deutschland",
+   "latitude": 48.1509779,
+   "longitude": 11.5424285,
+   "rating": 4.4,
+   "ratingCount": 177,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://zfos.de/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+   "phoneNumber": "+49 89 1292033",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–19:00"
+   },
+   "bookingLinks": [
+    "https://app.arzt-direkt.de/zfos-muenchen/booking"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh0Q8gXLiheRt96e59V0LCpeoxMRGEJnft-2Sy1O5314gczm4aDK3GzAy10fpirQgG98u5bUX-RhI0Xu0jSESH1PvBiLhEPGUySmm2Vtn7cm6rFU4KtjjSuGylfRe3ZwNN5XZGArlko6qw4",
+   "cid": "10267218505466924510",
+   "fid": "0x479e760e3427f559:0x8e7c7cd529ac4dde",
+   "placeId": "ChIJWfUnNA52nkcR3k2sKdV8fI4"
+  },
+  {
+   "position": 5,
+   "title": "Orthosportiv München - Isartor",
+   "address": "Zweibrückenstraße 2, 80331 München-Ludwigsvorstadt-Isarvorstadt, Deutschland",
+   "latitude": 48.133673699999996,
+   "longitude": 11.5825971,
+   "rating": 4.8,
+   "ratingCount": 57,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.orthosportiv.online/",
+   "phoneNumber": "+49 89 223087",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 14:00–18:00",
+    "Dienstag": "08:00–12:00, 14:00–18:00",
+    "Mittwoch": "08:00–12:00, 14:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/gemeinschaftspraxis/munchen/orthosportiv-isartor-erding-ottobrunn?pid=practice-222026&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYZLBDoX5slmXzYfeRSH7PC6klS6mYDqZjuGwRMXE_0LF3XtKiTOpKZ_VdDl-tDPRIL80FgnO8Rvmi9OHVjqbFsibWCcLg%3D%3D",
+    "https://www.doctolib.de/gemeinschaftspraxis/muenchen/orthosportiv-isartor-erding-ottobrunn?pid=practice-222026?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WilfeZ2ZeKGqBX9lXSEnGu7473s1yjntFJPZsYseIR3oxGRCAXjEjTPwA1vwf6qTiqzzaALW0dSqfAqfAAZcA235w-OF1uCdMjSrT4Qo51UVqvkjz3Dw6a_E5xwaqrlB9boVZ2sqQ",
+   "cid": "16259223768172415782",
+   "fid": "0x410901effa1737ab:0xe1a45ddf41814b26",
+   "placeId": "ChIJqzcX-u8BCUERJkuBQd9dpOE"
+  },
+  {
+   "position": 6,
+   "title": "Sportkardiologie Prof. Dr. med. Axel Preßler",
+   "address": "Törringstraße 6, 81675 München, Deutschland",
+   "latitude": 48.148706999999995,
+   "longitude": 11.604225,
+   "rating": 5,
+   "ratingCount": 72,
+   "type": "Kardiologe",
+   "types": [
+    "Kardiologe",
+    "Arzt",
+    "Arztpraxis",
+    "Sportmediziner"
+   ],
+   "website": "https://www.sportkardiologie.de/",
+   "phoneNumber": "+49 89 12228090",
+   "openingHours": {
+    "Donnerstag": "08:30–18:00",
+    "Freitag": "08:30–14:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–18:00",
+    "Dienstag": "08:30–18:00",
+    "Mittwoch": "08:30–18:00"
+   },
+   "bookingLinks": [
+    "https://www.sportkardiologie.de/kontakt",
+    "https://app.arzt-direkt.de/sportkardiologie"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj6Qt-O9vpmXK-MZnRfGG8B8T8CrObjk_z1R5v9c8tivAMNbHUqRsXsS_cl3wzpuLq1L9Q9G-rr9EUqodStbGyH3JSQEDWSZSlnDXnweAeUrKa3td7vqC-MxEE99MKlPb5hdkmkP1t83RF8",
+   "cid": "1995154372321541102",
+   "fid": "0x479e753c57c5b9c5:0x1bb03654b24afbee",
+   "placeId": "ChIJxbnFVzx1nkcR7vtKslQ2sBs"
+  },
+  {
+   "position": 7,
+   "title": "ECOM - Praxis für Orthopädie, Sportmedizin & Gelenkchirurgie - Ärztepartnerschaft",
+   "address": "Arabellastraße 17, 5.OG mail:, termine@ecom-muenchen.de, 81925 München, Deutschland",
+   "latitude": 48.150208199999994,
+   "longitude": 11.6208194,
+   "rating": 4.9,
+   "ratingCount": 25,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis"
+   ],
+   "website": "https://www.ecom-muenchen.de/",
+   "phoneNumber": "+49 89 92333940",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–14:00",
+    "Dienstag": "08:00–14:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJMarVsxJ1nkcRYev6MkwTXKw/mid/%2Fg%2F11c60h2q0b?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d85300.63143909618!2d11.6875!3d48.0785!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjGoz2lGUHIX7i80Z3o3GFlT5pp1saVuz20ObhHz4O2WS_jeseLEm4TWtbfAbiH-IrjNwxsZXyycHkniCcZtdOK6Oz3H7AWMAzcMCo-dbJiJugbudLoDRN3EqoU_NbiBgCSCjPfYQ",
+   "cid": "12419823090374732641",
+   "fid": "0x479e7512b3d5aa31:0xac5c134c32faeb61",
+   "placeId": "ChIJMarVsxJ1nkcRYev6MkwTXKw"
+  },
+  {
+   "position": 8,
+   "title": "Sektion Sportorthopädie TU München",
+   "address": "Ismaninger Str. 22, 81675 München-Au-Haidhausen, Deutschland",
+   "latitude": 48.1371849,
+   "longitude": 11.601412999999999,
+   "rating": 4.4,
+   "ratingCount": 49,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik",
+    "Orthopäde"
+   ],
+   "website": "https://www.sportortho.mri.tum.de/",
+   "phoneNumber": "+49 89 41407840",
+   "openingHours": {
+    "Donnerstag": "08:30–16:00",
+    "Freitag": "08:00–15:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJNQpaE4J1nkcREonjRFoR9UA/mid/%2Fg%2F12hwg605n?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d85300.63143909618!2d11.6875!3d48.0785!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhWAZNjuvnoJRC4p_LahX2kWIwpdAv9udqauAKYabfVDvhZhhziLBTea37PYuAyJrxmJqMD-00fZPQHx1KqqiqTQmnYjuUx59WNk-eeFLN4J7B_-TrdNKOpJdDNpBosBvrcAO8FBZQFDMsg",
+   "cid": "4680666467121989906",
+   "fid": "0x479e7582135a0a35:0x40f5115a44e38912",
+   "placeId": "ChIJNQpaE4J1nkcREonjRFoR9UA"
+  },
+  {
+   "position": 9,
+   "title": "OSP — Orthopädie - Sportorthopädie München",
+   "address": "Maxhofstraße 9A, 81475 München-Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln, Deutschland",
+   "latitude": 48.087693599999994,
+   "longitude": 11.479021699999999,
+   "rating": 4.7,
+   "ratingCount": 148,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://www.osp-muenchen.de/",
+   "phoneNumber": "+49 89 7558207",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJiRGasJXZnUcRvccV4jWiZ2E/mid/%2Fg%2F11fd_mztfg?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d85300.63143909618!2d11.6875!3d48.0785!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whyf8KypYuVcIFVwkmrvP5xCoQE5VLWTKvoWbEETXZa0wWB6er0l5I5D-rfChGezETK9I7dC_XWpvr5KDhB5rXJl3Q0SoVrToQPa0ubxE9lRpe-nOXMqq85ErkcDAi_ZbZgJb84mQ4YUlE",
+   "cid": "7018756896590251965",
+   "fid": "0x479dd995b09a1189:0x6167a235e215c7bd",
+   "placeId": "ChIJiRGasJXZnUcRvccV4jWiZ2E"
+  },
+  {
+   "position": 10,
+   "title": "Prof. Dr. med. René G. Holzheimer | Facharzt für Chirurgie - Sportmedizin",
+   "address": "Grünwalder Str. 5, 82064 Straßlach-Dingharting, Deutschland",
+   "latitude": 48.0055549,
+   "longitude": 11.5142586,
+   "rating": 5,
+   "ratingCount": 5,
+   "type": "Chirurg",
+   "types": [
+    "Chirurg",
+    "Arzt",
+    "Sportmediziner"
+   ],
+   "website": "http://www.professor-holzheimer.com/",
+   "phoneNumber": "+49 8104 668454",
+   "bookingLinks": [
+    "https://www.jameda.de/muenchen-sauerlach/aerzte/chirurgen-allgemein/prof-dr-rene-holzheimer/uebersicht/80106545_1/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg8lu1OUEVNg0elnxbY6Dw3AXrBKvGMpZmVP1vlmLiZ9X7RbnAwCiGQiqmuw-dqvJygydGzfpkw4SXNrhLvxYBHP6PR_ZaVJPLcQK5EDcnK437lcfNzptN7TqKNdwLw08A45TqJTA",
+   "cid": "10142920317458803834",
+   "fid": "0x479de62679592fd9:0x8cc2e44a0b396c7a",
+   "placeId": "ChIJ2S9ZeSbmnUcRemw5C0rkwow"
+  },
+  {
+   "position": 11,
+   "title": "Praxis Dr. Beck & Kollegen",
+   "address": "St.-Magnus-Straße 34, 81545 München-Untergiesing-Harlaching, Deutschland",
+   "latitude": 48.093474799999996,
+   "longitude": 11.5695151,
+   "rating": 4.8,
+   "ratingCount": 67,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Orthopäde"
+   ],
+   "website": "https://www.sportorthopaedie-harlaching.de/",
+   "phoneNumber": "+49 89 69378010",
+   "openingHours": {
+    "Donnerstag": "08:00–19:00",
+    "Freitag": "08:00–14:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJreSNVxvfnUcReUwV57i7HZQ/mid/%2Fg%2F1tks59dk?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d85300.63143909618!2d11.6875!3d48.0785!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjkImj1_mo23-kX2Qw3z9-KSwbOZCltENscYySyvRkTyn2yOQ9T_3wNkOH269eo6-VkIWeMKCnQdJwJ7i4BtnLu7LJ0Wx72RhMvn9eUAfA7pq1IiHVjZRCLEVaZa3jW6ZtzHBQY",
+   "cid": "10672893094763252857",
+   "fid": "0x479ddf1b578de4ad:0x941dbbb8e7154c79",
+   "placeId": "ChIJreSNVxvfnUcReUwV57i7HZQ"
+  },
+  {
+   "position": 12,
+   "title": "Allgemeinmedizin München-Ost Dr. Johannes Wiesholler",
+   "address": "Bretonischer Ring 6, 85630 Grasbrunn-Neukeferloh, Deutschland",
+   "latitude": 48.1004223,
+   "longitude": 11.7627019,
+   "rating": 4.3,
+   "ratingCount": 34,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://www.praxis-wiesholler.de/",
+   "phoneNumber": "+49 89 54194099",
+   "openingHours": {
+    "Donnerstag": "09:00–12:00, 18:00–20:00",
+    "Freitag": "09:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00",
+    "Dienstag": "09:00–12:00, 17:00–19:00",
+    "Mittwoch": "09:00–12:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/allgemeinmedizin/grasbrunn/johannes-wiesholler?pid=practice-736990&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYwrcJSU2t5v3URyn2gFVcjtNzwzM-gQFNSgphMB7RVY_FA5rsalDlO1L7D7nxm-D55_EOYUKaPje25dtWY_BMRucrIrA%3D%3D",
+    "http://www.praxis-wiesholler.de/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjGhdml5542sdYDvwztnPeDpItM_0960LBNPSVlhTgI65yMbMGC7YQnQ2LFIn-2Ft-HK3-0zvIat2xGyc1wJNFK0RdYFBpDFU2CRCKE57xZxWg9F6WHda_ZO-WPCGut_BGMG3Y",
+   "cid": "10259736242988426780",
+   "fid": "0x479de25d79ee9065:0x8e61e7c12c86a61c",
+   "placeId": "ChIJZZDueV3inUcRHKaGLMHnYY4"
+  },
+  {
+   "position": 13,
+   "title": "Schulterzentrum-Sporttraumatologie",
+   "address": "Törringstraße 6, 81675 München-Bogenhausen, Deutschland",
+   "latitude": 48.148696099999995,
+   "longitude": 11.6042892,
+   "rating": 4.6,
+   "ratingCount": 27,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Arzt",
+    "Chirurg"
+   ],
+   "website": "http://www.schulter-sporttrauma.de/",
+   "phoneNumber": "+49 89 95453810",
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJv8k1QAx1nkcRnWta3-YHgtg/mid/%2Fg%2F1hc32b1tq?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d85300.63143909618!2d11.6875!3d48.0785!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgXllpSCgUoqbLS8jKNxGcFMuNFFoJ2cEMtlwiknH2Bypfs7z9De0Y_QzHpxwLMInEbG0CfJTw7z9iLnKzxNWTVALuQr1hp2Rs5TTs-KooEuRzdggxpDPzkUBLHmlBlFhKkgNXB",
+   "cid": "15601040747335936925",
+   "fid": "0x479e750c4035c9bf:0xd88207e6df5a6b9d",
+   "placeId": "ChIJv8k1QAx1nkcRnWta3-YHgtg"
+  },
+  {
+   "position": 14,
+   "title": "Herr Dr. med. Claus Dorfmüller",
+   "address": "Ilchinger Weg 1, 85604 Zorneding, Deutschland",
+   "latitude": 48.08168,
+   "longitude": 11.82456,
+   "rating": 3.8,
+   "ratingCount": 8,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://orthomed.de/",
+   "phoneNumber": "+49 8106 998494",
+   "openingHours": {
+    "Donnerstag": "16:00–19:00",
+    "Freitag": "09:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–11:00, 15:00–18:00",
+    "Dienstag": "09:00–12:00",
+    "Mittwoch": "09:00–12:00, 15:00–18:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=JpzTtA2DTly8o2IqjBn5zQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=326.0009&pitch=0&thumbfov=100",
+   "cid": "1091887363744007675",
+   "fid": "0x479de2c4595eb57d:0xf2729c5b2b305fb",
+   "placeId": "ChIJfbVeWcTinUcR-wWzssUpJw8"
+  },
+  {
+   "position": 15,
+   "title": "Praxis Twelve - Dr. Marc Trefz",
+   "address": "Possartstraße 12, 81679 München-Bogenhausen, Deutschland",
+   "latitude": 48.141303799999996,
+   "longitude": 11.606956499999999,
+   "rating": 5,
+   "ratingCount": 22,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis"
+   ],
+   "website": "https://www.praxis-twelve.de/",
+   "phoneNumber": "+49 89 693133444",
+   "openingHours": {
+    "Donnerstag": "09:00–13:00, 14:00–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–13:00, 14:00–18:00",
+    "Dienstag": "09:00–13:00, 14:00–18:00",
+    "Mittwoch": "08:00–12:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/orthopadie/muenchen/marc-trefz?utm_source=google&utm_medium=organic&utm_term=orthopadie&utm_content=muenchen&utm_campaign=google-maps-termin-button"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wju6MJxZcukkZt5FvsSYuLyrMBpEOQp-6oYiqbI18vCjBjBer83cSeeqMAGN0QHcFcdQcWlZ3hUSvwLF6zXEha4RyzNjUj825Fshtc8cGunvzwcgzLmcBGKta3GZP_SHU01pD7R2FlU6C30",
+   "cid": "7768966000882199837",
+   "fid": "0x479e75a0fad8130d:0x6bd0e96a82abad1d",
+   "placeId": "ChIJDRPY-qB1nkcRHa2rgmrp0Gs"
+  },
+  {
+   "position": 16,
+   "title": "ZOS Ebersberg – Dres. Remiger, Weyand, Kuttner, Leyendecker, Müller",
+   "address": "Bahnhofstraße 22, 85560 Ebersberg, Deutschland",
+   "latitude": 48.0759657,
+   "longitude": 11.9711658,
+   "rating": 4.3,
+   "ratingCount": 147,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.zos-ebersberg.de/",
+   "phoneNumber": "+49 8092 8525550",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–18:00",
+    "Freitag": "08:00–12:00, 13:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–18:00",
+    "Dienstag": "08:00–12:00, 13:00–18:00",
+    "Mittwoch": "08:00–12:00, 13:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhwV-H04juGinP3Btk70vkDR4Fum-j2fuaYym8FujJFhqTw2hJ5Nk3YQGV2dFiJm-hRg8H3XKhlaugM8TIBmnZXaRi5ePOW7HKJyr8YjN6eN0bL2yFyqg_wyaozEf2aXn6Ynf_VDw",
+   "cid": "14204749800596165576",
+   "fid": "0x479dfe1577ade909:0xc52168af03d5d3c8",
+   "placeId": "ChIJCemtdxX-nUcRyNPVA69oIcU"
+  },
+  {
+   "position": 17,
+   "title": "Dr. med. Roman Winkler - Unterhaching",
+   "address": "Bahnhofsweg 10, 82008 Unterhaching, Deutschland",
+   "latitude": 48.0660442,
+   "longitude": 11.6133654,
+   "rating": 4.9,
+   "ratingCount": 33,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.dr-winkler-orthopaedie.de/wp-cms/",
+   "phoneNumber": "+49 89 23077150",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "08:30–12:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–12:30",
+    "Dienstag": "08:30–12:30",
+    "Mittwoch": "08:30–12:30"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJj17cjRnenUcRRRpwTwwEgLc/mid/%2Fg%2F1tmqks2l?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d85300.63143909618!2d11.6875!3d48.0785!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgdbfWa329NgNZRuqR9ZmA000_A9tWoLuKJgj3-uVmG_2oZ6v2MjrYqiV-H951vSXEQedSs2UXbeIU7XqjZy0xcB9fU1booZVINTKF1OOKhy4EvmWLzddXeqzW8-IDs5fYZYck7",
+   "cid": "13222572956878641733",
+   "fid": "0x479dde198ddc5e8f:0xb780040c4f701a45",
+   "placeId": "ChIJj17cjRnenUcRRRpwTwwEgLc"
+  },
+  {
+   "position": 18,
+   "title": "Präventive Sportmedizin und Sportkardiologie der TU München",
+   "address": "Gebäude 523 Klinikum rechts der Isar, Ismaninger Str. 22, 81675 München-Au-Haidhausen, Deutschland",
+   "latitude": 48.1369622,
+   "longitude": 11.5987872,
+   "rating": 4.5,
+   "ratingCount": 21,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik"
+   ],
+   "website": "http://www.sport.med.tum.de/",
+   "phoneNumber": "+49 89 41406774",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–15:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/klinik/munchen/institut-fuer-sportmedizin-und-sportkardiologie-klinikum-rechts-der-isar?pid=practice-102536&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYKP7YZ8gS3-0HIg3Fderafe-UVb-2eMgr9H0MsPv_Ql2cMWxNw-flEXMFxcyybsmHs1TcQRLBCQtH6AL1cnoVJvLWCUg%3D%3D",
+    "https://www.doctolib.de/klinik/muenchen/institut-fuer-sportmedizin-und-sportkardiologie-klinikum-rechts-der-isar?pid=practice-102536"
+   ],
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=MvXh3m8jX0rcnNvBHJ0l7g&cb_client=search.gws-prod.grass&w=80&h=92&yaw=165.65746&pitch=0&thumbfov=100",
+   "cid": "3995670784611921515",
+   "fid": "0x410903e7d2cc9287:0x377379689c332e6b",
+   "placeId": "ChIJh5LM0ucDCUERay4znGh5czc"
+  },
+  {
+   "position": 19,
+   "title": "Sportorthopädie Dr. med. Felix Schneider",
+   "address": "Theatinerstraße 31, 80333 München, Deutschland",
+   "latitude": 48.1412231,
+   "longitude": 11.57691,
+   "rating": 5,
+   "ratingCount": 16,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Sportmediziner"
+   ],
+   "website": "http://www.ortho-sports.de/",
+   "phoneNumber": "+49 89 693131790",
+   "openingHours": {
+    "Donnerstag": "08:30–12:00, 13:30–17:00",
+    "Freitag": "08:30–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–12:00, 13:30–17:00",
+    "Dienstag": "08:30–12:00, 13:30–17:00",
+    "Mittwoch": "08:30–15:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WilMuj2bGDxThAxO7NZPv4KSoHqowBkr4WcrUqRmOQwmzyLnKl0H8jU9YHHDDQHL8RpLmwvBwUFsyY77h6sLWL8kccHvCwXyYnJeREK_KzsLjaJnCKdRlTT92Y7mbczgIUK7K01",
+   "cid": "7975354983996536793",
+   "fid": "0x479e75ec82985c5f:0x6eae271a4ac137d9",
+   "placeId": "ChIJX1yYgux1nkcR2TfBShonrm4"
+  },
+  {
+   "position": 20,
+   "title": "Prof. Dr. med. Patrick Weber",
+   "address": "ECOM - Praxis für Orthopädie , Sportmedizin & Gelenkchirurgie - Ärztepartnerschaft Arabellastraße 17, 5.OG mail:, termine@ecom-muenchen.de, 81925 München, Deutschland",
+   "latitude": 48.150208199999994,
+   "longitude": 11.6208194,
+   "rating": 5,
+   "ratingCount": 13,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://www.ecom-muenchen.de/unser-aerzteteam-pd-dr-med-patrick-weber/",
+   "phoneNumber": "+49 89 92333940",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–14:00",
+    "Dienstag": "08:00–14:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/orthopadie/munchen/patrick-weber?pid=practice-171693&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYZUjtSnrNRmPXVsPJEic1i2XgngeA3ka1ntSiwWTMvklmAyfSl8MClmgdy8ysPZGF6JsIsmshh57EVgQD-Hapv0HjxOBA%3D%3D",
+    "https://www.doctolib.de/orthopadie/muenchen/patrick-weber?pid=practice-171693"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhLV30Z4gr0EwYvs86uxBbu2dvz0719fy_IJ2tE8I7pmanFMUO7IY9dnFbdiiR9W-EjTdcTsYlWrRSTkaE6rrLTr2qSJ1_Y-5HmXxuXxspitbiz78hiHVZ3wP4iejtS8VFS0Lbbhg",
+   "cid": "5468448586627794950",
+   "fid": "0x479e753c694dd701:0x4be3d504366fc806",
+   "placeId": "ChIJAddNaTx1nkcRBshvNgTV40s"
+  }
+ ],
+ "credits": 3
+}

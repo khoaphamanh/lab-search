@@ -1,0 +1,576 @@
+{
+ "searchParameters": {
+  "q": "Blutlabor Selbstzahler",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@48.21,16.37,12z",
+  "engine": "google"
+ },
+ "ll": "@48.2097463,16.3699969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "IHR LABOR 1090 - Medizinisch-diagnostisches Laboratorium mit Mikrobiologie",
+   "address": "Währinger Straße 63, Ecke, Schlagergasse, 1090 Wien, Österreich",
+   "latitude": 48.223763899999994,
+   "longitude": 16.350607,
+   "rating": 4,
+   "ratingCount": 308,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://ihrlabor.at/",
+   "phoneNumber": "+43 1 4083131",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "08:00–11:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjVeEPrS3PHMpmV4bJ_wFsBjKNHZx7r479Gaf2yYtUR00CZ-Ua14fYDTtFwV1SqpdQCMlTG5TkMqn8ghDDF8hoKPqE1TGxvt4b6rryXt1zfHnIO3u1hMITa8eNdcznFAu3Mwu90",
+   "cid": "1519808575019585207",
+   "fid": "0x476d07cf596697c7:0x151771d8c0a28eb7",
+   "placeId": "ChIJx5dmWc8HbUcRt46iwNhxFxU"
+  },
+  {
+   "position": 2,
+   "title": "IHR LABOR 1220 - Medizinisch-diagnostisches Laboratorium mit Mikrobiologie",
+   "address": "Wagramer Str. 144, 1220 Wien, Österreich",
+   "latitude": 48.2489845,
+   "longitude": 16.4430953,
+   "rating": 3.8,
+   "ratingCount": 378,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://ihrlabor.at/",
+   "phoneNumber": "+43 1 2036774",
+   "openingHours": {
+    "Donnerstag": "07:00–17:30",
+    "Freitag": "07:00–16:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–17:30",
+    "Dienstag": "07:00–17:30",
+    "Mittwoch": "07:00–17:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi7cDorlNhz-R4uQ9HgfKVXuX_g3HXuOfNQqr6hljtVMP85SB4apRZB4Rxi9N2f1N6e9qiQc2m3-xuZ56VpH0zidNl33Z9ZjMxDpHFoTYIpEUU-qCP4rKe9-h7YLPe1wt6_EhM",
+   "cid": "3575935911309685445",
+   "fid": "0x476d06baefd56ba3:0x31a046c3e52d32c5",
+   "placeId": "ChIJo2vV77oGbUcRxTIt5cNGoDE"
+  },
+  {
+   "position": 3,
+   "title": "IHR LABOR 1010 - Medizinisch-diagnostisches Laboratorium mit Mikrobiologie",
+   "address": "Dr.-Karl-Lueger-Platz 2/Stiege 1/2. Stock / Lift, 1010 Wien, Österreich",
+   "latitude": 48.207321799999995,
+   "longitude": 16.379493,
+   "rating": 4.1,
+   "ratingCount": 120,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://ihrlabor.at/",
+   "phoneNumber": "+43 1 8906701",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgb3YS_JW9Kj2ltdExrv4ST7-9FiGa9veMZXOp7zxg5g5ukFmcOWk7x_yf3vTZBRObjx8cmOyvSAZU-ZA8h8Egulnsn2ljbP7dTMg2nIgPZ4e6sEsZ3kbI7CWBnHMB0pcBrMtkB",
+   "cid": "11655895906942167515",
+   "fid": "0x476d07756d8c59c1:0xa1c20f926037a9db",
+   "placeId": "ChIJwVmMbXUHbUcR26k3YJIPwqE"
+  },
+  {
+   "position": 4,
+   "title": "G & P Ihr Labor Betriebs- Und Beteiligungs Gmbh",
+   "address": "Wagramer Str. 144, 1220 Wien, Österreich",
+   "latitude": 48.2489655,
+   "longitude": 16.4431712,
+   "rating": 4.8,
+   "ratingCount": 62,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "https://ihrlabor.at/1220-wien/",
+   "openingHours": {
+    "Donnerstag": "07:00–17:30",
+    "Freitag": "07:00–16:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–17:30",
+    "Dienstag": "07:00–17:30",
+    "Mittwoch": "07:00–17:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjMDv1mx38M_TKEYpgp_2QOibW9eTLF1AS8Xn5i1enWCLwMC6UGnf6MrSb_lLQ8CQGKQKlCObpwiD1KwvvsoDQdWYusCef0Rd3QiSZ83r1lvsWH3E7tssO8DugYPkymBvX5IpfM",
+   "cid": "9595387459065781689",
+   "fid": "0x476d06bafa9843b1:0x8529aa0e33da9db9",
+   "placeId": "ChIJsUOY-roGbUcRuZ3aMw6qKYU"
+  },
+  {
+   "position": 5,
+   "title": "Labor Doz. DDr. Stefan Mustafa - Blutabnahme",
+   "address": "Ziehrerpl. 9/Top 3, 1030 Wien, Österreich",
+   "latitude": 48.1999831,
+   "longitude": 16.3912335,
+   "rating": 3.4,
+   "ratingCount": 5,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.labor-mustafa.at/leistungen/blutabnahme",
+   "phoneNumber": "+43 1 7138223",
+   "openingHours": {
+    "Donnerstag": "07:00–16:30",
+    "Freitag": "07:00–15:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–16:30",
+    "Dienstag": "07:00–16:30",
+    "Mittwoch": "07:00–16:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjLrcQJIwQWS31LlPJFtmhrxENoD2FDL-uSyBayq2-98Yd07Zmbx8gTegi4Qnm2bzdVRckqFpndbV4BSR1sfsviHjuf-0DfFFxX_xUlXZtkggCQ0vVUN5dy_Y-fhWzVjiOAiNuxkoc2A3ka",
+   "cid": "6977514108692073436",
+   "fid": "0x476d071fc8bd3313:0x60d51c1d07de0bdc",
+   "placeId": "ChIJEzO9yB8HbUcR3AveBx0c1WA"
+  },
+  {
+   "position": 6,
+   "title": "IHR LABOR 1040 - Medizinisch-diagnostisches Laboratorium mit Mikrobiologie",
+   "address": "Operngasse 17/21, 1040 Wien, Österreich",
+   "latitude": 48.1980709,
+   "longitude": 16.366441299999998,
+   "rating": 4.1,
+   "ratingCount": 201,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://ihrlabor.at/",
+   "phoneNumber": "+43 1 5875387",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiz9YmsuucN1YcoOXoYM_1dzGh0pj7KywquROYpp23eZokeRwdMU7ku4Z6h6TfVkMVCW7F_0fzibgUMgJiQ9kQRkeh5bKUPRaP5dZt2UdMHu74C3mkxiHNF9pLUGE4kK5trJAU",
+   "cid": "15550215270724125804",
+   "fid": "0x476d0783942d49ff:0xd7cd7666705dc46c",
+   "placeId": "ChIJ_0ktlIMHbUcRbMRdcGZ2zdc"
+  },
+  {
+   "position": 7,
+   "title": "IHR LABOR 1140 - Medizinisch-diagnostisches Laboratorium mit Mikrobiologie",
+   "address": "Linzer Str. 73, 1140 Wien, Österreich",
+   "latitude": 48.1931618,
+   "longitude": 16.3108271,
+   "rating": 4.8,
+   "ratingCount": 267,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://ihrlabor.at/",
+   "phoneNumber": "+43 1 9826464",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wid00k_BzhawW8nAmiKgW4f2o1YYtbDMss5t1yF947kj9FsIhdeIAewUtdYW-y-freE_wjWnjuNtajXY4BmlzkUOgGEscBk8UbAtX6uSX3WQ2hRPJrlyy9VkmyU5EtwcecdH7ncbTHRuhE",
+   "cid": "8012866509797624001",
+   "fid": "0x476da7fde4d67089:0x6f336ba2fd1c88c1",
+   "placeId": "ChIJiXDW5P2nbUcRwYgc_aJrM28"
+  },
+  {
+   "position": 8,
+   "title": "IHR LABOR 1070 - Medizinisch-diagnostisches Laboratorium mit Mikrobiologie",
+   "address": "Westbahnstraße 6a, 1070 Wien, Österreich",
+   "latitude": 48.201877599999996,
+   "longitude": 16.3479035,
+   "rating": 4.8,
+   "ratingCount": 134,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://ihrlabor.at/",
+   "phoneNumber": "+43 1 5238336",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhSAEi0gfplXYniT4jCYKoND8cWgXlU8IWSbYl7JWhW5014apPPfRodkfEG644prkf72lqTXakIY9O1HiuFj9Ge-FxEXm7zu6c05g0n4qzHCbQTKeZoaxVYsmL6RmsWGBJxB0I",
+   "cid": "16211499394225800963",
+   "fid": "0x476d078d16500a6d:0xe0fad0ce8d4a0703",
+   "placeId": "ChIJbQpQFo0HbUcRAwdKjc7Q-uA"
+  },
+  {
+   "position": 9,
+   "title": "labors.at",
+   "address": "Meiselstraße 8, 1150 Wien, Österreich",
+   "latitude": 48.1978033,
+   "longitude": 16.3215586,
+   "rating": 3.5,
+   "ratingCount": 174,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labors.at/",
+   "phoneNumber": "+43 1 260530",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiyzzwaPrN94SNwffhPsU4g0zcgTSeJ5N9wQmelhKlCK7Q1ef5CctN69FGHeWuHExgJ6VzVhBBKq3ZII42VdMFzSeLo6fH3RunL1veoDJAHGOdjfbJ3J2UxoVj45q6jO32JSLG3",
+   "cid": "4888240168178170624",
+   "fid": "0x476d07ff66d25ec3:0x43d68488b10e3b00",
+   "placeId": "ChIJw17SZv8HbUcRADsOsYiE1kM"
+  },
+  {
+   "position": 10,
+   "title": "labors.at",
+   "address": "Favoritenstraße 80, 1100 Wien, Österreich",
+   "latitude": 48.1828346,
+   "longitude": 16.3744907,
+   "rating": 4.4,
+   "ratingCount": 143,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labors.at/",
+   "phoneNumber": "+43 1 260530",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg4l9m726iNyGJSYLz0YOmJMB-VlsvEN_uRNPucqVfEiU0AZBIg6HN-CRsFykbM38bSwYv5JRQ3vdlaFIEO3UO5LMD9PNvjBR4F0G0BJ8pW4FfhQEJEkRLoj1O6g606tsGvSXwAiA",
+   "cid": "7286467279253520825",
+   "fid": "0x476da9da84810a8d:0x651ebb629769c1b9",
+   "placeId": "ChIJjQqBhNqpbUcRucFpl2K7HmU"
+  },
+  {
+   "position": 11,
+   "title": "IHR LABOR 1150 - Medizinisch-diagnostisches Laboratorium mit Mikrobiologie",
+   "address": "Gablenzgasse 3/4. Stock/lift, 1150 Wien, Österreich",
+   "latitude": 48.2040248,
+   "longitude": 16.3362971,
+   "rating": 4.7,
+   "ratingCount": 188,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://ihrlabor.at/",
+   "phoneNumber": "+43 1 8906715",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whv3PPMHLiLzQsIjUyRAHw_1KbTaFEUye7kyfSnZHpPgCUhCp14SFuiQxebcfB-bOx9MtXyC-UBIJER0bR7qwSIFb0sxd8AXxNJGaZM4dVwKWVX_JZNGD4VEixnLeXpNQrijc2Cng",
+   "cid": "12497280005415301814",
+   "fid": "0x476d07f03547c36f:0xad6f41f3955ef2b6",
+   "placeId": "ChIJb8NHNfAHbUcRtvJelfNBb60"
+  },
+  {
+   "position": 12,
+   "title": "labors.at",
+   "address": "Kürschnergasse 6B, 1210 Wien, Österreich",
+   "latitude": 48.2658396,
+   "longitude": 16.4484569,
+   "rating": 3.9,
+   "ratingCount": 211,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labors.at/",
+   "phoneNumber": "+43 1 260530",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhYumd--bW2xBQN7dmBlvT7ZhyVSq0Lm98_rjyAAAjPGKDCqg4S3nxI2sTedHkIyxcMFIQhUbF93x5aAow81C-aOc_iUGBOMs8_fMNUaiUsw_wnMCAv2cA4qH2i4iNT_Wkm98yz",
+   "cid": "310848623192569505",
+   "fid": "0x476d067a9a162993:0x4505b2d044ff6a1",
+   "placeId": "ChIJkykWmnoGbUcRofZPBC1bUAQ"
+  },
+  {
+   "position": 13,
+   "title": "labors.at",
+   "address": "Praterstraße 22, 1020 Wien, Österreich",
+   "latitude": 48.2135197,
+   "longitude": 16.3835399,
+   "rating": 3.3,
+   "ratingCount": 307,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labors.at/",
+   "phoneNumber": "+43 1 260530",
+   "openingHours": {
+    "Donnerstag": "07:00–17:00",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–17:00",
+    "Dienstag": "07:00–20:00",
+    "Mittwoch": "07:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whpv0K2WGMslTHbgALg_F2-gV2dvacD09woaFT5r6wh3wIEIuz7ZVrvkSFPyMvDivWiU9KWmcp-8bHegzf1Oywp56pnTE4uI-29XJRC-HsohR4ewIrsitxUcmcFw60-G_Cyjxne3Q",
+   "cid": "6953882188172053312",
+   "fid": "0x476d070a1fbedf83:0x60812701c3e94b40",
+   "placeId": "ChIJg9--HwoHbUcRQEvpwwEngWA"
+  },
+  {
+   "position": 14,
+   "title": "Labor Favoriten - SYNLAB 1100 Wien",
+   "address": "Otto-Probst-Straße 22-24, 1100 Wien, Österreich",
+   "latitude": 48.1547105,
+   "longitude": 16.3476466,
+   "rating": 4.7,
+   "ratingCount": 633,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.synlab.at/",
+   "phoneNumber": "+43 1 6150610",
+   "openingHours": {
+    "Donnerstag": "07:00–16:00",
+    "Freitag": "07:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–16:00",
+    "Dienstag": "07:00–16:00",
+    "Mittwoch": "07:00–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgpRlvPs1HCR0NR5A3ieg_54FH_ANNgKdw9ZmdE0_Oubi4fdtpL0KqriAF-JZWrp43S3cI7PFjnSY66qOYt2FplLN_HrhPZghkp2_3Jy7XwalW0nc4TGIMCp4nRCsvPY23t1-Vk",
+   "cid": "11354611968688105788",
+   "fid": "0x476da9aac4be40b5:0x9d93af6d1c0da93c",
+   "placeId": "ChIJtUC-xKqpbUcRPKkNHG2vk50"
+  },
+  {
+   "position": 15,
+   "title": "labors.at",
+   "address": "Leithastraße 23, 1200 Wien, Österreich",
+   "latitude": 48.238023299999995,
+   "longitude": 16.3769504,
+   "rating": 4.1,
+   "ratingCount": 176,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labors.at/",
+   "phoneNumber": "+43 1 260530",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjxQQqUajCCFk1inOzPsLFg9XHnl1leBQIxGkiXAAsFbUj1ZZJaYXhp_4qjyazX9sGNjxI5znkyVnQ_KaXwXbICwZonyGsN1VOq0eV71kkIU42Y6--aqbu72mv0FOaDE86w3cw0",
+   "cid": "3191379939804418495",
+   "fid": "0x476d064f4fd03cfb:0x2c4a0f25875991bf",
+   "placeId": "ChIJ-zzQT08GbUcRv5FZhyUPSiw"
+  },
+  {
+   "position": 16,
+   "title": "IHR LABOR 1100 - Medizinisch-diagnostisches Laboratorium mit Mikrobiologie",
+   "address": "Rotenhofgasse 14, 1100 Wien, Österreich",
+   "latitude": 48.1740929,
+   "longitude": 16.3751715,
+   "rating": 3.7,
+   "ratingCount": 231,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://ihrlabor.at/",
+   "phoneNumber": "+43 1 6049119",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgYwQw8u0o0-01Gu-9TegDiPnHMVVv_DbEu39ZIMU5lgccvVPpGJWmyaSxmUWoNAh5IGS6ggbqBdDJjaFFJkIm5f3IHfo8FEmi1PAXNJj2AggEe9yvlQ1t5g2AIHCvFp_AFWFj39A",
+   "cid": "2038611646344619202",
+   "fid": "0x476da9c6762a833b:0x1c4a9a7dc75864c2",
+   "placeId": "ChIJO4MqdsapbUcRwmRYx32aShw"
+  },
+  {
+   "position": 17,
+   "title": "Labor Doz. DDr. Stefan Mustafa – Medizinisch Diagnostisches Labor",
+   "address": "Ziehrerpl. 9/Top 5, 1030 Wien, Österreich",
+   "latitude": 48.1999831,
+   "longitude": 16.3912335,
+   "rating": 3.8,
+   "ratingCount": 519,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Arzt"
+   ],
+   "website": "https://www.labor-mustafa.at/",
+   "phoneNumber": "+43 1 7138223",
+   "openingHours": {
+    "Donnerstag": "07:00–16:30",
+    "Freitag": "07:00–15:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–16:30",
+    "Dienstag": "07:00–16:30",
+    "Mittwoch": "07:00–16:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjXZ9Lb0ENsB75seJWr-bkALorDs35wQE4okmFtosqEY07Nb_jsDUkQzedirAHExOkP21L8aI4vSfe9XZewjOgwDyxRVmJdRcM6XfjjhUNJmGTd4WD_xQShCRyGaiCIlwRG-9tu",
+   "cid": "5995606979057740534",
+   "fid": "0x476d076e5479b261:0x5334acc80796eaf6",
+   "placeId": "ChIJYbJ5VG4HbUcR9uqWB8isNFM"
+  },
+  {
+   "position": 18,
+   "title": "labors.at",
+   "address": "Langobardenstraße 103B, 1220 Wien, Österreich",
+   "latitude": 48.2196387,
+   "longitude": 16.466437799999998,
+   "rating": 3.4,
+   "ratingCount": 182,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labors.at/",
+   "phoneNumber": "+43 1 260530",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg2lUiktFL45ovwxVbN-iX_sX5cnsy8_NA8BOmLjgrreP_LJ0rLrNSo7fXCH0cRxba178HnMSUktNIyH_AJFvRi6Ei2hbVvMDcZCjzJUwginJp6xNWMPiuYTDrEAq1QKB-G24RB",
+   "cid": "16490724580335499218",
+   "fid": "0x476d0120e0280f93:0xe4dad2a25bb337d2",
+   "placeId": "ChIJkw8o4CABbUcR0jezW6LS2uQ"
+  },
+  {
+   "position": 19,
+   "title": "labors.at",
+   "address": "Meidlinger Hauptstraße 7-9, 1120 Wien, Österreich",
+   "latitude": 48.1822867,
+   "longitude": 16.3303032,
+   "rating": 3.3,
+   "ratingCount": 244,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labors.at/",
+   "phoneNumber": "+43 1 260530",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjkcVq76kTaSlSm5rccd8p0YYSbuWz0uES4nRGDojpulsAm-d2MqdNFuMYXtFhxV_wMScGnDXxqjru_2tyVOTQo-DcGhQ34iBGjTvZ_Nfgyq5m440sO6uAOI06z1i0Sz95MeSs",
+   "cid": "1059396497113190676",
+   "fid": "0x476da816f1b0d23b:0xeb3bb804eb99114",
+   "placeId": "ChIJO9Kw8RaobUcRFJG5ToC7sw4"
+  },
+  {
+   "position": 20,
+   "title": "labors.at",
+   "address": "Simmeringer Hauptstraße 147, 1110 Wien, Österreich",
+   "latitude": 48.1710238,
+   "longitude": 16.4198832,
+   "rating": 3.6,
+   "ratingCount": 207,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labors.at/",
+   "phoneNumber": "+43 1 260530",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjM0ORtyiBFaGBnqp2C_KVh8jFnfUCNjzTpaAz_qgZt0iCvtGwRLVSE6rtm8q3-dcVFNp5rzKHsN74YOHl8Ek0DPm8v5euSi6MYsxaT5cqGgciwfGezAsTPfE6BX1heNw0BvfPd",
+   "cid": "1597225846024680662",
+   "fid": "0x476daa1c938a2403:0x162a7c71ca5fb4d6",
+   "placeId": "ChIJAySKkxyqbUcR1rRfynF8KhY"
+  }
+ ],
+ "credits": 3
+}

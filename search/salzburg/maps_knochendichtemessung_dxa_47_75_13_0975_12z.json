@@ -1,0 +1,89 @@
+{
+ "searchParameters": {
+  "q": "Knochendichtemessung DXA",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.75,13.0975,12z",
+  "engine": "google"
+ },
+ "ll": "@47.7497458,13.0974969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Radiologisches Zentrum Alte Saline",
+   "address": "Alte Saline 1, 83435 Bad Reichenhall, Deutschland",
+   "latitude": 47.72146,
+   "longitude": 12.877091,
+   "rating": 4,
+   "ratingCount": 55,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.radiag.de/",
+   "phoneNumber": "+49 8651 965180",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–13:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjge-4qsrLdeJDUxnaA4l5f3vhZqWqLFuzd-GQRbJOwadZmG0xiIDJaGUZ9Ty73F-J4nSjfN2Lk_igqMeqD9E-JvxtPjfaLDvQgv15aBFbOzuhn2jPVLjc1vxbQfPrsA41a1WtMUQ",
+   "cid": "7679238573355180701",
+   "fid": "0x47768c6798ffba63:0x6a9222cbce50229d",
+   "placeId": "ChIJY7r_mGeMdkcRnSJQzssikmo"
+  },
+  {
+   "position": 2,
+   "title": "RADIOOZ Radiologische Gemeinschaftspraxis Graber | Deißler",
+   "address": "Riedelstraße 5, 83435 Bad Reichenhall, Deutschland",
+   "latitude": 47.728851,
+   "longitude": 12.8723932,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.radiooz.de/",
+   "phoneNumber": "+49 8654 2772",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj4QZG-NYpTh8STVDtaTAvMbooUTgltTbCjNP5driTGFmmylsqTyz5OZCufODPTL2faMLuyUmmF1b8FzmHPE_xwMKIG8eYJLY7vePT3fMyqLBYEJsIzWhiNr7pHh5U0XySuASGaDDsNbpU",
+   "cid": "4654552887604011935",
+   "fid": "0x47768dfd88dd293f:0x40984b30bde7e39f",
+   "placeId": "ChIJPyndiP2NdkcRn-PnvTBLmEA"
+  },
+  {
+   "position": 3,
+   "title": "Doringer Röntgeninstitut",
+   "address": "Innsbrucker Bundesstraße 83a, 5020 Salzburg, Österreich",
+   "latitude": 47.798882899999995,
+   "longitude": 13.0095184,
+   "rating": 4.5,
+   "ratingCount": 16,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgC4HYYi6Q0713tPE-jJZbmUU1fwj5STMTuc8kLmy33cSSzO5s0kw4_vP2lW2N6LUvgBI8tdLiqKKHcyCqGhgiPwzmh3BRWim_u0bXnQSWnPg5nHCkeewYsRwn1dJ4UKLGQ-HDyKT1qF-X9",
+   "cid": "677814604541536063",
+   "fid": "0x47769f001ddc5d87:0x96814caa745273f",
+   "placeId": "ChIJh13cHQCfdkcRPydFp8oUaAk"
+  }
+ ],
+ "credits": 3
+}

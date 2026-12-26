@@ -1,0 +1,72 @@
+{
+ "searchParameters": {
+  "q": "Blutlabor Selbstzahler",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.4635,8.695,12z",
+  "engine": "google"
+ },
+ "ll": "@47.4632456,8.6949969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Unilabs Dübendorf - Labor für Medizinische Analytik",
+   "address": "Ringstrasse 12, 8600 Dübendorf, Schweiz",
+   "latitude": 47.4001239,
+   "longitude": 8.6054525,
+   "rating": 1.6,
+   "ratingCount": 120,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "https://unilabs.ch/de?utm_campaign=websiteclick&utm_medium=organic&utm_source=partoo",
+   "phoneNumber": "+41 58 864 58 58",
+   "openingHours": {
+    "Donnerstag": "07:30–18:30",
+    "Freitag": "07:30–18:30",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:30",
+    "Dienstag": "07:30–18:30",
+    "Mittwoch": "07:30–18:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjAK7jNDOIvPrMatI98yhw9fmEJVtzHzrtzAbcIUoUXSa79lrA4TGYp6IQO_ZNb1KWyupNcNlSbbebWGE8KQ1bKfvI60Ss0NR-Vg7nrFKnq-ROibo3spoAHOOpftS-oHA8UyQVo",
+   "cid": "17473298715460488509",
+   "fid": "0x479aa1074a15418f:0xf27da09aad4fcd3d",
+   "placeId": "ChIJj0EVSgehmkcRPc1PrZqgffI"
+  },
+  {
+   "position": 2,
+   "title": "MEDISYN Winterthur",
+   "address": "Strickerstrasse 3 Einkaufszentrum Neuwiesen, 4. OG, 8400 Winterthur, Schweiz",
+   "latitude": 47.4991427,
+   "longitude": 8.720993,
+   "rating": 3.3,
+   "ratingCount": 15,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://booking.mymediservice.ch/en/labs/6/labor-winterthur/",
+   "phoneNumber": "+41 800 393 393",
+   "openingHours": {
+    "Donnerstag": "10:00–12:00, 14:00–17:00",
+    "Freitag": "10:00–12:00, 14:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "10:00–12:00, 14:00–17:00",
+    "Dienstag": "10:00–12:00, 14:00–17:00",
+    "Mittwoch": "10:00–12:00, 14:00–17:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=jK0ythwS76zSnCFSzaOEVA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=148.39043&pitch=0&thumbfov=100",
+   "cid": "244508041364514930",
+   "fid": "0x479a99d78672fb71:0x364aac4a6422872",
+   "placeId": "ChIJcftyhteZmkcRcihCpsSqZAM"
+  }
+ ],
+ "credits": 3
+}

@@ -1,0 +1,9 @@
+{
+ "site": "stadt-zuerich.ch",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://www.stadt-zuerich.ch/stadtspital/de/leistungsangebot/rheumatologie/ambulatorium/osteoporose-sprechstunde.html: <urlopen error timed out>",
+  "https://www.stadt-zuerich.ch/: <urlopen error timed out>"
+ ]
+}

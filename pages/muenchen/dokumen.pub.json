@@ -1,0 +1,9 @@
+{
+ "site": "dokumen.pub",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://dokumen.pub/download/arzthaftungsrecht-neue-entwicklungslinien-der-bgh-rechtsprechung-13-neu-bearb-aufl-9783814557311-s-8385977.html: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "https://dokumen.pub/: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ ]
+}

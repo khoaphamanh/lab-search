@@ -1,0 +1,47 @@
+{
+ "searchParameters": {
+  "q": "DEXA Körperfettmessung",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.605,13.14,12z",
+  "engine": "google"
+ },
+ "ll": "@52.5365165,13.4485088,18.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "EVOPE Sports Performance Center",
+   "address": "Storkower Str. 105, 10407 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.5365165,
+   "longitude": 13.4510837,
+   "rating": 4.9,
+   "ratingCount": 220,
+   "type": "Fitnessstudio",
+   "types": [
+    "Fitnessstudio",
+    "Personal Trainer"
+   ],
+   "website": "https://evope.com/",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "08:00–13:00",
+    "Sonntag": "08:00–13:00",
+    "Montag": "06:00–21:00",
+    "Dienstag": "06:00–21:00",
+    "Mittwoch": "06:00–21:00"
+   },
+   "bookingLinks": [
+    "https://evope.com/#preise"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhaQcC_1BUh-nAJZOdrdeYaNl8v0BuqQqiyNita-wx1gFoLY0icZkjllAB9vRnjR3_vtUpj9IOMOVSS9yXA0wguIJubGAj2Y9jJ5_HH9xQaJvkUFdMrmLb2beTBXSpb4eZZ8lSNPg",
+   "cid": "3520634073500078199",
+   "fid": "0x47a84ef16299692b:0x30dbce09671bd077",
+   "placeId": "ChIJK2mZYvFOqEcRd9AbZwnO2zA"
+  }
+ ],
+ "credits": 3
+}

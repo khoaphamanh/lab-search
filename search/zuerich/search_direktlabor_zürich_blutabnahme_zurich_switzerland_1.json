@@ -1,0 +1,77 @@
+{
+ "searchParameters": {
+  "q": "Direktlabor Zürich Blutabnahme",
+  "gl": "ch",
+  "hl": "de",
+  "type": "search",
+  "page": 1,
+  "location": "Zurich, Switzerland",
+  "engine": "google"
+ },
+ "organic": [
+  {
+   "title": "Walk-in-Labor Zürich - Bluttest Jahreschecks Safer Sex u.v.m.",
+   "link": "https://walkin-labor.ch/",
+   "displayedLink": "https://walkin-labor.ch",
+   "snippet": "Walk-in-Labor Zürich: An der Zypressenstrasse und im Zollhaus Zürich führen wir Laboranalysen, Blutentnahmen, Urintests und Abstriche durch.",
+   "position": 1
+  },
+  {
+   "title": "ZetLab AG – Qualitativ hochwertige Labordiagnostik: ZetLab ...",
+   "link": "https://www.zetlab.ch/",
+   "displayedLink": "https://www.zetlab.ch",
+   "snippet": "Die ZetLab AG ist Ihr medizinisches 24h-Privatlabor in Zürich. Präzise Labordiagnostik, schnelle Resultate und zuverlässiger Service für Praxen und ...",
+   "position": 2
+  },
+  {
+   "title": "LAB TO GO: Bluttests und Laboranalysen machen lassen",
+   "link": "https://labtogo.ch/",
+   "displayedLink": "https://labtogo.ch",
+   "snippet": "Unsere Laboranalysen und Bluttests sind für Selbstzahler und keine Kassenleistung. Du kannst mit, aber auch ohne Voranmeldung bei uns vorbeikommen. Wenn du ...",
+   "position": 3
+  },
+  {
+   "title": "Ambulatorium für Praxen, die kein eigenes Labor haben.",
+   "link": "https://analytica.ch/de/labor/ambulatorium/",
+   "displayedLink": "https://analytica.ch › labor › ambulatorium",
+   "snippet": "Unser Ambulatorium befindet sich in unmittelbarer Nähe zum Bahnhof Stadelhofen an der Falkenstrasse im Zürcher Seefeld. ANALYTICA Medizinische Laboratorien AG.",
+   "position": 4
+  },
+  {
+   "title": "Bluttest & Blutuntersuchung Zürich",
+   "link": "https://www.ivilounge.ch/de/services/diagnostics/",
+   "displayedLink": "https://www.ivilounge.ch › Start › Leistungen",
+   "snippet": "Bluttest und Blutuntersuchung im Zürcher Seefeld, ärztlich besprochen. Servicepauschale CHF 150, Labor über die Krankenkasse, wenn medizinisch indiziert.",
+   "position": 5
+  },
+  {
+   "title": "MEDICA: hochwertige medizinische Labordiagnostik in der ...",
+   "link": "https://medica.ch/",
+   "displayedLink": "https://medica.ch",
+   "snippet": "Unser zentraler Standort in der Stadt Zürich erlaubt es uns, Sie schnell und effizient zu bedienen. ... Drop-in / Blutentnahme. Montag–Freitag: 07:30–18:00 ...",
+   "position": 6
+  },
+  {
+   "title": "Z-Point: Home",
+   "link": "https://z-point.ch/",
+   "displayedLink": "https://z-point.ch",
+   "snippet": "Das Z-Point im Zentrum von Zürich an der Uraniastrasse 31, bietet professionelle Blutentnahmen und Urinanalysen in moderner Umgebung.",
+   "position": 7
+  },
+  {
+   "title": "Walk-In Laboranalysen",
+   "link": "https://www.a-labs-switzerland.ch/walk-in/",
+   "displayedLink": "https://www.a-labs-switzerland.ch › walk-in",
+   "snippet": "Walk-in im medizinischen Labor A-Labs in Adliswil: Blutentnahme ohne lange Wartezeit, Mo–Fr und Samstagvormittag. Termin online reservieren.",
+   "position": 8
+  },
+  {
+   "title": "Laborwerte",
+   "link": "https://www.apotheke-am-kreuzplatz.ch/serviceleistungen/laborwerte",
+   "displayedLink": "https://www.apotheke-am-kreuzplatz.ch › laborwerte",
+   "snippet": "Die Blutentnahme erfolgt direkt im Labor Analytica, das sich in unmittelbarer Nähe der Apotheke befindet. 2-3 Tage später erhalten wir in der Apotheke das ...",
+   "position": 9
+  }
+ ],
+ "credits": 1
+}

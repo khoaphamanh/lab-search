@@ -1,0 +1,184 @@
+{
+ "searchParameters": {
+  "q": "Direktlabor",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@48.21,16.37,12z",
+  "engine": "google"
+ },
+ "ll": "@48.2084555,16.3059831,14.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "IHR LABOR 1090 - Medizinisch-diagnostisches Laboratorium mit Mikrobiologie",
+   "address": "Währinger Straße 63, Ecke, Schlagergasse, 1090 Wien, Österreich",
+   "latitude": 48.223763899999994,
+   "longitude": 16.350607,
+   "rating": 4,
+   "ratingCount": 308,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://ihrlabor.at/",
+   "phoneNumber": "+43 1 4083131",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "08:00–11:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg5HmX-22_ytC2tLO3VdnTDB1TLDwZOp2M94C9zMGpBOMD7D8Lx9Ug9BXNja73LM58JVUFeZ11aC5UE3NtfaRvL04oamES2VYOASKCDmP6-2Aj5wwa2EMcssjT4onJ7va47u0qoFw",
+   "cid": "1519808575019585207",
+   "fid": "0x476d07cf596697c7:0x151771d8c0a28eb7",
+   "placeId": "ChIJx5dmWc8HbUcRt46iwNhxFxU"
+  },
+  {
+   "position": 2,
+   "title": "IHR LABOR 1040 - Medizinisch-diagnostisches Laboratorium mit Mikrobiologie",
+   "address": "Operngasse 17/21, 1040 Wien, Österreich",
+   "latitude": 48.1980709,
+   "longitude": 16.366441299999998,
+   "rating": 4.1,
+   "ratingCount": 201,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://ihrlabor.at/",
+   "phoneNumber": "+43 1 5875387",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WieyTl48AvRP22oE-HS0TkcPToJ9uYnrSn_y_GGD6qbTJGNlvx0yzQvxKA7frHQCjz66J-zgkqcSMSamv8eXC0o9cCzFuYRdp1g3C8EWEj5rOYJPOeyret89TrHG0Z7t_Ev4cP1",
+   "cid": "15550215270724125804",
+   "fid": "0x476d0783942d49ff:0xd7cd7666705dc46c",
+   "placeId": "ChIJ_0ktlIMHbUcRbMRdcGZ2zdc"
+  },
+  {
+   "position": 3,
+   "title": "labors.at",
+   "address": "Praterstraße 22, 1020 Wien, Österreich",
+   "latitude": 48.2135197,
+   "longitude": 16.3835399,
+   "rating": 3.3,
+   "ratingCount": 307,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labors.at/",
+   "phoneNumber": "+43 1 260530",
+   "openingHours": {
+    "Donnerstag": "07:00–17:00",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–17:00",
+    "Dienstag": "07:00–20:00",
+    "Mittwoch": "07:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whpv0K2WGMslTHbgALg_F2-gV2dvacD09woaFT5r6wh3wIEIuz7ZVrvkSFPyMvDivWiU9KWmcp-8bHegzf1Oywp56pnTE4uI-29XJRC-HsohR4ewIrsitxUcmcFw60-G_Cyjxne3Q",
+   "cid": "6953882188172053312",
+   "fid": "0x476d070a1fbedf83:0x60812701c3e94b40",
+   "placeId": "ChIJg9--HwoHbUcRQEvpwwEngWA"
+  },
+  {
+   "position": 4,
+   "title": "IHR LABOR 1010 - Medizinisch-diagnostisches Laboratorium mit Mikrobiologie",
+   "address": "Dr.-Karl-Lueger-Platz 2/Stiege 1/2. Stock / Lift, 1010 Wien, Österreich",
+   "latitude": 48.207321799999995,
+   "longitude": 16.379493,
+   "rating": 4.1,
+   "ratingCount": 120,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://ihrlabor.at/",
+   "phoneNumber": "+43 1 8906701",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgb3YS_JW9Kj2ltdExrv4ST7-9FiGa9veMZXOp7zxg5g5ukFmcOWk7x_yf3vTZBRObjx8cmOyvSAZU-ZA8h8Egulnsn2ljbP7dTMg2nIgPZ4e6sEsZ3kbI7CWBnHMB0pcBrMtkB",
+   "cid": "11655895906942167515",
+   "fid": "0x476d07756d8c59c1:0xa1c20f926037a9db",
+   "placeId": "ChIJwVmMbXUHbUcR26k3YJIPwqE"
+  },
+  {
+   "position": 5,
+   "title": "IHR LABOR 1140 - Medizinisch-diagnostisches Laboratorium mit Mikrobiologie",
+   "address": "Linzer Str. 73, 1140 Wien, Österreich",
+   "latitude": 48.1931618,
+   "longitude": 16.3108271,
+   "rating": 4.8,
+   "ratingCount": 267,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://ihrlabor.at/",
+   "phoneNumber": "+43 1 9826464",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgq6g7oApV-EFSpLokbDq9E4dNThc0dRgXX3w1N7uIuOMZwBaEPAC9TvLahZ9RvKOz3pSm8bgCYD8Ogf18UlJqqR9IBSNoS6idMn0SCXNWs1I47HYTJkKNKdxnpPTHCORdXem8C8w",
+   "cid": "8012866509797624001",
+   "fid": "0x476da7fde4d67089:0x6f336ba2fd1c88c1",
+   "placeId": "ChIJiXDW5P2nbUcRwYgc_aJrM28"
+  },
+  {
+   "position": 6,
+   "title": "IHR LABOR 1070 - Medizinisch-diagnostisches Laboratorium mit Mikrobiologie",
+   "address": "Westbahnstraße 6a, 1070 Wien, Österreich",
+   "latitude": 48.201877599999996,
+   "longitude": 16.3479035,
+   "rating": 4.8,
+   "ratingCount": 134,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://ihrlabor.at/",
+   "phoneNumber": "+43 1 5238336",
+   "openingHours": {
+    "Donnerstag": "07:00–15:30",
+    "Freitag": "07:00–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–15:30",
+    "Dienstag": "07:00–15:30",
+    "Mittwoch": "07:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjVobdvnU7QgMAfqYe9WgZj5A9VM_GChUyyyMk_sAAFHoWrYy_WuglceFROZ9b8prYY7ENjSw_GyLr0oywGd6qGzDWXYZee46RZ-S-rOXoCwTLYLkFY09Qfk3BxRrTQpHgxw_cUySiCWlw",
+   "cid": "16211499394225800963",
+   "fid": "0x476d078d16500a6d:0xe0fad0ce8d4a0703",
+   "placeId": "ChIJbQpQFo0HbUcRAwdKjc7Q-uA"
+  }
+ ],
+ "credits": 3
+}

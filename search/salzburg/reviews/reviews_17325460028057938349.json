@@ -1,0 +1,55 @@
+{
+ "searchParameters": {
+  "cid": "17325460028057938349"
+ },
+ "reviews": [
+  {
+   "rating": 4,
+   "date": "vor 17 Stunden",
+   "isoDate": "2026-12-24T16:34:56.434Z",
+   "snippet": "Good",
+   "translatedSnippet": "Gut",
+   "likes": 0,
+   "user": {
+    "name": "Aziz Baya",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWSGg1m171-Ksg8YpEbjSVjzuoOnZtn10MUuRiD4u2570S9Y9U=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/109240669622380495715/reviews?hl=de",
+    "reviews": 1,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2twYVptbHNRbWxUUWpoSFRtWnBWamRMUkcxcGVuYxAB!2m1!1s0x0:0xf0706619ee9f69ad!3m1!1s2@1:CAIQACodChtycF9oOkpaZmlsQmlTQjhHTmZpVjdLRG1penc%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2twYVptbHNRbWxUUWpoSFRtWnBWamRMUkcxcGVuYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 7 Jahren",
+   "isoDate": "2019-10-09T16:20:44.347Z",
+   "likes": 0,
+   "user": {
+    "name": "Ivy",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjV1AKrHrEbZoz0OZ6LIcs6OhBimZnIPYhHAElevE0gr5wkI6Jw=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/101372244980770114103/reviews?hl=de",
+    "reviews": 1,
+    "photos": 1
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUMwczVubmF3EAE!2m1!1s0x0:0xf0706619ee9f69ad!3m1!1s2@1:CIHM0ogKEICAgIC0s5nnaw%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUMwczVubmF3EAE"
+  },
+  {
+   "rating": 4,
+   "date": "vor 7 Jahren",
+   "isoDate": "2019-07-28T09:04:20.138Z",
+   "likes": 0,
+   "user": {
+    "name": "Thomas Knauer",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocISlXhE2m-WtQtz5FPJh7isq08ZZW6ZuTKFbf1B5j2i7491QQ=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/107627549537932793213/reviews?hl=de",
+    "reviews": 20,
+    "photos": 1
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNVcVllWlh3EAE!2m1!1s0x0:0xf0706619ee9f69ad!3m1!1s2@1:CIHM0ogKEICAgICUqYeZXw%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNVcVllWlh3EAE"
+  }
+ ],
+ "credits": 1
+}

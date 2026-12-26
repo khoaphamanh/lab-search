@@ -1,0 +1,9 @@
+{
+ "site": "journals.sagepub.com",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://journals.sagepub.com/doi/10.1177/00368504241261844: HTTP Error 403: Forbidden",
+  "https://journals.sagepub.com/: HTTP Error 403: Forbidden"
+ ]
+}

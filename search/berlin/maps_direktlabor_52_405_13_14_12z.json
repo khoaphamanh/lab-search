@@ -1,0 +1,44 @@
+{
+ "searchParameters": {
+  "q": "Direktlabor",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.405,13.14,12z",
+  "engine": "google"
+ },
+ "ll": "@52.4721341,13.3631172,18.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "SYNLAB MVZ Berlin",
+   "address": "Reichartstraße 2/Aufgang H, 10829 Berlin, Deutschland",
+   "latitude": 52.4721341,
+   "longitude": 13.365692099999999,
+   "rating": 3.5,
+   "ratingCount": 15,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.synlab.de/lab/berlin",
+   "phoneNumber": "+49 30 4611230",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:30",
+    "Dienstag": "08:00–17:30",
+    "Mittwoch": "08:00–17:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiK08Ge0FNL5_V_DqDFdyg0MJe9qXnybRGtbGYsBEYHMklrEEljp4OVHs_wPbPf9RBdH6Y8_P234EKD3qpCqCX32QCTaQpqR8VGeajucb7pR4NTJr56QRsmS-rsEUr6sqYC0ry_aA",
+   "cid": "5669506247336743723",
+   "fid": "0x47a84e959b6d3f19:0x4eae21e4c45d532b",
+   "placeId": "ChIJGT9tm5VOqEcRK1NdxOQhrk4"
+  }
+ ],
+ "credits": 3
+}

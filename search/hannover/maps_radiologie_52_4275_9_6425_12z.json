@@ -1,0 +1,599 @@
+{
+ "searchParameters": {
+  "q": "Radiologie",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.4275,9.6425,12z",
+  "engine": "google"
+ },
+ "ll": "@52.4272532,9.6424972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Radiologie am Raschplatz",
+   "address": "Rundestraße 10, 30161 Hannover, Deutschland",
+   "latitude": 52.379320899999996,
+   "longitude": 9.7398667,
+   "rating": 3.8,
+   "ratingCount": 304,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.hannover-radiologie.de/",
+   "phoneNumber": "+49 511 313025",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/hannover/radiologie-am-raschplatz?pid=practice-120102&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYa-A5pGbzPkNa6EEYhV5fZ49b8MKGeeDksPSIFFdy0LkOd4hMS9wvLPQM_FvFGZrBAttRJeBb5gAhdT-ZBHcN233YYr5w%3D%3D",
+    "https://www.doctolib.de/radiologie-zentrum/hannover/radiologie-am-raschplatz"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjzvINFL9fX0HN0XgA9Gq0zZJNOHofE0uDbBcy0vaUoapE9MKs-7s-U5GCmCf0BktosqXtat8Ju9w_XoUKHrBVe2ubLjGIYNl9eaz7SvUNkZKiH8F9TuSzH-7-Y46J-ZsQQRKvAFQ",
+   "cid": "15904110943796080864",
+   "fid": "0x47b074af62f2d923:0xdcb6c0a3c95e30e0",
+   "placeId": "ChIJI9nyYq90sEcR4DBeyaPAttw"
+  },
+  {
+   "position": 2,
+   "title": "Röntgenpraxis Am Marstall - Radiologie & Nuklearmedizin Auf der Bult",
+   "address": "Janusz-Korczak-Allee 14, 30173 Hannover-Südstadt-Bult, Deutschland",
+   "latitude": 52.3609501,
+   "longitude": 9.778047299999999,
+   "rating": 4.4,
+   "ratingCount": 291,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologen-hannover.de/",
+   "phoneNumber": "+49 511 121930",
+   "openingHours": {
+    "Donnerstag": "06:45–20:15",
+    "Freitag": "06:45–20:15",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "06:45–20:15",
+    "Dienstag": "06:45–20:15",
+    "Mittwoch": "06:45–20:15"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJD_mfPBULsEcRfgb6_dwfUhc/mid/%2Fg%2F11f03m1ngj?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DRadiologie%26pb%3D!4m9!1m3!1d77851.22744149156!2d9.6425!3d52.4275!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiaQ9BJ8XjW2VxUlcBIAuQD5ZFBVj_3HGNcefs51FfutiE5f_LR8u7h75bz7zP9ZNyB2aNdViAR8e5AIrYl2OnofspjeGAxKXFVpBja8I-qpas0iq8q9KJxDB41QJD4Dl8GXCU9",
+   "cid": "1680440644976903806",
+   "fid": "0x47b00b153c9ff90f:0x17521fdcfdfa067e",
+   "placeId": "ChIJD_mfPBULsEcRfgb6_dwfUhc"
+  },
+  {
+   "position": 3,
+   "title": "Radiologie Nuklearmedizin Langenhagen MVZ GbR",
+   "address": "Ostpassage 11, 30853 Langenhagen, Deutschland",
+   "latitude": 52.439023399999996,
+   "longitude": 9.7414044,
+   "rating": 4.2,
+   "ratingCount": 319,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologie-langenhagen.de/",
+   "phoneNumber": "+49 511 728670",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–14:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–13:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/langenhagen/radiologie-nuklearmedizin-langenhagen-mvz?pid=practice-150958&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYzTP81LcRw5x8YbmyuI24IlMtO0zJdgPh_mUyDhffOOuP9kJ9ef5JecbH4MS2DGZQ1xzd1vMKI22_hrACK4fRTcQcRVA%3D%3D",
+    "https://www.doctolib.de/radiologie-zentrum/langenhagen/radiologie-nuklearmedizin-langenhagen-mvz"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi3t1xA4s5sc4KOHX1Wfqf7KLz7Negmp7d6MuPSIy5qO77ieh2wvU0pzvZj5R4Yqv4NwdzCq5x5b8xQkQxURzzDu_07g1-6on0MBjybOz-Ky28RxZx0qf2o_r4fbVtK38PkXoqCSAqgZMpt",
+   "cid": "17184485843331134745",
+   "fid": "0x47b072e64e9da027:0xee7b8ed3c37b3519",
+   "placeId": "ChIJJ6CdTuZysEcRGTV7w9OOe-4"
+  },
+  {
+   "position": 4,
+   "title": "Radiologie im Heidehaus",
+   "address": "Am Heidehaus 5, 30419 Hannover-Herrenhausen-Stöcken, Deutschland",
+   "latitude": 52.4250757,
+   "longitude": 9.6288658,
+   "rating": 4.7,
+   "ratingCount": 288,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologie-im-heidehaus.de/",
+   "phoneNumber": "+49 511 12371721",
+   "openingHours": {
+    "Donnerstag": "07:00–18:00",
+    "Freitag": "07:00–18:00",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–18:00",
+    "Dienstag": "07:00–18:00",
+    "Mittwoch": "07:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiCTxfz36GKHu1CGnNqTWNn9P99FNcxlQFbnzV6VvXox1hNvVLKkUUUqUnGuv7KH5rf9LhaOJMxSs_FSNOKTa8SC0tKt6cCrBZVyiH9LTxH3ii2crV64LUOcFKbcMa_y2dxKUIJ",
+   "cid": "6119810596316106113",
+   "fid": "0x47b0716c5a67dda5:0x54edef502e17cd81",
+   "placeId": "ChIJpd1nWmxxsEcRgc0XLlDv7VQ"
+  },
+  {
+   "position": 5,
+   "title": "Radiologie Schwarzer Bär MVZ",
+   "address": "Schwarzer Bär 8, 30449 Hannover, Deutschland",
+   "latitude": 52.3679571,
+   "longitude": 9.7189243,
+   "rating": 4.1,
+   "ratingCount": 62,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.radiologie-schwarzer-baer.de/",
+   "phoneNumber": "+49 511 4008090",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://radiologie-schwarzer-baer.de/online-termin/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WirGc56yPfTuv5UVnGWyAqYIiUzLwkMw2a5fHM76wJJ-fMwS_To8floEBspLW_0LbcAYIkP1rJcXptZL_HSFrnGesUMXguJKnjqD50Cm9fOOESI5LpXVRYSCOSZoW9k2oTdI5q5",
+   "cid": "12297111130007272249",
+   "fid": "0x47b07557854ee329:0xaaa81d6b7b95fb39",
+   "placeId": "ChIJKeNOhVd1sEcROfuVe2sdqKo"
+  },
+  {
+   "position": 6,
+   "title": "Röntgenpraxis Am Marstall - MRT An der Strangriede",
+   "address": "An d. Strangriede 24, 30167 Nord, Deutschland",
+   "latitude": 52.3910772,
+   "longitude": 9.7161548,
+   "rating": 4.4,
+   "ratingCount": 135,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.radiologen-hannover.de/standorte",
+   "phoneNumber": "+49 511 121930",
+   "openingHours": {
+    "Donnerstag": "06:45–20:15",
+    "Freitag": "06:45–20:15",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "06:45–20:15",
+    "Dienstag": "06:45–20:15",
+    "Mittwoch": "06:45–20:15"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJp4za6R9zsEcRTGa1g-SxuFw/mid/%2Fg%2F1vpfhlkt?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DRadiologie%26pb%3D!4m9!1m3!1d77851.22744149156!2d9.6425!3d52.4275!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjjz7IhMWE3o4U8SkLVdMpsHP4VkG8OvN_edGve3wpzSykeF0wXu5iw52vV04H_F3DWv62q6y14G8atsK7ZUUgB2wR-bnpV8eKA25qal-bBtZK265h2YEBIOdWGzCLTr8zYjoUkpw",
+   "cid": "6681285642224494156",
+   "fid": "0x47b0731fe9da8ca7:0x5cb8b1e483b5664c",
+   "placeId": "ChIJp4za6R9zsEcRTGa1g-SxuFw"
+  },
+  {
+   "position": 7,
+   "title": "Röntgenpraxis Am Marstall",
+   "address": "Termine nur nach telefonischer oder online Vereinbarung, Lützerodestraße 1, 30161 Hannover-Vahrenwald-List, Deutschland",
+   "latitude": 52.3867262,
+   "longitude": 9.7443926,
+   "rating": 4.3,
+   "ratingCount": 128,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt"
+   ],
+   "website": "http://www.radiologen-hannover.de/",
+   "phoneNumber": "+49 511 121930",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJ12AO1FdzsEcR8b8_XAywQiQ/mid/%2Fg%2F1yfh_kbk5?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DRadiologie%26pb%3D!4m9!1m3!1d77851.22744149156!2d9.6425!3d52.4275!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh7gPLVyw4yCT1kWJAaada57w7FflrDWgCESXCZYvFETWmGLPOh9aZFQnUL3fZQP9A2rNqWzpBZB0dDXUGHUvXShawI0lKgT9vJa4uBWtGIGavkx-vhxHKzBb1ZqN7yMXzg_oQ",
+   "cid": "2612844300962086897",
+   "fid": "0x47b07357d40e60d7:0x2442b00c5c3fbff1",
+   "placeId": "ChIJ12AO1FdzsEcR8b8_XAywQiQ"
+  },
+  {
+   "position": 8,
+   "title": "Röntgenpraxis Georgstrasse",
+   "address": "Georgstraße 16, 30159 Hannover, Deutschland",
+   "latitude": 52.374677399999996,
+   "longitude": 9.736288199999999,
+   "rating": 4.3,
+   "ratingCount": 125,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis"
+   ],
+   "website": "http://roentgenpraxis-georgstrasse.de/",
+   "phoneNumber": "+49 511 1237170",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/hannover/roentgenpraxis-georgstrasse-hannover?pid=practice-146385&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYZgN_-8LU7EEC332aCMinUeBSqh7cLOmSFNu4v9p5GBtiBApSzelxj8rdpippR4LRDac0BlD8BjkOIf7_MjzfnEvNlxgg%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhQ6HQ_-vxQfLCtuAcLuIOwSk5hpZh4f9F-EXeEDiWIF1mvGZET2mylrLD-R3q3NZwJ3MQgMahcePvvd5Bs2HEX5FKgvmnqVouorxM9LAADipV9_MsJueT6qYsuGROW6QKhEPhEHQ",
+   "cid": "1008671844259887492",
+   "fid": "0x41653983340004bf:0xdff85b2bc0c7984",
+   "placeId": "ChIJvwQANIM5ZUERhHkMvLKF_w0"
+  },
+  {
+   "position": 9,
+   "title": "Röntgenpraxis Am Marstall eGbR - Radiologie Burgdorf",
+   "address": "Zugang über Mönkeburgstr, Norderneystraße 1, 31303 Burgdorf, Deutschland",
+   "latitude": 52.450078999999995,
+   "longitude": 9.9897879,
+   "rating": 4.6,
+   "ratingCount": 143,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologen-hannover.de/",
+   "phoneNumber": "+49 511 121930",
+   "openingHours": {
+    "Donnerstag": "06:45–20:15",
+    "Freitag": "06:45–20:15",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "06:45–20:15",
+    "Dienstag": "06:45–20:15",
+    "Mittwoch": "06:45–20:15"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJHcORq4MPsEcR0CVwA33VPWQ/mid/%2Fg%2F1q69rpm4w?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DRadiologie%26pb%3D!4m9!1m3!1d77851.22744149156!2d9.6425!3d52.4275!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhRLy5i6DzYksxZ-eEoSk9BZntv1nAEY2tOJj0GnFsGJjTxuCslN9LWlx6Y3sPPLYznQdjenOh5wwTKOp4VN9Bbizq_z4YyE07ox6mlsJ14xyakhQll2VFwue2csIqf3VSaj4z9",
+   "cid": "7223164110277453264",
+   "fid": "0x47b00f83ab91c31d:0x643dd57d037025d0",
+   "placeId": "ChIJHcORq4MPsEcR0CVwA33VPWQ"
+  },
+  {
+   "position": 10,
+   "title": "miungo radiologie GmbH - Radiologisches Zentrum Hannover",
+   "address": "Gabelsbergerstraße 16, 30163 Hannover-Vahrenwald-List, Deutschland",
+   "latitude": 52.3906138,
+   "longitude": 9.7465741,
+   "rating": 4.5,
+   "ratingCount": 78,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://miungo.de/",
+   "phoneNumber": "+49 511 95731580",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–17:00",
+    "Dienstag": "08:30–17:00",
+    "Mittwoch": "08:30–17:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/hannover/miungo-radiologie-gmbh?pid=practice-134754&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYalSoBRyQ_LulqvrkbgkCXvTt_tkLvF076cdIJt0OQCedoyNcfn4UftmJQh4Ep_G5ispduQNgkw8FM2YcY6PQgb22SSZA%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Win9ZGMol9wVxMdJ0QDARamMw82zajH864vZQTayXGHFCoQigOZH0dVWvE6OUGeCYMs99VZculbkdQ_FMGwizP6luvILGPHJO5ZAn2XP1ObaPHaLFcCMe34nIAvBLFBeF_BrX4",
+   "cid": "15233771187880356017",
+   "fid": "0x47b073d9e8800b79:0xd3693a2ef33068b1",
+   "placeId": "ChIJeQuA6NlzsEcRsWgw8y46adM"
+  },
+  {
+   "position": 11,
+   "title": "Kernspintomographie im Podbi-Park - Radiologie Nuklearmedizin Langenhagen",
+   "address": "Lister Str. 6, 30163 Hannover, Deutschland",
+   "latitude": 52.3898839,
+   "longitude": 9.750987799999999,
+   "rating": 4.7,
+   "ratingCount": 70,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://mrt-hannover-list.de/",
+   "phoneNumber": "+49 511 3947910",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–14:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–13:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/langenhagen/radiologie-nuklearmedizin-langenhagen-mvz"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgsJEdLnscV89mLGLi1FXdoBBatuR9miQLgLH38FNCMxMQLNHqgIHIVUJZVy6wLtX562uYwoIYJPNpZg8PHyraMaMwDNNGBqrUsXUK2O7DZ9u5VbnaomOZ603ylnpMmyICwVBNINyAT9vHF",
+   "cid": "7236002145288144582",
+   "fid": "0x47b073543ae474f3:0x646b719cf7dd46c6",
+   "placeId": "ChIJ83TkOlRzsEcRxkbd95xxa2Q"
+  },
+  {
+   "position": 12,
+   "title": "Radiologie Schwarzer Bär MVZ, MRT im Annastift",
+   "address": "Schwarzer Bär 8, 30449 Hannover-Linden-Limmer, Deutschland",
+   "latitude": 52.3679571,
+   "longitude": 9.7189243,
+   "rating": 4.2,
+   "ratingCount": 9,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://radiologie-schwarzer-baer.de/",
+   "phoneNumber": "+49 511 4008090",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–14:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00, 15:00–18:00",
+    "Dienstag": "08:00–13:00, 15:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=HethzAu5wsOHI4HjGfQrDg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=164.09517&pitch=0&thumbfov=100",
+   "cid": "8016737546740020381",
+   "fid": "0x47b00b8512a4a97f:0x6f412c5302f9b49d",
+   "placeId": "ChIJf6mkEoULsEcRnbT5AlMsQW8"
+  },
+  {
+   "position": 13,
+   "title": "Röntgenpraxis Am Marstall - MRT Im Friederikenstift",
+   "address": "Bäckerstraße 6, 30169 Hannover, Deutschland",
+   "latitude": 52.370746999999994,
+   "longitude": 9.725463999999999,
+   "rating": 4.1,
+   "ratingCount": 180,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologen-hannover.de/",
+   "phoneNumber": "+49 511 121930",
+   "openingHours": {
+    "Donnerstag": "06:45–20:15",
+    "Freitag": "06:45–20:15",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "06:45–20:15",
+    "Dienstag": "06:45–20:15",
+    "Mittwoch": "06:45–20:15"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJW6Ah7r50sEcRBPUizQm-YsY/mid/%2Fg%2F12ltfq_rs?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DRadiologie%26pb%3D!4m9!1m3!1d77851.22744149156!2d9.6425!3d52.4275!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhEJKwAXEK2CLmiMBjNkhKpCNJZqUbwSppMFC1dpKpStHePONT5fWjMo9sTVmqpSf8Wd5k_curA5CFNo3LY9P2PAJwcY5U1jN5NnIr6G5mhotw09yUirslrspjTHEUkp1Iu_rX3",
+   "cid": "14295197116532978948",
+   "fid": "0x47b074beee21a05b:0xc662be09cd22f504",
+   "placeId": "ChIJW6Ah7r50sEcRBPUizQm-YsY"
+  },
+  {
+   "position": 14,
+   "title": "Beyond Imaging MRT Diagnostikzentrum Hannover",
+   "address": "Am Hohen Ufer 5A EG Am Marstall, Burgstraße, 30159 Hannover, Deutschland",
+   "latitude": 52.3736453,
+   "longitude": 9.730467599999999,
+   "rating": 4.7,
+   "ratingCount": 93,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://beyond-imaging.com/standorte/beyond-imaging-hannover/?utm_source=google&utm_medium=gmb&utm_campaign=profile",
+   "phoneNumber": "+49 511 99994400",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://beyond-imaging.com/online-termin/?utm_source=google&utm_medium=gmb&utm_campaign=termin"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WivQ6G3-IFvsLgLyei44d7l13zKSW26dJ8NMfomaCT3QhQH9KqVWIta-X5AsDV9pKIzCxMg3-jU6P8HMmmlqzvRX2eXV_EfmYokaBAO-UdrR8qMdzWD1_XisrKb78B9WilnigjS",
+   "cid": "429426547859577809",
+   "fid": "0x47b075ef97f6c489:0x5f5a12b8a4adbd1",
+   "placeId": "ChIJicT2l-91sEcR0dtKiiuh9QU"
+  },
+  {
+   "position": 15,
+   "title": "Röntgenpraxis Am Marstall - Verwaltung",
+   "address": "Am Marstall 14, 30159 Hannover, Deutschland",
+   "latitude": 52.37434,
+   "longitude": 9.731729999999999,
+   "rating": 3.5,
+   "ratingCount": 43,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologen-hannover.de/",
+   "phoneNumber": "+49 511 121930",
+   "bookingLinks": [
+    "https://www.doctolib.de/gemeinschaftspraxis/hannover/roentgenpraxis-am-marstall"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjELXMOOlXLYDzMcuCEa5Anj7_bcbDqFNeJLmHjMkD_u0BzWjtXZ4BS5MPDyZ2IU8GhrKfbAoCxxPMOWNFYOJ1TCrRalw6CeKACVCBQvhWHr0MUSJ-mSwwcLKttCFOO6_2EjrzMmg",
+   "cid": "10948931625096343742",
+   "fid": "0x47b074bb0a3b09e7:0x97f26b4d97e870be",
+   "placeId": "ChIJ5wk7Crt0sEcRvnDol01r8pc"
+  },
+  {
+   "position": 16,
+   "title": "Radiologie Nuklearmedizin Langenhagen MVZ",
+   "address": "Rundestraße 10, 30161 Hannover, Deutschland",
+   "latitude": 52.3793534,
+   "longitude": 9.7394942,
+   "rating": 1,
+   "ratingCount": 1,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologie-langenhagen.de/",
+   "phoneNumber": "+49 511 22060450",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg_q8eCHnLNDc1CidC3fYbb3p9_WDdeRLgOKOj5LdA0u4VEKEmD-T0ko6q9FkNcfmUpo666N5btc90BX_U7FhoxbRS1uqpHBP-9w2meP7rbZ30behJFJUp2J3Fwto9ixACAwMWRAw",
+   "cid": "3655259589470259548",
+   "fid": "0x47b075b21b3ebb9b:0x32ba173af037095c",
+   "placeId": "ChIJm7s-G7J1sEcRXAk38DoXujI"
+  },
+  {
+   "position": 17,
+   "title": "Dr. med. Gunnar Möller - Röntgenpraxis Am Marstall , Standort: Radiologie & Nuklearmedizin Auf der Bult",
+   "address": "Janusz-Korczak-Allee 14, 30173 Hannover-Südstadt-Bult, Deutschland",
+   "latitude": 52.3609544,
+   "longitude": 9.778029799999999,
+   "rating": 4.7,
+   "ratingCount": 3,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologen-hannover.de/",
+   "phoneNumber": "+49 511 191230",
+   "bookingLinks": [
+    "https://www.doctolib.de/gemeinschaftspraxis/hannover/roentgenpraxis-am-marstall"
+   ],
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=0IVr4BuhT4wqhsCtxBorsw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=120.31271&pitch=0&thumbfov=100",
+   "cid": "8002851047246161213",
+   "fid": "0x47b00b4c7920ca15:0x6f0fd6a06578653d",
+   "placeId": "ChIJFcogeUwLsEcRPWV4ZaDWD28"
+  },
+  {
+   "position": 18,
+   "title": "Institut für Diagnostische und Interventionelle Radiologie",
+   "address": "Lindenstraße 75, 31535 Neustadt am Rübenberge, Deutschland",
+   "latitude": 52.49346,
+   "longitude": 9.46614,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://neustadt.krh.de/kliniken-zentren/diagnostische-und-interventionelle-radiologie",
+   "phoneNumber": "+49 5032 881515",
+   "openingHours": {
+    "Donnerstag": "08:00–15:50",
+    "Freitag": "08:00–15:50",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–15:50",
+    "Dienstag": "08:00–15:50",
+    "Mittwoch": "08:00–15:50"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj7LUdTgOkmXEIayAObvr-xpDrB-gcswVgbP2toknE4tMHjx-tRhM2prPjoLVr70VungPp1Naq1bz3BsGfHdYv-ouSBz0gs36tWl4X9udHXFyPA5nhWf59iKTlZTcww4MMO8lo",
+   "cid": "10124820813036157940",
+   "fid": "0x47b07b4c91c14ddb:0x8c8296e2c7807bf4",
+   "placeId": "ChIJ203BkUx7sEcR9HuAx-KWgow"
+  },
+  {
+   "position": 19,
+   "title": "KRH MVZ Facharztzentrum",
+   "address": "Manskestraße 22, 31275 Lehrte, Deutschland",
+   "latitude": 52.37997,
+   "longitude": 9.9836,
+   "rating": 3.6,
+   "ratingCount": 17,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://lehrte.krh.de/",
+   "phoneNumber": "+49 5132 503230",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–14:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhvFWqgpnK1HJfEJ0jD44ljAripO3kKRbZnCsdFFd9ZdOrXUWLRgV-Vo2qYXfS3Rpn04Iw-L8zvSfhlh51_chEtJSiEBjr33k2o48-MfsDPp1Gb-NE-amKtLWu3lryrCg6cVPw",
+   "cid": "238940223540029190",
+   "fid": "0x47b00f58628b75a5:0x350e2de0aa7e706",
+   "placeId": "ChIJpXWLYlgPsEcRBuenCt7iUAM"
+  },
+  {
+   "position": 20,
+   "title": "Röntgenpraxis Am Marstall - Strahlentherapie im Friederikenstift",
+   "address": "Calenberger Str. 36, 30169 Hannover, Deutschland",
+   "latitude": 52.3702772,
+   "longitude": 9.725040199999999,
+   "rating": 4.6,
+   "ratingCount": 16,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologen-hannover.de/",
+   "phoneNumber": "+49 511 12193211",
+   "openingHours": {
+    "Donnerstag": "08:00–16:30",
+    "Freitag": "08:00–16:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:30",
+    "Dienstag": "08:00–16:30",
+    "Mittwoch": "08:00–16:30"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/gemeinschaftspraxis/hannover/roentgenpraxis-am-marstall?pid=practice-148671&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYaWsbta4GVT-K7x4rSTiVeuDkQYyos0alLAtaacYwSS7Ch_Ahq0lKLdYRhgVNz_cKzeZFH07hK_c2-iMe7c77svYiugTw%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgdp1UQ0ozSTfpFoAQvZXpuwThkh5S0wNENkeMiJyii7M72GgV4x1I6OeyJ3mzWOm4l5i9lH7Q2xtrX14-IYtRHpZUIRfYoFJryxVnxzDtBUxAHSG_nHI_aYPoKzG5qFy80dDMN",
+   "cid": "5344072663472683351",
+   "fid": "0x47b075dfd06120b9:0x4a29f5c5f82a3957",
+   "placeId": "ChIJuSBh0N91sEcRVzkq-MX1KUo"
+  }
+ ],
+ "credits": 3
+}

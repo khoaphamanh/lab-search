@@ -1,0 +1,568 @@
+{
+ "searchParameters": {
+  "q": "Sportmedizin",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@48.13,16.485,12z",
+  "engine": "google"
+ },
+ "ll": "@48.1297462,16.4849969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Österreichisches Institut für Sportmedizin (ÖISM) in Wien",
+   "address": "Auf der Schmelz 6, 1150 Wien, Österreich",
+   "latitude": 48.2031516,
+   "longitude": 16.317637599999998,
+   "rating": 4.8,
+   "ratingCount": 68,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Arzt",
+    "Forschungsinstitut"
+   ],
+   "website": "http://www.sportmedizin.or.at/",
+   "phoneNumber": "+43 1 427728701",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "bookingLinks": [
+    "https://sportmedizin.or.at/terminvereinbarung.html"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg7sPJvuvS2CinSv2Y0xARelwBsG9LTy28uhjKXMFjsuHSmSHax1WAjOH1SUbr4e6ZC4bKTpOpJio7CBqH4h06E6Pp5_rNaHE-RXOFj_QbjeE13MP3QWc0rp_LnCiZk2Zhr8edbkw",
+   "cid": "11312663687058520804",
+   "fid": "0x476d080744234e93:0x9cfea7afb2957ae4",
+   "placeId": "ChIJk04jRAcIbUcR5HqVsq-n_pw"
+  },
+  {
+   "position": 2,
+   "title": "WE SPORTS | Mag. Stephan WERNER | Wien",
+   "address": "Geßlgasse 19/9, 1230 Wien, Österreich",
+   "latitude": 48.14799,
+   "longitude": 16.2683359,
+   "rating": 5,
+   "ratingCount": 45,
+   "type": "Diagnose-Center",
+   "types": [
+    "Diagnose-Center",
+    "Gesundheitsberater",
+    "Personal Trainer",
+    "Fitnessprogramm",
+    "Sportmediziner"
+   ],
+   "website": "http://www.wesports.at/",
+   "phoneNumber": "+43 1 2317044",
+   "openingHours": {
+    "Donnerstag": "09:00–21:00",
+    "Freitag": "09:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–21:00",
+    "Dienstag": "09:00–21:00",
+    "Mittwoch": "09:00–21:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgcIrLnqehJpQO3uYoHU4RlgpMFc32rZPodDcyJsIOro9P3y564yirN1u2DtVMiLClZlh4MjgkyPIHxsSZs6wD5ujhVp-9uKp5rEy1V0WzZXnEVT21j_weF94BlnGrZC8725C8",
+   "cid": "7588979440523665166",
+   "fid": "0x476da63c8ffa58db:0x69517897d027df0e",
+   "placeId": "ChIJ21j6jzymbUcRDt8n0Jd4UWk"
+  },
+  {
+   "position": 3,
+   "title": "Sportorthopädie Zentrum",
+   "address": "Hietzinger Hauptstraße 22/D/23, 1130 Wien, Österreich",
+   "latitude": 48.1868434,
+   "longitude": 16.3006688,
+   "rating": 4.5,
+   "ratingCount": 66,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Psychologischer Berater",
+    "Masseur",
+    "Ernährungsberater",
+    "Osteopath",
+    "Physiotherapeut",
+    "Sportmediziner"
+   ],
+   "website": "https://sportortho-zentrum.at/",
+   "phoneNumber": "+43 1 3615538",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–13:00, 14:00–19:00",
+    "Dienstag": "09:00–13:00, 14:00–19:00",
+    "Mittwoch": "09:00–13:00, 14:00–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhfzIsk35WdDtHt6NDH3pXYQpHVNxrGMDTAZD0fWe2vzYrbcuTLA657d5rvzcnRi8ItvtVYDX-XAhmMznrBAdkoGQndXa7fBsFlVhJtLCsWRTDmXL70zdKIMPGG8VaI0z2LL520r9byhXos",
+   "cid": "11686258385790603237",
+   "fid": "0x476da7648f0e68ab:0xa22dee15de7a8fe5",
+   "placeId": "ChIJq2gOj2SnbUcR5Y963hXuLaI"
+  },
+  {
+   "position": 4,
+   "title": "Dr. Anton Wukovits-Unfallchirurgie | Sportarzt | Allgemeinmedizin | Orthopädie",
+   "address": "Zaunergasse 1/3, 1030 Wien, Österreich",
+   "latitude": 48.1990768,
+   "longitude": 16.3778337,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "https://www.trinicum.com/de/dr_anton_wukovits,22530,47347.html",
+   "phoneNumber": "+43 1 9076030",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–15:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjKMCtezwbAo-F9eQiGI6XtzTQ41CjO6UeP463aLdHyJ3TR8ZpKOtcnubpDEXpkEVtItih2Hjt7nrH6f9w2dmUEBpNztMsOhoyJkK_04qoel_tEOeHUNvOtittNFcwkT2QBE5UE",
+   "cid": "16611942043478413728",
+   "fid": "0x476d0779d8fe8081:0xe689794652e851a0",
+   "placeId": "ChIJgYD-2HkHbUcRoFHoUkZ5ieY"
+  },
+  {
+   "position": 5,
+   "title": "OrthoSportPraxis Dr. Schuster - Orthopäde. Sportorthopäde. Kniespezialist. Stoßwellentherapie",
+   "address": "Burggasse 40, 1070 Wien, Österreich",
+   "latitude": 48.20431,
+   "longitude": 16.350299,
+   "rating": 4.9,
+   "ratingCount": 26,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Arzt"
+   ],
+   "website": "https://www.orthosportpraxis.at/?utm_source=google&utm_medium=local&utm_campaign=GMB",
+   "phoneNumber": "+43 1 8907900",
+   "openingHours": {
+    "Donnerstag": "09:00–19:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–19:00",
+    "Dienstag": "09:00–19:00",
+    "Mittwoch": "09:00–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgOKpOrVRe1zubDBpwFihiVKoZfUuuV-CnANDJNUHCerjZT7Dz2QXj4ts-8ox_GYbs7I2Qjg_d5Au1-EZp9F9YD8wUh3FtwVlp3Zgv0kYPHQ9ssmd6woVIf1zNI9rdTykq6VVZPeQ",
+   "cid": "1060061323009119783",
+   "fid": "0x476d07928c4ce3d3:0xeb618282616d627",
+   "placeId": "ChIJ0-NMjJIHbUcRJ9YWJigYtg4"
+  },
+  {
+   "position": 6,
+   "title": "Die SportPHYSIOtherapeuten",
+   "address": "Rasumofskygasse 17, 1030 Wien, Österreich",
+   "latitude": 48.2050287,
+   "longitude": 16.3935928,
+   "rating": 4.6,
+   "ratingCount": 50,
+   "type": "Physiotherapiezentrum",
+   "types": [
+    "Physiotherapiezentrum"
+   ],
+   "website": "http://www.sportphysiotherapeuten.at/",
+   "phoneNumber": "+43 677 61013832",
+   "openingHours": {
+    "Donnerstag": "07:00–21:00",
+    "Freitag": "07:00–21:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–21:00",
+    "Dienstag": "07:00–21:00",
+    "Mittwoch": "07:00–21:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=m2f6e7qrARIzScIrBL0IHg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=140.82579&pitch=-2.3023443&thumbfov=100",
+   "cid": "11902808858135041094",
+   "fid": "0x476d076d0e567f33:0xa52f4597ba831446",
+   "placeId": "ChIJM39WDm0HbUcRRhSDupdFL6U"
+  },
+  {
+   "position": 7,
+   "title": "LaufSportPraxis",
+   "address": "Bahnstraße 2, 2345 Brunn am Gebirge, Österreich",
+   "latitude": 48.105166,
+   "longitude": 16.285574699999998,
+   "rating": 5,
+   "ratingCount": 3,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://www.laufsportpraxis.at/",
+   "phoneNumber": "+43 699 10168701",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgdovAyQjJwARGSGY_CF3fidhJpUAf1ajfx9ifqTs2hvjDbiE2w6RkaxbTMnagcyjDEupATsZBS6xhmNW1kP4bKNv2571vV7TzwvfYptYLyz58O_c8dBLsTNUmeMGsux3a5WD11Rg",
+   "cid": "7627924417144020805",
+   "fid": "0x476da7e709ca97d9:0x69dbd4d7c965df45",
+   "placeId": "ChIJ2ZfKCeenbUcRRd9lydfU22k"
+  },
+  {
+   "position": 8,
+   "title": "Sportmotorik Wien",
+   "address": "Seidengasse 37, 1070 Wien, Österreich",
+   "latitude": 48.2002574,
+   "longitude": 16.3409843,
+   "rating": 4.8,
+   "ratingCount": 124,
+   "type": "Sportgeschäft",
+   "types": [
+    "Sportgeschäft"
+   ],
+   "website": "https://www.sportmotorik.com/?utm_source=google-my-business&utm_medium=link",
+   "phoneNumber": "+43 1 5238433521",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "09:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.sportmotorik.com/termin-vereinbaren/?utm_source=google-my-business&utm_medium=link&utm_campaign=google-my-business"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgwbmQ5jigMVptLsZ7KKej9UhBHHqA5THvHVNoLoIUKB8J4K5TaRdsuQFtSzZahMin1WJoN7xiHrVhj2xg30kEgEU-ExDQLBnX6MiFIJySoaVMF00bOYsyNVWgyZh4BZy0XWV-a4g",
+   "cid": "7074650863044826905",
+   "fid": "0x476d07f39cf066db:0x622e357a11b29719",
+   "placeId": "ChIJ22bwnPMHbUcRGZeyEXo1LmI"
+  },
+  {
+   "position": 9,
+   "title": "SPORTMEDPRAXIS",
+   "address": "Wr. Str. 27, 2340 Mödling, Österreich",
+   "latitude": 48.0868408,
+   "longitude": 16.2995817,
+   "rating": 5,
+   "ratingCount": 124,
+   "type": "Physiotherapeut",
+   "types": [
+    "Physiotherapeut",
+    "Orthopäde",
+    "Personal Trainer",
+    "Physiotherapiezentrum",
+    "Sportmedizinische Klinik"
+   ],
+   "website": "http://www.sportmedpraxis.at/",
+   "phoneNumber": "+43 2236 931828",
+   "openingHours": {
+    "Donnerstag": "08:00–19:00",
+    "Freitag": "08:00–19:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjgF4xkE966AFcEQFpLX470h9jGMdFeBOISVHfe2nBYsmgE1W0obwMDl-EP03KSm8CTifn9k-xYaI5aoWOn2r5HvokShVvZw4ioXSq7OVVPZ1VFPzPGpYCk4fFAZ0Nxrr3f_aPzxl0Na8xc",
+   "cid": "3482315244737503679",
+   "fid": "0x476dafbcd15ac2b1:0x3053ab43d681a1bf",
+   "placeId": "ChIJscJa0byvbUcRv6GB1kOrUzA"
+  },
+  {
+   "position": 10,
+   "title": "Dr. Reinald Schiestel",
+   "address": "Landstraßer Hauptstraße 146/7A/B1, 1030 Wien, Österreich",
+   "latitude": 48.1919557,
+   "longitude": 16.398911,
+   "rating": 4.9,
+   "ratingCount": 54,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner"
+   ],
+   "website": "http://www.systomed.at/",
+   "phoneNumber": "+43 699 14414401",
+   "openingHours": {
+    "Donnerstag": "07:30–19:00",
+    "Freitag": "07:30–19:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–19:00",
+    "Dienstag": "07:30–19:00",
+    "Mittwoch": "07:30–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh6bjYDl8Ui0WLprkoCp4hR2fUNN6jYhhorr4IG-S8FWMnfvZrrXRsaM9I4o4oMZ97O2xqdaR6QfXPYo6g5yJP47n8ezIYOVfCwZ613euaJlmgLsnCcXJCHzeX_tkPLCVLeyeZl",
+   "cid": "14148132145267755373",
+   "fid": "0x476d075dee9792a1:0xc4584339e1f8496d",
+   "placeId": "ChIJoZKX7l0HbUcRbUn44TlDWMQ"
+  },
+  {
+   "position": 11,
+   "title": "Dr. med. univ. Reinhard Schmidt",
+   "address": "Gabrieler Str. 4, 2340 Mödling, Österreich",
+   "latitude": 48.087298999999994,
+   "longitude": 16.2960498,
+   "rating": 5,
+   "ratingCount": 16,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Orthopäde"
+   ],
+   "website": "http://www.sport-chirurgie.at/kontakt.html",
+   "phoneNumber": "+43 664 8727377",
+   "openingHours": {
+    "Donnerstag": "08:00–21:00",
+    "Freitag": "08:00–21:00",
+    "Samstag": "08:00–18:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–21:00",
+    "Dienstag": "08:00–21:00",
+    "Mittwoch": "08:00–21:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=U2D8ACi2ScJzz4RgIQSM3Q&cb_client=search.gws-prod.grass&w=80&h=92&yaw=85.30306&pitch=0&thumbfov=100",
+   "cid": "1606716609696400931",
+   "fid": "0x476db0580d7bffff:0x164c343e67ac8623",
+   "placeId": "ChIJ__97DViwbUcRI4asZz40TBY"
+  },
+  {
+   "position": 12,
+   "title": "TRAINING und SPORT",
+   "address": "Breitenfurter Str. 308, 1230 Wien, Österreich",
+   "latitude": 48.1405782,
+   "longitude": 16.2911021,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik"
+   ],
+   "website": "https://www.training-sport.at/",
+   "phoneNumber": "+43 699 81761913",
+   "openingHours": {
+    "Donnerstag": "07:00–16:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "07:00–16:00",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgNEbhfjhIOq53e7mML-qmeQLGTxR0YU1C-LJr010zOvZFjL-AGUELc6z19BKo3PZV9CguP2-S4eIFFnIQURyCeoR3V1E9IDQYVJUFZSvAH98kZP3rDuxeRNIqNvxwHRBbPhbg",
+   "cid": "5681455424909387191",
+   "fid": "0x476da902709edf39:0x4ed8959b78f0a5b7",
+   "placeId": "ChIJOd-ecAKpbUcRt6XweJuV2E4"
+  },
+  {
+   "position": 13,
+   "title": "Sport Ortho Trauma Dr. Lukas Bauer",
+   "address": "Mariahilfer Straße 95/19 1. Stiege 3. Stock, 1060 Wien, Österreich",
+   "latitude": 48.19704,
+   "longitude": 16.3466169,
+   "rating": 5,
+   "ratingCount": 10,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Sportmediziner",
+    "Chirurg"
+   ],
+   "website": "https://www.sport-ortho-trauma.at/",
+   "phoneNumber": "+43 681 84372464",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhYEl7CgLGH1NzhcBAIrTZ7y3NbQ7egg15GOUX-VnX-HstUUasuKyh4ewic9NzaLmBjy8s9A01bi7Iy5HLXwKioogir4LsDholf-jbmiEjwo5vBZluPBZLtKinOTeGcLGt6j96l6WTv3qgY",
+   "cid": "12289709268663001747",
+   "fid": "0x476d07dff9eccaf3:0xaa8dd177577be293",
+   "placeId": "ChIJ88rs-d8HbUcRk-J7V3fRjao"
+  },
+  {
+   "position": 14,
+   "title": "Medical Center HOCH-FORM",
+   "address": "Ketzergasse 61/1, 1230 Wien, Österreich",
+   "latitude": 48.1270528,
+   "longitude": 16.3121358,
+   "rating": 4.9,
+   "ratingCount": 19,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Arztpraxis",
+    "Allgemeinmediziner",
+    "Infusionstherapie-Service",
+    "Sportmediziner"
+   ],
+   "website": "http://www.hoch-form.at/",
+   "phoneNumber": "+43 699 10960194",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "14:00–18:00",
+    "Dienstag": "08:00–14:00",
+    "Mittwoch": "14:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjJzrO21V-QUmxixbCdFzK2frUCLrFEw0l5ED4p-LEtlYrGr1gqU-kcu7Eb7noo8oAMG3VREkYX_PwVedtaG-KTFKUGU_MHQato4zcAsDp4IyZAziOFzxULGcmh_lluDRlklYH7",
+   "cid": "496878002949409922",
+   "fid": "0x476da8cf7e6b3d89:0x6e543e93e814c82",
+   "placeId": "ChIJiT1rfs-obUcRgkyBPulD5QY"
+  },
+  {
+   "position": 15,
+   "title": "Ordination5",
+   "address": "Strobachgasse 4, 1050 Wien, Österreich",
+   "latitude": 48.192185699999996,
+   "longitude": 16.359055299999998,
+   "rating": 4.9,
+   "ratingCount": 50,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Neurologe",
+    "Orthopäde",
+    "Physiotherapeut"
+   ],
+   "website": "http://www.ordination5.at/",
+   "phoneNumber": "+43 1 8907046",
+   "bookingLinks": [
+    "https://www.meinarztonline.at/app/api/onlineBookingFrame/24189/bookingStep/1"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi7grW8e575t0DAAbUBY9RaXj_AKd76aWjzp45DldKOTOe3EhGIRsnuOtSoTBvqp6I-k0hcsqAd35wVCkx_ranLn4FjNZ1f8BYWfbQbTsXKSiVJChEDZUZR3Cx6bPOJHLs34Xjs_g",
+   "cid": "1106753982894386960",
+   "fid": "0x476d074dde18565f:0xf5bfae2342b2f10",
+   "placeId": "ChIJX1YY3k0HbUcREC8rNOL6Ww8"
+  },
+  {
+   "position": 16,
+   "title": "Leistungssport Austria",
+   "address": "Johann Steinböck-Straße 19, 2345 Brunn am Gebirge, Österreich",
+   "latitude": 48.100206799999995,
+   "longitude": 16.3120151,
+   "rating": 4,
+   "ratingCount": 10,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik"
+   ],
+   "website": "https://www.leistungssport.at/",
+   "phoneNumber": "+43 2236 22928",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–17:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:00",
+    "Dienstag": "08:00–12:00, 13:00–17:00",
+    "Mittwoch": "08:00–12:00, 13:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wik5CqTh7c5JvVfklJRMHO-fjJAMcntCBVwyV_fMf2mKu2RWWiKmXGlNSyt-GfHNi7pTSQFSsuUOXDaLAObroTx97wzw77UE1zimx709mSYHik43-sbV5LuL9Duu5uOY10ttIhe",
+   "cid": "11269454263258703920",
+   "fid": "0x476daf619dfecb41:0x9c6524f1be0be830",
+   "placeId": "ChIJQcv-nWGvbUcRMOgLvvEkZZw"
+  },
+  {
+   "position": 17,
+   "title": "OA Dr.Med.Univ. Alexander Weißenbäck",
+   "address": "Mariahilfer Str. 1D, 1060 Wien, Österreich",
+   "latitude": 48.201425099999994,
+   "longitude": 16.360319399999998,
+   "rating": 5,
+   "ratingCount": 16,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner"
+   ],
+   "website": "http://www.fussball-trauma.at/",
+   "phoneNumber": "+43 676 4745010",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgjOJiBp070JrBd2yL8-Mj5pwAkZZ_qIxQSvGFjKl9qwBsVTSGZaF5rdnNaVmPv2H75uxYwbBAJnh2S00AYYrRDPxqHwTIFwOEgS1FmZqbPVbymRUuFvZ9ekublp-CprzELMiZE",
+   "cid": "5943639406187538736",
+   "fid": "0x476d07855423a697:0x527c0c8c96d26930",
+   "placeId": "ChIJl6YjVIUHbUcRMGnSlowMfFI"
+  },
+  {
+   "position": 18,
+   "title": "MIZ - Medizin im Zentrum Privat",
+   "address": "Walfischgasse 8/1/18, 1010 Wien, Österreich",
+   "latitude": 48.203142899999996,
+   "longitude": 16.3718108,
+   "rating": 4.5,
+   "ratingCount": 71,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis"
+   ],
+   "website": "https://mz-wien.at/",
+   "phoneNumber": "+43 1 2140732",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiTcrufId5XOrEKY_nHK_-tFD5hVIyX-IexsqjPObtQ9Osqp1uKPJBmK3ut7Vu_tIAYc9GGpUG9xiRdOhl4XdmYReZU1pytZ8-77Ee8jdNd8_E6wRUw0bkQkCH3TWv4OTLUcpFh",
+   "cid": "6700169355366884878",
+   "fid": "0x476d07a277ce077b:0x5cfbc8879999e60e",
+   "placeId": "ChIJewfOd6IHbUcRDuaZmYfI-1w"
+  },
+  {
+   "position": 19,
+   "title": "Orthopädicum - Gruppenpraxis Dr. Akta, Dr. Lang, Dr. Pelikan",
+   "address": "Apollogasse 17, 1070 Wien, Österreich",
+   "latitude": 48.1977796,
+   "longitude": 16.3415419,
+   "rating": 3.4,
+   "ratingCount": 875,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.orthopaedicum.at/",
+   "phoneNumber": "+43 1 8776655",
+   "openingHours": {
+    "Donnerstag": "09:00–19:00",
+    "Freitag": "09:00–18:00",
+    "Samstag": "09:00–14:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–19:00",
+    "Dienstag": "09:00–19:00",
+    "Mittwoch": "09:00–19:00"
+   },
+   "bookingLinks": [
+    "https://de.cgmlife.com/eservices/#/?institution=3a2d018d-5642-44b4-ae20-a75bed2f0af0"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgoJe0Ep6r3qhPO6BXSUCk6VAbhdd2s4dP7mxoGCZqjaEL0sxSSEny_qIE1b2T4pKpyxdMYR1y9klXblmtnx496w6kJtFPhVSTIxM1fc6Y183KxGs5qqCKP7T5MuHlmU7LBWdQ",
+   "cid": "3443360210838632834",
+   "fid": "0x476d07f4ed96c6e5:0x2fc945de38c03982",
+   "placeId": "ChIJ5caW7fQHbUcRgjnAON5FyS8"
+  },
+  {
+   "position": 20,
+   "title": "sportortho-wieden",
+   "address": "Große Neugasse 28/3.Stock, 1040 Wien, Österreich",
+   "latitude": 48.193365299999996,
+   "longitude": 16.3641993,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Arzt"
+   ],
+   "website": "http://www.sportortho-wieden.at/",
+   "phoneNumber": "+43 1 9673040",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjYNt3DxtuMezahpLqAOAvHWunVzCVfiSIJjA9Fpw-bUmnl3qMeTOU1xKITGrFha-Il-wtkcZqsVGiyAfzuMuKfcGEltCApWA9ioWzuwGsKaHkUSWc9YHXid4bYJIOaB_T4P8uq",
+   "cid": "1548481725464949994",
+   "fid": "0x476d07ab5e57b099:0x157d4fecd385b4ea",
+   "placeId": "ChIJmbBXXqsHbUcR6rSF0-xPfRU"
+  }
+ ],
+ "credits": 3
+}

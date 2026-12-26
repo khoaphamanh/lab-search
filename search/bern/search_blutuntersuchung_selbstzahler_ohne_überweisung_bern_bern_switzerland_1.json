@@ -1,0 +1,77 @@
+{
+ "searchParameters": {
+  "q": "Blutuntersuchung Selbstzahler ohne Überweisung Bern",
+  "gl": "ch",
+  "hl": "de",
+  "type": "search",
+  "page": 1,
+  "location": "Bern, Switzerland",
+  "engine": "google"
+ },
+ "organic": [
+  {
+   "title": "Walk-In - Medics",
+   "link": "https://www.medics.ch/walk-in",
+   "displayedLink": "https://www.medics.ch › walk-in",
+   "snippet": "Vorsorgediagnostik für Selbstzahlende. Medics Labor AG Südbahnhofstrasse 14c 3001 Bern 031 372 20 02 info@medics.ch. Chutzenstrasse. Bern 031 910 50",
+   "position": 1
+  },
+  {
+   "title": "Wunschlabor - Ein Angebot von Labor Rothen",
+   "link": "https://www.labor-rothen.ch/wunschlabor/angebot/",
+   "displayedLink": "https://www.labor-rothen.ch › Wunschlabor",
+   "snippet": "Das Wunschlabor ermöglicht Blutuntersuchungen und Laboranalysen ohne Überweisung in Basel. Walk-In und ohne Voranmeldung. Tel.: 061 269 81 81",
+   "position": 2
+  },
+  {
+   "title": "Laboranalysen ohne ärztliche Verschreibung",
+   "link": "https://www.mcl.ch/de-de/Dienstleistungen/F%C3%BCr-Patientinnen-und-Patienten",
+   "displayedLink": "https://www.mcl.ch › Für-Patientinnen-und-Patienten",
+   "snippet": "MCL bietet diverse Laboranalysen aus Blut, Urin und Stuhl an (wie Cholesterin, Vitamine, Spurenelemente und Suchtstoffe), ohne ärztliche Verschreibung.",
+   "position": 3
+  },
+  {
+   "title": "LAB TO GO: Bluttests und Laboranalysen machen lassen",
+   "link": "https://labtogo.ch/",
+   "displayedLink": "https://labtogo.ch",
+   "snippet": "Unsere Laboranalysen und Bluttests sind für Selbstzahler und keine Kassenleistung. Du kannst mit, aber auch ohne Voranmeldung bei uns vorbeikommen.",
+   "position": 4
+  },
+  {
+   "title": "Drop-In / Ambulatorium - Zürich",
+   "link": "https://medica.ch/dienstleistungen/drop-in-ambulatorium/",
+   "displayedLink": "https://medica.ch › dienstleistungen › drop-in-ambulato...",
+   "snippet": "Sämtliche Analysen, die ohne ärztlichen Auftrag durchgeführt werden, können nur gegen Kartenzahlung und Twint durchgeführt werden. Die Befunde werden per Post ...",
+   "position": 5
+  },
+  {
+   "title": "PAT: Personalisierte Diagnostik - DE",
+   "link": "https://unilabs.ch/de/patienten",
+   "displayedLink": "https://unilabs.ch › patienten",
+   "snippet": "Ihre ärztliche Verordnung, Versicherungskarte und einen Ausweis mitbringen müssen;. die Untersuchung zu einer bestimmten Tageszeit durchführen lassen müssen.",
+   "position": 6
+  },
+  {
+   "title": "Bern",
+   "link": "https://www.viollier.ch/de/bern",
+   "displayedLink": "https://www.viollier.ch › bern",
+   "snippet": "Blutentnahme. gesamtes labormedizinisches Sortiment; spezielle Untersuchungen wie Funktionstests (Stimulations- und Suppressionstests). Atem-Funktions-Test.",
+   "position": 7
+  },
+  {
+   "title": "MRI BERN: Ihr Zentrum für Radiologie - MRI BERN",
+   "link": "https://mribern.ch/",
+   "displayedLink": "https://mribern.ch",
+   "snippet": "In unserer Radiologie in Bern sind sowohl Privatpatienten als auch allgemeinversicherte Patienten sowie Selbstzahler willkommen.",
+   "position": 8
+  },
+  {
+   "title": "Medbase Bern Bahnhof",
+   "link": "https://www.medbase.ch/standorte/detail/medbase-bern-bahnhof/",
+   "displayedLink": "https://www.medbase.ch › standorte › detail › medbase-...",
+   "snippet": "Für Vorsorgeuntersuchungen (mit oder ohne Blutentnahme), Jahreskontrollen, Check-ups sowie reise- und tauchmedizinische Untersuchungen bitten wir Sie, ...",
+   "position": 9
+  }
+ ],
+ "credits": 1
+}

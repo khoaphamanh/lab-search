@@ -1,0 +1,73 @@
+{
+ "searchParameters": {
+  "q": "Blutuntersuchung ohne Überweisung",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@46.909,7.5235,12z",
+  "engine": "google"
+ },
+ "ll": "@46.9210438,7.3669859,18.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "MCL-Dr Risch - Niederwangen",
+   "address": "Freiburgstrasse 634, 3172 Niederwangen bei Bern, Schweiz",
+   "latitude": 46.921034999999996,
+   "longitude": 7.369418,
+   "rating": 3.7,
+   "ratingCount": 15,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.mcl.ch/",
+   "phoneNumber": "+41 31 328 78 78",
+   "openingHours": {
+    "Donnerstag": "07:00–18:00",
+    "Freitag": "07:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–18:00",
+    "Dienstag": "07:00–18:00",
+    "Mittwoch": "07:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WikGYQVqv_Dv2BOPEmed9rC9rPPhEk-bCfPmWnYI1oZkyD1vOy24oxnFU4zGkdyeQhRT2veyZ79TLTCsWl7190nv1bQZo2XLCSdkD420CywGr-KX5py1BVpNvAGGbi5xdLMasby9A",
+   "cid": "298564579425822047",
+   "fid": "0x478e38ca33a2ec31:0x424b6e73330a55f",
+   "placeId": "ChIJMeyiM8o4jkcRX6UwM-e2JAQ"
+  },
+  {
+   "position": 2,
+   "title": "Dr. Risch Liebefeld (MCL-Dr. Risch)",
+   "address": "Freiburgstrasse 634, 3172 Niederwangen bei Bern, Schweiz",
+   "latitude": 46.9210527,
+   "longitude": 7.3697037,
+   "rating": 2.4,
+   "ratingCount": 20,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "http://www.mcl-risch.ch/",
+   "phoneNumber": "+41 31 328 78 78",
+   "openingHours": {
+    "Donnerstag": "07:30–18:00",
+    "Freitag": "07:30–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:00",
+    "Dienstag": "07:30–18:00",
+    "Mittwoch": "07:30–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiGpWodDpsg01ri9zlzGXkeo6MP-ExY7DEChVXyT2Nc5SF8r7DaABzmymUC02HVIedZ2u1O7lRqFAYk6GD1HC2XblFr44gUMOAKgkspWXnnhoxP_xP8OnUiiqSeI_VAV475fMw42ebJHms0",
+   "cid": "402936571747664123",
+   "fid": "0x478e38548dca284b:0x59784ad5a0880fb",
+   "placeId": "ChIJSyjKjVQ4jkcR-4AIWq2ElwU"
+  }
+ ],
+ "credits": 3
+}

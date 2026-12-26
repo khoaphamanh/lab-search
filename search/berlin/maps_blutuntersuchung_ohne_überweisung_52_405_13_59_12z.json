@@ -1,0 +1,48 @@
+{
+ "searchParameters": {
+  "q": "Blutuntersuchung ohne Überweisung",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.405,13.59,12z",
+  "engine": "google"
+ },
+ "ll": "@52.454921,13.6230592,18.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Praxis-Klinik Dres. Hoffmann, Dr. D.Geiß, Kinderwunschzentrum für Berlin und Brandenburg",
+   "address": "Bölschestraße 62, 12587 Berlin-Bezirk Treptow-Köpenick, Deutschland",
+   "latitude": 52.454921,
+   "longitude": 13.6256341,
+   "rating": 4.5,
+   "ratingCount": 139,
+   "type": "Reproduktionsklinik",
+   "types": [
+    "Reproduktionsklinik",
+    "Arzt für Fruchtbarkeitsuntersuchungen"
+   ],
+   "website": "https://www.praxisklinik-hoffmann.de/",
+   "phoneNumber": "+49 30 84599450",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–15:30",
+    "Dienstag": "07:30–15:30",
+    "Mittwoch": "07:30–15:30"
+   },
+   "bookingLinks": [
+    "https://home.cgm-life.de/dr-hoffmann"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj2xsLNVKVcf9X5ippJCsWVU5b0GCUAkd8bpc0MrQI9PcQGS9GIq8gdNI3O6mBj3xBr1Qc6M3VnT71xdz73x0DrJL3wzxnhrZ148eSNeRI58ZHY1KVej3VBP-Z_6pkNgY8Z7VoWSg",
+   "cid": "18226576390559089503",
+   "fid": "0x47a84a335bbdb5d9:0xfcf1cea89ecbc35f",
+   "placeId": "ChIJ2bW9WzNKqEcRX8PLnqjO8fw"
+  }
+ ],
+ "credits": 3
+}

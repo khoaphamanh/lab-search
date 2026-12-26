@@ -1,0 +1,23 @@
+{
+ "searchParameters": {
+  "cid": "15851189053449410244"
+ },
+ "reviews": [
+  {
+   "rating": 4,
+   "date": "vor 6 Monaten",
+   "isoDate": "2026-06-04T07:58:38.729Z",
+   "likes": 0,
+   "user": {
+    "name": "Beat Heiniger",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWHFpwI4kJ5Drjc166iAziNmyhap3NszNP01GFq63auXec2fdUn=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/112315914438734037495/reviews?hl=de",
+    "reviews": 1,
+    "photos": 152
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2poaE9IbFphamc0WVhjeGFXaFFZemw0ZDJaclgzYxAB!2m1!1s0x0:0xdbfabc75fe6996c4!3m1!1s2@1:CAIQACodChtycF9oOjhhOHlZajg4YXcxaWhQYzl4d2ZrX3c%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2poaE9IbFphamc0WVhjeGFXaFFZemw0ZDJaclgzYxAB"
+  }
+ ],
+ "credits": 1
+}

@@ -1,0 +1,40 @@
+{
+ "searchParameters": {
+  "cid": "15561424897501626125"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 2 Jahren",
+   "isoDate": "2024-04-12T10:17:16.609Z",
+   "snippet": "Tolles Team, besonders die Analytik macht ihren Job sehr gut!",
+   "likes": 1,
+   "user": {
+    "name": "Kathrin Schröttner",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocK38OSjesm8b1er1mcUB3MoA-jPmiNW6ywz3RFLX5w49tnbNw=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/104369692588404108610/reviews?hl=de",
+    "reviews": 3,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUREbFpiRTlBRRAB!2m1!1s0x0:0xd7f5497f0e80ff0d!3m1!1s2@1:CIHM0ogKEICAgIDDlZbE9AE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUREbFpiRTlBRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-08-23T08:04:44.974Z",
+   "snippet": "Freundlich",
+   "likes": 0,
+   "user": {
+    "name": "Karl Janak",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJ43x4kdGeSWbe9dpwItbc3iSBNpZ1RNI4ZU_clZpztDmHAEA=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/110870281484819614315/reviews?hl=de",
+    "reviews": 90,
+    "photos": 1
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURwd1piMmxBRRAB!2m1!1s0x0:0xd7f5497f0e80ff0d!3m1!1s2@1:CIHM0ogKEICAgIDpwZb2lAE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURwd1piMmxBRRAB"
+  }
+ ],
+ "credits": 1
+}

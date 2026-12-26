@@ -1,0 +1,12 @@
+{
+ "site": "sonar.ch",
+ "pages": [
+  {
+   "url": "https://sonar.ch/",
+   "title": "Swiss Open Access Repository",
+   "text": "Das Swiss Open Access Repository ist eine Plattform für wissenschaftliche Publikationen. Sie sammelt und verbreitet Open-Access-Publikationen von Personen, die mit öffentlichen Schweizer Forschungseinrichtungen verbunden sind."
+  }
+ ],
+ "contact": [],
+ "errors": []
+}

@@ -1,0 +1,8 @@
+{
+ "site": "cdn.drg.de",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://cdn.drg.de/: HTTP Error 404: Not Found"
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "searchParameters": {
+  "q": "Blutlabor Selbstzahler",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.405,13.14,12z",
+  "engine": "google"
+ },
+ "ll": "@52.4047531,13.1399972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Laborbetreuung IMD GmbH",
+   "address": "Siemensstraße 27, 12247 Berlin-Bezirk Steglitz-Zehlendorf, Deutschland",
+   "latitude": 52.4428808,
+   "longitude": 13.3329344,
+   "rating": 4.8,
+   "ratingCount": 19,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+49 30 77001250",
+   "openingHours": {
+    "Donnerstag": "08:00–15:00",
+    "Freitag": "08:00–15:00",
+    "Samstag": "09:00–14:00",
+    "Sonntag": "10:00–13:00",
+    "Montag": "08:00–15:00",
+    "Dienstag": "08:00–15:00",
+    "Mittwoch": "08:00–15:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=BNUwTy2ZrNJ8dGYGvgm87g&cb_client=search.gws-prod.grass&w=80&h=92&yaw=329.30212&pitch=0&thumbfov=100",
+   "cid": "18125178848194630491",
+   "fid": "0x47a85a9529f939b9:0xfb8992219110935b",
+   "placeId": "ChIJuTn5KZVaqEcRW5MQkSGSifs"
+  },
+  {
+   "position": 2,
+   "title": "IMD Institut für Medizinische Diagnostik Berlin-Potsdam GbR",
+   "address": "Nicolaistraße 22, 12247 Berlin-Bezirk Steglitz-Zehlendorf, Deutschland",
+   "latitude": 52.4430725,
+   "longitude": 13.3341888,
+   "rating": 4.2,
+   "ratingCount": 203,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.imd-berlin.de/",
+   "phoneNumber": "+49 30 77001322",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/labor/berlin/imd-institut-fuer-medizinische-diagnostik-berlin-berlin/booking/motives?specialityId=3819&telehealth=false&placeId=practice-140547&pid=practice-140547&utm_source=imd-institut-fuer-medizinische-diagnostik-berlin-berlin-website-button&utm_medium=referral&utm_campaign=website-button&utm_content=custom"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjnFaNwnZd_nVWzY0dTl8j51P5v_XQ2SzXycGXGNpacu7t-0i7HkLnTW9VvZ03L972-ekkcbqZG7rsxCA5uX--dkM0UQ5qa2PcAJEoLjvM4E9JfQ22uaZL5p8ZxjjiyECJi18RiP08Xmy0",
+   "cid": "7616730798950081886",
+   "fid": "0x47a85a94df42fe15:0x69b4104e7532655e",
+   "placeId": "ChIJFf5C35RaqEcRXmUydU4QtGk"
+  },
+  {
+   "position": 3,
+   "title": "IHP Labor Berlin",
+   "address": "Siemensstraße 27, 12247 Berlin-Bezirk Steglitz-Zehlendorf, Deutschland",
+   "latitude": 52.4429479,
+   "longitude": 13.333087899999999,
+   "rating": 3,
+   "ratingCount": 2,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.ihp-labor.de/",
+   "phoneNumber": "+49 30 56040870",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WikRjQAuoqTKAV7e7sHM3dDVEU0kri3lL1XBwHcMuYm6MLILoI45ccxLh6CHqcWZbZRDBgWTKA1dIwgLKUysVaCjEoft3fYeJ_1jZB53cxemq84aPH55YmU92ckin7IR9U_6vYG",
+   "cid": "1816850618586405120",
+   "fid": "0x47a85b4b97b89b43:0x1936c002f2ca9900",
+   "placeId": "ChIJQ5u4l0tbqEcRAJnK8gLANhk"
+  },
+  {
+   "position": 4,
+   "title": "vivatura Blutabnahme und Bluttests Berlin",
+   "address": "Reichartstraße 2/Aufgang H, 10829 Berlin, Deutschland",
+   "latitude": 52.4721341,
+   "longitude": 13.365692099999999,
+   "rating": 1,
+   "ratingCount": 1,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.vivatura.care/bluttest/berlin",
+   "phoneNumber": "+49 521 73069944",
+   "openingHours": {
+    "Donnerstag": "08:00–17:30",
+    "Freitag": "08:00–17:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:30",
+    "Dienstag": "08:00–17:30",
+    "Mittwoch": "08:00–17:30"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=KpLXM5JxSL_KXuvkwkFXbA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=276.07388&pitch=0&thumbfov=100",
+   "cid": "10847459317876847569",
+   "fid": "0x47a85117b3c9b0e3:0x9689eac6fd8cf3d1",
+   "placeId": "ChIJ47DJsxdRqEcR0fOM_cbqiZY"
+  },
+  {
+   "position": 5,
+   "title": "IMD Labor Potsdam",
+   "address": "Friedrich-Ebert-Straße 33, 14469 Potsdam, Deutschland",
+   "latitude": 52.4044276,
+   "longitude": 13.0591235,
+   "rating": 4.5,
+   "ratingCount": 59,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "http://www.imd-potsdam.de/",
+   "phoneNumber": "+49 331 280950",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhIO1qnqa6kahx8KKPahvPeGxt76FahxpKDq3mk7CdYu0AXzgg_hvyXnFUlJO892LLGe8OgRBFsh-V6a8ax-FFQzFblCM49Dp53Pz0ke1kv5zwQVGZZ1_2T1O-BbgMNmnIj1CLq",
+   "cid": "10479425975492061837",
+   "fid": "0x47a8f5d9ec71e5e1:0x916e6666ff34aa8d",
+   "placeId": "ChIJ4eVx7Nn1qEcRjao0_2ZmbpE"
+  },
+  {
+   "position": 6,
+   "title": "SYNLAB MVZ Berlin",
+   "address": "Reichartstraße 2/Aufgang H, 10829 Berlin, Deutschland",
+   "latitude": 52.4721341,
+   "longitude": 13.365692099999999,
+   "rating": 3.5,
+   "ratingCount": 15,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.synlab.de/lab/berlin",
+   "phoneNumber": "+49 30 4611230",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:30",
+    "Dienstag": "08:00–17:30",
+    "Mittwoch": "08:00–17:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj8_1sHQcF7AX9JJhZVIDevuw_wiIHhw_2egdLiRGBqaJpd4qVbN_BN-3zaZg5ndazrtJ49aVTJsnK48HiXkycjfeGkwQl3j4oHj1xulSIdJwtXOvXUqBQASNYZmmvceXJeC197",
+   "cid": "5669506247336743723",
+   "fid": "0x47a84e959b6d3f19:0x4eae21e4c45d532b",
+   "placeId": "ChIJGT9tm5VOqEcRK1NdxOQhrk4"
+  },
+  {
+   "position": 7,
+   "title": "Lyvy",
+   "address": "Niedstraße 22, 12159 Berlin-Bezirk Tempelhof-Schöneberg, Deutschland",
+   "latitude": 52.4726904,
+   "longitude": 13.3293178,
+   "rating": 4.7,
+   "ratingCount": 11,
+   "type": "Bluttest-Service",
+   "types": [
+    "Bluttest-Service",
+    "Softwareentwickler/-hersteller"
+   ],
+   "website": "https://www.lyvy.de/",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–18:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg8LgPXt0Jfvi7AaiTP098OrBzlaNtAzowG3Di_YJyGwXtTQiRjjwL7Arj4im5k0ZBTqfVH14-u5XyANdQTSNJKPbAtT8iqNIOcIawxoW_ZbNSjno2jQKqNIGdn-9svdG4xHOU4",
+   "cid": "14926795728549313985",
+   "fid": "0x47a851be600cb777:0xcf26a1a12afffdc1",
+   "placeId": "ChIJd7cMYL5RqEcRwf3_KqGhJs8"
+  }
+ ],
+ "credits": 3
+}

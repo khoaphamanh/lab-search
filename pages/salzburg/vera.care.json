@@ -1,0 +1,9 @@
+{
+ "site": "vera.care",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://vera.care/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'vera.care'. (_ssl.c:1035)>",
+  "https://www.vera.care/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.vera.care'. (_ssl.c:1035)>"
+ ]
+}

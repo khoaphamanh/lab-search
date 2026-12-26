@@ -1,0 +1,597 @@
+{
+ "searchParameters": {
+  "q": "Radiologie",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@48.13,16.485,12z",
+  "engine": "google"
+ },
+ "ll": "@48.1297462,16.4849969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Radiologicum Penzing",
+   "address": "Kuefsteingasse 15-19, 1140 Wien, Österreich",
+   "latitude": 48.2004381,
+   "longitude": 16.3124042,
+   "rating": 4.4,
+   "ratingCount": 554,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Mammographie-Service"
+   ],
+   "website": "https://www.radiologicum.wien/standorte/radiologie-1140-wien-radiologicum-penzing",
+   "phoneNumber": "+43 1 9825588",
+   "openingHours": {
+    "Donnerstag": "07:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjWSgVaq04IFGcxol1pZMyz-pulHO5EqV3PZojbGwwLvaxzfLWWPp_GbQ2apeBa6c40u-IxvTT0GVds5NULMSRqksyRsijol2oZ_KKnmYEczySJpxjRJIrdp5UJ0erB-PLi40w",
+   "cid": "1932479103761190807",
+   "fid": "0x476d0801b20c5c71:0x1ad18b81938d0f97",
+   "placeId": "ChIJcVwMsgEIbUcRlw-Nk4GL0Ro"
+  },
+  {
+   "position": 2,
+   "title": "Diagnosezentrum Meidling",
+   "address": "Meidlinger Hauptstraße 7/9, 1120 Wien, Österreich",
+   "latitude": 48.1823859,
+   "longitude": 16.330313099999998,
+   "rating": 4.2,
+   "ratingCount": 729,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://diagnostikum.at/de/locations/diagnosezentrum-meidling/",
+   "phoneNumber": "+43 1 8133381",
+   "openingHours": {
+    "Donnerstag": "07:00–20:00",
+    "Freitag": "07:00–20:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–20:00",
+    "Dienstag": "07:00–20:00",
+    "Mittwoch": "07:00–20:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgTJ_EA0R8ragAO6LIoWRyM50IjnoGvaEVm9ZkEWiJDVKLpjBW5cIFA2RLRT47FXXJ3a9SASGUYatfG30sj5se8zFjvCEudPYYF7lZVAP-Z16M5cgW39EuiUnTwgTfomswLOAB1ZQ",
+   "cid": "4614039265374840097",
+   "fid": "0x476da81659a42cfd:0x40085c44005f2521",
+   "placeId": "ChIJ_SykWRaobUcRISVfAERcCEA"
+  },
+  {
+   "position": 3,
+   "title": "Imaging | Bellaria",
+   "address": "Bellariastraße 6, 1010 Wien, Österreich",
+   "latitude": 48.2061211,
+   "longitude": 16.3593373,
+   "rating": 4.6,
+   "ratingCount": 112,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://imaging.at/",
+   "phoneNumber": "+43 1 5220200",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–20:30",
+    "Dienstag": "07:00–20:30",
+    "Mittwoch": "07:00–20:30"
+   },
+   "bookingLinks": [
+    "https://imaging.at/online-buchung"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgNGWeucF017ozXnZq3amR_cWFa_y0nb0I1s26E2NNh2pZ5adR-NDCJCLjCNBsVboZ7PwpFzXeXp9YC0-tNtvLHuQByWOYtQBHbN3zTxGPKKvUeG0nxp0up0hnc9rriygDztuR0ig",
+   "cid": "5210254104482493642",
+   "fid": "0x476d079120a8688b:0x484e8a80bf3334ca",
+   "placeId": "ChIJi2ioIJEHbUcRyjQzv4CKTkg"
+  },
+  {
+   "position": 4,
+   "title": "DIAGNOSEZENTRUM LIESING Liesing Gruppenpraxis OG & MR/CT-Institut GmbH",
+   "address": "Perchtoldsdorfer Str. 15-19, 1230 Wien, Österreich",
+   "latitude": 48.1328622,
+   "longitude": 16.2816133,
+   "rating": 4.4,
+   "ratingCount": 451,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.dz-liesing.at/",
+   "phoneNumber": "+43 1 8690208",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–20:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhDTalXBm0VGkUiA1SB0YJ093-rRmeyvVhoDdGOC63K23EZEYgY9BdhJqg6y04cjnkBHRwW2qfBTeoXGKZ16JMriB97aD-TcR7fMW9FE0ilWCJoAIQNZCLz2Z1FMLXyIzjL78Ox-A",
+   "cid": "980595834265084384",
+   "fid": "0x476da8a640ba32ef:0xd9bc6b7419921e0",
+   "placeId": "ChIJ7zK6QKaobUcR4CGZQbfGmw0"
+  },
+  {
+   "position": 5,
+   "title": "Radiologicum Margareten",
+   "address": "Nikolsdorfer G. 36, 1050 Wien, Österreich",
+   "latitude": 48.188227,
+   "longitude": 16.36166,
+   "rating": 4.4,
+   "ratingCount": 154,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Mammographie-Service"
+   ],
+   "website": "https://www.radiologicum.wien/standorte/radiologie-1050-wien-radiologicum-margareten",
+   "phoneNumber": "+43 1 5444262",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–16:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:30",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiiPXLnOYeW05qD0ON264_KDKoa0kDmgq6o4rDzAiS2lomvMpUAqPxinIz0ikSpUxNx0Ngpl8dsXRG5os7bFCzve-TMv1myEvpS9d80PnTQvw-A-_w1LY6fuPGZcj9ttZq8550tUA",
+   "cid": "11903561887460210051",
+   "fid": "0x476da82bb9eaa15f:0xa531f27807f1b583",
+   "placeId": "ChIJX6HquSuobUcRg7XxB3jyMaU"
+  },
+  {
+   "position": 6,
+   "title": "Radiologie Schwechat, Dr. Stübler & Partner, Gruppenpraxis für Radiologie OG",
+   "address": "Bahngasse 14-16, 2320 Schwechat, Österreich",
+   "latitude": 48.14365,
+   "longitude": 16.48032,
+   "rating": 4.4,
+   "ratingCount": 89,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.radiologie-schwechat.at/",
+   "phoneNumber": "+43 1 70761310",
+   "openingHours": {
+    "Donnerstag": "07:30–18:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–15:00",
+    "Dienstag": "07:30–18:00",
+    "Mittwoch": "07:30–15:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=1hvSRQTdfXnUGlLypT4urQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=213.12608&pitch=0&thumbfov=100",
+   "cid": "10566097549911645729",
+   "fid": "0x476daae88146377d:0x92a251bd749bde21",
+   "placeId": "ChIJfTdGgeiqbUcRId6bdL1RopI"
+  },
+  {
+   "position": 7,
+   "title": "Röntgen Ottakring",
+   "address": "Koppstraße 31, 1160 Wien, Österreich",
+   "latitude": 48.20708,
+   "longitude": 16.329819999999998,
+   "rating": 4.1,
+   "ratingCount": 223,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.roentgenottakring.at/",
+   "phoneNumber": "+43 1 4959407",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "07:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgS8uv6xm3JSssttznSOiYiv7XASfiz--C8XemqnmClIXXq4jl0z-QM7MXcFzI4MmUbdFQbrwpr9Qq9s0NElTf0CPOByZLrsTjguuc5YW0mct17QQFXJ9aKeRH2Er5sspMYsOciLw",
+   "cid": "18010105497646245036",
+   "fid": "0x476d07e4c45b15e1:0xf9f0bf874a83a4ac",
+   "placeId": "ChIJ4RVbxOQHbUcRrKSDSoe_8Pk"
+  },
+  {
+   "position": 8,
+   "title": "Diagnosezentrum Hietzing",
+   "address": "Hietzinger Kai 131, 1130 Wien, Österreich",
+   "latitude": 48.191193999999996,
+   "longitude": 16.2819707,
+   "rating": 4.8,
+   "ratingCount": 451,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Örtlicher medizinischer Dienst",
+    "Arztpraxis",
+    "Radiologe"
+   ],
+   "website": "https://www.dzh.at/",
+   "phoneNumber": "+43 1 8046225",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "bookingLinks": [
+    "https://patient-portal.miranext.ai/patient-booking?c_Id=17"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhKpndxZmu3CiEY0-cFkewULn9QCG1ES5Seq8e1YILJ-p16_Epl9WoPriYxjpxnUVmmkjZMliNOn9ndCixvg-Zh3E6RcXj8x72VJntt_qN6dn0aJ7k0bWAZz8y63ofhHKnBd0e7fQ",
+   "cid": "7362693511000318107",
+   "fid": "0x477286b1f5d8851b:0x662d8abd313f609b",
+   "placeId": "ChIJG4XY9bGGckcRm2A_Mb2KLWY"
+  },
+  {
+   "position": 9,
+   "title": "Diagnosehaus 3",
+   "address": "in der Rochus Passage, Landstraßer Hauptstraße 71, 1030 Wien, Österreich",
+   "latitude": 48.201155,
+   "longitude": 16.39351,
+   "rating": 4.4,
+   "ratingCount": 362,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Mammographie-Service",
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://www.diagnosehaus.at/",
+   "phoneNumber": "+43 1 7138018",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhZrZ-uQ0dHwF5T_W8TeMNWE6XkPJS2VlM7JiOwkFy_E4DK_TwYZNHPmYKx2SGMFiNkPXM1ycXFLyugYnM8J2DQF8_MvwcT_cepX4egg3tcnUoAGsrxYzbtYfsFtAPDswQjbBdjGg",
+   "cid": "7378321261140186590",
+   "fid": "0x476d07669b536315:0x6665101850f915de",
+   "placeId": "ChIJFWNTm2YHbUcR3hX5UBgQZWY"
+  },
+  {
+   "position": 10,
+   "title": "Diagnosezentrum Favoriten",
+   "address": "Am Hbf 2, 1100 Wien, Österreich",
+   "latitude": 48.184037,
+   "longitude": 16.3772035,
+   "rating": 4.1,
+   "ratingCount": 539,
+   "type": "Gesundheit",
+   "types": [
+    "Gesundheit"
+   ],
+   "website": "http://www.dz10.at/",
+   "phoneNumber": "+43 1 6022829",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–20:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhIck0fvfnZ8eX8eANfZIsNPRLqhVdoFli_ICHwblFeyjUQRnWCJY6eMlviOheob3fND7mp7iOWm-6VPJ3ArclrXz985ODgUL7X463Hw1hpc87f8yhAI1FuiNC9G_aSxT1VPdnX",
+   "cid": "5728849783231925932",
+   "fid": "0x476da9c5e073dc43:0x4f80f6866d1cceac",
+   "placeId": "ChIJQ9xz4MWpbUcRrM4cbYb2gE8"
+  },
+  {
+   "position": 11,
+   "title": "Hansson Röntgen (Dr. Andreas Lustig & Partner)",
+   "address": "Ada-Christen-Gasse 2, 1100 Wien, Österreich",
+   "latitude": 48.1515214,
+   "longitude": 16.3836308,
+   "rating": 4.2,
+   "ratingCount": 188,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.hansson-roentgen.at/",
+   "phoneNumber": "+43 1 6885382",
+   "openingHours": {
+    "Donnerstag": "08:00–20:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "07:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjiqUgk2HsEFMtUhgYzXJIoSS2IpnaY_ix65tVBd5z1gLwq9I2R6linWPW055Pu-Zs5kC6gRySuVXU9GxqcC_Q6sSFJnbUDU0ObccI5bKQJRu95OWIJLLWYxRlKmUlnToAox1E",
+   "cid": "12859568761756280807",
+   "fid": "0x476da99c5f9a2f97:0xb2765da7e93167e7",
+   "placeId": "ChIJly-aX5ypbUcR52cx6adddrI"
+  },
+  {
+   "position": 12,
+   "title": "MRT Breitensee",
+   "address": "Kuefsteingasse 15-19, 1140 Wien, Österreich",
+   "latitude": 48.2004411,
+   "longitude": 16.312338399999998,
+   "rating": 3.5,
+   "ratingCount": 2,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt"
+   ],
+   "website": "https://www.mrtbreitensee.at/",
+   "phoneNumber": "+43 1 3935588",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiwn4KTH1ZChjbHCpPIZ725_zLZmaTEO03MOUwEJOHvPb3vV3i1Kyjjkbd225RGSomvVEz5dYbosezcf4Cqo-4XvLJf4jLk1i74svna7K8yra9Y7SqVEFrecuxGvX7JMjMBBbyn",
+   "cid": "5559256011404969470",
+   "fid": "0x476d0801ae65428b:0x4d2671e35f3f85fe",
+   "placeId": "ChIJi0JlrgEIbUcR_oU_X-NxJk0"
+  },
+  {
+   "position": 13,
+   "title": "Dr. Schamp-Hertling Facharzt für Radiologie",
+   "address": "Leopold-Schäftner-Gasse 6, 2380 Perchtoldsdorf, Österreich",
+   "latitude": 48.1202912,
+   "longitude": 16.2560052,
+   "rating": 4.9,
+   "ratingCount": 47,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Diagnose-Center",
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://www.diagnosepraxis.at/",
+   "phoneNumber": "+43 1 8651953",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhXD9HatplmLpwNkegzuuJaTdnL0kW3UgvZ7NLpFeTE85a36Mx8djEiZExPenxfYVHiNyIb88gX0pk1nP2a9DJuJxFfcgcC9uXFsM_FrDNPP_AuVEAOD0u7Ni-x6EJaOE2ogqin",
+   "cid": "6015972448130601816",
+   "fid": "0x476da5fca0c8dc5d:0x537d07114d5c9358",
+   "placeId": "ChIJXdzIoPylbUcRWJNcTREHfVM"
+  },
+  {
+   "position": 14,
+   "title": "RADIOLOGIE AM UNGARTOR Dr. Vogelmayer & Partner OG",
+   "address": "Ungarstraße 10, 2410 Hainburg an der Donau, Österreich",
+   "latitude": 48.1475739,
+   "longitude": 16.9428245,
+   "rating": 4.9,
+   "ratingCount": 68,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.radiologie-am-ungartor.at/",
+   "phoneNumber": "+43 2165 64760",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "07:30–12:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–13:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh3cBu3dU0NuWs-Q-3iugYf7Q-Tf3ea6-Y2E0p6tTFIspBamHA1b2g8kJqZB0YA7UjSupmtJ80qjj76cJ9-j3xwZd4867ZH8NdUCNbdsbtBHR_JY6WAtPDP0VglPSTjfcolBtY",
+   "cid": "8505164998885523846",
+   "fid": "0x476cf4e20b28a609:0x76086a8112a84186",
+   "placeId": "ChIJCaYoC-L0bEcRhkGoEoFqCHY"
+  },
+  {
+   "position": 15,
+   "title": "Radiologie Schwechat, Dr. Stübler & Partner, Gruppenpraxis für Radiologie OG",
+   "address": "Bahngasse 14/16, 2320 Schwechat, Österreich",
+   "latitude": 48.143662299999995,
+   "longitude": 16.480355499999998,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.radiologie-schwechat.at/",
+   "phoneNumber": "+43 1 7076131",
+   "openingHours": {
+    "Donnerstag": "07:30–18:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–15:00",
+    "Dienstag": "07:30–18:00",
+    "Mittwoch": "07:30–15:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wguj4KlyKAmYJKJgq5AyaJQRgQ9jMVtoAZJoLBoDOjZoAvocr8KTHToUEZxqI2OjOf7TnWbCyG9Toz5J-jaATAYcYqLmA-JT_18bEfR8tHKCv_LMevCpmUSFWz_2BuaNpgJdBeWY1iuZtua",
+   "cid": "15957332088561102598",
+   "fid": "0x249af83998444e1b:0xdd73d4fd2da06f06",
+   "placeId": "ChIJG05EmDn4miQRBm-gLf3Uc90"
+  },
+  {
+   "position": 16,
+   "title": "Diagnosehaus 11",
+   "address": "Simmeringer Hauptstraße 101/103, 1110 Wien, Österreich",
+   "latitude": 48.1752514,
+   "longitude": 16.4156235,
+   "rating": 4.5,
+   "ratingCount": 409,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Mammographie-Service",
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://www.diagnosehaus11.at/",
+   "phoneNumber": "+43 1 7497176",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgMtacMkQilHZLFYY5_opjG8HRzkiCJiXl6Ektu_BEclxoh1KmAu5UfZLZE8gsEInQWh-qJ581Mnz8w6nOdcLow0wXYBpt-Gang6VoG0vhH7D_gZYEMjHkLc1_O8-WAojngAP-F",
+   "cid": "7121867254111664695",
+   "fid": "0x476da9f8705c75f3:0x62d5f488cacffa37",
+   "placeId": "ChIJ83VccPipbUcRN_rPyoj01WI"
+  },
+  {
+   "position": 17,
+   "title": "Diagnosezentrum Mödling",
+   "address": "Hauptstraße 38, 2340 Mödling, Österreich",
+   "latitude": 48.0865179,
+   "longitude": 16.2902892,
+   "rating": 4.6,
+   "ratingCount": 407,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Radiologe"
+   ],
+   "website": "http://www.diagnosezentrum-moedling.at/",
+   "phoneNumber": "+43 2236 24445",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–15:00",
+    "Dienstag": "07:30–15:00",
+    "Mittwoch": "07:30–15:00"
+   },
+   "bookingLinks": [
+    "https://www.diagnosezentrum-moedling.at/service-links/kontakt/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjNTX_XPbh6wkLhzIzvD5PkTthAzH2ztG7coh8_M1iseD2LVsixcYfbizJ_PFXHSsKrlQpSDc885-msfmS30iNU2aTA7Nw1WMEB9olZBrmeuKRNN1OkY_mC5VMpuYSESI7QudT3AjkBAszR",
+   "cid": "4566229471227663649",
+   "fid": "0x476daf0f0d5846e3:0x3f5e8182db71d521",
+   "placeId": "ChIJ40ZYDQ-vbUcRIdVx24KBXj8"
+  },
+  {
+   "position": 18,
+   "title": "Ultraschalldiagnostik Dr. Sonja Lattenmayer-Meizer - Fachärztin für Radiologie",
+   "address": "Franz-Siegel-Gasse 9, 2380 Perchtoldsdorf, Österreich",
+   "latitude": 48.128243999999995,
+   "longitude": 16.2755777,
+   "rating": 5,
+   "ratingCount": 66,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Diagnose-Center",
+    "Örtlicher medizinischer Dienst",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Arztpraxis",
+    "Arzt"
+   ],
+   "website": "http://www.radiologin.at/",
+   "phoneNumber": "+43 681 10610033",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "http://www.radiologin.at/Termin-buchen/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhlAJgznAmecb1sgdieJE41rJ6IuX7ET7joTz9gLG2nTppBAS3fkutIQGX3ly1QXwYh4pJUaTMZ_t_1YgsuuDPGuHC9Cg598RU1slnpmkDLGROajrkopacdCVwCa36zKnMb3pNFMA",
+   "cid": "11579611675459477922",
+   "fid": "0x476da9ee0e3f3edd:0xa0b30b77a8ba61a2",
+   "placeId": "ChIJ3T4_Du6pbUcRomG6qHcLs6A"
+  },
+  {
+   "position": 19,
+   "title": "Röntgen Mödling - Dr. Rödler & Dr. Schönbauer",
+   "address": "Friedrich Schiller-Straße 69, 2340 Mödling, Österreich",
+   "latitude": 48.0827251,
+   "longitude": 16.2965198,
+   "rating": 4.7,
+   "ratingCount": 114,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://roentgen-moedling.at/",
+   "phoneNumber": "+43 2236 48390",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgcvehVRsky5YmdAPx-tdF0EccHFOYDLC9lTDhYjJiiXnJjOdavqdwQd5zVmA09blcoLv0SjLZzijUxoKwksLXVSDQqoQPWR4LK75Yk7PhVg2lSWDyo59XR_QdYO17TfYwl2zKljg",
+   "cid": "528511815952658343",
+   "fid": "0x476dafd8cad9274f:0x755a6b249746fa7",
+   "placeId": "ChIJTyfZytivbUcRp290SbKmVQc"
+  },
+  {
+   "position": 20,
+   "title": "MRT Liesing Privat",
+   "address": "Perchtoldsdorfer Str. 15, 1230 Wien, Österreich",
+   "latitude": 48.1329036,
+   "longitude": 16.281633499999998,
+   "rating": 4.2,
+   "ratingCount": 5,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://www.mrtliesingprivat.at/",
+   "phoneNumber": "+43 664 1887533",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 12:30–16:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 12:30–16:00",
+    "Dienstag": "08:00–12:00, 12:30–16:00",
+    "Mittwoch": "08:00–12:00, 12:30–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjnixHwVEeoyB4lG6KV95rG0EjW5aD99USADnsxaqDvMXtQ0MACEST1LAggT18o1YmJ33s4I4UXDhbJQPSfhpWU4R1CKMYCfY2eyXLyxp3p5NrV2VkJuLpJLXc6AAfw2HHZ59ii",
+   "cid": "4856251381059594444",
+   "fid": "0x476da92e04d969b3:0x4364dee6cc0ea8cc",
+   "placeId": "ChIJs2nZBC6pbUcRzKgOzObeZEM"
+  }
+ ],
+ "credits": 3
+}

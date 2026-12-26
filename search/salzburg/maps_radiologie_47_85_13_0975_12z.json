@@ -1,0 +1,536 @@
+{
+ "searchParameters": {
+  "q": "Radiologie",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.85,13.0975,12z",
+  "engine": "google"
+ },
+ "ll": "@47.8497459,13.0974969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "RADIOOZ Radiologische Gemeinschaftspraxis Graber | Deißler",
+   "address": "Gesundsheitszentrum (ehem. Kreisklinik, Vinzentiusstraße 56, 83395 Freilassing, Deutschland",
+   "latitude": 47.8482901,
+   "longitude": 12.9804835,
+   "rating": 4.2,
+   "ratingCount": 54,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.radiooz.de/",
+   "phoneNumber": "+49 8654 773244",
+   "openingHours": {
+    "Donnerstag": "08:00–16:30",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:30",
+    "Dienstag": "08:00–16:30",
+    "Mittwoch": "08:00–16:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WitBhChbM6Cj74tsk3bNhuzDYOdaoZVXwkvb4fZG_1R33U-w7jfhTM_CSulqVu3eV9DOcn5dK6MmTOKBzzRpbZMZp0wryxNI414A7rqiY8jg6MQsdG8zakbRI6n_i8tUBGEQr5lpoSUR1lj",
+   "cid": "15294471849810585881",
+   "fid": "0x4776851198411e47:0xd440e11d232be919",
+   "placeId": "ChIJRx5BmBGFdkcRGekrIx3hQNQ"
+  },
+  {
+   "position": 2,
+   "title": "Röntgen Mirabell",
+   "address": "Haydnstraße 1, 5020 Salzburg, Österreich",
+   "latitude": 47.806347699999996,
+   "longitude": 13.0456147,
+   "rating": 4.5,
+   "ratingCount": 129,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Röntgenlabor"
+   ],
+   "website": "https://www.roentgen-mirabell.at/",
+   "phoneNumber": "+43 662 875782",
+   "openingHours": {
+    "Donnerstag": "07:00–16:00",
+    "Freitag": "07:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–16:00",
+    "Dienstag": "07:00–16:00",
+    "Mittwoch": "07:00–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhKaCgiGVBIaqMMv3ibyTFNabDUusaQ8Eg0Gb4bjTRajJhAK1P_aBNM0pXqV-7EOaLXQN7dSDTipT8T7YVdE7WtesbD9C5mfIxO265pk8rVzo17Ybeqt8YDaZRsCmE74-ke2ahW3zkRpU6K",
+   "cid": "3475394906733005816",
+   "fid": "0x4776907c847cab47:0x303b15411605cbf8",
+   "placeId": "ChIJR6t8hHyQdkcR-MsFFkEVOzA"
+  },
+  {
+   "position": 3,
+   "title": "Röntgeninstitut Dr. Meissnitzer & Dr. Kubin",
+   "address": "Schallmooser Hauptstraße 51, 5020 Salzburg, Österreich",
+   "latitude": 47.807069999999996,
+   "longitude": 13.05618,
+   "rating": 4,
+   "ratingCount": 71,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologie-salzburg.at/",
+   "phoneNumber": "+43 662 90080",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "bookingLinks": [
+    "https://termin.azs.at/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WimDHFLeUUkofwiOYStRdo0U1ND9AilusK8Ihx-rUkYa5dC5hdz6j9VW8NifqqoG_2t6SFKs2qBXkwtwugsY_e5mrxk1wnsJ3OrKKdiPgIMTTelNnObLpJOsT93ekPwffu19MvAtQ",
+   "cid": "8808283799668167400",
+   "fid": "0x47769086de82a5d3:0x7a3d4f72900c92e8",
+   "placeId": "ChIJ06WC3oaQdkcR6JIMkHJPPXo"
+  },
+  {
+   "position": 4,
+   "title": "Praxis für Nuklearmedizin und Kernspintomographie - Dr.med. Ingrid Binder",
+   "address": "Münchener Str. 6, 83395 Freilassing, Deutschland",
+   "latitude": 47.8415617,
+   "longitude": 12.981630599999999,
+   "rating": 4.3,
+   "ratingCount": 33,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.mrt-freilassing.de/",
+   "phoneNumber": "+49 8654 774033",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–16:00",
+    "Dienstag": "07:00–16:00",
+    "Mittwoch": "07:00–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi_R9b7QvxRUy_mD9MTYHild4xmJSo3CTEi6y_-z0eA0XwTPpLKpUOyd68L0W2pUobQpbveLZss205aJI2nGAgn23hFE9NoPsZOMoME1ktuZPsjPl3mGwy_l-1VgeTrDonUJVAH",
+   "cid": "2647158780911801214",
+   "fid": "0x410860c0cbbaa3d7:0x24bc98e2d04dd37e",
+   "placeId": "ChIJ16O6y8BgCEERftNN0OKYvCQ"
+  },
+  {
+   "position": 5,
+   "title": "Radiologie Doringer",
+   "address": "Innsbrucker Bundesstraße 83a, 5020 Salzburg, Österreich",
+   "latitude": 47.7987162,
+   "longitude": 13.0092976,
+   "rating": 4.6,
+   "ratingCount": 305,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.doringer.at/",
+   "phoneNumber": "+43 50 994",
+   "openingHours": {
+    "Donnerstag": "07:30–18:00",
+    "Freitag": "07:30–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:00",
+    "Dienstag": "07:30–18:00",
+    "Mittwoch": "07:30–18:00"
+   },
+   "bookingLinks": [
+    "https://patient-portal.miranext.ai/patient-booking?c_Id=3"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg3UKdk-4yV5LE8dncStlA1w5xaquDmbda7jA-96PNBBkMw9NhKJctfag4RUdZEcbEB9AoEL_Yo228XBPMMc8yuEA9YjGf7oDFdUs538roiXsdppKSCbXSSyzg1G5dDxX5yirU1",
+   "cid": "11267615689685118126",
+   "fid": "0x47769017e70c5fd5:0x9c5e9cc5794cacae",
+   "placeId": "ChIJ1V8M5xeQdkcRrqxMecWcXpw"
+  },
+  {
+   "position": 6,
+   "title": "Dr.med. Ingrid Bin Fachärztin für Radiologie Nuklearmedizin",
+   "address": "Münchener Str. 6, 83395 Freilassing, Deutschland",
+   "latitude": 47.8415572,
+   "longitude": 12.981621599999999,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "phoneNumber": "+49 8654 774033",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "isUnclaimedListing": true,
+   "cid": "10588520410304358693",
+   "fid": "0x4776856b536fdf9d:0x92f1fb36792a2925",
+   "placeId": "ChIJnd9vU2uFdkcRJSkqeTb78ZI"
+  },
+  {
+   "position": 7,
+   "title": "DZS - Diagnosezentrum Salzburg - Ambulatorium für Digitale Diagnostik Dr Irnberger GesmbH",
+   "address": "Berchtesgadner Str. 66a, 5020 Salzburg, Österreich",
+   "latitude": 47.7721856,
+   "longitude": 13.040663499999999,
+   "rating": 4.6,
+   "ratingCount": 169,
+   "type": "Häuslicher Pflegedienst",
+   "types": [
+    "Häuslicher Pflegedienst",
+    "Radiologe"
+   ],
+   "website": "https://m.diagnosezentrum-sbg.at/",
+   "phoneNumber": "+43 662 825790",
+   "openingHours": {
+    "Donnerstag": "07:30–19:00",
+    "Freitag": "07:30–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–19:00",
+    "Dienstag": "07:30–19:00",
+    "Mittwoch": "07:30–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whyman3fZBrV2pC9YGNBFx7auUgMgbSJu_NVUvsvw2CfoS23L37VFOiy_kgXe5FOATCmKCmTpdRz9G66AiVrlxY7TJppd9bmxg0-48WxzMb-eSVu-RiqtljzChiTC51KfraRAp59xC8pTk",
+   "cid": "6872555386372401048",
+   "fid": "0x47769101a0fd4efb:0x5f6038b627eca798",
+   "placeId": "ChIJ-079oAGRdkcRmKfsJ7Y4YF8"
+  },
+  {
+   "position": 8,
+   "title": "My Diagnostic MRI",
+   "address": "Schallmooser Hauptstraße 41, 5020 Salzburg, Österreich",
+   "latitude": 47.806909999999995,
+   "longitude": 13.054829999999999,
+   "rating": 4,
+   "ratingCount": 20,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.mydiagnostic.at/",
+   "phoneNumber": "+43 662 870357",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WidB66WME3R-9pOv6up9R9SJGDBQmMyvC7n0Lpwlqp-TFjdqokOC0hqyqKTMiKDaL07-Ijxbi07P3W0xfe-zb5SVaNh-w2FRL1fofMZ8EISI1pwIJlExeFJn6OrGQgqFhgEh5Q7",
+   "cid": "12084210993398254945",
+   "fid": "0x47769087181dd731:0xa7b3bddfa45f8d61",
+   "placeId": "ChIJMdcdGIeQdkcRYY1fpN-9s6c"
+  },
+  {
+   "position": 9,
+   "title": "Dr. med. Klaus Kubin - Institut für CT/MRI",
+   "address": "Schallmooser Hauptstraße 51, 5020 Salzburg, Österreich",
+   "latitude": 47.807069999999996,
+   "longitude": 13.05618,
+   "rating": 3.9,
+   "ratingCount": 140,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.azs.at/",
+   "phoneNumber": "+43 662 90080",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "bookingLinks": [
+    "https://termin.azs.at/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjce3igern9a23DiIv_NSe7HniJGU6i8qFIQaQTUaGBX9JSSkCM0JTMPYxpwtfh5UhOBW3VCoiR7fHVZS0gksMazSxKQ34kSclEupZpEKF4yuaSbk_7sPZFVzuV4Z9L5gt4my4",
+   "cid": "16539430057733465193",
+   "fid": "0x47769086de82a5d3:0xe587dc02029f2469",
+   "placeId": "ChIJ06WC3oaQdkcRaSSfAgLch-U"
+  },
+  {
+   "position": 10,
+   "title": "AZS Schallmoos",
+   "address": "Schallmooser Hauptstraße 51, 5020 Salzburg, Österreich",
+   "latitude": 47.8070113,
+   "longitude": 13.0559418,
+   "rating": 4.5,
+   "ratingCount": 23,
+   "type": "Ärztehaus",
+   "types": [
+    "Ärztehaus"
+   ],
+   "website": "https://www.azs.at/",
+   "phoneNumber": "+43 662 9008",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WipHzWlxrTH9jMa5sFuW3dzbern6wG3PjsOqEUqw91HH1fY2Qn_HPVJ9VNEcJ5n_wwOU98SnU5zpTejc1mGAboX7NvgjeRFjJi6Fz0mp6YEIDedSmpZAzlrFSXki_yaL0lV_5jl",
+   "cid": "1877313556283527349",
+   "fid": "0x477691eeece52ba9:0x1a0d8ebba64e10b5",
+   "placeId": "ChIJqSvl7O6RdkcRtRBOpruODRo"
+  },
+  {
+   "position": 11,
+   "title": "Radiologie Netzwerk Gmbh",
+   "address": "Schallmooser Hauptstraße 41, 5020 Salzburg, Österreich",
+   "latitude": 47.8069142,
+   "longitude": 13.0548413,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid",
+   "cid": "8321847158683626546",
+   "fid": "0x4776908719bf89b7:0x737d23e6586e6c32",
+   "placeId": "ChIJt4m_GYeQdkcRMmxuWOYjfXM"
+  },
+  {
+   "position": 12,
+   "title": "Christian Doppler-Klinik - Universitätsklinikum der PMU",
+   "address": "Christian Doppler Klinik, Ignaz-Harrer-Straße 79, 5020 Salzburg, Österreich",
+   "latitude": 47.8128471,
+   "longitude": 13.019032099999999,
+   "rating": 3.7,
+   "ratingCount": 224,
+   "type": "Universitätsklinikum",
+   "types": [
+    "Universitätsklinikum"
+   ],
+   "website": "https://salk.at/",
+   "phoneNumber": "+43 57 2550",
+   "openingHours": {
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet",
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhOEwIo3Y3AwiA3B-OCyc3YmgRoUwnp5ghdkC8zQT7AVD5d7D76xaCiCY3liswSYXl7qIVTbp8p9lZ5A5DJ7_0YXQq3HsOlQNtCtiuvz7iayVW471qSUnU-al4whFMtm-_WrxhaEA",
+   "cid": "15034156746280409293",
+   "fid": "0x477690095880f727:0xd0a40de8079618cd",
+   "placeId": "ChIJJ_eAWAmQdkcRzRiWB-gNpNA"
+  },
+  {
+   "position": 13,
+   "title": "Dr. Stevanovic Vlado",
+   "address": "Schallmooser Hauptstraße 41, 5020 Salzburg, Österreich",
+   "latitude": 47.806931,
+   "longitude": 13.0548679,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.dr-stevanovic.at/",
+   "phoneNumber": "+43 650 3011191",
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7Q_wbWsi3dVQ1_-61vivyw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=158.13701&pitch=0&thumbfov=100",
+   "cid": "13858723777273696762",
+   "fid": "0x4776916b99445619:0xc05413d948a891fa",
+   "placeId": "ChIJGVZEmWuRdkcR-pGoSNkTVMA"
+  },
+  {
+   "position": 14,
+   "title": "OMR Dr. Hubert Kubin",
+   "address": "Schallmooser Hauptstraße 51, 5020 Salzburg, Österreich",
+   "latitude": 47.807033999999994,
+   "longitude": 13.0559814,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.azs.at/",
+   "phoneNumber": "+43 662 8746010",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=0zDDvtUZbaIcNt6wJyrgJA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=322.72842&pitch=0&thumbfov=100",
+   "cid": "3647815796129491467",
+   "fid": "0x47769086de82a5d3:0x329fa523be5b6a0b",
+   "placeId": "ChIJ06WC3oaQdkcRC2pbviOlnzI"
+  },
+  {
+   "position": 15,
+   "title": "Vera",
+   "address": "Innsbrucker Bundesstraße 83/a, 5020 Salzburg, Österreich",
+   "latitude": 47.798883,
+   "longitude": 13.009518499999999,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.vera.care/",
+   "phoneNumber": "+43 662 821919",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=G_jVj9aaXu1Pj5jxAJOklw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=110.137115&pitch=0&thumbfov=100",
+   "cid": "15210922335769516014",
+   "fid": "0x47769017e4edf5a1:0xd3180d460198d7ee",
+   "placeId": "ChIJofXt5BeQdkcR7teYAUYNGNM"
+  },
+  {
+   "position": 16,
+   "title": "Röntgen Institut",
+   "address": "Schallmooser Hauptstraße 51, 5020 Salzburg, Österreich",
+   "latitude": 47.807033999999994,
+   "longitude": 13.0559814,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://www.radiologie-salzburg.at/informationen1/adresse/",
+   "phoneNumber": "+43 662 9008",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=0zDDvtUZbaIcNt6wJyrgJA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=322.72842&pitch=0&thumbfov=100",
+   "cid": "15477235534419623701",
+   "fid": "0x47769086dee55555:0xd6ca2fb776227f15",
+   "placeId": "ChIJVVXl3oaQdkcRFX8idrcvytY"
+  },
+  {
+   "position": 17,
+   "title": "Dr. Monika Manzl",
+   "address": "Waldburgergasse 61, 5026 Salzburg, Österreich",
+   "latitude": 47.7870014,
+   "longitude": 13.0750821,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Chirurg",
+   "types": [
+    "Chirurg"
+   ],
+   "website": "http://www.schilddruesenpraxis-salzburg.at/",
+   "phoneNumber": "+43 699 11084335",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "13:00–19:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_P-9hAwNq96RxlaRzJYkSw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=40.263947&pitch=0&thumbfov=100",
+   "cid": "7598267337459623238",
+   "fid": "0x4776906da3069d35:0x697277e2d5bbe546",
+   "placeId": "ChIJNZ0Go22QdkcRRuW71eJ3cmk"
+  },
+  {
+   "position": 18,
+   "title": "Ordination Doz. Dr. Peter Waldenberger",
+   "address": "Alpenstraße 48, 5020 Salzburg, Österreich",
+   "latitude": 47.7872227,
+   "longitude": 13.0659277,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.peter-waldenberger.at/",
+   "phoneNumber": "+43 664 4636183",
+   "openingHours": {
+    "Donnerstag": "11:00–17:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Xk4CIm2gju9iXj5qcwDh-Q&cb_client=search.gws-prod.grass&w=80&h=92&yaw=254.94035&pitch=0&thumbfov=100",
+   "cid": "956076478929832683",
+   "fid": "0x47769013b05e17d1:0xd44aa7df8b80aeb",
+   "placeId": "ChIJ0RdesBOQdkcR6wq4-H2qRA0"
+  },
+  {
+   "position": 19,
+   "title": "Landeskrankenhaus Salzburg (SALK) - Universitätsklinikum der PMU",
+   "address": "Müllner Hauptstraße 48, 5020 Salzburg, Österreich",
+   "latitude": 47.806259999999995,
+   "longitude": 13.0329,
+   "rating": 3.2,
+   "ratingCount": 787,
+   "type": "Universitätsklinikum",
+   "types": [
+    "Universitätsklinikum",
+    "Krankenhaus"
+   ],
+   "website": "https://salk.at/",
+   "phoneNumber": "+43 57 2550",
+   "openingHours": {
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet",
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiF-LAtgHSKVBJ5pthAp8SKo4RVFhrylGf9tSvsVRxMLcCR92c9SiWwTOAksap_7Gg-QDSXyDHYsvyKw1rXgmWvzt54y-31tqPbgTgwVX7XN9gvpbNLe8V1scuhdCbpbu0EaSoS_g",
+   "cid": "2361138872053660697",
+   "fid": "0x4776907215c4d817:0x20c4734b561ffc19",
+   "placeId": "ChIJF9jEFXKQdkcRGfwfVktzxCA"
+  },
+  {
+   "position": 20,
+   "title": "Kliniken Südostbayern AG - Gesundheitscampus Freilassing",
+   "address": "Vinzentiusstraße 56, 83395 Freilassing, Deutschland",
+   "latitude": 47.848099999999995,
+   "longitude": 12.98017,
+   "rating": 3.6,
+   "ratingCount": 41,
+   "type": "Kommunales Gesundheitszentrum",
+   "types": [
+    "Kommunales Gesundheitszentrum"
+   ],
+   "website": "https://www.kliniken-suedostbayern.de/de/leistung/gesundheitscampus-freilassing.htm",
+   "phoneNumber": "+49 8654 6060",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhUuSSEFJyBwf12oN4Ih6teZgP3zGHlFeA2oaEL-6AXsNJt1s6JqY2dcaDFrTOmvXWAkqN0IfXVrFrkSKvIkABM3sv-M2Oj0jlS4x8sjcu8Hyymwd4TtOISPJJihk56ZOUdspFe2g",
+   "cid": "1806712519389292302",
+   "fid": "0x4776851172e189b3:0x1912bb76c973270e",
+   "placeId": "ChIJs4nhchGFdkcRDidzyXa7Ehk"
+  }
+ ],
+ "credits": 3
+}

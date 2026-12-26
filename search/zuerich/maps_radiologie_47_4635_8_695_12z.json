@@ -1,0 +1,588 @@
+{
+ "searchParameters": {
+  "q": "Radiologie",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.4635,8.695,12z",
+  "engine": "google"
+ },
+ "ll": "@47.4632456,8.6949969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Radiologie am Graben",
+   "address": "Unterer Graben 35, 8400 Winterthur, Schweiz",
+   "latitude": 47.500130399999996,
+   "longitude": 8.7307756,
+   "rating": 4.4,
+   "ratingCount": 80,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.roentgen-institut.ch/",
+   "phoneNumber": "+41 52 212 40 40",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjIjo6NfkEeThS4itiTFvMeteXK_cuROtoFA-IkwhqJ_IZbWDc2wHPJHU-aiqUdSrcw9sIFXmBpoJCRhfx9lq4bkt5sadZ7PM3t_KsVpWpCWNrPEn5o6LOsUuiyqSnhfn75asf0L5hYzRc",
+   "cid": "5939298270282013676",
+   "fid": "0x479a999cd5e7f75b:0x526ca04f1f405bec",
+   "placeId": "ChIJW_fn1ZyZmkcR7FtAH0-gbFI"
+  },
+  {
+   "position": 2,
+   "title": "Limmat Radiologie",
+   "address": "Hardturmstrasse 131, 8005 Zürich, Schweiz",
+   "latitude": 47.3927245,
+   "longitude": 8.5133379,
+   "rating": 4.6,
+   "ratingCount": 86,
+   "type": "Röntgenlabor",
+   "types": [
+    "Röntgenlabor"
+   ],
+   "website": "http://www.limmatradiologie.ch/",
+   "phoneNumber": "+41 44 532 12 12",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.limmatradiologie.ch/kontakt/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjyUCz-yvz6ECfb2SRwtCGW8wQqmWxYa27AeW0bE2Q5Kd4Kr-wwHJ-HcsOAcXG96Wr1wak-b49uYU0Yfyk8tFCaMoBggtUhXRV0WSzOO8gLYPcH2GH-3pmvefZuoAYGfSZH04apVg",
+   "cid": "340944793093918395",
+   "fid": "0x47900bf6cef86e37:0x4bb477ba061cebb",
+   "placeId": "ChIJN274zvYLkEcRu85hoHtHuwQ"
+  },
+  {
+   "position": 3,
+   "title": "RNR Radiologie und Neuroradiologie am Glattzentrum",
+   "address": "Industriestrasse 63, 8304 Wallisellen, Schweiz",
+   "latitude": 47.409687999999996,
+   "longitude": 8.594467999999999,
+   "rating": 4.3,
+   "ratingCount": 101,
+   "type": "Ärztehaus",
+   "types": [
+    "Ärztehaus",
+    "Arzt",
+    "Radiologe"
+   ],
+   "website": "https://www.rnr.ch/",
+   "phoneNumber": "+41 44 532 32 32",
+   "openingHours": {
+    "Donnerstag": "07:00–20:00",
+    "Freitag": "07:00–20:00",
+    "Samstag": "08:00–14:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–20:00",
+    "Dienstag": "07:00–20:00",
+    "Mittwoch": "07:00–20:00"
+   },
+   "bookingLinks": [
+    "https://www.local.ch/d/zEPS3HAIA862MlJABgJKnA#open-booking"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhDLO7E-JQESCM5qzxGbLFAWYej6RFsBiMSxqce5DwVB2rEBCOKuG50YpabIFC8sXDG8-pIVii0bvBAsa33LVQv_Dr8WNk5QMLZq7TsQJr15_rXN8Xp5epnIDbmOv1dnvKf2WhVk6yL9IE",
+   "cid": "9521406708464957176",
+   "fid": "0x479aa051a1cf490d:0x8422d4f46c1336f8",
+   "placeId": "ChIJDUnPoVGgmkcR-DYTbPTUIoQ"
+  },
+  {
+   "position": 4,
+   "title": "Radioviva - Praxis für Radiologie",
+   "address": "Zürichstrasse 5, 8180 Bülach, Schweiz",
+   "latitude": 47.515608,
+   "longitude": 8.542375,
+   "rating": 4,
+   "ratingCount": 29,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Poliklinik",
+    "Arztpraxis",
+    "Öffentliches Gesundheitszentrum"
+   ],
+   "website": "http://www.radioviva-zh.ch/",
+   "phoneNumber": "+41 44 872 90 00",
+   "openingHours": {
+    "Donnerstag": "07:00–18:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "07:00–18:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "bookingLinks": [
+    "https://radioviva-zh.ch/anmeldung-fuer-aerzte.html"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjovh9ZFxXmsjdLXydsSnsBwvmuiAdf8MOKFjN5Knlt3sDVWOSJblzYrSuh-Vg5P3pcAyhzeTaiUdceKOSlOAeMq-yAxGuq_8Rlm1jZqG0qXvp0F4hVA27B8F2WpMF9DFVRbt8q",
+   "cid": "8827670000305080914",
+   "fid": "0x479075d21c206cbb:0x7a822f18228e8a52",
+   "placeId": "ChIJu2wgHNJ1kEcRUoqOIhgvgno"
+  },
+  {
+   "position": 5,
+   "title": "Radiologie Gossau",
+   "address": "Bahnhofstrasse 40, 9200 Gossau, Schweiz",
+   "latitude": 47.4125466,
+   "longitude": 9.252481399999999,
+   "rating": 4.4,
+   "ratingCount": 35,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://radiologienordost.ch/gs/",
+   "phoneNumber": "+41 71 886 18 18",
+   "openingHours": {
+    "Donnerstag": "07:30–18:30",
+    "Freitag": "07:30–18:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:30",
+    "Dienstag": "07:30–18:30",
+    "Mittwoch": "07:30–18:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wix_CAO5-8vvg0tPCw78zYkk8s5XuEVWFbomXA9GFvyjgLenV6JvSgOYX3NaRhKThbKiEAfGGs5At5cvV3SOjitvt5L_cuVBekeX-uI2Cc5JrntYllYoygmPrcWQMJpPqy8cmsn",
+   "cid": "7189751648032005420",
+   "fid": "0x479ae0c888602fcd:0x63c72107ec3a1d2c",
+   "placeId": "ChIJzS9giMjgmkcRLB067Achx2M"
+  },
+  {
+   "position": 6,
+   "title": "RNR Radiologie und Neuroradiologie Stettbach",
+   "address": "Zürichstrasse 137, 8600 Dübendorf, Schweiz",
+   "latitude": 47.396128,
+   "longitude": 8.596993399999999,
+   "rating": 4,
+   "ratingCount": 29,
+   "type": "Ärztehaus",
+   "types": [
+    "Ärztehaus"
+   ],
+   "website": "https://www.rnr.ch/",
+   "phoneNumber": "+41 44 532 32 32",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "10:30–17:00",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIyi4-mVmruoK9viJYji0GPV1bDRsxrSk1X3s9D0x2c9h6HJ2OTy_JC1p8bt2kxN6-MNKT-siCMhK_dttO4JFyt-BDOvXnmTEzwlaV3G6PK5EafVvVjJ0WwzbWDjJikdwMWyD3",
+   "cid": "2086632673117094547",
+   "fid": "0x479aa12bb5a4fc71:0x1cf5355c59de4293",
+   "placeId": "ChIJcfyktSuhmkcRk0LeWVw19Rw"
+  },
+  {
+   "position": 7,
+   "title": "RIMED Zürich-Oerlikon",
+   "address": "Thurgauerstrasse 40, 8050 Zürich, Schweiz",
+   "latitude": 47.4148765,
+   "longitude": 8.5525848,
+   "rating": 3.8,
+   "ratingCount": 31,
+   "type": "Röntgenlabor",
+   "types": [
+    "Röntgenlabor",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Radiologe"
+   ],
+   "website": "https://www.unilabs-radiology.ch/de/standorte/zuerich-oerlikon",
+   "phoneNumber": "+41 44 311 28 90",
+   "openingHours": {
+    "Donnerstag": "07:30–18:00",
+    "Freitag": "07:30–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:00",
+    "Dienstag": "07:30–18:00",
+    "Mittwoch": "07:30–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgn6J0RgEFNPrz1OxZf_FKLN1RvkAukHzAe3jUepIDufn8kzlAtB8EC2398VaKt7ktfAiqdrbUZUpV3D070smrHe-PGO3EmQn3Jv11CCfiXx4UJkAJwVSBmlapIlWDqMIE6CZeP-IdL61w",
+   "cid": "14333564151871207815",
+   "fid": "0x47900a8083ab14b7:0xc6eb0ca7558e7987",
+   "placeId": "ChIJtxSrg4AKkEcRh3mOVacM68Y"
+  },
+  {
+   "position": 8,
+   "title": "Röntgeninstitut Zürich Altstetten AG",
+   "address": "Baslerstrasse 30, 8048 Zürich, Schweiz",
+   "latitude": 47.385753199999996,
+   "longitude": 8.5032895,
+   "rating": 4.2,
+   "ratingCount": 59,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.unilabs-radiology.ch/de/standorte/zuerich-altstetten",
+   "phoneNumber": "+41 44 496 90 80",
+   "openingHours": {
+    "Donnerstag": "07:45–18:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:45–18:00",
+    "Dienstag": "07:45–18:00",
+    "Mittwoch": "07:45–18:00"
+   },
+   "bookingLinks": [
+    "https://www.onedoc.ch/de/medizinische-praxis/zurich/ebel3/fruherkennung-von-lungenkrebs-rontgeninstitut-altstetten-zurich?rwg_token=ALcMQYY4gUUwAnAnRv3hbIb3OyGryyKgEu2ki-_2jWDj8H5OD8gxKfAekSMJADUyK8ldRqIWq49Vl_JrGyNkVrjVo-7L6WRVPw%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WinXQQxkRUNIE2wWeihqd_Q6vhX6oVTIXDnHphjsfJbkVsWL8WAQ7eYOzdPq_bnj_37qtjZi5l2UkDC-mHEqmcy0nM0F-l9cJ98rtgvsUDrBdfk0V4Wo_rVMTW0sT9f-D6RCg8",
+   "cid": "10377080129652140302",
+   "fid": "0x47900a34101119f7:0x9002cb65d5ae290e",
+   "placeId": "ChIJ9xkREDQKkEcRDimu1WXLApA"
+  },
+  {
+   "position": 9,
+   "title": "Röntgeninstitut Lindberg AG",
+   "address": "Schickstrasse 11, 8400 Winterthur, Schweiz",
+   "latitude": 47.5102359,
+   "longitude": 8.7303251,
+   "rating": 4.1,
+   "ratingCount": 12,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://www.unilabs-radiology.ch/de/standorte/winterthur",
+   "phoneNumber": "+41 52 262 01 00",
+   "openingHours": {
+    "Donnerstag": "07:45–18:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:45–18:00",
+    "Dienstag": "07:45–18:00",
+    "Mittwoch": "07:45–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgWOoKuJpfJkz2Q3uTXQByLiKGDoh1a9Z5B9OvafAONzbyRxS8HZlVcmkOF4RqNkkuQfNPsGXCkBg26TPB6TmObwftF-5Z8q1fcyaJjfc1B9JVK7A5ZM9uFrlz1qkF96lEDhqipvZzXyBD4",
+   "cid": "4039163510170393019",
+   "fid": "0x479a997fff3d3419:0x380dfdcfe56d19bb",
+   "placeId": "ChIJGTQ9_3-ZmkcRuxlt5c_9DTg"
+  },
+  {
+   "position": 10,
+   "title": "Medizinisch Radiologisches Institut (MRI) Bahnhof Oerlikon",
+   "address": "Hofwiesenstrasse 349, 8050 Zürich, Schweiz",
+   "latitude": 47.4108847,
+   "longitude": 8.542709499999999,
+   "rating": 4.6,
+   "ratingCount": 103,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.mri-roentgen.ch/de/standorte/mri-bahnhof-oerlikon/",
+   "phoneNumber": "+41 44 257 20 90",
+   "openingHours": {
+    "Donnerstag": "07:00–20:00",
+    "Freitag": "07:00–20:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–20:00",
+    "Dienstag": "07:00–20:00",
+    "Mittwoch": "07:00–20:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjtdxxuWLllfWeVaUa5zwYz9wocaD2yJCiqNMU4Vc99pzWOnaTlCAOboWQYDb24dX2vjl4zmXFkYR6QoJ8GErfwr0Pg5HrQ7EOKsYEwArKTjN1hqlL1NuypBrXfXDKXT5oplTTbNg",
+   "cid": "11945299867947761199",
+   "fid": "0x47900b0044aa44f7:0xa5c63af0e48bfe2f",
+   "placeId": "ChIJ90SqRAALkEcRL_6L5PA6xqU"
+  },
+  {
+   "position": 11,
+   "title": "ADUS Radiologie AG Kloten",
+   "address": "Lindenstrasse 23, 8302 Kloten, Schweiz",
+   "latitude": 47.449779,
+   "longitude": 8.585437899999999,
+   "rating": 4.6,
+   "ratingCount": 21,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.unilabs-radiology.ch/de/standorte/kloten",
+   "phoneNumber": "+41 44 262 64 64",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–17:30",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:30",
+    "Dienstag": "08:00–12:00, 13:00–17:30",
+    "Mittwoch": "08:00–12:00, 12:30–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgq8pBdG88x-eGgex24WzbgQ983vcxjjOJY87txL_PbM91q8dheEZ65Caqge2_dVxpSYQOW6opTvrwx87zCuEshgcKW76JZXjMYKCqXESkwr54XSj-XgDlB349YwxLynY9ymzNAeg",
+   "cid": "10463234313306259791",
+   "fid": "0x479a9f7f65380e15:0x9134e02bde4c414f",
+   "placeId": "ChIJFQ44ZX-fmkcRT0FM3ivgNJE"
+  },
+  {
+   "position": 12,
+   "title": "Institut für Diagnostische und Interventionelle Radiologie USZ Flughafen",
+   "address": "The Circle 59 Etage 6, Empfang L, 8058 Zürich, Schweiz",
+   "latitude": 47.4497382,
+   "longitude": 8.5655386,
+   "rating": 4.3,
+   "ratingCount": 11,
+   "type": "Universitätsklinikum",
+   "types": [
+    "Universitätsklinikum",
+    "Radiologe"
+   ],
+   "website": "https://www.usz.ch/fachbereich/diagnostische-interventionelle-radiologie/",
+   "phoneNumber": "+41 44 255 81 28",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj5XwEQ4mWVebCpDGM86j8nR9VWOIPiJuSiXTUvZqqL7MQSFkl4jKlKZeNdNzRA0jAG9bYTKc_WmB7-o3fdZD-hPe97qpd_VeCWYyfHNTnfsnv5g8z9Cf92oOeONantyXPtgQ0",
+   "cid": "9085766642623948038",
+   "fid": "0x479a9f3666429b2d:0x7e17209f7db1a506",
+   "placeId": "ChIJLZtCZjafmkcRBqWxfZ8gF34"
+  },
+  {
+   "position": 13,
+   "title": "Schweizer AG, Med.-Röntgentechnik",
+   "address": "Bernerstrasse N 182, 8064 Zürich, Schweiz",
+   "latitude": 47.395107499999995,
+   "longitude": 8.4872455,
+   "rating": 4.2,
+   "ratingCount": 5,
+   "type": "Hersteller elektronischer Geräte",
+   "types": [
+    "Hersteller elektronischer Geräte"
+   ],
+   "website": "https://www.schweizer-roentgen.ch/",
+   "phoneNumber": "+41 44 431 91 00",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–17:30",
+    "Freitag": "08:00–12:00, 13:00–17:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:30",
+    "Dienstag": "08:00–12:00, 13:00–17:30",
+    "Mittwoch": "08:00–12:00, 13:00–17:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj4n_-0acSlvcL2LVO3hqwrGfm1r22WdIMQVZUAcpg9g9S3q99gTnJw-XQgEb01W5sxGRDhvDs8EinGlAC5iovQigH6snfhehcHfhukAuE3mHzH_bfGehVqorTgintgavgi_7q4DoXHpmmR",
+   "cid": "3767462627860690936",
+   "fid": "0x47900bb9f0d22899:0x3448b74c963237f8",
+   "placeId": "ChIJmSjS8LkLkEcR-Dcylky3SDQ"
+  },
+  {
+   "position": 14,
+   "title": "Alpine Diagnostics KlG",
+   "address": "Turbinenstrasse 50, 8005 Zürich, Schweiz",
+   "latitude": 47.3866899,
+   "longitude": 8.5140368,
+   "rating": 5,
+   "ratingCount": 24,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.alpinediagnostics.ch/",
+   "phoneNumber": "+41 76 531 52 44",
+   "openingHours": {
+    "Donnerstag": "06:00–22:00",
+    "Freitag": "06:00–22:00",
+    "Samstag": "06:00–22:00",
+    "Sonntag": "06:00–22:00",
+    "Montag": "06:00–22:00",
+    "Dienstag": "06:00–22:00",
+    "Mittwoch": "06:00–22:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh9IauubauUNcTnQS24kK9Kx1zl6XeyNxN-tI-FZ-EsY9MCtrDG5i3WLxddngaeToIoElkTm4bEm1p6rQh2n9mGZBPF91fi2VskuQRrWdb-M_Rtn-7Ka3Rlm4nUZVoRkgjVa-Lb",
+   "cid": "11805110333405392272",
+   "fid": "0x479aab5e45de6e5f:0xa3d42d4d54ebed90",
+   "placeId": "ChIJX27eRV6rmkcRkO3rVE0t1KM"
+  },
+  {
+   "position": 15,
+   "title": "INURAD",
+   "address": "Hohlstrasse 532, 8048 Zürich, Schweiz",
+   "latitude": 47.3897523,
+   "longitude": 8.493326399999999,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://inurad.ch/",
+   "phoneNumber": "+41 44 442 98 98",
+   "openingHours": {
+    "Donnerstag": "07:00–20:00",
+    "Freitag": "07:00–20:00",
+    "Samstag": "08:00–13:30",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–20:00",
+    "Dienstag": "07:00–20:00",
+    "Mittwoch": "07:00–20:00"
+   },
+   "bookingLinks": [
+    "https://inurad.ch/kontakt/"
+   ],
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fohSS8coMxzzcuhdBnxoNw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=276.56757&pitch=0&thumbfov=100",
+   "cid": "8604392871413436025",
+   "fid": "0x47900bfb380fe27f:0x7768f1ba80804e79",
+   "placeId": "ChIJf-IPOPsLkEcReU6AgLrxaHc"
+  },
+  {
+   "position": 16,
+   "title": "Eulach Radiologie Röntgeninstitut",
+   "address": "Schaffhauserstrasse 6, 8400 Winterthur, Schweiz",
+   "latitude": 47.503638099999996,
+   "longitude": 8.7251906,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "phoneNumber": "+41 52 269 22 80",
+   "openingHours": {
+    "Donnerstag": "06:15–18:00",
+    "Freitag": "06:15–18:00",
+    "Samstag": "06:15–14:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "06:15–18:00",
+    "Dienstag": "06:15–18:00",
+    "Mittwoch": "06:15–18:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=QPoqDXdIkpUB90lUHYp5ew&cb_client=search.gws-prod.grass&w=80&h=92&yaw=61.6252&pitch=0&thumbfov=100",
+   "cid": "17410289472777908738",
+   "fid": "0x479a994a4601eb69:0xf19dc60825a67202",
+   "placeId": "ChIJaesBRkqZmkcRAnKmJQjGnfE"
+  },
+  {
+   "position": 17,
+   "title": "MDZ Wallisellen",
+   "address": "Bahnhofpl. 1A, 8304 Wallisellen, Schweiz",
+   "latitude": 47.412892799999995,
+   "longitude": 8.591464,
+   "rating": 4.1,
+   "ratingCount": 24,
+   "type": "Öffentliches Gesundheitszentrum",
+   "types": [
+    "Öffentliches Gesundheitszentrum",
+    "Radiologe"
+   ],
+   "website": "http://www.mdz.ch/",
+   "phoneNumber": "+41 43 811 00 80",
+   "openingHours": {
+    "Donnerstag": "07:30–18:15",
+    "Freitag": "07:30–18:15",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:15",
+    "Dienstag": "07:30–18:15",
+    "Mittwoch": "07:30–18:15"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjw9upExHOv5_X2qk-FXMaI2yDTmWNIwaM5k7yI1ARCMnqEgsfllq1TFMFzQgXKKmNL948u7CQn1ISZTWf-ZffDGR3oILUW3usFgT0uOmnWV6V-rKeb6-w-ihuyr5PD9D-Lp4ycvw",
+   "cid": "7380831024027845038",
+   "fid": "0x479aa04ff0f30feb:0x666dfab6065cc1ae",
+   "placeId": "ChIJ6w_z8E-gmkcRrsFcBrb6bWY"
+  },
+  {
+   "position": 18,
+   "title": "Rodiag Winterthur AG",
+   "address": "Bankstrasse 20, 8400 Winterthur, Schweiz",
+   "latitude": 47.501283,
+   "longitude": 8.725438,
+   "rating": 4.7,
+   "ratingCount": 23,
+   "type": "Diagnose-Center",
+   "types": [
+    "Diagnose-Center",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Radiologe"
+   ],
+   "website": "http://www.rodiag.ch/default.asp?langid=de&siteid=1&id=1010900",
+   "phoneNumber": "+41 58 401 16 00",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh_N0oXiC9oIpvp9zBUcRodL0ekKfaxqC6HsrQd0duF5w_5driI4CFLdVBtPRbIfV7Ai4rsWemLYKsoYM1cv98RZvpBY-TxuvbTbqlqEQKAMw1czpzIYqzK8LDC7mv7jnNvbpTbcQswqF6k",
+   "cid": "5351099291742010162",
+   "fid": "0x479a99782e42c903:0x4a42ec745a207b32",
+   "placeId": "ChIJA8lCLniZmkcRMnsgWnTsQko"
+  },
+  {
+   "position": 19,
+   "title": "HOCH, Spital Wil, Netzwerk Radiologie und Nuklearmedizin",
+   "address": "Fürstenlandstrasse 32, 9500 Wil, Schweiz",
+   "latitude": 47.4652087,
+   "longitude": 9.058063299999999,
+   "type": "Krankenhaus",
+   "types": [
+    "Krankenhaus"
+   ],
+   "website": "https://www.h-och.ch/radiologie-nuklearmedizin/",
+   "phoneNumber": "+41 71 914 63 62",
+   "openingHours": {
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet",
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet"
+   },
+   "cid": "9353090384601112173",
+   "fid": "0x479aeba10a190517:0x81ccda2666455e6d",
+   "placeId": "ChIJFwUZCqHrmkcRbV5FZibazIE"
+  },
+  {
+   "position": 20,
+   "title": "Eulach Radiologie AG",
+   "address": "Schaffhauserstrasse 6, 8400 Winterthur, Schweiz",
+   "latitude": 47.503875,
+   "longitude": 8.7251043,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "phoneNumber": "+41 52 269 22 80",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ezZcxZU48JE5Y5lms9fJKA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=73.97266&pitch=0&thumbfov=100",
+   "cid": "2566726453491521950",
+   "fid": "0x479a9979041bd91f:0x239ed81c3ff5d99e",
+   "placeId": "ChIJH9kbBHmZmkcRntn1PxzYniM"
+  }
+ ],
+ "credits": 3
+}

@@ -1,0 +1,597 @@
+{
+ "searchParameters": {
+  "q": "Radiologie",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.2885,8.695,12z",
+  "engine": "google"
+ },
+ "ll": "@47.2882455,8.6949969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Radiologie und Neuroradiologie Zürich - Klinik Im Park",
+   "address": "Seestrasse 220, 8027 Zürich, Schweiz",
+   "latitude": 47.352421799999995,
+   "longitude": 8.5312065,
+   "rating": 4.7,
+   "ratingCount": 3,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt",
+    "Poliklinik"
+   ],
+   "website": "https://www.hirslanden.ch/de/klinik-im-park/centers/radiologie-und-neuroradiologie-zuerich.html",
+   "phoneNumber": "+41 44 209 21 46",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–19:00",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "bookingLinks": [
+    "https://www.hirslanden.ch/de/klinik-im-park/centers/radiologie-und-neuroradiologie-zuerich/anmeldung.html"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whb1R-dWt2Ltzxmy-bfk_cPicV10i5Sm0Y8nCvupqrcRdksr_kj7vIzBzAsZ89tqag5tUeudZ-Uu0uI9QkdkdSNLMmnST0MU3D5VLPbSHibkKHZr4kCJAZV1p8K2ZrJlUMszIRlEg",
+   "cid": "4490421944235644913",
+   "fid": "0x479009e3df4753d7:0x3e512ef78dc8d7f1",
+   "placeId": "ChIJ11NH3-MJkEcR8dfIjfcuUT4"
+  },
+  {
+   "position": 2,
+   "title": "Radiologie SportClinic Sihlcity Zurich",
+   "address": "Giesshübelstrasse 15, 8045 Zürich, Schweiz",
+   "latitude": 47.3598095,
+   "longitude": 8.523016199999999,
+   "rating": 3.9,
+   "ratingCount": 7,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.rimed.ch/",
+   "phoneNumber": "+41 58 201 81 00",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgaDXTnl6gGQ72Eh2AtWW6NZLB77Vri9D1Jd6zjLxoMidr9R0OaF-uu4WXgTuZvwjIsQBQ53RRBZGdh_eMHV8psSVhdWi-biiY7DnqhA1xC76f5OTQW4BoXYInzqb29fYzLVOt--g",
+   "cid": "243960273974705550",
+   "fid": "0x479009f1b4ba56a5:0x362b8939d91bd8e",
+   "placeId": "ChIJpVa6tPEJkEcRjr2RnZO4YgM"
+  },
+  {
+   "position": 3,
+   "title": "Radiologie Hirslanden Zürich - Klinik Hirslanden",
+   "address": "Witellikerstrasse 40, 8032 Zürich, Schweiz",
+   "latitude": 47.3509752,
+   "longitude": 8.5762716,
+   "rating": 4.3,
+   "ratingCount": 25,
+   "type": "Kardiologe",
+   "types": [
+    "Kardiologe",
+    "Arzt",
+    "Poliklinik"
+   ],
+   "website": "https://www.hirslanden.ch/de/klinik-hirslanden/centers/institut-fuer-radiologieundnuklearmedizin.html",
+   "phoneNumber": "+41 44 387 26 00",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–19:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "bookingLinks": [
+    "https://www.hirslanden.ch/de/klinik-hirslanden/centers/institut-fuer-radiologieundnuklearmedizin/anmeldung.html"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgMDJGjv-ua8TCwkRy31R8_HYsgPp5WajNll5U2TgzJ_8FrAYJMP_V8JMYnLISIbfSMVHJAVphAyi7PFXf5V3QyFV7Ftnr9JyQkZS1Jm4oeTbqAPbridtVzo2EE_--k2qyZWCAngA",
+   "cid": "41391401555990419",
+   "fid": "0x479aa7244e435e57:0x930d42aa801793",
+   "placeId": "ChIJV15DTiSnmkcRkxeAqkINkwA"
+  },
+  {
+   "position": 4,
+   "title": "Bilddiagnostik USZ Wollishofen",
+   "address": "Seestrasse 323a, 8038 Zürich, Schweiz",
+   "latitude": 47.3478784,
+   "longitude": 8.5329426,
+   "rating": 4.5,
+   "ratingCount": 26,
+   "type": "Universitätsklinikum",
+   "types": [
+    "Universitätsklinikum",
+    "Radiologe"
+   ],
+   "website": "https://www.usz.ch/fachbereich/diagnostische-interventionelle-radiologie/ueber-uns/bilddiagnostik-wollishofen/",
+   "phoneNumber": "+41 43 254 10 70",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WicrFAfqB8hKmqbI3Nn0_8m_dPRq-jwznTJfWGWwYt5DXbZTM0rVI4H7zYxlCFwBgyu8V47l1aCUj2IXALaHeANwCpatCBO4Hs2dw9Bm3T8gqktJyakcw1LLCigbGp_rvP3U8dq",
+   "cid": "14368626079665265091",
+   "fid": "0x479009e074413a77:0xc7679d4a8cdc99c3",
+   "placeId": "ChIJdzpBdOAJkEcRw5ncjEqdZ8c"
+  },
+  {
+   "position": 5,
+   "title": "Medizinisch Radiologisches Institut (MRI) Stadelhofen",
+   "address": "Goethestrasse 18, 8001 Zürich, Schweiz",
+   "latitude": 47.3660127,
+   "longitude": 8.548041999999999,
+   "rating": 4.4,
+   "ratingCount": 149,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.mri-roentgen.ch/",
+   "phoneNumber": "+41 44 226 20 90",
+   "openingHours": {
+    "Donnerstag": "07:00–20:00",
+    "Freitag": "07:00–20:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–20:00",
+    "Dienstag": "07:00–20:00",
+    "Mittwoch": "07:00–20:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wibc8LLJbBxCFdm0Onb0yFJrr4OWBB7t0EofY1z6OmwN3t2_zj4EEuc0Yjnu0-CpyqDlHn-cW-xAt-YYBnIW2YTC_qHo8cmWPN2eN7vyYWIDdIgdZ3E86GG8BJ6YGox5zcUjGwAOA",
+   "cid": "5373708024976607465",
+   "fid": "0x479aa75334424149:0x4a933efa436588e9",
+   "placeId": "ChIJSUFCNFOnmkcR6YhlQ_o-k0o"
+  },
+  {
+   "position": 6,
+   "title": "Interventionelle Radiologie Zürich (IRZ) c/o Med-Hub (4. Etage)",
+   "address": "Seefeldstrasse 214, 8008 Zürich, Schweiz",
+   "latitude": 47.3529036,
+   "longitude": 8.5586431,
+   "rating": 5,
+   "ratingCount": 12,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.irz.ch/",
+   "phoneNumber": "+41 44 387 25 84",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "bookingLinks": [
+    "https://www.irz.ch/kontakt/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgy95CvXkTXjihBz2YixjhKpynnN-szMNBtrLUANnHGvTtjHrhZL39PfuXWqjxGIcFQixRnigHagkizDHhhCABU-yoyfD5VQB0rr8g81MdmkfFpAce8XsDH4jsYY0zRqSvvACFNdUSaxnls",
+   "cid": "14138604225787134064",
+   "fid": "0x479aa79ad7c27843:0xc43669a241e10070",
+   "placeId": "ChIJQ3jC15qnmkcRcADhQaJpNsQ"
+  },
+  {
+   "position": 7,
+   "title": "Radiologie Bergstein | Bilddiagnostik für Ärzte und Patienten",
+   "address": "Winterthurerstrasse 22, 8610 Uster, Schweiz",
+   "latitude": 47.355154899999995,
+   "longitude": 8.712644599999999,
+   "rating": 5,
+   "ratingCount": 22,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt",
+    "Mammographie-Service",
+    "Röntgenlabor"
+   ],
+   "website": "http://www.radiologie-bergstein.ch/",
+   "phoneNumber": "+41 44 552 55 44",
+   "openingHours": {
+    "Donnerstag": "07:30–12:00, 13:00–18:00",
+    "Freitag": "07:30–12:00, 13:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–12:00, 13:00–18:00",
+    "Dienstag": "07:30–12:00, 13:00–18:00",
+    "Mittwoch": "07:30–12:00, 13:00–18:00"
+   },
+   "bookingLinks": [
+    "https://radiologie-bergstein.ch/kontakt/termine/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh-rfP1KASV1yOJb9z12-oJs7eH_jR5cSKGry5AZoncVlzIoJKmE7LR3i63Wxqz2JuAn0sJG_l-x4teJTUH_qEtLrE5B3TqFwG_3XCaPJX34t6DbKBLjlE6gvWpn4iyUaptFPWVOA",
+   "cid": "14087309449474449825",
+   "fid": "0x479aa35f399b0957:0xc3802d4e78eda1a1",
+   "placeId": "ChIJVwmbOV-jmkcRoaHteE4tgMM"
+  },
+  {
+   "position": 8,
+   "title": "Röntgeninstitut Jona AG",
+   "address": "St. Gallerstrasse 163, 8645 Jona SG, Schweiz",
+   "latitude": 47.2305784,
+   "longitude": 8.852516399999999,
+   "rating": 4.3,
+   "ratingCount": 13,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Fitnessstudio",
+    "Gesundheit",
+    "Krankenversicherungsagentur",
+    "Medizinisches Labor",
+    "Psychiatrische Klinik",
+    "Wellness-Center"
+   ],
+   "website": "http://www.radnet.ch/",
+   "phoneNumber": "+41 58 401 15 00",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgPy7yVCsvQCkRZGm-SP7KF2Tm7gTlWr0MpNGceF2xJKMCxIL7PGCN0IgjbJNzsW2ynH2Wfa-HL8xvXvgmmkfio6RqYqUWwNWK8Wbj6Ptw-hqqCNLZLv_e9ILGx9CXvjxVA6tWM",
+   "cid": "11973750319725385145",
+   "fid": "0x479ab7b1e8aa6103:0xa62b4e79e47395b9",
+   "placeId": "ChIJA2Gq6LG3mkcRuZVz5HlOK6Y"
+  },
+  {
+   "position": 9,
+   "title": "Medizinisch Radiologisches Institut (MRI) Schulthess Klinik",
+   "address": "Lengghalde 2, 8008 Zürich, Schweiz",
+   "latitude": 47.3519785,
+   "longitude": 8.5733459,
+   "rating": 4.5,
+   "ratingCount": 34,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.mri-roentgen.ch/",
+   "phoneNumber": "+41 44 542 20 90",
+   "openingHours": {
+    "Donnerstag": "07:00–20:00",
+    "Freitag": "07:00–20:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–20:00",
+    "Dienstag": "07:00–20:00",
+    "Mittwoch": "07:00–20:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wizvz-GxNVnTZ3m_rjYgW3jOOricSB8YaxPtcJ1PUtmJcxoDmDbK6Qge_xvQ3bcft0UB5P-bZ2SoWtAcOUaEbKyZ7Asml0DnVwRdO2G1reKHreaDuG2Ghg264gjW4iHxyo0GKITaakh_rmy",
+   "cid": "17379084416473616727",
+   "fid": "0x479aa7b4de900b05:0xf12ee932cd6fd157",
+   "placeId": "ChIJBQuQ3rSnmkcRV9FvzTLpLvE"
+  },
+  {
+   "position": 10,
+   "title": "RADIOLOGIE NORDOST in Wattwil, Team Radiologie Plus",
+   "address": "Bahnhofstrasse 20, 9630 Wattwil, Schweiz",
+   "latitude": 47.298418,
+   "longitude": 9.087539999999999,
+   "rating": 5,
+   "ratingCount": 5,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.team-radiologie.ch/",
+   "phoneNumber": "+41 58 144 12 39",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–17:30",
+    "Freitag": "08:00–12:00, 13:00–17:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:30",
+    "Dienstag": "08:00–12:00, 13:00–17:30",
+    "Mittwoch": "08:00–12:00, 13:00–17:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgqa12ZlQlPZ6ef_E4KfJhal50moy33y8leXQDjqtSsQSQnAYPuswW_B2qmf3-csPAkp1QmKnAVMsbiRzPgRkaPhn-KM7TQQ_GlOfH6_tPZB6rAFypDVGihyEe0EjBlKtBx39luX7dfwTg",
+   "cid": "14406533026479568933",
+   "fid": "0x479ac5455b03aaa7:0xc7ee4975603f7825",
+   "placeId": "ChIJp6oDW0XFmkcRJXg_YHVJ7sc"
+  },
+  {
+   "position": 11,
+   "title": "Adus Radiologie AG Affoltern am Albis",
+   "address": "Sonnenbergstrasse 27, 8910 Affoltern am Albis, Schweiz",
+   "latitude": 47.2848507,
+   "longitude": 8.4568669,
+   "rating": 3.7,
+   "ratingCount": 3,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.unilabs-radiology.ch/de/standorte/affoltern-a-a",
+   "phoneNumber": "+41 44 593 64 64",
+   "openingHours": {
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "Geschlossen",
+    "Samstag": "24 Stunden geöffnet",
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjwFHpJ8o6sPiTDz59SBF4cyvEHK36U4szPuEkstJcHbj50NfihvE6tMtbExYJobobzfk5v8pPKiYqUXgExkZUMG6IhEFqEN489TSZvsp-Cb0fWQS4iVqLO-sT0cSi5WF45RKc0xGW-48fH",
+   "cid": "1811286835959756162",
+   "fid": "0x4790074436ee1fbd:0x1922fbc7dbb8f582",
+   "placeId": "ChIJvR_uNkQHkEcRgvW428f7Ihk"
+  },
+  {
+   "position": 12,
+   "title": "Radiologie Metropol AG",
+   "address": "Bahnhofstrasse 99b, 8620 Wetzikon, Schweiz",
+   "latitude": 47.3236339,
+   "longitude": 8.7981833,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologie-metropol.ch/",
+   "phoneNumber": "+41 44 222 11 44",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=F_B89ytuadPiuF79tc7T8A&cb_client=search.gws-prod.grass&w=80&h=92&yaw=260.0534&pitch=0&thumbfov=100",
+   "cid": "17573301478039883652",
+   "fid": "0x479abb007022215b:0xf3e0e896416a0f84",
+   "placeId": "ChIJWyEicAC7mkcRhA9qQZbo4PM"
+  },
+  {
+   "position": 13,
+   "title": "Röntgeninstitut Bellevue/ Zürich AG",
+   "address": "Mühlebachstrasse 7, 8008 Zürich, Schweiz",
+   "latitude": 47.3658691,
+   "longitude": 8.5494451,
+   "rating": 4.1,
+   "ratingCount": 43,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Diagnose-Center",
+    "Kernspintomografiezentrum",
+    "Radiologe"
+   ],
+   "website": "http://rimed.ch/",
+   "phoneNumber": "+41 43 222 60 70",
+   "openingHours": {
+    "Donnerstag": "07:30–18:00",
+    "Freitag": "07:30–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:00",
+    "Dienstag": "07:30–18:00",
+    "Mittwoch": "07:30–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhsLDbPDv_VnJGxuzBFkpm1oxAnl43BeouiY4vtnXr2qI_ufZdrDja7qsDAFj2I-gRvJHMS1LQUqZi-zluG8aJ1kAaqGDplBpcASeVTHQ0B04ChT0INjktHuyz9fEodUcmcBYM2",
+   "cid": "13300084206729361920",
+   "fid": "0x479aa752d1682d05:0xb893641e80e2fa00",
+   "placeId": "ChIJBS1o0VKnmkcRAPrigB5kk7g"
+  },
+  {
+   "position": 14,
+   "title": "Radiologie Hirslanden Zürich - Ortho Clinic Zürich",
+   "address": "Seestrasse 315, 8027 Zürich, Schweiz",
+   "latitude": 47.348211299999996,
+   "longitude": 8.5328115,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.hirslanden.ch/de/klinik-im-park/centers/radiologie-und-neuroradiologie-zuerich.html",
+   "phoneNumber": "+41 44 387 26 00",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–19:00",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhKRk21L1F2BBkGcvOUAiwv55HhEy1ecnr7qTgp3kKuGG3xRt3CIGcWRixabbOwH7Pmvx5S45JgTReSbwyb_3PNVmhKTAmhQ1XSLzC0KVJfVKyNFiCp046K98LatZ6CBIpmMvJE",
+   "cid": "7337994871905745060",
+   "fid": "0x47900961741a69ef:0x65d5cb75279478a4",
+   "placeId": "ChIJ72kadGEJkEcRpHiUJ3XL1WU"
+  },
+  {
+   "position": 15,
+   "title": "Radiologie Hirslanden Zürich - Ärztezentrum Seefeld",
+   "address": "Seefeldstrasse 214, 8008 Zürich, Schweiz",
+   "latitude": 47.3529036,
+   "longitude": 8.5586431,
+   "rating": 3.4,
+   "ratingCount": 5,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.hirslanden.ch/de/klinik-hirslanden/centers/institut-fuer-radiologieundnuklearmedizin.html",
+   "phoneNumber": "+41 44 387 26 00",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–19:00",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhJSFU5V7S54xSzzRRWPOm2cy7v52xWT9rw1ZUGUbN_zk88m_mpqipS_RNYR0TcKnpnzibPmClkWzwgQUfE5TdgD-BvNH4WvY-ihl7ve5RVRYh0zdKfyHQ7R0oKyyZR_ztd08iY",
+   "cid": "10312028201370104263",
+   "fid": "0x479aa711e0371367:0x8f1baf038079b1c7",
+   "placeId": "ChIJZxM34BGnmkcRx7F5gAOvG48"
+  },
+  {
+   "position": 16,
+   "title": "MRI Zürich | ARISTRA Röntgeninstitut Dr. Loehr",
+   "address": "Lenggstrasse 31, 8008 Zürich, Schweiz",
+   "latitude": 47.3540371,
+   "longitude": 8.5706642,
+   "rating": 4.7,
+   "ratingCount": 31,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Arztpraxis",
+    "Kernspintomografiezentrum"
+   ],
+   "website": "https://aristra.ch/standorte/mri-zuerich/?utm_source=google&utm_medium=gmb&utm_campaign=website_link",
+   "phoneNumber": "+41 43 508 93 34",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "bookingLinks": [
+    "https://aristra.ch/standorte/mri-zuerich/?utm_source=google&utm_medium=gmb&utm_campaign=website_link#termin"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjw8CxUUDXQk9VxDW_Gmqjc7V4SAmHqCbiWNFoTTkYZUacfeta-aiaXzRRi_LZCcKuP_4dZNsmpkzA0QYIwLHC0sHceO29GxvPmltcN5A9z8mJCp1V9E7XEXVZo1RFCc-rQ7sCI",
+   "cid": "8166828966443082772",
+   "fid": "0x479aa754f4efd33f:0x715667acde35e414",
+   "placeId": "ChIJP9Pv9FSnmkcRFOQ13qxnVnE"
+  },
+  {
+   "position": 17,
+   "title": "Radiologie - Stadtspital Zürich Triemli",
+   "address": "Birmensdorferstrasse 497, 8063 Zürich, Schweiz",
+   "latitude": 47.3658499,
+   "longitude": 8.497133,
+   "rating": 3.7,
+   "ratingCount": 3,
+   "type": "Krankenhausabteilung",
+   "types": [
+    "Krankenhausabteilung"
+   ],
+   "phoneNumber": "+41 44 416 55 00",
+   "openingHours": {
+    "Donnerstag": "07:00–17:00",
+    "Freitag": "07:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "07:00–17:00",
+    "Montag": "07:00–17:00",
+    "Dienstag": "07:00–17:00",
+    "Mittwoch": "07:00–17:00"
+   },
+   "cid": "4023802899041605657",
+   "fid": "0x479009b7eeb3ea93:0x37d76b6aeb8fd819",
+   "placeId": "ChIJk-qz7rcJkEcRGdiP62pr1zc"
+  },
+  {
+   "position": 18,
+   "title": "Radiologie, Universitätsklinik Balgrist",
+   "address": "Forchstrasse 340, 8008 Zürich, Schweiz",
+   "latitude": 47.353342399999995,
+   "longitude": 8.5747898,
+   "rating": 3.8,
+   "ratingCount": 5,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.balgrist.ch/angebot/abteilungen/radiologie/",
+   "phoneNumber": "+41 44 386 12 40",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh6MXpaKWcTwSN7JOmojQLnmrpl21LqtxuQPaN2n1L6cBXpfyVHLuyMCgb3TwZT7ond_tuBfJseoLv_800qWhEaoVwPO22W3sHOYxPN--t9lFLX0Gr27Tv7ApwojCwfxlRNrLKf",
+   "cid": "12126158516632898372",
+   "fid": "0x479aa74dc259c08f:0xa848c4ec79fb4b44",
+   "placeId": "ChIJj8BZwk2nmkcRREv7eezESKg"
+  },
+  {
+   "position": 19,
+   "title": "Rodiag Rapperswil",
+   "address": "Neue Jonastrasse 59, 8640 Rapperswil, Schweiz",
+   "latitude": 47.228041999999995,
+   "longitude": 8.824071199999999,
+   "rating": 4.3,
+   "ratingCount": 18,
+   "type": "Diagnose-Center",
+   "types": [
+    "Diagnose-Center",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Radiologe"
+   ],
+   "website": "http://www.rodiag.ch/default.asp?langid=de&siteid=1&id=1011000",
+   "phoneNumber": "+41 58 401 14 00",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:30–18:00",
+    "Freitag": "08:00–12:00, 13:30–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:30–18:00",
+    "Dienstag": "08:00–12:00, 13:30–18:00",
+    "Mittwoch": "08:00–12:00, 13:30–18:00"
+   },
+   "cid": "2450543625645214288",
+   "fid": "0x479ab71d72d6a637:0x22021471a92e4a50",
+   "placeId": "ChIJN6bWch23mkcRUEouqXEUAiI"
+  },
+  {
+   "position": 20,
+   "title": "HOCH, Spital Linth, Netzwerk Radiologie und Nuklearmedizin",
+   "address": "Gasterstrasse 25, 8730 Uznach, Schweiz",
+   "latitude": 47.2239023,
+   "longitude": 8.9947292,
+   "type": "Krankenhaus",
+   "types": [
+    "Krankenhaus"
+   ],
+   "website": "https://www.h-och.ch/radiologie-nuklearmedizin/",
+   "phoneNumber": "+41 55 285 49 81",
+   "openingHours": {
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet",
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7GXyiKNNmY-N4l32Q0dU9w&cb_client=search.gws-prod.grass&w=80&h=92&yaw=217.44046&pitch=0&thumbfov=100",
+   "cid": "399634428708315834",
+   "fid": "0x479acf048abcc1ed:0x58bc965432ce2ba",
+   "placeId": "ChIJ7cG8igTPmkcRuuIsQ2XJiwU"
+  }
+ ],
+ "credits": 3
+}

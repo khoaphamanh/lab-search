@@ -1,0 +1,461 @@
+{
+ "searchParameters": {
+  "cid": "9948180474725410580"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 4 Monaten",
+   "isoDate": "2026-08-06T18:46:11.826Z",
+   "snippet": "Super kompetentes, freundliches Team, kurze Wartezeiten, die Ärzte sehr professionell und emphatisch. Ich habe mich nicht nur perfekt betreut, sondern auch sehr wohlgefühlt. Herzlichen Dank",
+   "likes": 0,
+   "user": {
+    "name": "Melanie Hochreiter",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocK2Hevw2sU4lIit5Px9hT5P18EwVPjSJ3r9aYGCuB9DjdibQg=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/111542210107240256305/reviews?hl=de",
+    "reviews": 11,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pOM1VuaFdZalZsVDNvdFNVcEVTa1ZvYmpKdWIwRRAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CAIQACodChtycF9oOjN3UnhWYjVlT3otSUpESkVobjJub0E%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOM1VuaFdZalZsVDNvdFNVcEVTa1ZvYmpKdWIwRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Monaten",
+   "isoDate": "2026-09-12T17:40:21.569Z",
+   "snippet": "Das Personal sehr freundlich und kompetent . Man fühlt sich hier gut betreut !",
+   "likes": 0,
+   "user": {
+    "name": "Klara Kranabetter",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJrFp2vLy9UwTrEQ42UPNt8UxrNkThNhNGh92L_XZWp3xCS=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/114530424515853148095/reviews?hl=de",
+    "reviews": 50,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xwWGVqRkZTbXBoUmtKWFYwOWlRM0pKYmxvNU4zYxAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CAIQACodChtycF9oOlpXejFFSmphRkJXV09iQ3JJblo5N3c%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwWGVqRkZTbXBoUmtKWFYwOWlRM0pKYmxvNU4zYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 8 Monaten",
+   "isoDate": "2026-04-10T09:50:40.122Z",
+   "snippet": "Ich habe heute 3 Mal angerufen und hatte immer zu wenig notwendige Informationen (die ich aber bereit halten hätte sollen) um einen Termin auszumachen. Die Mitarbeiterin am Telefon ist durchgehend freundlich und geduldig geblieben! Dafür war ich sehr dankbar!!!!",
+   "likes": 2,
+   "user": {
+    "name": "Sarika Shori",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocK6xfs681uLc7Ulrr4dswlGw5KyGOaUteclP3cDaE50ZIvWhQ=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/115714623432980598130/reviews?hl=de",
+    "reviews": 4,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25KVVpuRXRSV1ZwYlV0bE9GUnlOSFJFVjBkTU5uYxAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CAIQACodChtycF9oOnJUZnEtRWVpbUtlOFRyNHREV0dMNnc%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25KVVpuRXRSV1ZwYlV0bE9GUnlOSFJFVjBkTU5uYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Monaten",
+   "isoDate": "2026-09-08T04:13:30.601Z",
+   "snippet": "Radiologie Doringer Hallein: fachlich sehr kompetent und man fühlt sich gut aufgehoben!",
+   "likes": 0,
+   "user": {
+    "name": "Antonia Rabl",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLpHFKXr3z3N0wFhO4qSk_tbylWAYckCt-_Lbk3mR7tyYAuig=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/108401522647226864693/reviews?hl=de",
+    "reviews": 59,
+    "photos": 22
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2taSGMxOWZTbmt6TWxBMmVrSkxRV3BIVVVKS1ZWRRAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CAIQACodChtycF9oOkZHc19fSnkzMlA2ekJLQWpHUUJKVVE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2taSGMxOWZTbmt6TWxBMmVrSkxRV3BIVVVKS1ZWRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor einem Jahr",
+   "isoDate": "2025-09-04T12:27:39.926Z",
+   "snippet": "Wir waren heute spontan mit unserer Tochter bei Dr. Doringer, weil ein Röntgenbild nötig war. Sehr freundliche MitarbeiterInnen, kurze Wartezeit. Und zum Schluss gab es sogar noch ein Kuscheltier - Kind war begeistert 😄",
+   "likes": 0,
+   "user": {
+    "name": "Natascha Braun",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjV6SiaFO11STpztd-OLjMPuzjlbnMjg7KawgRXxpvWulEGO1cpV=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/100850924110756636108/reviews?hl=de",
+    "reviews": 11,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tOck9HdHRWbHBOWlVsYWFHMU5kRzh3WlhScFJrRRAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CAIQACodChtycF9oOkNrOGttVlpNZUlaaG1NdG8wZXRpRkE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOck9HdHRWbHBOWlVsYWFHMU5kRzh3WlhScFJrRRAB"
+  },
+  {
+   "rating": 4,
+   "date": "vor 7 Monaten",
+   "isoDate": "2026-04-25T17:36:03.093Z",
+   "snippet": "Große Ordination, nette Mitarbeiter, leider muss man trotz Termin relativ lange warten",
+   "likes": 0,
+   "user": {
+    "name": "Zaphod Beeblebrox",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJGxytdtVGxm-Y-M-HymHL4OxV6_XKxvesHSvotNQiwl2NA9A=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/118227106334444469661/reviews?hl=de",
+    "reviews": 365,
+    "photos": 28
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT210elduUlFka2czVldSaWQwTk5RbUpOU0VzdGVIYxAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CAIQACodChtycF9oOmtzWnRQdkg3VWRid0NNQmJNSEsteHc%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT210elduUlFka2czVldSaWQwTk5RbUpOU0VzdGVIYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 2 Jahren",
+   "isoDate": "2024-09-24T10:34:49.827Z",
+   "snippet": "Mein allergrößtes Kompliment an das gesamte Team👏👍. Es ist kein Termin für ein Röntgen notwendig; super freundliche Mitarbeiterinnen, ich musste keine 5 Minuten warten; der Befund wurde innerhalb von einer Stunde an mich gesendet; sehr zu empfehlen🤗!",
+   "likes": 0,
+   "user": {
+    "name": "Maria Irnberger",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUc33eeQ6t0M0hIz4U38GDlB1oPgIxPIcXi-q-yhLDL1gFcBtIb=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/110682513169937987933/reviews?hl=de",
+    "reviews": 27,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNuNHUyRWZnEAE!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CIHM0ogKEICAgICn4u2Efg%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNuNHUyRWZnEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Monaten",
+   "isoDate": "2026-08-10T07:07:40.055Z",
+   "snippet": "Sehr freundlich und schnelle Behandlung.",
+   "likes": 0,
+   "user": {
+    "name": "Helmut Haas",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJtOwDAlRUp-ENH-ptRWe2C4n-0ARv38MDtMMU0eD2bgEhrZQ=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/107600943793587496965/reviews?hl=de",
+    "reviews": 165,
+    "photos": 14
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21SYVkwdElkMU5zT0c5SmVtOXpUR0ZGZWpobVdWRRAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CAIQACodChtycF9oOmRaY0tId1NsOG9Jem9zTGFFejhmWVE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21SYVkwdElkMU5zT0c5SmVtOXpUR0ZGZWpobVdWRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Jahren",
+   "isoDate": "2022-12-13T08:21:28.867Z",
+   "snippet": "Kompliment an das gesamte Team, bereits am Empfang sehr freundliche! kompetente Assistentinnen ebenso die Röntgenassisten/ innen.Last but not least danke an das Ärzteteam, man ist gut bzw bestens aufgehoben",
+   "likes": 1,
+   "user": {
+    "name": "Marion Pechböck",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocL0K4pc50pqD2NIYN7UY1Qe5O2x8Yw8fwUsrIre6KLqSwwPHA=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/117335147679112414558/reviews?hl=de",
+    "reviews": 19,
+    "photos": 1
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUQtbl9hR1hBEAE!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CIHM0ogKEICAgID-n_aGXA%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUQtbl9hR1hBEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-08-14T12:15:04.621Z",
+   "snippet": "Bin super zufrieden, alle sind sehr freundlich und ein angenehmes Klima von der Information bis zur Untersuchung Schwestern und Ärzte ein großes Lob.",
+   "likes": 0,
+   "user": {
+    "name": "Gabriele Wörndl",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjU53eToqa3x57WYeEDgVYXSh-o3yLerkxW36woXwps0TBFzfH8w=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/115918248536443171668/reviews?hl=de",
+    "reviews": 81,
+    "photos": 131
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURwa1BqUnZRRRAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CIHM0ogKEICAgIDpkPjRvQE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURwa1BqUnZRRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-03-10T11:09:33.657Z",
+   "snippet": "Es geht alles so außerordentlich schnell, das ist wunderbar und kenne ich so von anderen Unternehmen nicht",
+   "likes": 1,
+   "user": {
+    "name": "Tanja Hermann",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXLAkOG593pN5HE_qspnwam0PP9uFb4OgjwqvJ94PfvkR5tqHBtzw=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/110542709778139405013/reviews?hl=de",
+    "reviews": 26,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURoZ2FmSnpBRRAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CIHM0ogKEICAgIDhgafJzAE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURoZ2FmSnpBRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-07-31T11:11:03.998Z",
+   "snippet": "Super schnell, super freundlich, super kompetent! Danke an das gesamte Team",
+   "likes": 0,
+   "user": {
+    "name": "Andrea Leitner",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocL2vDgIC3J5uhcKRApILap1vVsp9krlLcVeJ8ipwPZrE8GL-w=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/114578083768121722400/reviews?hl=de",
+    "reviews": 16,
+    "photos": 8
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNwd3ZXaWlnRRAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CIHM0ogKEICAgICpwvWiigE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUNwd3ZXaWlnRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Jahren",
+   "isoDate": "2022-11-10T13:09:13.306Z",
+   "snippet": "Wow superfreundlich und schnelle Abhandlung",
+   "likes": 3,
+   "user": {
+    "name": "Reiter BA",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLn9eWFYHytpbRkgbILYbvYD6bnu1EfHnzt9VYsNQmFvOt8Qw=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/100484722984662065472/reviews?hl=de",
+    "reviews": 36,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUMtemZlSG9BRRAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CIHM0ogKEICAgIC-zfeHoAE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUMtemZlSG9BRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-01-31T15:14:02.831Z",
+   "snippet": "Sehr kompetent",
+   "likes": 1,
+   "user": {
+    "name": "Cornelia Paulus",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocI961srDG0E0OM61tKIOmDB3e48RpbZFU3IOhoR2U0s7zSnUg=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/101844990367392370042/reviews?hl=de",
+    "reviews": 26,
+    "photos": 21
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURCajZ5Tmh3RRAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CIHM0ogKEICAgIDBj6yNhwE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURCajZ5Tmh3RRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 2 Monaten",
+   "isoDate": "2026-09-30T17:18:06.550Z",
+   "likes": 0,
+   "user": {
+    "name": "Sabine Rainer",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocITpm_Efkpi7nuBoNi51hS4iXrtf7Hf6CyO2q1GHycog3k0lA=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/106962260739953407603/reviews?hl=de",
+    "reviews": 7,
+    "photos": 30
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT204dGJFbGtWa1ZaVFhwdU5FMXdlVVJCY2tKSmVsRRAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CAIQACodChtycF9oOm8tbElkVkVZTXpuNE1weURBckJJelE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT204dGJFbGtWa1ZaVFhwdU5FMXdlVVJCY2tKSmVsRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Monaten",
+   "isoDate": "2026-09-09T18:48:33.732Z",
+   "likes": 0,
+   "user": {
+    "name": "Wolfgang Stäudle",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWbAuRVKoLW8IcABAKJ5-Cq9Rn-oOOluzG_s5v47ZEtiNQJ_Ku8=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/108621813649307259146/reviews?hl=de",
+    "reviews": 4,
+    "photos": 27
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2sxMFVraHFVMlpLTnpScWJXUXhWMDVUUjJvek1sRRAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CAIQACodChtycF9oOk10UkhqU2ZKNzRqbWQxV05TR2ozMlE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxMFVraHFVMlpLTnpScWJXUXhWMDVUUjJvek1sRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Monaten",
+   "isoDate": "2026-08-27T19:45:28.340Z",
+   "likes": 0,
+   "user": {
+    "name": "Margit Lackner",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJRz9e2sq4MmJmbD8T2mXaBpBfbKZ9dJMhByG_cXxKCLQ8_Hg=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/104569165053645808348/reviews?hl=de",
+    "reviews": 2,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2twRmVtUjVTM1pITkRZM1VEVnJaMFJuWmxKZk5uYxAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CAIQACodChtycF9oOkpFemR5S3ZHNDY3UDVrZ0RnZlJfNnc%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2twRmVtUjVTM1pITkRZM1VEVnJaMFJuWmxKZk5uYxAB"
+  },
+  {
+   "rating": 4,
+   "date": "vor 4 Monaten",
+   "isoDate": "2026-08-03T19:49:03.621Z",
+   "likes": 0,
+   "user": {
+    "name": "am deeptha",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWPDCt0kFTsHI68ODwQnJQCde3Sw_pyMj7INyefioMOIWDmrjE=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/105300500613617402061/reviews?hl=de",
+    "reviews": 39,
+    "photos": 15
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xNMFJ6aEdaMmR4VGt0amVqQkljVjh5VURkbFNIYxAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CAIQACodChtycF9oOlM0RzhGZ2dxTktjejBIcV8yUDdlSHc%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xNMFJ6aEdaMmR4VGt0amVqQkljVjh5VURkbFNIYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 5 Monaten",
+   "isoDate": "2026-07-09T09:04:15.111Z",
+   "likes": 0,
+   "user": {
+    "name": "Nina M",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKsc-zCnMirfF5-u0jRWnmo6SEPOuRkIp_lurVSV-qyyUV0kfM=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/102954424354314772010/reviews?hl=de",
+    "reviews": 5,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21sSlVERlFiRXA1VEUxUllUWmpUVmRXZFRBNWRFRRAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CAIQACodChtycF9oOmlJUDFQbEp5TE1RYTZjTVdWdTA5dEE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21sSlVERlFiRXA1VEUxUllUWmpUVmRXZFRBNWRFRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 6 Monaten",
+   "isoDate": "2026-06-13T16:14:14.288Z",
+   "likes": 0,
+   "user": {
+    "name": "Kitti Sebestyén",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLOCSdQ4N-7ibDbZpP9YimAZ3DrdATr9ePoE6XAe-ctG4qQnQ=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/106490443841438786924/reviews?hl=de",
+    "reviews": 43,
+    "photos": 49
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xSZlEwWmFOMFpDVkZSWWVFOVFiMmxMWjNOM1QzYxAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CAIQACodChtycF9oOlRfQ0ZaN0ZCVFRYeE9Qb2lLZ3N3T3c%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSZlEwWmFOMFpDVkZSWWVFOVFiMmxMWjNOM1QzYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 8 Monaten",
+   "isoDate": "2026-04-20T05:17:42.198Z",
+   "likes": 0,
+   "user": {
+    "name": "Tímea Szöllősi",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUeTqCczKlcbH7L3NuJzqV8z7M37YqU2ToiALzPSQm1pRGK-mk=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/109280045248643755144/reviews?hl=de",
+    "reviews": 8,
+    "photos": 2
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tSS2NtSnlPVFl0TTB3MFpGOHhObXh6TldOdFJsRRAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CAIQACodChtycF9oOkRKcmJyOTYtM0w0ZF8xNmxzNWNtRlE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSS2NtSnlPVFl0TTB3MFpGOHhObXh6TldOdFJsRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 8 Monaten",
+   "isoDate": "2026-04-02T07:56:13.038Z",
+   "likes": 0,
+   "user": {
+    "name": "Dany L",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUQyfkzW-iEyqA5QQkHueFjGF0eWZhFx4amL0v4vaY7S_u8eNiq=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/108082612435101154019/reviews?hl=de",
+    "reviews": 0,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25nMVJ6TTJXamRIVFZaamRVRmhSVTA1YW1vNWRIYxAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CAIQACodChtycF9oOng1RzM2WjdHTVZjdUFhRU05amo5dHc%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25nMVJ6TTJXamRIVFZaamRVRmhSVTA1YW1vNWRIYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 10 Monaten",
+   "isoDate": "2026-02-17T11:17:18.363Z",
+   "likes": 0,
+   "user": {
+    "name": "Eva Dobritzhofer",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJ0NohQoYHMiX-PhqpfurhBYtDXXl2RsxQpwCUrfauXGEUfx9I=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/106110056621817860436/reviews?hl=de",
+    "reviews": 17,
+    "photos": 7
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25welJYRjBWbTlCTFhsQlNXWnpjWGR5U0hCQmVFRRAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CAIQACodChtycF9oOnpzRXF0Vm9BLXlBSWZzcXdySHBBeEE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25welJYRjBWbTlCTFhsQlNXWnpjWGR5U0hCQmVFRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor einem Jahr",
+   "isoDate": "2025-08-21T16:24:53.480Z",
+   "likes": 0,
+   "user": {
+    "name": "Marko",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIVVCBZJp6VpSRUfALagiFc9K337h5YV_J-3saWrAyb_gs7uA=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/113842013851440975716/reviews?hl=de",
+    "reviews": 0,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21OQlRpMXRaelZzUjJoa1F6UlhXVTVNU1ZCSVYzYxAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CAIQACodChtycF9oOmNBTi1tZzVsR2hkQzRXWU5MSVBIV3c%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21OQlRpMXRaelZzUjJoa1F6UlhXVTVNU1ZCSVYzYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 2 Jahren",
+   "isoDate": "2024-09-17T17:33:28.643Z",
+   "likes": 0,
+   "user": {
+    "name": "Gabriele Eibl",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocK3xEKz4BjrqJAcJmNnFIZ8caY9olTp0oGA5_gzRG1iupA1RQ=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/114063619370679179909/reviews?hl=de",
+    "reviews": 5,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURINmVfVEdnEAE!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CIHM0ogKEICAgIDH6e_TGg%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSURINmVfVEdnEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 2 Jahren",
+   "isoDate": "2024-02-01T19:53:30.555Z",
+   "likes": 0,
+   "user": {
+    "name": "Maria Russegger",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJnsbES4NeLIEJ4gUWkxkwAobaxHOEUmJOC5rzEiuG7-3zIVw=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/108854191675890756483/reviews?hl=de",
+    "reviews": 2,
+    "photos": 0
+   },
+   "response": {
+    "date": "vor 2 Jahren",
+    "snippet": "🙏"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUN0di11dFB3EAE!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CIHM0ogKEICAgICtv-utPw%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUN0di11dFB3EAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-03-13T22:58:45.689Z",
+   "likes": 0,
+   "user": {
+    "name": "Sonja Fabian",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLvDe9DrozvcghsufjMehgr8eawbqqJEZzIQ192888Xy-tlrg0=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/117556356846453163114/reviews?hl=de",
+    "reviews": 0,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURobGVhdzRRRRAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CIHM0ogKEICAgIDhleaw4QE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURobGVhdzRRRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Jahren",
+   "isoDate": "2022-11-22T18:22:26.640Z",
+   "likes": 0,
+   "user": {
+    "name": "Martina Quechenberger",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKENN6kh0U5XGnlJyGZrBd0Si25A5VtSBNvv9iXrSogA62oJA=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/118337307477630494306/reviews?hl=de",
+    "reviews": 3,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUQtOU5tMjhnRRAB!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CIHM0ogKEICAgID-9Nm28gE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUQtOU5tMjhnRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Jahren",
+   "isoDate": "2022-08-23T16:16:22.096Z",
+   "likes": 0,
+   "user": {
+    "name": "Elfriede Löcker",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIE2ijxPAI-MjKqqjawwfSlBspWxyOclGCtMUznIjHPQag5pQ=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/104605874499488583939/reviews?hl=de",
+    "reviews": 24,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUR1aVpXU2RREAE!2m1!1s0x0:0x8a0f096f1d7c2714!3m1!1s2@1:CIHM0ogKEICAgIDuiZWSdQ%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUR1aVpXU2RREAE"
+  }
+ ],
+ "credits": 2
+}

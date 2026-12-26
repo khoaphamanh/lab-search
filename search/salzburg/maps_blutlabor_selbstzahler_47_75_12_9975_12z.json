@@ -1,0 +1,45 @@
+{
+ "searchParameters": {
+  "q": "Blutlabor Selbstzahler",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.75,12.9975,12z",
+  "engine": "google"
+ },
+ "ll": "@47.8040134,13.0176161,18.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Next Fertility IVF Prof. Zech Salzburg GmbH",
+   "address": "Innsbrucker Bundesstraße 35, 5020 Salzburg, Österreich",
+   "latitude": 47.804013399999995,
+   "longitude": 13.020190999999999,
+   "rating": 4.3,
+   "ratingCount": 73,
+   "type": "Reproduktionsklinik",
+   "types": [
+    "Reproduktionsklinik",
+    "Fruchtbarkeitsklinik"
+   ],
+   "website": "http://www.kinderwunsch-salzburg.at/",
+   "phoneNumber": "+43 662 90105000",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjd-H8ln54bMtia6B1nuxQEPb9X1pnuQOKkIb6LjUgflPV9kPGQ0-49rOHTNVbyjrHL9QR0OJ556SNhWcRRS9v0KCuvNnMI3eZMTI0TxL1zV4IUeM6AZRDf8hEkjjGm9WKAs-CrVw",
+   "cid": "10536459394482395135",
+   "fid": "0x47769013cbcd6147:0x923905fea67357ff",
+   "placeId": "ChIJR2HNyxOQdkcR_1dzpv4FOZI"
+  }
+ ],
+ "credits": 3
+}

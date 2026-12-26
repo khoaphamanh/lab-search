@@ -1,0 +1,577 @@
+{
+ "searchParameters": {
+  "q": "Sportmedizin",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.4635,8.445,12z",
+  "engine": "google"
+ },
+ "ll": "@47.4632456,8.4449969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "SportClinic Zurich Puls 5",
+   "address": "Giessereistrasse 18, 8005 Zürich, Schweiz",
+   "latitude": 47.390803299999995,
+   "longitude": 8.5178652,
+   "rating": 3.8,
+   "ratingCount": 17,
+   "type": "Physiotherapiezentrum",
+   "types": [
+    "Physiotherapiezentrum"
+   ],
+   "website": "http://www.sportclinic.ch/de/",
+   "phoneNumber": "+41 44 274 88 88",
+   "openingHours": {
+    "Donnerstag": "08:15–12:00, 13:45–17:00",
+    "Freitag": "08:45–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:15–12:00, 13:45–17:00",
+    "Dienstag": "08:15–12:00, 13:45–17:00",
+    "Mittwoch": "08:15–12:00, 13:45–17:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhFGk8nmpww4jL9pTr-3Cjf-8UrZurZig3befF7AImraunrejNmrqtYnvPzfeIOzetdQsV7s1fWNLfOoiPJG9aPrOGc5mqpKXRL1gcLuS8wWC2vBB8YE1WDvBZAsrqUFPtzmXoJ",
+   "cid": "17013829124422039726",
+   "fid": "0x47900a4128e745d5:0xec1d43720e5ef8ae",
+   "placeId": "ChIJ1UXnKEEKkEcRrvheDnJDHew"
+  },
+  {
+   "position": 2,
+   "title": "MedandSport Kloten",
+   "address": "Kalchengasse 7, 8302 Kloten, Schweiz",
+   "latitude": 47.452366,
+   "longitude": 8.5821211,
+   "rating": 5,
+   "ratingCount": 8,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Sportmedizinische Klinik"
+   ],
+   "website": "https://www.medandsport-kloten.ch/",
+   "phoneNumber": "+41 44 803 90 04",
+   "openingHours": {
+    "Donnerstag": "07:00–12:00, 13:00–16:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:00",
+    "Dienstag": "08:00–12:00, 13:00–17:00",
+    "Mittwoch": "07:00–12:00, 13:00–16:00"
+   },
+   "bookingLinks": [
+    "https://www.medandsport-sacherer.ch/terminvergabe/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj8OZf8copzYLuwY_KA2uuDJgMEnbxm83tjEOGyflgUDCDp5vjojTRjShdBJQGjo5paIbeo-h2j7XiRKYFnxUneqdRkp6IeOSltc6xZCqiVS6Ui-1WjtKQ0ChPURB0MorFw8mmu",
+   "cid": "3934185712012797852",
+   "fid": "0x479a9ff1d7d49ceb:0x3699090f94f0a79c",
+   "placeId": "ChIJ65zU1_GfmkcRnKfwlA8JmTY"
+  },
+  {
+   "position": 3,
+   "title": "TCM Sportmedizin",
+   "address": "Wallisellenstrasse 5, 8050 Zürich, Schweiz",
+   "latitude": 47.4103953,
+   "longitude": 8.547385199999999,
+   "website": "https://www.tcm-sportmedizin.ch/kontakt/",
+   "phoneNumber": "+41 43 810 78 88",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=arWUQmpKzcCVxqa676mO9Q&cb_client=search.gws-prod.grass&w=80&h=92&yaw=352.26825&pitch=0&thumbfov=100",
+   "cid": "4344041372693162962",
+   "fid": "0x47900a86ab1c51ff:0x3c49229cdcf9ebd2",
+   "placeId": "ChIJ_1Ecq4YKkEcR0uv53JwiSTw"
+  },
+  {
+   "position": 4,
+   "title": "Orthopädie & Sportchirurgie Kloten AG",
+   "address": "Bachstrasse 9A, 8302 Kloten, Schweiz",
+   "latitude": 47.451609999999995,
+   "longitude": 8.58246,
+   "rating": 4.4,
+   "ratingCount": 57,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://orthopaedie-kloten.ch/",
+   "phoneNumber": "+41 44 874 80 10",
+   "openingHours": {
+    "Donnerstag": "08:30–12:00, 13:00–18:00",
+    "Freitag": "08:00–12:00, 13:00–17:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:30",
+    "Dienstag": "08:30–12:00, 13:00–18:00",
+    "Mittwoch": "08:30–12:00, 13:00–18:00"
+   },
+   "cid": "12906528105247415303",
+   "fid": "0x479a9f00380f515b:0xb31d32ee14de1c07",
+   "placeId": "ChIJW1EPOACfmkcRBxzeFO4yHbM"
+  },
+  {
+   "position": 5,
+   "title": "Dr. med. Reich Christoph",
+   "address": "Schaffhauserstrasse 34, 8006 Zürich, Schweiz",
+   "latitude": 47.39051,
+   "longitude": 8.539174,
+   "rating": 4.3,
+   "ratingCount": 16,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Arzt",
+    "Rheumatologe"
+   ],
+   "website": "https://www.christophreich.ch/",
+   "phoneNumber": "+41 44 361 37 27",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 14:00–16:30",
+    "Freitag": "08:00–12:00, 14:00–16:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 14:00–16:30",
+    "Dienstag": "08:00–12:00, 14:00–16:30",
+    "Mittwoch": "08:00–12:00, 14:00–16:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whi6J6l-t8Z0bT7xTQ6ZCLka3HrFwKRYxM_7FH5md38vktlmr3cQ4Qzh-Vlry5dwrC6UuI6tnEqsg-yvA-dFZGkmGh9j8UZlTBoMPeqYrZ0NYmdIAu3hAr5IFo5lOsNBx8hAafodg",
+   "cid": "13302141980676145533",
+   "fid": "0x47900a73c8d23cd3:0xb89ab3a75603417d",
+   "placeId": "ChIJ0zzSyHMKkEcRfUEDVqezmrg"
+  },
+  {
+   "position": 6,
+   "title": "WinOrtho – ORTHOPÄDIE // SPORTMEDIZIN // REHABILITATION",
+   "address": "Technikumstrasse 61, 8400 Winterthur, Schweiz",
+   "latitude": 47.4976322,
+   "longitude": 8.727228499999999,
+   "rating": 4.8,
+   "ratingCount": 76,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Arzt",
+    "Arztpraxis",
+    "Physiotherapeut",
+    "Pilates-Studio",
+    "Sportmassagetherapeut",
+    "Sportmediziner"
+   ],
+   "website": "http://www.ortho.win/",
+   "phoneNumber": "+41 52 544 30 10",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjYGZo_FjotOCxAWTIVXGPMnKy1rcRTf_4iOXKdZ8n_wuIThb3Ndjk3DcK4qCmCiSC1e6P70OYMtSdgqmyXBpa-B-7k2Tdu3OtextUiuX9uIFsQyV8Fz8Ixlwz5DE9B3AR1Y-H8",
+   "cid": "10837648236815947202",
+   "fid": "0x479a997f0d8cfcff:0x96670fa6ac0d95c2",
+   "placeId": "ChIJ__yMDX-ZmkcRwpUNrKYPZ5Y"
+  },
+  {
+   "position": 7,
+   "title": "med-prime doctors ag",
+   "address": "Naphtastrasse 10, 8005 Zürich, Schweiz",
+   "latitude": 47.3865419,
+   "longitude": 8.5156572,
+   "rating": 4.3,
+   "ratingCount": 29,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Allgemeinmediziner",
+    "Arzt für ganzheitliche Medizin",
+    "Arztpraxis"
+   ],
+   "website": "http://www.med-prime.ch/",
+   "phoneNumber": "+41 44 919 00 00",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.onedoc.ch/de/medizinische-praxis/zurich/ebd4z/med-prime-doctors-ag?rwg_token=ALcMQYYPkeggp0FwheXERSUt8EwGIp_xrCZ1BAPbFeKPnQqJIJfWrvBJ67lmFm77hw81fYA6g9tYiqVwC5I5HH0LyBZ96pPzVA%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhryJ8ciJhi2giDkaLC0KVo7xtkLYB2GRAgujRJ03bFKSJ857Un1O4uyXDMjdUJRl27btEyCTPyB5MGKw5rWGcNdMl72_GXE0OTny2ILUb8B3i09LYGREy1qiz6oXfpSn04Ge6R",
+   "cid": "10860179549275005700",
+   "fid": "0x47900b9624b97d75:0x96b71bc2a77fa304",
+   "placeId": "ChIJdX25JJYLkEcRBKN_p8Ibt5Y"
+  },
+  {
+   "position": 8,
+   "title": "Akupunktur und Sportmedizin",
+   "address": "Wehntalerstrasse, 8046 Zürich, Schweiz",
+   "latitude": 47.457484199999996,
+   "longitude": 8.4642961,
+   "type": "Alternativmediziner",
+   "types": [
+    "Alternativmediziner"
+   ],
+   "website": "http://akupunktur-sportmedizin.ch/content/ausbildung/",
+   "phoneNumber": "+41 44 372 18 80",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=JiCCvSWFuQjTXbnvd_epYA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=159.52933&pitch=0&thumbfov=100",
+   "cid": "11387585941929159632",
+   "fid": "0x47900afb9cc65b31:0x9e08d51485eb6bd0",
+   "placeId": "ChIJMVvGnPsKkEcR0GvrhRTVCJ4"
+  },
+  {
+   "position": 9,
+   "title": "medathletik GmbH - Physiotherapie & Sport-Kompetenzzentrum",
+   "address": "Hardturmstrasse 126, 8005 Zürich, Schweiz",
+   "latitude": 47.393462799999995,
+   "longitude": 8.5134702,
+   "rating": 5,
+   "ratingCount": 129,
+   "type": "Physiotherapiezentrum",
+   "types": [
+    "Physiotherapiezentrum",
+    "Psychologischer Berater",
+    "Fitnessraum",
+    "Fitnessstudio",
+    "Gesundheitsberater",
+    "Masseur",
+    "Ernährungsberater",
+    "Personal Trainer",
+    "Öffentliches Gesundheitszentrum",
+    "Sportmediziner"
+   ],
+   "website": "https://medathletik.ch/",
+   "phoneNumber": "+41 44 599 05 05",
+   "openingHours": {
+    "Donnerstag": "07:00–20:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–20:00",
+    "Dienstag": "07:00–20:00",
+    "Mittwoch": "07:00–20:00"
+   },
+   "bookingLinks": [
+    "https://www.tbooking.ch/de/medathletik-gmbh/1727-1812?rwg_token=ALcMQYZ-_XCmDVPnKE_UKz3I3rKrsnVIJ-2qV2TLs7mliNksMNlz3mWVz5_IQmRl_rM6f0ibCyNSq9Z-_BGut1m5nnDva7fKUg%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi99-dxuDYYX3M-EwDDF7rw4nRauisEAh93420dxiSTzA_znYp2G2ONUKjw0r0oOGsPiIFtu48IQvvJSMBYnsjvb3tvU95SgM8dq9QIC7khE_RXzJWZ9j0As-vuzopCD_72PGc",
+   "cid": "14173992934444309127",
+   "fid": "0x47900be3ef741a1b:0xc4b4237a12731a87",
+   "placeId": "ChIJGxp07-MLkEcRhxpzEnojtMQ"
+  },
+  {
+   "position": 10,
+   "title": "Medbase Winterthur WIN4",
+   "address": "Grüzefeldstrasse 32, 8400 Winterthur, Schweiz",
+   "latitude": 47.4946662,
+   "longitude": 8.749465899999999,
+   "rating": 4.5,
+   "ratingCount": 83,
+   "type": "Ärztehaus",
+   "types": [
+    "Ärztehaus",
+    "Allgemeinmediziner",
+    "Ernährungsberater",
+    "Orthopäde",
+    "Sportmediziner"
+   ],
+   "website": "https://www.medbase.ch/standorte/detail/medbase-winterthur-win4/",
+   "phoneNumber": "+41 52 266 93 00",
+   "openingHours": {
+    "Donnerstag": "07:30–12:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:30–17:30",
+    "Dienstag": "08:00–12:00, 13:30–17:30",
+    "Mittwoch": "08:00–12:00, 13:30–17:30"
+   },
+   "bookingLinks": [
+    "https://www.onedoc.ch/de/medizinisches-zentrum/winterthur/ewsw/medbase-winterthur-win4?rwg_token=ALcMQYavpgl6J3-_0DTpOEvDwsEb1sqpSpml6B3OwYVXOx8Mz4kzrOm4fHGaWKjZgUx-ylPBaWm3yOx22duV7KDRXXyUhqwLGg%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgKM7nIuvpVRcdKawi2ot1Uwux2jlNxbrvTF7PzloE3uD3Yw8eFWwNFVsxn3BqZcBTlhSzOOGfWZmXhwOVeLpujNv_b-JBJb-BeSLi8YWznmtSu7n7MO4G2g0onvPqe8XlbjDwm",
+   "cid": "13670060519661475088",
+   "fid": "0x479a99fe184ef327:0xbdb5cf9d94839510",
+   "placeId": "ChIJJ_NOGP6ZmkcREJWDlJ3Ptb0"
+  },
+  {
+   "position": 11,
+   "title": "sportmedAKTIV",
+   "address": "Badenerstrasse 52a, 5413 Birmenstorf, Schweiz",
+   "latitude": 47.458653999999996,
+   "longitude": 8.2566977,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner"
+   ],
+   "website": "https://sportmedaktiv.ch/kontakt/",
+   "phoneNumber": "+41 56 210 10 66",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=WLIaYonHkWeFgGiQXMiG1w&cb_client=search.gws-prod.grass&w=80&h=92&yaw=160.6298&pitch=-1.0846049&thumbfov=100",
+   "cid": "18416630313344908558",
+   "fid": "0x479014b73d2dc1b7:0xff9503b1ca9d3d0e",
+   "placeId": "ChIJt8EtPbcUkEcRDj2dyrEDlf8"
+  },
+  {
+   "position": 12,
+   "title": "Huspo Sports Factory AG",
+   "address": "Haldenstrasse 26A, 8306 Wangen-Brüttisellen, Schweiz",
+   "latitude": 47.418633799999995,
+   "longitude": 8.6311617,
+   "rating": 4.4,
+   "ratingCount": 73,
+   "type": "Sportgeschäft",
+   "types": [
+    "Sportgeschäft"
+   ],
+   "website": "https://huspo.ch/",
+   "phoneNumber": "+41 44 877 60 77",
+   "openingHours": {
+    "Donnerstag": "09:00–16:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "12:00–18:30",
+    "Mittwoch": "12:00–18:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WigmoWC3bpZSYZrKBQFCiVke8nOuJ_jPV9omsz6AifAPgffBztDKgFqPGKrCQ1okjuKnZUYo4BAeHu_G8G5EgOY4L3nKwB9hkizjZWBUaxybD1kcHVYoMQAFPztnk2AmRLa78nQ",
+   "cid": "2405786371667825032",
+   "fid": "0x479aa04e247e2619:0x216311f568bc9188",
+   "placeId": "ChIJGSZ-JE6gmkcRiJG8aPURYyE"
+  },
+  {
+   "position": 13,
+   "title": "Sportzentrum Zürich",
+   "address": "Dübendorfstrasse 48, 8602 Wangen-Brüttisellen, Schweiz",
+   "latitude": 47.408100999999995,
+   "longitude": 8.636714399999999,
+   "rating": 4.7,
+   "ratingCount": 12,
+   "type": "Sportanlage",
+   "types": [
+    "Sportanlage"
+   ],
+   "website": "https://sportzentrum-zurich.ch/",
+   "phoneNumber": "+41 44 801 17 17",
+   "openingHours": {
+    "Donnerstag": "08:00–14:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "12:00–20:00",
+    "Sonntag": "08:00–20:00",
+    "Montag": "08:00–22:00",
+    "Dienstag": "08:00–22:00",
+    "Mittwoch": "08:00–22:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhpAE_AZFa4TfMtnf2UxxlkOlBQJ8F00FTa4ztpP1q0twdPcudEtohabd1CrWGtkl9rUZBbJNCLqFz4ILZedILGBt6GFA7fHJMYDLRnWdmEAAZCXiBj7LxQ3PqhoROVEbQHmFJOVMWH1ah7",
+   "cid": "15694555255878334322",
+   "fid": "0x479aa19a98027719:0xd9ce42da165e3772",
+   "placeId": "ChIJGXcCmJqhmkcRcjdeFtpCztk"
+  },
+  {
+   "position": 14,
+   "title": "ACESA AG - Wirbelsäulen- & Gelenkzentrum",
+   "address": "Schaffhauserstrasse 6, 8400 Winterthur, Schweiz",
+   "latitude": 47.503875,
+   "longitude": 8.7251043,
+   "rating": 4.5,
+   "ratingCount": 103,
+   "type": "Ärztehaus",
+   "types": [
+    "Ärztehaus",
+    "Anästhesist",
+    "Chiropraktiker",
+    "Orthopäde",
+    "Arzt für Schmerztherapie",
+    "Physiotherapeut",
+    "Rheumatologe",
+    "Sportmediziner"
+   ],
+   "website": "http://www.acesa.ch/",
+   "phoneNumber": "+41 52 269 22 80",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:00",
+    "Dienstag": "07:00–18:00",
+    "Mittwoch": "07:00–18:00"
+   },
+   "bookingLinks": [
+    "https://acesa.ch/terminbuchung"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjp4_p1NuwjXsU_VBeU3OZGUi0J1HqnjhYfy_3xP6zzY-4rgZs8552J1q7A69kx2qEu6u-bxEaK8X4IkNoSr1AB1vRxGuirDFqsNjNx6w_5PtzrkrIIkUTo3JgVdYW5lhMcLcbr",
+   "cid": "18017362758004528175",
+   "fid": "0x479a9979041bd91f:0xfa0a87f7e436542f",
+   "placeId": "ChIJH9kbBHmZmkcRL1Q25PeHCvo"
+  },
+  {
+   "position": 15,
+   "title": "Arztpraxis Dr. med. Michael Knobloch",
+   "address": "Wehntalerstrasse 441, 8046 Zürich, Schweiz",
+   "latitude": 47.4153637,
+   "longitude": 8.513292999999999,
+   "rating": 4.2,
+   "ratingCount": 5,
+   "type": "Internist",
+   "types": [
+    "Internist"
+   ],
+   "website": "http://akupunktur-sportmedizin.ch/",
+   "phoneNumber": "+41 44 372 18 80",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjONduxfWzO0GgUVdP_n4eBZHNWwOp585WlYuRu12ipjcr6cKJdX0ijuAuf7lv_R5YaTTNY75PQaMSRvH5XAMWm1Suorf-NilUX0mkyRtj2KH6NXPtk_by9fkFLD3qV3F2YY_cfF_VFdbSC",
+   "cid": "1526774103126049340",
+   "fid": "0x47900afb9d1c494f:0x153030f52518023c",
+   "placeId": "ChIJT0kcnfsKkEcRPAIYJfUwMBU"
+  },
+  {
+   "position": 16,
+   "title": "Medbase Winterthur Brunngasse",
+   "address": "Brunngasse 6, 8400 Winterthur, Schweiz",
+   "latitude": 47.5052715,
+   "longitude": 8.7251883,
+   "rating": 4.6,
+   "ratingCount": 120,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Öffentliches Gesundheitszentrum",
+    "Osteopath",
+    "Physiotherapiezentrum"
+   ],
+   "website": "https://www.medbase.ch/standorte/detail/medbase-winterthur-brunngasse/",
+   "phoneNumber": "+41 52 260 37 80",
+   "openingHours": {
+    "Donnerstag": "07:30–12:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–12:00, 13:30–17:30",
+    "Dienstag": "07:30–12:00, 13:30–17:30",
+    "Mittwoch": "07:30–12:00, 13:30–17:30"
+   },
+   "bookingLinks": [
+    "https://www.onedoc.ch/de/medizinisches-zentrum/winterthur/evgc/medbase-winterthur-brunngasse?rwg_token=ALcMQYaMYp2c6YUJtpykhMScxiosvuIySnkiidyTVpR1PpP7oEnhhr9XF_y0hBLcm7TgXKLmI-7ZOvc8n7gbGiwidHCkoXm0Dw%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhRUkPX018wYL3whhU6yoWR8WdSG4e1JzSjdfEdWLQ-6jvM3lRsLUNJGVxLhCHuyYjZN54xamY9KkAj5oF9AA-Zn9O1AmOcxnYMiTNBRFBma0fphEzDYqyuzZiWPr_PFsV76aKA",
+   "cid": "13148860579954519931",
+   "fid": "0x479a997930babd09:0xb67a230825536f7b",
+   "placeId": "ChIJCb26MHmZmkcRe29TJQgjerY"
+  },
+  {
+   "position": 17,
+   "title": "mediX praxis kloten",
+   "address": "Schaffhauserstrasse 115, 8302 Kloten, Schweiz",
+   "latitude": 47.4500684,
+   "longitude": 8.5815489,
+   "rating": 4,
+   "ratingCount": 56,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Allgemeinmediziner",
+    "Ärztehaus",
+    "Arztpraxis"
+   ],
+   "website": "https://www.medix-praxis-kloten.ch/",
+   "phoneNumber": "+41 44 552 09 90",
+   "openingHours": {
+    "Donnerstag": "07:00–17:00",
+    "Freitag": "07:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–17:00",
+    "Dienstag": "07:00–12:00, 13:00–17:00",
+    "Mittwoch": "07:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjzMrg83lC8VluYrcGUIGU3-1X_XE_-_s1S49gmeo9LRHU6VkOdkRdtCPPyLa_ai4x1vKW4ow8eyhC_EvDOO7wOz9hAziJIFQA6uYlPeavrSYfEVQMb-wD57kYqKwB9t847zZ0",
+   "cid": "7351465176077975286",
+   "fid": "0x479a9f6d02e2ccf1:0x6605a6a0bec83ef6",
+   "placeId": "ChIJ8cziAm2fmkcR9j7IvqCmBWY"
+  },
+  {
+   "position": 18,
+   "title": "Taurus Sports AG",
+   "address": "Steinackerstrasse 4, 8302 Kloten, Schweiz",
+   "latitude": 47.449904499999995,
+   "longitude": 8.593732,
+   "rating": 4.8,
+   "ratingCount": 522,
+   "type": "Sportgeschäft",
+   "types": [
+    "Sportgeschäft"
+   ],
+   "website": "https://www.taurussports.ch/",
+   "phoneNumber": "+41 44 800 70 70",
+   "openingHours": {
+    "Donnerstag": "09:00–15:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj8jYShFmKZZAGy0bZdcvp6GMJePnzijhDvMiIOg8gHX6A_BUx9cv2kCnDX5OA4jzsY60LJGVieUjSMsEEiiWmHJFNFkLbdjIgPwVRfJyGsrE8Lwes-Fu6faztPy-9nxOKzgDn1",
+   "cid": "2567482864705923383",
+   "fid": "0x479a9f8da56a79db:0x23a1880ff5b2e937",
+   "placeId": "ChIJ23lqpY2fmkcRN-my9Q-IoSM"
+  },
+  {
+   "position": 19,
+   "title": "Praxis Gleis 6",
+   "address": "Nordhaus 3, 5400 Baden, Schweiz",
+   "latitude": 47.4775792,
+   "longitude": 8.307182,
+   "rating": 4.4,
+   "ratingCount": 61,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Akupunkteur",
+    "Arzt",
+    "Osteopath",
+    "Physiotherapeut"
+   ],
+   "website": "http://www.praxisgleis6.ch/",
+   "phoneNumber": "+41 56 221 12 13",
+   "openingHours": {
+    "Donnerstag": "08:00–11:30, 14:00–16:30",
+    "Freitag": "08:00–11:30, 13:30–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–11:30, 14:00–16:30",
+    "Dienstag": "08:00–11:30, 14:00–16:30",
+    "Mittwoch": "08:00–11:30, 14:00–16:30"
+   },
+   "bookingLinks": [
+    "https://www.onedoc.ch/de/medizinische-praxis/baden/e7uf/praxis-gleis-6?rwg_token=ALcMQYa46s9hw_Zx_5VGDsyA11koLzEr1nOdtRYgGHhNv1ePsO7ZRmusJqmlLgpVmwdHHFNe4q-l1CTvc5vxd1kx43TSBbmN6Q%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjoHpoZUDw_uqOWnV_82vh-CshCzjElNabUJU3PoVkjGLttkwDFGcYeJraN73bWpdw7fb_t7a-Kjpah6ZPZhfuy6Eo8NovI_Py4j2AtHis4AJdd7rWQZZbczJywMB4g9S28XKEG",
+   "cid": "3432041430356272693",
+   "fid": "0x47906da2c9fee0db:0x2fa10f7f46cf2635",
+   "placeId": "ChIJ2-D-yaJtkEcRNSbPRn8PoS8"
+  }
+ ],
+ "credits": 3
+}

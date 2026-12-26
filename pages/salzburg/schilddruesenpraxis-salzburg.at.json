@@ -1,0 +1,8 @@
+{
+ "site": "schilddruesenpraxis-salzburg.at",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "http://www.schilddruesenpraxis-salzburg.at/: <urlopen error [Errno 61] Connection refused>"
+ ]
+}

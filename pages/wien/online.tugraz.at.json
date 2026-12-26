@@ -1,0 +1,9 @@
+{
+ "site": "online.tugraz.at",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://online.tugraz.at/tug_online/pl/ui/$ctx;design=ca2;header=max;lang=DE/vag.detail?vid=37831: blocked by robots.txt",
+  "https://online.tugraz.at/: blocked by robots.txt"
+ ]
+}

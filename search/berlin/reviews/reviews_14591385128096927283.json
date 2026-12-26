@@ -1,0 +1,23 @@
+{
+ "searchParameters": {
+  "cid": "14591385128096927283"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 8 Jahren",
+   "isoDate": "2018-03-30T15:41:41.359Z",
+   "likes": 0,
+   "user": {
+    "name": "Alexander Pirk",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWizPZf2gQEwUFvqZR7XOvAxg8qN_kAPtv5_17mnTlTFda2rc3fkA=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/115193328212742754664/reviews?hl=de",
+    "reviews": 258,
+    "photos": 746
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNnN3JhUFZnEAE!2m1!1s0x0:0xca7f03772d228e33!3m1!1s2@1:CIHM0ogKEICAgICg7raPVg%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNnN3JhUFZnEAE"
+  }
+ ],
+ "credits": 1
+}

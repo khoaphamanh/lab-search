@@ -1,0 +1,24 @@
+{
+ "searchParameters": {
+  "cid": "10914592783742438443"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 4 Jahren",
+   "isoDate": "2022-06-09T08:11:20.856Z",
+   "snippet": "Seit vielen Jahren super zufrieden!",
+   "likes": 0,
+   "user": {
+    "name": "Kareen Heineking Camacho",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXqAEiTT1snCp_Jrn9P-UzPaowY0MZgdpkWalEo_pU9ZJt-HNWAsw=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/101549569557642287908/reviews?hl=de",
+    "reviews": 174,
+    "photos": 105
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNPbHUtU2F3EAE!2m1!1s0x0:0x97786c4f0f028c2b!3m1!1s2@1:CIHM0ogKEICAgICOlu-Saw%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNPbHUtU2F3EAE"
+  }
+ ],
+ "credits": 1
+}

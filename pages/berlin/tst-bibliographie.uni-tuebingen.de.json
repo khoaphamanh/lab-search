@@ -1,0 +1,9 @@
+{
+ "site": "tst-bibliographie.uni-tuebingen.de",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://tst-bibliographie.uni-tuebingen.de/xmlui/bitstream/handle/10900/58362/Dissertation_Vanh%C3%B6fen.pdf?sequence=1&isAllowed=y: <urlopen error timed out>",
+  "https://tst-bibliographie.uni-tuebingen.de/: <urlopen error timed out>"
+ ]
+}

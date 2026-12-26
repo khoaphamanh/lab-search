@@ -1,0 +1,79 @@
+{
+ "searchParameters": {
+  "q": "DEXA Körperfettmessung Hannover",
+  "gl": "de",
+  "hl": "de",
+  "type": "search",
+  "page": 1,
+  "location": "Hanover, Germany",
+  "engine": "google"
+ },
+ "organic": [
+  {
+   "title": "Stoffwechselanalyse",
+   "link": "https://gesundeshannover.de/stoffwechselanalyse/",
+   "displayedLink": "https://gesundeshannover.de › stoffwechselanalyse",
+   "snippet": "Stoffwechselanalyse und Körperfettmessung · 80,00 € · Bestimmung des Grund- und Ruheumsatzes · Bestimmung von Gewicht, Körperfettanteil, BMI und fettfreie Masse- ...",
+   "position": 1
+  },
+  {
+   "title": "Bioimpendanz-Analyse im Physicalpark Hannover",
+   "link": "https://physicalpark.de/bioimpedanzanalyse-hannover/",
+   "displayedLink": "https://physicalpark.de › bioimpedanzanalyse-hannover",
+   "snippet": "Du erhältst wertvolle Daten über Körperfettanteil, Muskelmasse, Körperwasser und vieles mehr, was dir ermöglicht, deine Ziele schneller und effizienter zu ...",
+   "position": 2
+  },
+  {
+   "title": "Diagnostik",
+   "link": "https://orthopaedieamraschplatz.de/diagnostik/",
+   "displayedLink": "https://orthopaedieamraschplatz.de › diagnostik",
+   "snippet": "Zur Knochendichtemessung führen wir eine radiologische Messung nach höchstem technischem Standard mittels DPX/Dexa-Verfahren durch, deren ...",
+   "date": "06.10.2022",
+   "position": 3
+  },
+  {
+   "title": "3D-Körperanalyse mit SCANECA in Hannover",
+   "link": "https://www.physioplus-ricklingen.de/training/3d-koerperanalyse/",
+   "displayedLink": "https://www.physioplus-ricklingen.de › Training",
+   "snippet": "3D-Körperanalyse mit SCANECA in Hannover-Ricklingen: Körperzusammensetzung, Umfänge und Haltung in etwa einer Minute. Einzelmessung ab 19,90 €.",
+   "position": 4
+  },
+  {
+   "title": "Knochendichtemessung (DEXA)",
+   "link": "https://www.radiologie-nuklearmedizin-roentgenpraxis-hannover.de/leistungen/knochendichtemessung-dexa/",
+   "displayedLink": "https://www.radiologie-nuklearmedizin-roentgenpraxis-hannover.de › ...",
+   "snippet": "Die Knochendichtemessung ist ein Verfahren, um die Knochenfestigkeit zu untersuchen. Falls die Knochenfestigkeit reduziert ist, spricht man von einer ...",
+   "position": 5
+  },
+  {
+   "title": "Knochendichtemessung (DEXA / DXA-Messung)",
+   "link": "https://www.top-ortho.de/knochendichtemessung-dexa-dxa-messung/",
+   "displayedLink": "https://www.top-ortho.de › knochendichtemessung-dex...",
+   "snippet": "Unsere Fachärzte ermöglichen mit ihren Spezialisierungen und Zusatzausbildungen bereits ein umfassendes Leistungsspektrum. Wir können jedoch ...",
+   "date": "07.08.2025",
+   "position": 6
+  },
+  {
+   "title": "Analysen & Biohacking in Hannover-Kirchrode: InBody ...",
+   "link": "https://koerperformen-ems-training.de/biohacking-analysen-hannover/",
+   "displayedLink": "https://koerperformen-ems-training.de › biohacking-anal...",
+   "snippet": "Alle Analysen und Biohacking-Angebote im Studio Körperformen Hannover-Kirchrode: InBody-Körperanalyse, Spirometrie, HRV-Messung mit cardioscan und IHT-",
+   "position": 7
+  },
+  {
+   "title": "Elektrische Impedanzanalyse (BIA)",
+   "link": "https://www.xn--hannover-orthopde-4qb.de/leistungsspektrum/gesundheitsleistungen/impedanzanalyse-bia",
+   "displayedLink": "https://www.hannover-orthopäde.de › leistungsspektrum",
+   "snippet": "Die elektrische Impedanzanalyse (Synonym: bioelektrische Impedanzanalyse) dient der Messung der Körperzusammensetzung sowie des Ernährungs- und ...",
+   "position": 8
+  },
+  {
+   "title": "Körperanalyse Hannover mit 3D Bodyscan",
+   "link": "https://www.weight-doctors.de/adipositaszentrum/hannover/koerperanalyse/",
+   "displayedLink": "https://www.weight-doctors.de › ...",
+   "snippet": "Körperanalyse im Adipositaszentrum Hannover: Der 3D Bodyscan misst in rund 30 Sekunden berührungslos Körperzusammensetzung, Umfänge und Haltung.",
+   "position": 9
+  }
+ ],
+ "credits": 1
+}

@@ -1,0 +1,536 @@
+{
+ "searchParameters": {
+  "q": "Knochendichtemessung DXA",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.3275,9.6425,12z",
+  "engine": "google"
+ },
+ "ll": "@52.327253,9.6424972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Radiologie am Raschplatz",
+   "address": "Rundestraße 10, 30161 Hannover, Deutschland",
+   "latitude": 52.379320899999996,
+   "longitude": 9.7398667,
+   "rating": 3.8,
+   "ratingCount": 304,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.hannover-radiologie.de/",
+   "phoneNumber": "+49 511 313025",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/hannover/radiologie-am-raschplatz?pid=practice-120102&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYafR0dRdupifHso-xvdjbQFv_FTTOSEdRDJCkxQwJ-M8wxqtgN0xAIdIosdx-VZ-XxJxL_WTOYA-wy58fhFZpAuzEIwmw%3D%3D",
+    "https://www.doctolib.de/radiologie-zentrum/hannover/radiologie-am-raschplatz"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjzvINFL9fX0HN0XgA9Gq0zZJNOHofE0uDbBcy0vaUoapE9MKs-7s-U5GCmCf0BktosqXtat8Ju9w_XoUKHrBVe2ubLjGIYNl9eaz7SvUNkZKiH8F9TuSzH-7-Y46J-ZsQQRKvAFQ",
+   "cid": "15904110943796080864",
+   "fid": "0x47b074af62f2d923:0xdcb6c0a3c95e30e0",
+   "placeId": "ChIJI9nyYq90sEcR4DBeyaPAttw"
+  },
+  {
+   "position": 2,
+   "title": "Röntgenpraxis Am Marstall - Radiologie & Nuklearmedizin Auf der Bult",
+   "address": "Janusz-Korczak-Allee 14, 30173 Hannover-Südstadt-Bult, Deutschland",
+   "latitude": 52.3609501,
+   "longitude": 9.778047299999999,
+   "rating": 4.4,
+   "ratingCount": 291,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologen-hannover.de/",
+   "phoneNumber": "+49 511 121930",
+   "openingHours": {
+    "Donnerstag": "06:45–20:15",
+    "Freitag": "06:45–20:15",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "06:45–20:15",
+    "Dienstag": "06:45–20:15",
+    "Mittwoch": "06:45–20:15"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJD_mfPBULsEcRfgb6_dwfUhc/mid/%2Fg%2F11f03m1ngj?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d78027.72268170107!2d9.6425!3d52.3275!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiaQ9BJ8XjW2VxUlcBIAuQD5ZFBVj_3HGNcefs51FfutiE5f_LR8u7h75bz7zP9ZNyB2aNdViAR8e5AIrYl2OnofspjeGAxKXFVpBja8I-qpas0iq8q9KJxDB41QJD4Dl8GXCU9",
+   "cid": "1680440644976903806",
+   "fid": "0x47b00b153c9ff90f:0x17521fdcfdfa067e",
+   "placeId": "ChIJD_mfPBULsEcRfgb6_dwfUhc"
+  },
+  {
+   "position": 3,
+   "title": "Röntgenpraxis Am Marstall - MRT An der Strangriede",
+   "address": "An d. Strangriede 24, 30167 Nord, Deutschland",
+   "latitude": 52.3910772,
+   "longitude": 9.7161548,
+   "rating": 4.4,
+   "ratingCount": 135,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.radiologen-hannover.de/standorte",
+   "phoneNumber": "+49 511 121930",
+   "openingHours": {
+    "Donnerstag": "06:45–20:15",
+    "Freitag": "06:45–20:15",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "06:45–20:15",
+    "Dienstag": "06:45–20:15",
+    "Mittwoch": "06:45–20:15"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJp4za6R9zsEcRTGa1g-SxuFw/mid/%2Fg%2F1vpfhlkt?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d78027.72268170107!2d9.6425!3d52.3275!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjjz7IhMWE3o4U8SkLVdMpsHP4VkG8OvN_edGve3wpzSykeF0wXu5iw52vV04H_F3DWv62q6y14G8atsK7ZUUgB2wR-bnpV8eKA25qal-bBtZK265h2YEBIOdWGzCLTr8zYjoUkpw",
+   "cid": "6681285642224494156",
+   "fid": "0x47b0731fe9da8ca7:0x5cb8b1e483b5664c",
+   "placeId": "ChIJp4za6R9zsEcRTGa1g-SxuFw"
+  },
+  {
+   "position": 4,
+   "title": "Kernspintomographie im Podbi-Park - Radiologie Nuklearmedizin Langenhagen",
+   "address": "Lister Str. 6, 30163 Hannover, Deutschland",
+   "latitude": 52.3898839,
+   "longitude": 9.750987799999999,
+   "rating": 4.7,
+   "ratingCount": 70,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://mrt-hannover-list.de/",
+   "phoneNumber": "+49 511 3947910",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–14:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–13:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/langenhagen/radiologie-nuklearmedizin-langenhagen-mvz"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhsutmIh2ucXDzUedRZVLdZAHY6kchqapjxoFAoS0lfTUTPidf4uZzM1-FR0dfFtX_6NX_x9-j6zW9NeYjcNMCdVHkGCABqprCiZ4a6bryQpXU-DUykqs2pZr7PfwsflUSJEXGKL_rXZb4",
+   "cid": "7236002145288144582",
+   "fid": "0x47b073543ae474f3:0x646b719cf7dd46c6",
+   "placeId": "ChIJ83TkOlRzsEcRxkbd95xxa2Q"
+  },
+  {
+   "position": 5,
+   "title": "Privatpraxis für Upright-Kernspintomographie, Dr. med. Thorsten Schulze",
+   "address": "Expo Plaza 10, 30539 Hannover-Döhren-Wülfel, Deutschland",
+   "latitude": 52.32192,
+   "longitude": 9.8189871,
+   "rating": 4.8,
+   "ratingCount": 152,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Kernspintomografiezentrum"
+   ],
+   "website": "https://mrt-hannover.de/",
+   "phoneNumber": "+49 511 4756690",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgggbwiNlYUmXsBhix0pTE-dWqyaQbbM8FFfXugmDVZ_NixKEFrV2DeeOaAgYS5JeBU4g6DGCy69fZF2M2Z3jSBwEiscmXRnJ-kH0NsSh3tn19RYQwoe5gQzWk49d_WnZ8SE6XroQ",
+   "cid": "9585510987301680336",
+   "fid": "0x47b00a4756451e83:0x85069374ecb874d0",
+   "placeId": "ChIJgx5FVkcKsEcR0HS47HSTBoU"
+  },
+  {
+   "position": 6,
+   "title": "Röntgenpraxis Georgstrasse",
+   "address": "Georgstraße 16, 30159 Hannover, Deutschland",
+   "latitude": 52.374677399999996,
+   "longitude": 9.736288199999999,
+   "rating": 4.3,
+   "ratingCount": 125,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis"
+   ],
+   "website": "http://roentgenpraxis-georgstrasse.de/",
+   "phoneNumber": "+49 511 1237170",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/hannover/roentgenpraxis-georgstrasse-hannover?pid=practice-146385&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYaHSE6-NF3GBcOV_XzJ5kOr5TnAdKsCH2S5BuCqiEm-FklUdT9l7m7ehZlMrJ3UJ_rj2VhJIe7ki4gyvnzeS03oqJpwDg%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhQ6HQ_-vxQfLCtuAcLuIOwSk5hpZh4f9F-EXeEDiWIF1mvGZET2mylrLD-R3q3NZwJ3MQgMahcePvvd5Bs2HEX5FKgvmnqVouorxM9LAADipV9_MsJueT6qYsuGROW6QKhEPhEHQ",
+   "cid": "1008671844259887492",
+   "fid": "0x41653983340004bf:0xdff85b2bc0c7984",
+   "placeId": "ChIJvwQANIM5ZUERhHkMvLKF_w0"
+  },
+  {
+   "position": 7,
+   "title": "Herr Dr. med. Gregor Tönshoff",
+   "address": "Georgstraße 16, 30159 Hannover, Deutschland",
+   "latitude": 52.374739999999996,
+   "longitude": 9.736379999999999,
+   "rating": 4.8,
+   "ratingCount": 29,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "https://www.radiologie-nuklearmedizin-roentgenpraxis-hannover.de/team/dr-med-g-toenshoff/",
+   "phoneNumber": "+49 511 327325",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Uow4fIQ-aVnBCo2XAmlElQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=208.54333&pitch=0&thumbfov=100",
+   "cid": "3039161521573036514",
+   "fid": "0x47b074ba9b96b5ff:0x2a2d454d3c6581e2",
+   "placeId": "ChIJ_7WWm7p0sEcR4oFlPE1FLSo"
+  },
+  {
+   "position": 8,
+   "title": "Röntgenpraxis Am Marstall",
+   "address": "Termine nur nach telefonischer oder online Vereinbarung, Lützerodestraße 1, 30161 Hannover-Vahrenwald-List, Deutschland",
+   "latitude": 52.3867262,
+   "longitude": 9.7443926,
+   "rating": 4.3,
+   "ratingCount": 128,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt"
+   ],
+   "website": "http://www.radiologen-hannover.de/",
+   "phoneNumber": "+49 511 121930",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJ12AO1FdzsEcR8b8_XAywQiQ/mid/%2Fg%2F1yfh_kbk5?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d78027.72268170107!2d9.6425!3d52.3275!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjPTulDis21JhFtD0AoIK0JSdrjsWaxT79xtw-aL6Q2fO8HeSaCsnSfULmQkOcviOctP1ZVw0kv8TwbUL-ihdWL_f95gbityr6ReskOOyQ1nCcljlpFjpfbUiTb5VSQ8Aj0iNax",
+   "cid": "2612844300962086897",
+   "fid": "0x47b07357d40e60d7:0x2442b00c5c3fbff1",
+   "placeId": "ChIJ12AO1FdzsEcR8b8_XAywQiQ"
+  },
+  {
+   "position": 9,
+   "title": "Orthopädie an der Oper",
+   "address": "Theaterstraße 15, 30159 Hannover, Deutschland",
+   "latitude": 52.374238899999995,
+   "longitude": 9.7422271,
+   "rating": 3.4,
+   "ratingCount": 218,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.orthopaedieanderoper.de/",
+   "phoneNumber": "+49 511 2200140",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://app.arzt-direkt.de/orthopaedie-an-der-oper/booking"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhZIAa3Hv19HP-ViDwg6xJI7o9qsy5IH-9LGIZZuwEY8FebdbxQeUMB-JPZdqAWCxSmnxOhg5xZJunVnmTPMNQFI-PgjrpaPkgxUwIaxQ5adIjZPZrVyxFQZBLka8lylZrDuM9UORsbiE29",
+   "cid": "11920588401743064419",
+   "fid": "0x47b074b1970ed9dd:0xa56e6ffe4f896d63",
+   "placeId": "ChIJ3dkOl7F0sEcRY22JT_5vbqU"
+  },
+  {
+   "position": 10,
+   "title": "Orthopädie am Lindener Markt, Dr. Christoph Röper & Dr. Felix Sanner",
+   "address": "Falkenstraße 27, 30449 Hannover-Linden-Limmer, Deutschland",
+   "latitude": 52.3665338,
+   "longitude": 9.7152862,
+   "rating": 3.9,
+   "ratingCount": 106,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.orthopaedie-am-lindener-markt.de/",
+   "phoneNumber": "+49 511 455054",
+   "openingHours": {
+    "Donnerstag": "08:00–12:30, 14:00–17:30",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:30, 14:00–17:30",
+    "Dienstag": "08:00–12:30, 14:00–17:30",
+    "Mittwoch": "08:00–13:30"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/orthopadie/hannover/felix-sanner?pid=practice-302348&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYal7OYyYG6AINkLE54QnsHm2xKvVdIgCgEdr51VirfBJe_f9dH-YRFG1HBMDWUdOoqE2i37O-jIrQKvU1yRxujgCdF_LA%3D%3D",
+    "https://www.doctolib.de/gemeinschaftspraxis/hannover/orthopaedie-am-lindener-markt?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiyfOsTa5F47Aufg2KSCLYoWvWN_3G9zqZSbqqfVYhzNIAHByWbLxymbvDrtbnggu2Bq2AVtsv_OJYo8kQcKoMr-o81QPTX0ac6LhLdXlwqDWMFKhQLGp-WxQQN2JFJ6KxOUgLM",
+   "cid": "12483175743520250626",
+   "fid": "0x47b074eb236e2a4f:0xad3d2633354c1b02",
+   "placeId": "ChIJTypuI-t0sEcRAhtMNTMmPa0"
+  },
+  {
+   "position": 11,
+   "title": "Ortholist - Dr. med. Ralf Hauptmann/ Attila Takacs/ Dr.med. Stefanie Thoma",
+   "address": "Podbielskistraße 32, 30163 Hannover-Vahrenwald-List, Deutschland",
+   "latitude": 52.3908157,
+   "longitude": 9.754883699999999,
+   "rating": 3.5,
+   "ratingCount": 209,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://www.ortholist.de/",
+   "phoneNumber": "+49 511 661021",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–14:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/gemeinschaftspraxis/hannover/ortholist-hannover?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgoMpnlCoeUFhbtxEBnybUobAZaM9XO37n5-b_08vw4ugO_OK7beKYRFUbEm-60wE6ssoOBDgMFuHj7FT1F_FUC0EZ8Nnnq_uksv_Yw-TkvXKYWBAJYHpJlfR7FMJj6C3qNs0Uzfw",
+   "cid": "12567532409440468657",
+   "fid": "0x47b073549c2230e3:0xae68d82407e87eb1",
+   "placeId": "ChIJ4zAinFRzsEcRsX7oByTYaK4"
+  },
+  {
+   "position": 12,
+   "title": "Orthopädie am Lindener Markt",
+   "address": "Berliner Allee 14, 30175 Hannover, Deutschland",
+   "latitude": 52.3760689,
+   "longitude": 9.749779199999999,
+   "rating": 3.1,
+   "ratingCount": 37,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://orthopaedie-koenigstrasse.de/",
+   "phoneNumber": "+49 511 455054",
+   "openingHours": {
+    "Donnerstag": "08:00–12:30, 14:30–18:00",
+    "Freitag": "08:00–12:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:30, 14:30–18:00",
+    "Dienstag": "08:00–12:30, 14:30–18:00",
+    "Mittwoch": "08:00–12:30"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/gemeinschaftspraxis/hannover/orthopaedie-am-lindener-markt?pid=practice-302348&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYbbkP1QtC4UeIlmlz8wwlCYcMcFyB9rdljyAGruWvbjTPys2SOkHn7NDaV6oywo8G9ZxBLwpPByopI9eyd4Pg7CSCzwNw%3D%3D"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=EgD-c_8JkViGrjEW-8eVqA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=245.68028&pitch=0&thumbfov=100",
+   "cid": "1392096559806879567",
+   "fid": "0x416539985fda523d:0x1351b8720c55174f",
+   "placeId": "ChIJPVLaX5g5ZUERTxdVDHK4URM"
+  },
+  {
+   "position": 13,
+   "title": "Dr. van Rhee",
+   "address": "Theaterstraße 15, 30159 Hannover, Deutschland",
+   "latitude": 52.37413,
+   "longitude": 9.74239,
+   "rating": 3.9,
+   "ratingCount": 57,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://www.orthopaedieanderoper.de/",
+   "phoneNumber": "+49 511 2200140",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "10:30–18:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Eq_8sbPXOeD3Q68HELi6AQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=335.36084&pitch=0&thumbfov=100",
+   "cid": "5995805429779589382",
+   "fid": "0x47b074b19734af07:0x53356145705ee906",
+   "placeId": "ChIJB680l7F0sEcRBulecEVhNVM"
+  },
+  {
+   "position": 14,
+   "title": "Herr Dr. med. Helmut Trübenbach",
+   "address": "Joachimstraße 3, 30159 Hannover, Deutschland",
+   "latitude": 52.3749744,
+   "longitude": 9.7429148,
+   "rating": 3.3,
+   "ratingCount": 118,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "https://www.orthopaedie-galerie-luise.de/",
+   "phoneNumber": "+49 511 51526688",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/orthopadie/hannover/helmut-truebenbach?pid=practice-168360&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYaFCnQckefM_c_waVMnYTdT_pqmdzxzDq_xfg0z6H7mvyfv-Lj4RXobkS2CnuaEDpMAHEMenr-gr_TnI2fmT3-0RfdM1A%3D%3D",
+    "https://www.doctolib.de/orthopadie/hannover/helmut-truebenbach?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgH3yO7gkDOqVA4MHMKP5hch5hCcuq5GZeURUMvcJa_It2FxvckjHfNiYtPqVALTAR4-4rQu9xr2Bl5tZKvivUB5dfceIyP_M05lpkob0f9rtLCI9BrIwdLGq6D5WHnGCMUqb8II2GMDUk",
+   "cid": "2129966749243125736",
+   "fid": "0x47b074b1970ed9dd:0x1d8f29793007afe8",
+   "placeId": "ChIJ3dkOl7F0sEcR6K8HMHkpjx0"
+  },
+  {
+   "position": 15,
+   "title": "Herr Dr. med. Farhad Mansouri",
+   "address": "Schillerstraße 34, 30159 Hannover, Deutschland",
+   "latitude": 52.375484099999994,
+   "longitude": 9.736102899999999,
+   "rating": 4.2,
+   "ratingCount": 71,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Orthopäde"
+   ],
+   "website": "https://www.xn--hannover-orthopde-4qb.de/home.html",
+   "phoneNumber": "+49 511 322405",
+   "openingHours": {
+    "Donnerstag": "07:30–17:45",
+    "Freitag": "07:30–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–17:45",
+    "Dienstag": "07:30–17:45",
+    "Mittwoch": "07:30–14:15"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WisFYZvGqdt1lO_iJVBUJMOvvljjiFL2NtQOJy1RG1VFJFVlmtvg7GdHkVvb02eiruiJWIY6YBTuVEUDHOO3_2VTksnFXsUOOJcykvuaXkmHcOf4wt1RCgALWFtn8GKjo3YfSi-",
+   "cid": "8906642680337968176",
+   "fid": "0x47b074babbf68171:0x7b9ac0540ee0ac30",
+   "placeId": "ChIJcYH2u7p0sEcRMKzgDlTAmns"
+  },
+  {
+   "position": 16,
+   "title": "Dr. med. J. Häfker & Dr. med. A. Bünemann",
+   "address": "Fridastraße 26, 30161 Hannover, Deutschland",
+   "latitude": 52.3823839,
+   "longitude": 9.744514599999999,
+   "rating": 4.2,
+   "ratingCount": 160,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Akupunkteur",
+    "Chiropraktiker",
+    "Chirurg"
+   ],
+   "website": "http://orthomeile.de/",
+   "phoneNumber": "+49 511 311025",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/gemeinschaftspraxis/hanover/orthomeile-hannover?pid=practice-419592&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYbB2Hk7UarJEc74-_c1LSge7YnRjX8B8RDHcoxsaGWh_btftFMOEEqDOzs88NUrz6mFxfFnme3fyyXWzI8JzyThgveD2g%3D%3D",
+    "https://termin.samedi.de/7987dd7507/default",
+    "https://www.doctolib.de/gemeinschaftspraxis/hanover/orthomeile-hannover?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjoOeRHXcvHCTYx31nXaLxAkIqWGHbLdsO4mCUnRaaRXsbWdZkIZZMQnuoe3-jDHWia69P6k371wEZslmFR7Jh-AF2qA-A9sGbgrhDETWc7o5lMnCZt4epDbM1t6S1jZxdsZuIr",
+   "cid": "6369102357586657784",
+   "fid": "0x47b074b441e9e4ad:0x586398d96a0e41f8",
+   "placeId": "ChIJreTpQbR0sEcR-EEOatmYY1g"
+  },
+  {
+   "position": 17,
+   "title": "Dr. Marc Charlon",
+   "address": "Limburgstraße 8, 30159 Hannover, Deutschland",
+   "latitude": 52.37471,
+   "longitude": 9.7347202,
+   "rating": 3.8,
+   "ratingCount": 118,
+   "type": "Frauenarzt/-ärztin",
+   "types": [
+    "Frauenarzt/-ärztin"
+   ],
+   "website": "http://www.dr-charlon.de/",
+   "phoneNumber": "+49 511 323131",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 14:00–19:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 15:00–18:00",
+    "Dienstag": "08:00–12:00, 14:00–18:00",
+    "Mittwoch": "07:00–13:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/frauenarzt/hannover/marc-charlon?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WipvEz0JCjrcLzf8EEbxGeUKCZGezgHBFQnPTDJwQL_29IvCZCiO-BR188RnN-eL3sd0UcxDP65a3XAeIOMf_3gTY8wt4j2uX9u2x1LQ5-eW26x-cFe6Dkhw6Sqzf82l26J7bwioutNx4ux",
+   "cid": "6570859162460261213",
+   "fid": "0x47b074baee2ebdd5:0x5b30619827908b5d",
+   "placeId": "ChIJ1b0u7rp0sEcRXYuQJ5hhMFs"
+  }
+ ],
+ "credits": 3
+}

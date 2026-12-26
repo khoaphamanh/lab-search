@@ -1,0 +1,23 @@
+{
+ "searchParameters": {
+  "cid": "17596602049826456516"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 6 Jahren",
+   "isoDate": "2020-07-15T18:29:49.975Z",
+   "likes": 0,
+   "user": {
+    "name": "Daniele Tartaglione",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocI3b6uthoLRHDTGu6wPs8oU1mX9uRgBDStMcVz75prWNUrO=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/103868031037216831385/reviews?hl=de",
+    "reviews": 0,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUM4bTRLeDh3RRAB!2m1!1s0x0:0xf433b05561d103c4!3m1!1s2@1:CIHM0ogKEICAgIC8m4Kx8wE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUM4bTRLeDh3RRAB"
+  }
+ ],
+ "credits": 1
+}

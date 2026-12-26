@@ -1,0 +1,24 @@
+{
+ "searchParameters": {
+  "cid": "2566726453491521950"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 5 Jahren",
+   "isoDate": "2021-07-12T16:02:36.972Z",
+   "snippet": "Sehr freundlich, zuvorkommend und kompetent.",
+   "likes": 0,
+   "user": {
+    "name": "K. Brunner",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocI4yKaGVjezL5jVBPs9hPURKDeDDJ4Vpk9-ArXwxkNtvc0tLg=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/117632627026030898410/reviews?hl=de",
+    "reviews": 3,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURxeWFuNmdBRRAB!2m1!1s0x0:0x239ed81c3ff5d99e!3m1!1s2@1:CIHM0ogKEICAgIDqyan6gAE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURxeWFuNmdBRRAB"
+  }
+ ],
+ "credits": 1
+}

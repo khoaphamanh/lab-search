@@ -1,0 +1,37 @@
+{
+ "searchParameters": {
+  "q": "Blutuntersuchung Selbstzahler ohne Überweisung Zürich",
+  "gl": "ch",
+  "hl": "de",
+  "type": "search",
+  "page": 2,
+  "location": "Zurich, Switzerland",
+  "engine": "google"
+ },
+ "organic": [
+  {
+   "title": "Erfahrungen mit Kath. Marienkrankenhaus Hamburg",
+   "link": "https://www.klinikbewertungen.de/klinik-forum/erfahrung-mit-marienkrankenhaus-hamburg?fac_id&bew_order=2&allbew",
+   "displayedLink": "https://www.klinikbewertungen.de › klinik-forum › erfa...",
+   "snippet": "Klinik-Bewertungen für Kath. Marienkrankenhaus Hamburg, Alfredstraße 9,... Patienten berichten ihre Erfahrungen und bewerten die Klinik.",
+   "date": "15.02.2019",
+   "position": 1
+  },
+  {
+   "title": "Ständig müde trotz Schlaf: was dein Körper dir sagt",
+   "link": "https://seedcycling.me/wissen/staendig-muede-trotz-schlaf/",
+   "displayedLink": "https://seedcycling.me › Wissen",
+   "snippet": "Warum bist Du müde, obwohl Du acht Stunden geschlafen hast? Die fünf häufigsten biochemischen Gründe: Cortisol, Ferritin, Schilddrüse, ...",
+   "date": "22.04.2026",
+   "position": 2
+  },
+  {
+   "title": "Gesundheit. Krankheit. Corona. ...",
+   "link": "https://infos7.org/pde/ybb-aaa-de.htm",
+   "displayedLink": "https://infos7.org › pde › ybb-aaa-de",
+   "snippet": "Heute weitet sich der Skandal, der das Universitätsspital Zürich seit 5 Jahren in Atem hält, nämlich nach Deutschland aus. ... of auch ohne Arzt. Hier nichts über ...",
+   "position": 3
+  }
+ ],
+ "credits": 1
+}

@@ -1,0 +1,507 @@
+{
+ "searchParameters": {
+  "q": "Medizinisches Labor",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@46.909,7.5235,12z",
+  "engine": "google"
+ },
+ "ll": "@46.9087452,7.5234968,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "MCL-Dr Risch - Niederwangen",
+   "address": "Freiburgstrasse 634, 3172 Niederwangen bei Bern, Schweiz",
+   "latitude": 46.921034999999996,
+   "longitude": 7.369418,
+   "rating": 3.7,
+   "ratingCount": 15,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.mcl.ch/",
+   "phoneNumber": "+41 31 328 78 78",
+   "openingHours": {
+    "Donnerstag": "07:00–18:00",
+    "Freitag": "07:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–18:00",
+    "Dienstag": "07:00–18:00",
+    "Mittwoch": "07:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WikGYQVqv_Dv2BOPEmed9rC9rPPhEk-bCfPmWnYI1oZkyD1vOy24oxnFU4zGkdyeQhRT2veyZ79TLTCsWl7190nv1bQZo2XLCSdkD420CywGr-KX5py1BVpNvAGGbi5xdLMasby9A",
+   "cid": "298564579425822047",
+   "fid": "0x478e38ca33a2ec31:0x424b6e73330a55f",
+   "placeId": "ChIJMeyiM8o4jkcRX6UwM-e2JAQ"
+  },
+  {
+   "position": 2,
+   "title": "Medics Labor AG",
+   "address": "Südbahnhofstrasse 14C, 3001 Bern, Schweiz",
+   "latitude": 46.9353945,
+   "longitude": 7.4306404,
+   "rating": 4.1,
+   "ratingCount": 23,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "http://www.medics.ch/",
+   "phoneNumber": "+41 31 372 20 02",
+   "openingHours": {
+    "Donnerstag": "07:30–18:30",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:30",
+    "Dienstag": "07:30–18:30",
+    "Mittwoch": "07:30–18:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjdYmcDDZ-4LoBW_HRIRDKn59_4ZR73SZ8R1beb45x0lH7yllu56h76HQjhMvrdSMdpowzmpGnkTsp6FHcorfU8Z1Az0LjqTnPaLIPcHryhJkd5E3GMMjbLwqrXdaW0n6gVGEqhnw",
+   "cid": "17740698809920210329",
+   "fid": "0x478e39b2ff4e361f:0xf6339f92c87d4599",
+   "placeId": "ChIJHzZO_7I5jkcRmUV9yJKfM_Y"
+  },
+  {
+   "position": 3,
+   "title": "Unilabs Mittelland, Labor",
+   "address": "Murtenstrasse 143A, 3008 Bern, Schweiz",
+   "latitude": 46.949154,
+   "longitude": 7.409852,
+   "rating": 3.8,
+   "ratingCount": 14,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor",
+    "Forschungsinstitut"
+   ],
+   "website": "http://www.unilabs.ch/DE/Pages/Home.aspx",
+   "phoneNumber": "+41 58 864 54 54",
+   "openingHours": {
+    "Donnerstag": "07:30–18:30",
+    "Freitag": "07:30–18:30",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:30",
+    "Dienstag": "07:30–18:30",
+    "Mittwoch": "07:30–18:30"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Xf_HDbP7FS7qQxhlflfmfQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=163.83524&pitch=0&thumbfov=100",
+   "cid": "12654761712309835395",
+   "fid": "0x478e390e61e7ab65:0xaf9ebebac3711683",
+   "placeId": "ChIJZavnYQ45jkcRgxZxw7q-nq8"
+  },
+  {
+   "position": 4,
+   "title": "Dr. Risch Liebefeld (MCL-Dr. Risch)",
+   "address": "Freiburgstrasse 634, 3172 Niederwangen bei Bern, Schweiz",
+   "latitude": 46.9210527,
+   "longitude": 7.3697037,
+   "rating": 2.4,
+   "ratingCount": 20,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "http://www.mcl-risch.ch/",
+   "phoneNumber": "+41 31 328 78 78",
+   "openingHours": {
+    "Donnerstag": "07:30–18:00",
+    "Freitag": "07:30–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:00",
+    "Dienstag": "07:30–18:00",
+    "Mittwoch": "07:30–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiGpWodDpsg01ri9zlzGXkeo6MP-ExY7DEChVXyT2Nc5SF8r7DaABzmymUC02HVIedZ2u1O7lRqFAYk6GD1HC2XblFr44gUMOAKgkspWXnnhoxP_xP8OnUiiqSeI_VAV475fMw42ebJHms0",
+   "cid": "402936571747664123",
+   "fid": "0x478e38548dca284b:0x59784ad5a0880fb",
+   "placeId": "ChIJSyjKjVQ4jkcR-4AIWq2ElwU"
+  },
+  {
+   "position": 5,
+   "title": "MCL-Dr Risch - Bern",
+   "address": "Spitalgasse 30, 3011 Bern, Schweiz",
+   "latitude": 46.948003299999996,
+   "longitude": 7.4421827,
+   "rating": 3.9,
+   "ratingCount": 11,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.mcl.ch/",
+   "phoneNumber": "+41 26 429 94 90",
+   "openingHours": {
+    "Donnerstag": "07:30–17:30",
+    "Freitag": "07:30–17:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–17:30",
+    "Dienstag": "07:30–17:30",
+    "Mittwoch": "07:30–17:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiXSAepluFUi9m6flqdOXUrU1jtbNUVTCtbRZT9U0KTlrexjAWRtOEFHwJn6pYDelJEwf8CRV6u6gt_1WvqENEyHZ4No5TnAnu1fj3wWasnRY6Hk3iSDhAdt_k7XFddQyb6wtBI",
+   "cid": "5270502847136757942",
+   "fid": "0x478e39b8aaa87091:0x4924966a474578b6",
+   "placeId": "ChIJkXCoqrg5jkcRtnhFR2qWJEk"
+  },
+  {
+   "position": 6,
+   "title": "Universitäres Zentrum für Labormedizin",
+   "address": "Rosenbühlgasse 27, 3010 Bern, Schweiz",
+   "latitude": 46.9482079,
+   "longitude": 7.424025299999999,
+   "type": "Universitätsklinikum",
+   "types": [
+    "Universitätsklinikum"
+   ],
+   "website": "https://zlm.insel.ch/de/",
+   "phoneNumber": "+41 31 632 22 01",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgU9zzOKddSEtjM_70Qb6WGSf1E2AgAhDq7lCZ7NYtScj8N-m2TTV8VHX-an3d1dqUHrrLTeKJqPafDkZbO-ZjGaMp7RBvFnLQiQuikzlJW-xaX9MUxY-NjHoETmkAxR0UeUjBYmg",
+   "cid": "10243503740550812786",
+   "fid": "0x478e39a45d8eb6b9:0x8e283c612eea9472",
+   "placeId": "ChIJubaOXaQ5jkcRcpTqLmE8KI4"
+  },
+  {
+   "position": 7,
+   "title": "Kantonales Impfzentrum Bern-wankdorf",
+   "address": "Wankdorffeldstrasse 90, 3000 Bern, Schweiz",
+   "latitude": 46.965652,
+   "longitude": 7.459568,
+   "rating": 4.7,
+   "ratingCount": 41,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+41 31 636 88 00",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjg0_miYiktV9bnWsBxCc6RD6dE-_b_nljyK5mXM-lmvONXGcGyNlnZe8z97GrwzbsAInuT6xNNyCQaLL9VXqDNIRBx_vh-PkRQOb6nmQj17qKdumJDv_54zKI3Vae58e21nWz9",
+   "cid": "10710569763001317677",
+   "fid": "0x478e39fa114fa463:0x94a39673d1bbb92d",
+   "placeId": "ChIJY6RPEfo5jkcRLbm70XOWo5Q"
+  },
+  {
+   "position": 8,
+   "title": "Ender diagnostics",
+   "address": "Freiburgstrasse 251, 3018 Bern, Schweiz",
+   "latitude": 46.9388746,
+   "longitude": 7.3984292,
+   "rating": 4.1,
+   "ratingCount": 40,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://enderdiagnostics.com/",
+   "phoneNumber": "+41 31 552 27 66",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiop09q7jiHPFY-Eml-p_FpHsS3OcRJ4t0ZZ-gwUlAqSkKW356CnZiC-BP2RWbExJ02RwPvDRwy090OZdN4Ugyt7q5YSnGvZ1IUGxXgU6KbUXAUJfKfbkGZj4lVto0zNobY8DD7Io7pcAcb",
+   "cid": "15680515675001462583",
+   "fid": "0x478e391e78ffffff:0xd99c61ed6f681f37",
+   "placeId": "ChIJ____eB45jkcRNx9ob-1hnNk"
+  },
+  {
+   "position": 9,
+   "title": "Unilabs Mittelland",
+   "address": "Effingerstrasse 45, 3008 Bern, Schweiz",
+   "latitude": 46.945715199999995,
+   "longitude": 7.430042299999999,
+   "rating": 2.3,
+   "ratingCount": 11,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.unilabs.ch/DE/Pages/Home.aspx",
+   "phoneNumber": "+41 58 864 60 30",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–17:00",
+    "Freitag": "08:00–12:00, 13:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:00",
+    "Dienstag": "08:00–12:00, 13:00–17:00",
+    "Mittwoch": "08:00–12:00, 13:00–17:00"
+   },
+   "cid": "6497339602108177432",
+   "fid": "0x478e3943d4dda5a3:0x5a2b2ff198bc5c18",
+   "placeId": "ChIJo6Xd1EM5jkcRGFy8mPEvK1o"
+  },
+  {
+   "position": 10,
+   "title": "Medics Walk-In",
+   "address": "Bubenbergpl. 8, 3011 Bern, Schweiz",
+   "latitude": 46.947561199999996,
+   "longitude": 7.4381078,
+   "rating": 5,
+   "ratingCount": 6,
+   "type": "Örtlicher medizinischer Dienst",
+   "types": [
+    "Örtlicher medizinischer Dienst"
+   ],
+   "website": "http://www.medics.ch/walk-in",
+   "phoneNumber": "+41 31 372 20 02",
+   "openingHours": {
+    "Donnerstag": "07:00–11:30",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–11:30",
+    "Dienstag": "07:00–11:30",
+    "Mittwoch": "07:00–11:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiqEWqanmBDXe9T-aPYIBnc6x-Ra6vTwdCvkAxzO7YLfXK_WXlbUq57o-63Om4ga2Qfp_w_DJFn__gUTfW65dBNv9-NaHgDzZslTXUAb6oJKcXW4Iybpv2Zz5uipj2XSB9vVvna",
+   "cid": "2569847702665797233",
+   "fid": "0x478e39e0e0ec490b:0x23a9eedeb43f9e71",
+   "placeId": "ChIJC0ns4OA5jkcRcZ4_tN7uqSM"
+  },
+  {
+   "position": 11,
+   "title": "Viollier Bern AG",
+   "address": "Viktoriastrasse 72, 3013 Bern, Schweiz",
+   "latitude": 46.954725499999995,
+   "longitude": 7.451541799999999,
+   "rating": 5,
+   "ratingCount": 4,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.viollier.ch/de/viollier-bern-ag-viktoriastrasse-72-3013-bern",
+   "phoneNumber": "+41 31 330 17 17",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg68MiWuaEI9yLT9rgo_Z4Er-k6PvSagK5Q8rsCCS9HoTLxC-24Y79uB1sXat83IdkW2Xno3lttxgIAap6qT11dexFAWgp7-WFiWtTRpqL83f4pdWc50CzLJZ1ENegKXemvn6dI4w",
+   "cid": "3891071750989614570",
+   "fid": "0x478e39e996d7918b:0x35ffdd24494b0dea",
+   "placeId": "ChIJi5HXluk5jkcR6g1LSSTd_zU"
+  },
+  {
+   "position": 12,
+   "title": "Unilabs Bern - Pathologie Labor",
+   "address": "Murtenstrasse 143A, 3008 Bern, Schweiz",
+   "latitude": 46.949154,
+   "longitude": 7.409852,
+   "rating": 1,
+   "ratingCount": 3,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Forschungsinstitut"
+   ],
+   "website": "http://www.unilabs.ch/DE/Pages/Home.aspx",
+   "phoneNumber": "+41 58 864 60 30",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg13ePFc8mhdN5H5SjFJi8hvSc8jNh3Tvn3slrzIClKlyzuJWHnAADGZvZ1wU_mVxbavIOPdKMObsgkz23dL1TcoaRJWSDAX4czAIRgdqQFpCjFrE4mMCat7Tt5SHVZmzJbdZrOki3zvro",
+   "cid": "5282594280532632355",
+   "fid": "0x478e3917e630491b:0x494f8b827fa86323",
+   "placeId": "ChIJG0kw5hc5jkcRI2Oof4KLT0k"
+  },
+  {
+   "position": 13,
+   "title": "Dianalabs Mittelland AG",
+   "address": "Freiburgstrasse 634, 3172 Niederwangen bei Bern, Schweiz",
+   "latitude": 46.9210353,
+   "longitude": 7.3694181,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+41 31 328 78 78",
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fVwHP1ook49MYZLS6yzuPA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=142.45496&pitch=0&thumbfov=100",
+   "cid": "7915919237227292669",
+   "fid": "0x478e38ca33a2ec31:0x6ddafe9b1d9d27fd",
+   "placeId": "ChIJMeyiM8o4jkcR_SedHZv-2m0"
+  },
+  {
+   "position": 14,
+   "title": "aprioris Soforthilfe-Praxis Bollwerk",
+   "address": "c/o Bollwerk Apotheke, Bollwerk 15, 3011 Bern, Schweiz",
+   "latitude": 46.9493255,
+   "longitude": 7.4407665,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Allgemeinmediziner",
+    "HNO-Klinik",
+    "Zentrum für Reisemedizin",
+    "Notfallambulanz",
+    "Walk-in-Klinik"
+   ],
+   "website": "https://www.aprioris.ch/",
+   "phoneNumber": "+41 44 442 28 13",
+   "openingHours": {
+    "Donnerstag": "09:00–13:00, 14:00–18:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.onedoc.ch/de/medizinische-praxis/bern/ebf31/aprioris-soforthilfe-praxis-bollwerk?rwg_token=ALcMQYbZ7RqVI8APh8Lgh3KMmO2MxAHNF6iBmkhIUI2Bzff9Fcv5Aq0oCj4OaLMqR0GpcQeZ7pnhzfcXRZqJNqssNafxsQJu8w%3D%3D",
+    "https://www.aprioris.ch/standorte/termin-bollwerk-bern/"
+   ],
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=IiYew2X02BoEjGKgqTSK3Q&cb_client=search.gws-prod.grass&w=80&h=92&yaw=94.3146&pitch=0&thumbfov=100",
+   "cid": "11026899608915901234",
+   "fid": "0x478e39a874772c8b:0x99076ac573537b32",
+   "placeId": "ChIJiyx3dKg5jkcRMntTc8VqB5k"
+  },
+  {
+   "position": 15,
+   "title": "Inselspital Bern / Dermatopathologie",
+   "address": "Anna-Seiler, Allee 33, 3010 Bern, Schweiz",
+   "latitude": 46.9470786,
+   "longitude": 7.4248017,
+   "rating": 3.7,
+   "ratingCount": 3,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "phoneNumber": "+41 31 632 22 68",
+   "openingHours": {
+    "Donnerstag": "08:30–16:30",
+    "Freitag": "08:30–16:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–16:30",
+    "Dienstag": "08:30–16:30",
+    "Mittwoch": "08:30–16:30"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiQE-tuNs_qSHXPnUoXU9AHugY0RFQU0yIOJw5OYW7ibxldz0_KIrwFY_AAcGVKaUTdmljKu5DSQvzry-v1CAkLhWj8MCknB6BoMJxzNYAlB_1j7dV2l93HdNcNVrVj3q-71oaI",
+   "cid": "2851004822046732290",
+   "fid": "0x478e39a417edb431:0x2790cdc7c7057002",
+   "placeId": "ChIJMbTtF6Q5jkcRAnAFx8fNkCc"
+  },
+  {
+   "position": 16,
+   "title": "ADR-AC",
+   "address": "Holligenstrasse 91, 3008 Bern, Schweiz",
+   "latitude": 46.9390898,
+   "longitude": 7.4156239,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.adr-ac.ch/",
+   "phoneNumber": "+41 31 371 86 40",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–17:00",
+    "Freitag": "08:00–12:00, 13:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:00",
+    "Dienstag": "08:00–12:00, 13:00–17:00",
+    "Mittwoch": "08:00–12:00, 13:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgHSPNKktgVK8VGUEWZ1Z8jevPY2FzqbXDuoOMnNg0KVS5JhtWtgosyyM37Ep70YcqLapIzTNoVDH-dQwX3WYGJlMMIMjSZEWQUDaym3T19uaJ21V-UtXqpnQbxryKmyyJfPHQ",
+   "cid": "5743603680699327948",
+   "fid": "0x478e3900a3393b0b:0x4fb5611ddeb5a5cc",
+   "placeId": "ChIJCzs5owA5jkcRzKW13h1htU8"
+  },
+  {
+   "position": 17,
+   "title": "Mobile Einheit - Tscharnergut",
+   "address": "Waldmannstrasse 17a, 3027 Bern, Schweiz",
+   "latitude": 46.9485801,
+   "longitude": 7.389335,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Q8AHrNiTFOzMybtGFemdWQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=109.09844&pitch=0&thumbfov=100",
+   "cid": "17757584765897595618",
+   "fid": "0x478e393b7d72487d:0xf66f9d42c836dae2",
+   "placeId": "ChIJfUhyfTs5jkcR4to2yEKdb_Y"
+  },
+  {
+   "position": 18,
+   "title": "Genesupport - Niederwangen",
+   "address": "Freiburgstrasse 634, 3172 Niederwangen bei Bern, Schweiz",
+   "latitude": 46.9210353,
+   "longitude": 7.3694181,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.genesupport.ch/",
+   "phoneNumber": "+41 31 328 78 47",
+   "bookingLinks": [
+    "https://www.genesupport.ch/fr-fr/Contact"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgoHYWWFCvuyt_e7OPr8DJhtYLTSyBKP3ri8r8ggy7iynRek2c1B7-usjWdcQlt87P1QPEbUtKJmiq9GH6LhkkzEZh6Sk9Q7b6xh35d7xN8YlrAxe1hVqUb2fVYUCYkjl-yMWA",
+   "cid": "3534046286642053436",
+   "fid": "0x478e390a2e0f76b7:0x310b745f9f16813c",
+   "placeId": "ChIJt3YPLgo5jkcRPIEWn190CzE"
+  },
+  {
+   "position": 19,
+   "title": "Zahntechnisches Labor G. Leu, A. Dedaj",
+   "address": "Schwarzenburgstrasse 30, 3007 Bern, Schweiz",
+   "latitude": 46.93893,
+   "longitude": 7.4278889999999995,
+   "rating": 5,
+   "ratingCount": 2,
+   "type": "Dentallabor",
+   "types": [
+    "Dentallabor"
+   ],
+   "phoneNumber": "+41 31 372 22 60",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjE7Xs2YYv5ylEl20r5Wh2V-mEDwSzq6oVPsT_KZketuTTTABUwdsPON7ZHhoNTsPr83o4Cj7WvKPs8IpyS78n9SKzuuvvsP7DhtJ2Fde1WgEUjGp_IejEX5MBtTDFXmbHm5GOT5zSTeMke",
+   "cid": "3941623218344488108",
+   "fid": "0x478e393a1d0b4bbd:0x36b3756ef7daecac",
+   "placeId": "ChIJvUsLHTo5jkcRrOza9251szY"
+  },
+  {
+   "position": 20,
+   "title": "Medics Pathologie AG",
+   "address": "Chutzenstrasse 24, 3001 Bern, Schweiz",
+   "latitude": 46.9366103,
+   "longitude": 7.429913,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://www.medicspathologie.ch/kontakt-1",
+   "phoneNumber": "+41 31 910 50 50",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Dmj48LEvLXzZiMQZoEKTKA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=215.51253&pitch=0&thumbfov=100",
+   "cid": "8305899749473133748",
+   "fid": "0x478e39b2f8c55555:0x73447bd0cb5a24b4",
+   "placeId": "ChIJVVXF-LI5jkcRtCRay9B7RHM"
+  }
+ ],
+ "credits": 3
+}

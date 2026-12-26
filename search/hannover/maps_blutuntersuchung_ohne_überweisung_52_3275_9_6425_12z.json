@@ -1,0 +1,46 @@
+{
+ "searchParameters": {
+  "q": "Blutuntersuchung ohne Überweisung",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.3275,9.6425,12z",
+  "engine": "google"
+ },
+ "ll": "@52.3340805,9.7759521,18.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "MVZ Medizinisches Labor Hannover GmbH",
+   "address": "Am Tüv 6, 30519 Hannover-Döhren-Wülfel, Deutschland",
+   "latitude": 52.3340805,
+   "longitude": 9.778527,
+   "rating": 3.5,
+   "ratingCount": 22,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "http://www.mlh.de/",
+   "phoneNumber": "+49 511 856220",
+   "openingHours": {
+    "Donnerstag": "08:30–18:00",
+    "Freitag": "08:30–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–18:00",
+    "Dienstag": "08:30–18:00",
+    "Mittwoch": "08:30–18:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=-VE8jRWlkAOjpF2g9f37Ag&cb_client=search.gws-prod.grass&w=360&h=120&yaw=143.81541&pitch=0&thumbfov=100",
+   "cid": "11810340762466156718",
+   "fid": "0x47b00ae493d27ef3:0xa3e6c2597f1c80ae",
+   "placeId": "ChIJ837Sk-QKsEcRroAcf1nC5qM"
+  }
+ ],
+ "credits": 3
+}

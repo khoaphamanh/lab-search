@@ -1,0 +1,558 @@
+{
+ "searchParameters": {
+  "q": "Sportmedizin",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.405,13.59,12z",
+  "engine": "google"
+ },
+ "ll": "@52.4047531,13.5899972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Dr. W.V. Wolf med. prakt. Ärztin Sportmedizin",
+   "address": "Heinrich-Heine-Straße 26, 15738 Zeuthen, Deutschland",
+   "latitude": 52.3577722,
+   "longitude": 13.6288342,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner"
+   ],
+   "phoneNumber": "+49 33762 71084",
+   "isUnclaimedListing": true,
+   "cid": "14404803210449408617",
+   "fid": "0x47a838d96dce21a7:0xc7e82433323e5269",
+   "placeId": "ChIJpyHObdk4qEcRaVI-MjMk6Mc"
+  },
+  {
+   "position": 2,
+   "title": "VIA-Sport",
+   "address": "Wendenstraße 1, 12524 Berlin-Bezirk Treptow-Köpenick, Deutschland",
+   "latitude": 52.416595199999996,
+   "longitude": 13.550056699999999,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://www.via-sport.de/",
+   "phoneNumber": "+49 30 26305656",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=2BmHd4Pk8nGcGYYs_UK-CQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=300.71368&pitch=0&thumbfov=100",
+   "cid": "14267122159172996177",
+   "fid": "0x47a847b6141cdc45:0xc5ff0003689c4c51",
+   "placeId": "ChIJRdwcFLZHqEcRUUycaAMA_8U"
+  },
+  {
+   "position": 3,
+   "title": "MVZ-VITALIS – Zentrum für Orthopädie & Schmerztherapie in Berlin-Buckow",
+   "address": "Alt-Buckow 9-11, 12349 Berlin-Bezirk Neukölln, Deutschland",
+   "latitude": 52.422974499999995,
+   "longitude": 13.4352448,
+   "rating": 4.4,
+   "ratingCount": 280,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Zentrum für Schmerztherapie",
+    "Chirurgische Klinik"
+   ],
+   "website": "https://www.mvz-vitalis.de/",
+   "phoneNumber": "+49 30 67065690",
+   "openingHours": {
+    "Donnerstag": "07:30–19:00",
+    "Freitag": "07:30–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–19:00",
+    "Dienstag": "07:30–19:00",
+    "Mittwoch": "07:30–19:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJ1zWX1KRFqEcRICC2cYrMDjE/mid/%2Fg%2F1vxdx9r4?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d77890.95956606168!2d13.59!3d52.405!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjWzYrJQdhKrzA2uDLM4oX9eJBnoEEFXwrrPqwWft5KCSXA8hmFPDDhkii8dpSNmg3wPxoDRtOSsRkfTbh1MMVDJxFJQ03wgzT3sBZ-NqixWt-jBzPfZvIyqm7n1hPP8QUCHY-Y",
+   "cid": "3534987652517732384",
+   "fid": "0x47a845a4d49735d7:0x310ecc8a71b62020",
+   "placeId": "ChIJ1zWX1KRFqEcRICC2cYrMDjE"
+  },
+  {
+   "position": 4,
+   "title": "Praxis Dahmen und Döring Unfallchirurgie Alt Tempelhof",
+   "address": "Alt-Tempelhof 43, 12103 Berlin-Bezirk Tempelhof-Schöneberg, Deutschland",
+   "latitude": 52.465377999999994,
+   "longitude": 13.381540999999999,
+   "rating": 4.7,
+   "ratingCount": 219,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Ärztehaus",
+    "Sportmedizinische Klinik",
+    "Chirurg"
+   ],
+   "website": "http://doeringdahmen.de/",
+   "phoneNumber": "+49 30 7511060",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJdcmhwf1PqEcRLHQGkg8kCgY/mid/%2Fg%2F1tdd4915?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d77890.95956606168!2d13.59!3d52.405!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg4e-frdif8AK0tSV8KPb2v9nGg-eqo7v-LhW-Pdu_iBXALDPN1VfwOIFMfzKhDrR6xG4yUmt9x6XEo9ntRklo_ExfuXXex-kLjq7pvL4Bwwumjs_7_mUGKeuciVKtN50mUYdo8Ug",
+   "cid": "435199963287680044",
+   "fid": "0x47a84ffdc1a1c975:0x60a240f9206742c",
+   "placeId": "ChIJdcmhwf1PqEcRLHQGkg8kCgY"
+  },
+  {
+   "position": 5,
+   "title": "Herr Dipl.-Ing. Arnhold Kugland",
+   "address": "Waßmannsdorfer Ch 5, 12355 Berlin-Bezirk Neukölln, Deutschland",
+   "latitude": 52.4145046,
+   "longitude": 13.4967536,
+   "rating": 2.1,
+   "ratingCount": 9,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.mvz-berlin-rudow.de/",
+   "phoneNumber": "+49 30 669901110",
+   "openingHours": {
+    "Donnerstag": "09:00–18:15",
+    "Freitag": "09:00–13:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–18:00",
+    "Dienstag": "09:00–17:45",
+    "Mittwoch": "Geschlossen"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhnXQpWhBPLCoFjEMe9V3I5_LCUDKXFXyLtENGte1ZPLZFOVjfUBi6WwtXZ3dlfofHp0wqABtY_Fq_D8aig30S8-FON9LYI2i3esLFuxST1_YjR0swUXbPN_py6wlD_QlAzLLMaiw",
+   "cid": "6656533519609335493",
+   "fid": "0x47a8466fc9ce7f05:0x5c60c1f7dfcb8ec5",
+   "placeId": "ChIJBX_OyW9GqEcRxY7L3_fBYFw"
+  },
+  {
+   "position": 6,
+   "title": "Arztpraxis",
+   "address": "Joachim-Gottschalk-Weg 21, 12353 Berlin, Deutschland",
+   "latitude": 52.423206099999994,
+   "longitude": 13.4757226,
+   "rating": 3.2,
+   "ratingCount": 89,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 14:00–18:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 14:00–18:00",
+    "Dienstag": "08:00–12:00, 14:00–18:00",
+    "Mittwoch": "08:00–12:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj3x6f833gazB7HUGIoLLEBLTYcp3zxDmDOK_X5jiLPZ_mcADOL-aopRrcHQ0m-p4-lj4gXZDLmtpRCVgpRUmyqoLNXT6sAEfPGK91ZSJHvfyuUvUzQCAAfsVh_8Ss0UzNEFzoU3v3CaXcx",
+   "cid": "2190712903494033308",
+   "fid": "0x47a845fbd9878499:0x1e66f9c761a05f9c",
+   "placeId": "ChIJmYSH2ftFqEcRnF-gYcf5Zh4"
+  },
+  {
+   "position": 7,
+   "title": "Dr. med. Jan Burkhardt",
+   "address": "Mahlsdorfer Str. 106-107, 12555 Berlin, Deutschland",
+   "latitude": 52.459919899999996,
+   "longitude": 13.5798854,
+   "rating": 4,
+   "ratingCount": 47,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.xn--orthopdie-in-kpenick-gzb81b.de/",
+   "phoneNumber": "+49 30 65942263",
+   "openingHours": {
+    "Donnerstag": "08:00–14:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "14:00–19:00",
+    "Dienstag": "08:00–14:00",
+    "Mittwoch": "14:00–19:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/teilfachgebiet-orthopaedie/berlin/jan-burkhardt?pid=practice-522248&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYZ1dOddmg_LDiGahWG-lz47Iq-CYndGWFZuHXNv1kYOlWpycFFcmldR4NgIyPY6beH7eFVYdH82u3hda6z3_9i0EyjiDQ%3D%3D",
+    "https://www.doctolib.de/einzelpraxis/berlin/dr-med-j-burhkardt-fa-fuer-orthopaedie-und-sportmedizin?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgx3O5Yzwq0yxKSWIc73TtMfhmO4qDUo-HRw8sLwPYmrnoQfbGBjhGZKk5ra9v-7Jn1sjzdVzVeYC8B7fCOekN0Ks7QfbO6cRWFyo8-zWoGLapUlgoKez5Pi613Z4chi6cw0HXm",
+   "cid": "7803138814909286667",
+   "fid": "0x47a84976dcc2a1fb:0x6c4a5168cbbb090b",
+   "placeId": "ChIJ-6HC3HZJqEcRCwm7y2hRSmw"
+  },
+  {
+   "position": 8,
+   "title": "Gemeinschaftspraxis - Dr. med. Karsten Mann und Moritz Rusnok",
+   "address": "Sonnenallee 306B, 12057 Berlin, Deutschland",
+   "latitude": 52.4661238,
+   "longitude": 13.4697222,
+   "rating": 3.2,
+   "ratingCount": 73,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Arzt"
+   ],
+   "website": "https://praxis-sonne.berlin/",
+   "phoneNumber": "+49 30 667788660",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WijJUoj8ZfyMPXMlQWIWzVfe59_b8DIKARGc9Rn9_HQrNtjla7CEcyGAuCtLwD4EQEv0WGhqhp4_VRkTWCeRV68Tuz-WrIuUg2FU6MV7SLUG49UPrT5-sMfG7gzRAYY8kVKtRNN",
+   "cid": "5028700171240689926",
+   "fid": "0x41652359d15bfd3d:0x45c988299cbf5106",
+   "placeId": "ChIJPf1b0VkjZUERBlG_nCmIyUU"
+  },
+  {
+   "position": 9,
+   "title": "Dr.med. Rene Damaschke",
+   "address": "Zentrum Schöneweide, Schnellerstraße 21, 12439 Berlin-Bezirk Treptow-Köpenick, Deutschland",
+   "latitude": 52.4567814,
+   "longitude": 13.5084469,
+   "rating": 3.4,
+   "ratingCount": 79,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://www.zentrumschoeneweide.de/shops/dr-damaschke/",
+   "phoneNumber": "+49 30 6390220",
+   "openingHours": {
+    "Donnerstag": "08:00–13:00",
+    "Freitag": "08:30–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–13:00",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "09:00–12:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjkjjyUAYtDKybB7MKd0_u6S20JxsHvDnEjGmVwwhRoOrJvY0-pxTXKKkizEty4HScihLr5u21Vt0clzr_cqkFPw3Kghla9IUwgdyUvCP3r2Pt1w9KAs0xkW_SLOXHXd0b6EF3c",
+   "cid": "14768583986677433682",
+   "fid": "0x47a848b1966ae441:0xccf48ce3796e4552",
+   "placeId": "ChIJQeRqlrFIqEcRUkVueeOM9Mw"
+  },
+  {
+   "position": 10,
+   "title": "Orthopädische&Unfallchirurgische Praxis Bruno-Harald Lurtz",
+   "address": "Bahnhofstraße 17, 12555 Berlin-Bezirk Treptow-Köpenick, Deutschland",
+   "latitude": 52.4566915,
+   "longitude": 13.5780257,
+   "rating": 4.9,
+   "ratingCount": 115,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Chirurg"
+   ],
+   "website": "http://www.praxis-lurtz.de/",
+   "phoneNumber": "+49 30 6572266",
+   "openingHours": {
+    "Donnerstag": "13:00–18:00",
+    "Freitag": "07:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "13:00–18:00",
+    "Dienstag": "07:00–12:00",
+    "Mittwoch": "07:00–12:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJVaZRFGhIqEcRIVdjYvlE6gI/mid/%2Fg%2F1vgw_sc2?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d77890.95956606168!2d13.59!3d52.405!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgKHtSNOJkPJkhmAVZII_SU5nMy8vmtAsS1YPLYlppVjIqcQMYdH2DvXVocg5EKad_JQMKomKWu101AyZM2IuvqfOBcI6gPZi8PPQHxm5hqSNEwMj_9Q9JTCjLEX-HASPqYQDb15yWazlqy",
+   "cid": "210056170514372385",
+   "fid": "0x47a848681451a655:0x2ea44f962635721",
+   "placeId": "ChIJVaZRFGhIqEcRIVdjYvlE6gI"
+  },
+  {
+   "position": 11,
+   "title": "MVZ gropidocs | Orthopädie Gropiusstadt",
+   "address": "Lipschitzallee 20, 12351 Berlin, Deutschland",
+   "latitude": 52.4293293,
+   "longitude": 13.4700248,
+   "rating": 4.2,
+   "ratingCount": 163,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://www.gropidocs.de/",
+   "phoneNumber": "+49 30 6034001",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJ2fRV1udFqEcRTeiFz-9sUH8/mid/%2Fg%2F1td3784l?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d77890.95956606168!2d13.59!3d52.405!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgG55DqIod8z62zgulPl_H8nD516NYgpHalg1pnKEERexolIynglyL8C7B5Rub683xLaiNbtnYCqSPCkndvM4KTrpBo-cXvBexEXaQcQRze2BZ__z48MFSImakjoQc7nlV4BX6A1lABuGI",
+   "cid": "9173952218188343373",
+   "fid": "0x47a845e7d655f4d9:0x7f506cefcf85e84d",
+   "placeId": "ChIJ2fRV1udFqEcRTeiFz-9sUH8"
+  },
+  {
+   "position": 12,
+   "title": "Dr. med. Stefan Wilke, Spezialpraxis Skoliose bei Kindern",
+   "address": "Bölschestraße 62, 12587 Berlin-Bezirk Treptow-Köpenick, Deutschland",
+   "latitude": 52.45495,
+   "longitude": 13.6260099,
+   "rating": 4.6,
+   "ratingCount": 85,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://www.kinderorthopaedie-berlin-friedrichshagen.de.rs/",
+   "phoneNumber": "+49 30 65941888",
+   "openingHours": {
+    "Donnerstag": "10:00–17:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "10:00–17:00",
+    "Dienstag": "08:00–15:00",
+    "Mittwoch": "10:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WirQtfjxXg_PhTFlrjT76lVoY7EXctD1nQipTUKmLDoGTGdEjFFQ6LkN9e5lqajCKavgkjehH406Zl9Um3vFT5JWN30wwReFG0UsqMwmkU82cRVFqA8xUNLFhyscyp78L8Ff8Y",
+   "cid": "2308027501682613501",
+   "fid": "0x47a84842e4045a81:0x2007c2c8c99fdcfd",
+   "placeId": "ChIJgVoE5EJIqEcR_dyfycjCByA"
+  },
+  {
+   "position": 13,
+   "title": "Dr.med. Andreas Zemke",
+   "address": "Hermannstraße 147, 12051 Berlin-Bezirk Neukölln, Deutschland",
+   "latitude": 52.464537299999996,
+   "longitude": 13.433236599999999,
+   "rating": 3.4,
+   "ratingCount": 73,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "phoneNumber": "+49 30 6259009",
+   "openingHours": {
+    "Donnerstag": "09:00–12:00, 15:00–18:00",
+    "Freitag": "09:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–12:00, 15:00–18:00",
+    "Dienstag": "09:00–12:00, 15:00–18:00",
+    "Mittwoch": "Geschlossen"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjuatEPG5CEJmLCjCxwSnAMvcWlFTxRr7by_xLKaJajfl5O2t2LORXN75fxotXOMyzKxxsLWNNbJMzYRo6WWomiZQ8NpD0b9uWgDCWkxuzWGLkhb3zCs-OZ0T1g2ECKRwIhuQX1",
+   "cid": "7683314932830813157",
+   "fid": "0x47a84f9ca7f033d5:0x6aa09e3934d5bbe5",
+   "placeId": "ChIJ1TPwp5xPqEcR5bvVNDmeoGo"
+  },
+  {
+   "position": 14,
+   "title": "Dr.med. Gernot Musebrink Facharzt für Allgemeinmedizin",
+   "address": "Karl-Marx-Straße 148, 12043 Berlin-Bezirk Neukölln, Deutschland",
+   "latitude": 52.4763667,
+   "longitude": 13.438805799999999,
+   "type": "Allgemeinmediziner",
+   "types": [
+    "Allgemeinmediziner"
+   ],
+   "phoneNumber": "+49 30 6871047",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=uTkDKU3a7UFcXS_DShtR0Q&cb_client=search.gws-prod.grass&w=80&h=92&yaw=258.3666&pitch=0&thumbfov=100",
+   "cid": "6825970639191163003",
+   "fid": "0x47a84fa2297d3a91:0x5ebab8217c3c407b",
+   "placeId": "ChIJkTp9KaJPqEcRe0A8fCG4ul4"
+  },
+  {
+   "position": 15,
+   "title": "KORPUS BERLIN Krankengymnastikpraxis Osteopathie, Rehabilitation, Prävention und Sport GmbH",
+   "address": "Tempelhofer Damm 94 A, 12101 Berlin-Bezirk Tempelhof-Schöneberg, Deutschland",
+   "latitude": 52.4731497,
+   "longitude": 13.385238399999999,
+   "rating": 3.9,
+   "ratingCount": 88,
+   "type": "Physiotherapiezentrum",
+   "types": [
+    "Physiotherapiezentrum",
+    "Osteopath",
+    "Physiater",
+    "Sportmassagetherapeut"
+   ],
+   "website": "http://www.korpus-berlin.de/",
+   "phoneNumber": "+49 30 2516200",
+   "openingHours": {
+    "Donnerstag": "07:30–19:00",
+    "Freitag": "07:30–17:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–19:00",
+    "Dienstag": "07:30–19:00",
+    "Mittwoch": "07:30–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WixXZEF7sZ9SYsyuigcxSKS1Cmv8kqBnPkdh69sZQX9LkFfcE-FxPwWE_PTp1tlG4lHN4fJrTfwyI0CEbHPJGFPOvVRU0EfuYsrsJmzAMisoj4UROWkqvz0e843ev1NTtvIJnpC",
+   "cid": "14187910163058695991",
+   "fid": "0x47a84fe241c69f47:0xc4e5951f5e449f37",
+   "placeId": "ChIJR5_GQeJPqEcRN59EXh-V5cQ"
+  },
+  {
+   "position": 16,
+   "title": "Dres. Thomas Siegel & Robert Greim & Albert Reisen Fachärzte für Orthopä",
+   "address": "Alt-Marienfelde 55, 12277 Berlin, Deutschland",
+   "latitude": 52.4131387,
+   "longitude": 13.363641399999999,
+   "rating": 3.3,
+   "ratingCount": 48,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://www.ortho-gr.de/",
+   "phoneNumber": "+49 30 7217055",
+   "openingHours": {
+    "Donnerstag": "09:00–12:00, 15:00–18:00",
+    "Freitag": "09:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–12:00, 15:00–18:00",
+    "Dienstag": "09:00–12:00, 15:00–18:00",
+    "Mittwoch": "09:00–12:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhhgT8B0ryB-ZBuBNeFJQkAqzHRlE1TF5NcuzYTFKURU4oDZnGlPdEMGiuAdBszq9ES92hi0Lg0OU1if5x_gqT12rbrnsMcyNj4dMphA7Paox9GnQmjzc3YChKNygGEsYh5I-wO36cLMl4i",
+   "cid": "10512879071305613425",
+   "fid": "0x47a844d6c1329dc9:0x91e53fd0d3cf4071",
+   "placeId": "ChIJyZ0ywdZEqEcRcUDP09A_5ZE"
+  },
+  {
+   "position": 17,
+   "title": "Ärztehaus am Birnhornweg",
+   "address": "Birnhornweg 5, 12107 Berlin-Bezirk Tempelhof-Schöneberg, Deutschland",
+   "latitude": 52.424026,
+   "longitude": 13.3945949,
+   "rating": 3.8,
+   "ratingCount": 127,
+   "type": "Allgemeinmediziner",
+   "types": [
+    "Allgemeinmediziner",
+    "Internist"
+   ],
+   "website": "http://www.aerztehaus-am-birnhornweg.de/",
+   "phoneNumber": "+49 30 7415002",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiVDxNTefZdpyNtJhw6TgW88pxKALvNBlszzAJ9kgKpsoSdxjzpuKsCHGJ7jatUBlU28o4b9YKN9zAsFqSXdjzObeBVA1Cdp-HpLSJkLitf94sKysS-gK1D0izpwM_pVMsOYb32XA",
+   "cid": "8836083286059109416",
+   "fid": "0x47a84519d02b54b1:0x7aa012eedf51cc28",
+   "placeId": "ChIJsVQr0BlFqEcRKMxR3-4SoHo"
+  },
+  {
+   "position": 18,
+   "title": "Dr. med. Berthold Braun",
+   "address": "Freiheit 12, 12555 Berlin-Bezirk Treptow-Köpenick, Deutschland",
+   "latitude": 52.4478484,
+   "longitude": 13.5782484,
+   "rating": 5,
+   "ratingCount": 104,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.orthopaedie-braun-berlin.de/",
+   "phoneNumber": "+49 30 65481217",
+   "bookingLinks": [
+    "https://www.jameda.de/berlin/aerzte/orthopaeden/dr-berthold-braun/uebersicht/80412736_1/?utm_medium=GMB_APPOINTMENT&utm_source=GMB_APPOINTMENT&utm_campaign=GMB_APPOINTMENT"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj4kcQsBradaJOHLd1MmG6tbCKW3sucUybxtXECb3JAQ5sK2Ckp3cN1NvOUdnpLUs5Vzk_N8rKEEfG8LvtejcmUjNtexgFVpqEbLgYC7A15lI8atJwIfcKhwc0PD0fgGnHZxdsd7Q",
+   "cid": "10131491117233949086",
+   "fid": "0x47a8486e1ae6db09:0x8c9a497dffc1499e",
+   "placeId": "ChIJCdvmGm5IqEcRnknB_31Jmow"
+  },
+  {
+   "position": 19,
+   "title": "Herr Dr. med. Helmut Wagner",
+   "address": "Freiheit 12, 12555 Berlin-Bezirk Treptow-Köpenick, Deutschland",
+   "latitude": 52.447820799999995,
+   "longitude": 13.5782238,
+   "rating": 4.2,
+   "ratingCount": 88,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.orthopaedie-dr-wagner-koepenick.de/",
+   "phoneNumber": "+49 30 6548120",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 15:00–17:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00",
+    "Dienstag": "08:00–13:00, 15:00–18:00",
+    "Mittwoch": "Geschlossen"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgrwsC0mxzd0-zBiKwo9VdP2E3cLwtSeVe8Hhi7LgGrXCT6apusyt2xNcFYJEudiKT1t6lVtxjbXoMZgNm0DPZ79NMrpaZ0evmXzd8sGYuaHrhony_eenXT0suso1eFwLBlSlPG",
+   "cid": "10970475311944985871",
+   "fid": "0x47a8486e1ae6db09:0x983ef52c11ac6d0f",
+   "placeId": "ChIJCdvmGm5IqEcRD22sESz1Ppg"
+  },
+  {
+   "position": 20,
+   "title": "Hedika aesthetics",
+   "address": "Rathausstraße 58, 12105 Berlin, Deutschland",
+   "latitude": 52.4414741,
+   "longitude": 13.381442499999999,
+   "rating": 5,
+   "ratingCount": 10,
+   "type": "Kosmetiker",
+   "types": [
+    "Kosmetiker"
+   ],
+   "website": "https://hedika-aesthetics.de/",
+   "phoneNumber": "+49 1523 4357532",
+   "openingHours": {
+    "Donnerstag": "10:00–17:00",
+    "Freitag": "10:00–17:00",
+    "Samstag": "10:00–13:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "10:00–17:00",
+    "Dienstag": "10:00–17:00",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgQw_9qxWRBW1UNb1hF4DW-PUXREcfjbUuDqGZHLyM4V3WumLggx7KqkvfFWUJzzGRNk_TLXBTDbIbWTa6ElVORE3T0TL1GgyD9ccZNck31h_2idZv50ugaRbkStGnyLiAqxjNJw4J6ZXw",
+   "cid": "481819725172617838",
+   "fid": "0x47a85bcceebe590b:0x6afc47cbcb0b26e",
+   "placeId": "ChIJC1m-7sxbqEcRbrKwvHzErwY"
+  }
+ ],
+ "credits": 3
+}

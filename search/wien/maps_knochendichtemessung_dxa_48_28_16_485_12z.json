@@ -1,0 +1,102 @@
+{
+ "searchParameters": {
+  "q": "Knochendichtemessung DXA",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@48.28,16.485,12z",
+  "engine": "google"
+ },
+ "ll": "@48.2285764,16.3512376,14.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Diagnosezentrum med22",
+   "address": "Stadlauer Str. 62, 1220 Wien, Österreich",
+   "latitude": 48.230841899999994,
+   "longitude": 16.457714799999998,
+   "rating": 4.6,
+   "ratingCount": 267,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.dzmed22.at/",
+   "phoneNumber": "+43 1 2022434",
+   "openingHours": {
+    "Donnerstag": "07:30–19:00",
+    "Freitag": "07:30–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–19:00",
+    "Dienstag": "07:30–19:00",
+    "Mittwoch": "07:30–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhgzvRG7gwLPYgx2izlsJkgTzTu57qC1dAuv9GAurncxnLgM516efBLrgf-CEemkEyR0qekAHM2KJ0pTgTiew0BWluBYBQHeeqUGV0VlPLNKMTM1npbOKSpxBR6aKosTEqUJj4IlBZKz_A",
+   "cid": "13749165521896135214",
+   "fid": "0x410905a8ac2ac347:0xbeced9322aaada2e",
+   "placeId": "ChIJR8MqrKgFCUERLtqqKjLZzr4"
+  },
+  {
+   "position": 2,
+   "title": "Diagnosezentrum Donaustadt",
+   "address": "Donaustadtstraße 1, 1220 Wien, Österreich",
+   "latitude": 48.241531599999995,
+   "longitude": 16.4357394,
+   "rating": 4,
+   "ratingCount": 494,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Diagnose-Center"
+   ],
+   "website": "https://www.radiologie-wien.at/",
+   "phoneNumber": "+43 1 2033126",
+   "openingHours": {
+    "Donnerstag": "07:00–18:00",
+    "Freitag": "07:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–18:00",
+    "Dienstag": "07:00–18:00",
+    "Mittwoch": "07:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjflB7yLHye1wTd45eN9hSdAF1Td7GWZDewW0BnVvh_tq3a8GY2kGF2i5P3DbFY3mL57K4VT2FmgzpPoKh2OMnpMY-8syihVTG0GVsp34Y6hMg4LFuICYH6_kF3AlEzBdiXWtyI",
+   "cid": "13134981296615986036",
+   "fid": "0x476d06c75ea173f3:0xb648d3e5ac321374",
+   "placeId": "ChIJ83OhXscGbUcRdBMyrOXTSLY"
+  },
+  {
+   "position": 3,
+   "title": "Ultraschallkurse Dr. Ybinger Wien e.U.",
+   "address": "Parhamerpl. 9, 1170 Wien, Österreich",
+   "latitude": 48.215635999999996,
+   "longitude": 16.3271612,
+   "rating": 5,
+   "ratingCount": 68,
+   "type": "Bildungseinrichtung",
+   "types": [
+    "Bildungseinrichtung",
+    "Bildungszentrum"
+   ],
+   "website": "https://www.ultraschallkurse-wien.at/",
+   "phoneNumber": "+43 676 3756003",
+   "openingHours": {
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet",
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhcPef_WfSn6YPea0VWhNI9h7TPJ3U6ldBoLCrI2DraZP26uDUD7VevzPEFxpOP_ouhMpZoyu742SwVWkIDtSGbqkySR5botdrVWrOI_R3CaQC3ybiFwFjude1eEbC5CnIZo2bCPctp2ds",
+   "cid": "13476853499367053964",
+   "fid": "0x476d07e06a932405:0xbb0766daafc0da8c",
+   "placeId": "ChIJBSSTauAHbUcRjNrAr9pmB7s"
+  }
+ ],
+ "credits": 3
+}

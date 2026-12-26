@@ -1,0 +1,71 @@
+{
+ "searchParameters": {
+  "q": "Knochendichtemessung DXA",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@46.909,7.3735,12z",
+  "engine": "google"
+ },
+ "ll": "@46.9474345,7.4284317,17.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "OsteoRheuma Bern AG",
+   "address": "Bahnhofpl. 1, 3011 Bern, Schweiz",
+   "latitude": 46.948006,
+   "longitude": 7.441205999999999,
+   "rating": 4.4,
+   "ratingCount": 15,
+   "type": "Rheumatologe",
+   "types": [
+    "Rheumatologe"
+   ],
+   "website": "https://www.osteorheumabern.ch/",
+   "phoneNumber": "+41 31 312 29 19",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–17:00",
+    "Freitag": "08:00–12:00, 13:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:00",
+    "Dienstag": "08:00–12:00, 13:00–17:00",
+    "Mittwoch": "08:00–12:00, 13:00–17:00"
+   },
+   "cid": "11198067702704195683",
+   "fid": "0x478e3943c89082eb:0x9b67873ee6754863",
+   "placeId": "ChIJ64KQyEM5jkcRY0h15j6HZ5s"
+  },
+  {
+   "position": 2,
+   "title": "Universitätsklinik für Osteoporose",
+   "address": "Julie-von-Jenner-Haus, Freiburgstrasse 15, 3010 Bern, Schweiz",
+   "latitude": 46.946863199999996,
+   "longitude": 7.4259571,
+   "rating": 1,
+   "ratingCount": 1,
+   "type": "Universitätsklinikum",
+   "types": [
+    "Universitätsklinikum"
+   ],
+   "website": "http://www.osteoporose.insel.ch/",
+   "phoneNumber": "+41 31 632 31 85",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:30–16:30",
+    "Freitag": "08:00–12:00, 13:30–16:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:30–16:30",
+    "Dienstag": "08:00–12:00, 13:30–16:30",
+    "Mittwoch": "08:00–12:00, 13:30–16:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi9hSO7nXJYXT2_5PYvIxf9hmY0Oy9Vn7Xt-yOQQ9g4jblBzarbSKS-9o7_TbohcwHrLr5WC_NkGMRKcBSUXqJ9j4--IE6GIpIOnXpL-D9JpzQ9b74Mxm8f3VBJMmDiWc5bR-NUzw",
+   "cid": "623961833675337316",
+   "fid": "0x478e39a45d8eb6b9:0x8a8c1fb599eae64",
+   "placeId": "ChIJubaOXaQ5jkcRZK6eWfvBqAg"
+  }
+ ],
+ "credits": 3
+}

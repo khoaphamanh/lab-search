@@ -1,0 +1,527 @@
+{
+ "searchParameters": {
+  "q": "Knochendichtemessung DXA",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.405,13.14,12z",
+  "engine": "google"
+ },
+ "ll": "@52.4047531,13.1399972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Radiologie-Eins",
+   "address": "Clayallee 225A, 14195 Berlin, Deutschland",
+   "latitude": 52.449766999999994,
+   "longitude": 13.268928599999999,
+   "rating": 4.2,
+   "ratingCount": 9,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Diagnose-Center",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Arztpraxis"
+   ],
+   "website": "https://www.radiologie-eins.de/",
+   "phoneNumber": "+49 30 81003733",
+   "openingHours": {
+    "Donnerstag": "07:30–18:30",
+    "Freitag": "07:30–18:30",
+    "Samstag": "09:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:30",
+    "Dienstag": "07:30–18:30",
+    "Mittwoch": "07:30–18:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wim08jE6A0mzyDrzz0siKLEazaEZgRPzI3jiuUEZ3gRBOMMV88QNTzDDfaTBt6hrhmqgQB_X2j5Qma_h25En3ea7uzs59LQ9sn3iuvN8774EFioVysWo9esbOhEFZ1Mp2wpFFJGlT1s0grZ",
+   "cid": "4988627651172431898",
+   "fid": "0x47a85a3d8ee2e69d:0x453b2a6af8d2f81a",
+   "placeId": "ChIJnebijj1aqEcRGvjS-GoqO0U"
+  },
+  {
+   "position": 2,
+   "title": "OSTEOPRO - Ihre Osteoporosespezialpraxis in Friedenau",
+   "address": "Rheinstraße 12-13, 12159 Berlin-Bezirk Tempelhof-Schöneberg, Deutschland",
+   "latitude": 52.470002699999995,
+   "longitude": 13.333256599999999,
+   "rating": 3.7,
+   "ratingCount": 66,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis"
+   ],
+   "website": "http://www.osteopro.de/friedenau",
+   "phoneNumber": "+49 30 85993300",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg2yBjqalJRUHW9M8oLBvIjsLyZixGXLXPDSXzFaNAbx17MaMT2Tn0b2XJIOuh12uYzQw9xE-npmniqGKGmUSNZZRqLQziuZShjBD4uGw_QpFWmiHtLoRDwP_IqQRbJtvPlmZci4Q",
+   "cid": "14286574729029419716",
+   "fid": "0x47a85079a251fbef:0xc6441c05c4df02c4",
+   "placeId": "ChIJ7_tRonlQqEcRxALfxAUcRMY"
+  },
+  {
+   "position": 3,
+   "title": "RADIOLOGISCHE PRIVATPRAXIS AM JUNGFERNSEE | DR. MECHTHILD BODE-HOFMANN",
+   "address": "Konrad-Zuse-Ring 6c, 14469 Potsdam Nord, Deutschland",
+   "latitude": 52.433628399999996,
+   "longitude": 13.0567625,
+   "rating": 5,
+   "ratingCount": 30,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://potsdam-radiologie.de/",
+   "phoneNumber": "+49 331 76997010",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–14:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whbe77FHoC0vuhYedMSh8V6yoPZEurmEHcO7GUTfcc2IbufRdko2RaA25cS_3fmaP0rUxAM9bwB9EAmQiCFWbhQxFtvrqRdsLjYR6L60TcVBv6CL2kPPVNelBFiHkcrwnaAev0qwPRgvusW",
+   "cid": "17332873252551298460",
+   "fid": "0x47a8f7e62ad4981d:0xf08abc63c3308d9c",
+   "placeId": "ChIJHZjUKub3qEcRnI0ww2O8ivA"
+  },
+  {
+   "position": 4,
+   "title": "Dr. med. Matthias-C. Dulce",
+   "address": "Hohenzollerndamm 104, 14199 Berlin-Bezirk Charlottenburg-Wilmersdorf, Deutschland",
+   "latitude": 52.4764085,
+   "longitude": 13.2809478,
+   "rating": 3.9,
+   "ratingCount": 23,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt"
+   ],
+   "website": "http://www.ghz-roseneck.de/",
+   "phoneNumber": "+49 30 89580730",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgnoy4BkpB5B3gs2hT-11m3qYXVHjEmDWG_JPCmljDEabGzhjlJiIWHsMCtcvSg35B6v3ca-XehbSMF7_wM7pwZPskP80txS3fclvsyZGLQw9IYPu0N0ePtnFweUZnI7dMEd7mJ_A",
+   "cid": "12331948013742063175",
+   "fid": "0x47a850a42dbfead5:0xab23e1618badfe47",
+   "placeId": "ChIJ1eq_LaRQqEcRR_6ti2HhI6s"
+  },
+  {
+   "position": 5,
+   "title": "Gökhan Öksüz | Praxis für Orthopädie und Rehabilitation",
+   "address": "Hans-Grade-Allee 1, 12529 Schönefeld, Deutschland",
+   "latitude": 52.386586699999995,
+   "longitude": 13.500422799999999,
+   "rating": 4.9,
+   "ratingCount": 126,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Akupunkteur",
+    "Arzt",
+    "Arztpraxis"
+   ],
+   "website": "https://orthopaedieschoenefeld.de/",
+   "phoneNumber": "+49 30 83239581",
+   "openingHours": {
+    "Donnerstag": "12:00–18:00",
+    "Freitag": "08:00–14:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–14:00",
+    "Dienstag": "08:00–14:00",
+    "Mittwoch": "08:00–14:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/teilfachgebiet-orthopaedie/schönefeld/goekhan-oeksuez-berlin?pid=practice-229983&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYaJHWwJ10Lo3C6bWbbNiwKiwGIsPCKtYm9MFkSqEY_2bDMoGG7jv072L0QO9hp2N7nKVYsayYXeyoMiMoOkxf3OErikKQ%3D%3D",
+    "https://www.doctolib.de/teilfachgebiet-orthopaedie/schoenefeld/goekhan-oeksuez-berlin"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgusiImwUu4mKbSMlBeN05-CFNUb-gIRZqdEtAATfUKbk9umNG9nlY-zXq_AUnUuE7MqgMoBX46qOFg3pcI8peCPE4uLu5OSIYOD-1GdTRWBKOhe4pUUPaQqbCk-6sLbYvWczBp",
+   "cid": "18280318552489615451",
+   "fid": "0x47a84799cc63db01:0xfdb0bcdec620605b",
+   "placeId": "ChIJAdtjzJlHqEcRW2Agxt68sP0"
+  },
+  {
+   "position": 6,
+   "title": "Orthopädische Privatpraxis Berlin Dr. med. C. Topar",
+   "address": "Clayallee 225 A, 14195 Berlin-Bezirk Steglitz-Zehlendorf, Deutschland",
+   "latitude": 52.449766999999994,
+   "longitude": 13.268928599999999,
+   "rating": 4.8,
+   "ratingCount": 43,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Akupunkteur",
+    "Knochensetzer",
+    "Chiropraktiker",
+    "Osteopath",
+    "Sportmediziner"
+   ],
+   "website": "https://www.orthopaede-berlin.com/",
+   "phoneNumber": "+49 30 85071777",
+   "openingHours": {
+    "Donnerstag": "08:30–18:00",
+    "Freitag": "08:30–18:00",
+    "Samstag": "09:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/privatklinik/berlin/privatpraxis-orthopaedie-eins/booking/new-patient?specialityId=1337&bookingFunnelSource=profile",
+    "https://www.orthopaede-berlin.com/de/kontakt"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjzhLRFjm2s2Vil5CfRetoWz21W8f1q5-uVWrxHh_urqP9cAzTeUbYL8ohaHV-7ubgdvFP_05dQ3cT0zmn00cTdYJRveEBrpN6-eik4L4HHXrQXJnQOsSQZpPm7TGF7rCeTpl1scNCfHH1K",
+   "cid": "11335712955679532925",
+   "fid": "0x47a8505dbdcdf807:0x9d508adfbf12677d",
+   "placeId": "ChIJB_jNvV1QqEcRfWcSv9-KUJ0"
+  },
+  {
+   "position": 7,
+   "title": "Röntgenpraxis Potsdam (Oberlinklinik)",
+   "address": "Rudolf-Breitscheid-Straße 24, 14482 Potsdam-Babelsberg, Deutschland",
+   "latitude": 52.3935331,
+   "longitude": 13.090439,
+   "rating": 3.9,
+   "ratingCount": 84,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.roentgenpraxis-potsdam.de/",
+   "phoneNumber": "+49 331 5812854",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–15:00",
+    "Dienstag": "08:00–15:00",
+    "Mittwoch": "08:00–15:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/praxis/potsdam/radiologie-potsdam?pid=practice-57952&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYagFg-fiNd_1cwepO09zP7-UXKblP85zXCYZ0vAu_iW8t2x2EExGgUzrmJZgT25meuRwO_S6sA-kuugkZNQ0RNe83Lcdw%3D%3D",
+    "http://www.doctolib.de/praxis/potsdam/radiologie-potsdam?utm_campaign=google-maps&utm_content=potsdam&utm_medium=organic&utm_source=google&utm_term=praxis"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhnmMmRGbUDjaesJRsUcXEFDKqNuI7PLOnfoNledfSr9kYb9unLMXsOvxsF-sLZasq77kf1DsdfB5FGmh0-u2kk-LqY1SRUG9BxzQSNg3o4n1vw22Ldlhj2FUxnOCyBoFBsKsLLY6ybX4JV",
+   "cid": "259455990489116336",
+   "fid": "0x47a8f5f0b4598fcb:0x399c5d943f36eb0",
+   "placeId": "ChIJy49ZtPD1qEcRsG7zQ9nFmQM"
+  },
+  {
+   "position": 8,
+   "title": "Orthopädisches Versorgungszentrum Zehlendorf Dr. Gunnar Sax | Christopher Kohler",
+   "address": "Clayallee 225 a, 14195 Berlin, Deutschland",
+   "latitude": 52.4490626,
+   "longitude": 13.269104599999999,
+   "rating": 4.2,
+   "ratingCount": 104,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://ortho-zentrum-zehlendorf.de/",
+   "phoneNumber": "+49 30 81051850",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJrcTviT1aqEcRxeUpVllaKoM/mid/%2Fg%2F11bt_h4rvf?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d77890.95956606168!2d13.14!3d52.405!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgBQqqs1Yuh7u1KZXVLDfcyDKrHgtQRTs6hbISua98haVQBlyI1l8jB9_FEZOjAWUJY5o7F3b1D_WL10j0XZFwRiRtoj9U--Uhn0cEIFoH3Zie-gMmt-80Eh8GpSLq97El_6ZAI",
+   "cid": "9451466107734582725",
+   "fid": "0x47a85a3d89efc4ad:0x832a5a595629e5c5",
+   "placeId": "ChIJrcTviT1aqEcRxeUpVllaKoM"
+  },
+  {
+   "position": 9,
+   "title": "MVZ Policum Friedenau",
+   "address": "Rubensstraße 119, 12157 Berlin-Bezirk Tempelhof-Schöneberg, Deutschland",
+   "latitude": 52.4639485,
+   "longitude": 13.344909,
+   "rating": 4.3,
+   "ratingCount": 324,
+   "type": "Ärztehaus",
+   "types": [
+    "Ärztehaus",
+    "Kardiologe",
+    "Diabetologe",
+    "Hausarzt",
+    "Gastroenterologe",
+    "Poliklinik",
+    "Orthopäde",
+    "Hals-Nasen-Ohren-Arzt",
+    "Psychiater",
+    "Psychotherapeut/in"
+   ],
+   "website": "https://policum.berlin/medizinische-einrichtungen/policum-berlin-friedenau",
+   "phoneNumber": "+49 30 7201100",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–20:00",
+    "Dienstag": "08:00–20:00",
+    "Mittwoch": "08:00–20:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJbUrnb3VQqEcRPl82NqZ7HDc/mid/%2Fg%2F1vlk0llf?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d77890.95956606168!2d13.14!3d52.405!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde",
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/berlin/sanecum-policum-berlin-mvz-gmbh?pid=practice-877123&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYa6vh8nwIS09KbmQs7758lo_7lqrEKF75NWy6FrxLj7VBeI-WgOSVOnclZafb7MsI_f8dDEmKilZ7Itb7ggjC7Uw5NPxQ%3D%3D",
+    "https://www.jameda.de/gesundheitseinrichtungen/mvz-policum-berlin-friedenau-allgemeinmedizin?prevent-patient-app-banner=true&utm_source=google&utm_medium=gmb&utm_campaign=321116&utm_content=book_visit&rwg_token=ALcMQYbW6vIfQGpH-J0DTHaxe2NbMu6LtuaciFbSSsDkuWi0xPK_3f9clfrb7DNL8P4X_LRITdpOetZUECF2aaEovSIs8qIazQ%3D%3D#highlight-calendar",
+    "https://termin.samedi.de/b/policum-berlin-mvz-gmbh-friedenau/terminbuchungpolicumfriedenau"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WheXnd1QE2-bUWS2AG8fX95QWWqIBBM5zvOBQkg4dYfNgKQtCC7SI0GOiuU9Dmeu2_Q0PgaHLplXcfIXuoTfVUZ61Rtv3mNecqAilnEsycTlO1fPtG218bD0p5YneJ3JpGUjJc1Jg",
+   "cid": "3971184925238255422",
+   "fid": "0x47a850756fe74a6d:0x371c7ba636365f3e",
+   "placeId": "ChIJbUrnb3VQqEcRPl82NqZ7HDc"
+  },
+  {
+   "position": 10,
+   "title": "Dr. med. Muhamed Selimi",
+   "address": "Waßmannsdorfer Ch 5, 12355 Berlin-Bezirk Neukölln, Deutschland",
+   "latitude": 52.4145046,
+   "longitude": 13.4967536,
+   "rating": 3.9,
+   "ratingCount": 34,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "https://www.mvz-berlin-rudow.de/",
+   "phoneNumber": "+49 30 669901110",
+   "openingHours": {
+    "Donnerstag": "08:00–19:00",
+    "Freitag": "08:00–19:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–19:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJ58fAKilHqEcRY1w3JRir8hw/mid/%2Fg%2F11h0v8zdcs?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d77890.95956606168!2d13.14!3d52.405!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhYhwe-Zc3KZJtvOXutQtKazKwIzkSNlBxYdJaFg4H8OB6CTVObhejwg95ZVeFtrHlkdPpyg6Brx6hel9Y6bQqjaTRSydErT-p3TOC-rmbFYj-ywHAMX0S86Ob0WkdWXAHLM6k6",
+   "cid": "2085917697617910883",
+   "fid": "0x47a847292ac0c7e7:0x1cf2ab1825375c63",
+   "placeId": "ChIJ58fAKilHqEcRY1w3JRir8hw"
+  },
+  {
+   "position": 11,
+   "title": "MVZ Kleinmachnow",
+   "address": "Förster-Funke-Allee 104, 14532 Kleinmachnow, Deutschland",
+   "latitude": 52.40445,
+   "longitude": 13.21952,
+   "rating": 3.9,
+   "ratingCount": 62,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://oberlin-mvz.de/standorte/oberlin-mvz-kleinmachnow",
+   "phoneNumber": "+49 33203 889880",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–13:00, 14:00–18:00",
+    "Dienstag": "08:30–12:30, 13:30–16:00",
+    "Mittwoch": "08:30–15:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJ8fHheVlZqEcRiJ02uICFzWg/mid/%2Fg%2F11bv3vx573?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d77890.95956606168!2d13.14!3d52.405!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj4JU9OeqaCgjfYMyJPt8WolQvmsY55c_VpVq0mgTSXCw9_S8MDLISAss-UKamnw65EqYdycIZtCSaMWXPUmRMOTw_Ljbn4MagVHiyUYq03KL3qXPdhzanMEcM0YFsfaQfO64T2",
+   "cid": "7551838938063084936",
+   "fid": "0x47a8595979e1f1f1:0x68cd8580b8369d88",
+   "placeId": "ChIJ8fHheVlZqEcRiJ02uICFzWg"
+  },
+  {
+   "position": 12,
+   "title": "Dr. Christian Otto & Shahed Alidousti - Praxis für Orthopädie in Berlin Schlachtensee",
+   "address": "Breisgauer Str. 3, 14129 Berlin-Bezirk Steglitz-Zehlendorf, Deutschland",
+   "latitude": 52.439397199999995,
+   "longitude": 13.2155664,
+   "rating": 3.4,
+   "ratingCount": 74,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Akupunkteur",
+    "Chiropraktiker",
+    "Arzt",
+    "Sportmediziner",
+    "Chirurg",
+    "Röntgenlabor"
+   ],
+   "website": "https://orthopaedie-schlachtensee.berlin/",
+   "phoneNumber": "+49 30 80109955",
+   "openingHours": {
+    "Donnerstag": "14:00–18:00",
+    "Freitag": "09:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–13:00, 14:00–17:00",
+    "Dienstag": "09:00–12:00",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/praxis/berlin/dr-christian-otto-shahed-alidousti-praxis-fuer-orthopaedie?pid=practice-227693&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYa1qXQFcTg7vZqU-s_5rReI136fkkZJiFpFyy9PCbZQUhAfO5XhaAt0iykUCGMUdPTmXcyo5mdrl1tjlhh5FAeduMaPDQ%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjpHOLf4-XjjDmhdT5INthJS24_qn7hZoOZoknfQDg58py2pCeuf3esG6fOU43wO3wyZfXQLhLHoS8xswG1IS4lCyycRvIlJsCxSAJih3BtE98V0TbTI8WBJqbNxvNia39V_qFNZaZ-peZB",
+   "cid": "8885980959042940078",
+   "fid": "0x47a8599f24eb1ec5:0x7b51589a30a3acae",
+   "placeId": "ChIJxR7rJJ9ZqEcRrqyjMJpYUXs"
+  },
+  {
+   "position": 13,
+   "title": "Orthopädie am Wannsee Hi-Un Park",
+   "address": "Königstraße 18, 14109 Berlin, Deutschland",
+   "latitude": 52.419702699999995,
+   "longitude": 13.1576816,
+   "rating": 4.3,
+   "ratingCount": 52,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://www.orthopaedie-am-wannsee.de/",
+   "phoneNumber": "+49 30 8067070",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJGY1f-udYqEcRLXMCi8SMuDI/mid/%2Fg%2F1wnbx0_5?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d77890.95956606168!2d13.14!3d52.405!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiSkGWtOrmo17xBMZc_AIB9lG9EL_7atlD0pEdoZ7eApOsZ-YxmZbapkXTl-hze-jBI11UurMnAMRaJqLPCPUYqGzwuBw1QyP5FDQFSfqqT3-rEODv4SUUSK6nNQXpUvyaJIwDZ",
+   "cid": "3654825873384829741",
+   "fid": "0x47a858e7fa5f8d19:0x32b88cc48b02732d",
+   "placeId": "ChIJGY1f-udYqEcRLXMCi8SMuDI"
+  },
+  {
+   "position": 14,
+   "title": "Dr. Michael Seidel, Privatpraxis für nichtoperative Orthopädie",
+   "address": "Potsdamer Ch 80, 14129 Berlin-Bezirk Steglitz-Zehlendorf, Deutschland",
+   "latitude": 52.4269493,
+   "longitude": 13.2166368,
+   "rating": 3.3,
+   "ratingCount": 19,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Zentrum für Schmerztherapie",
+    "Sportmediziner"
+   ],
+   "website": "http://www.orthopaedie-in-berlin.de/",
+   "phoneNumber": "+49 30 322902870",
+   "openingHours": {
+    "Donnerstag": "08:00–13:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgb4LJH1_iJhs0A3m4jQtKIGqO_0tlUsobQbWo82q6msMg8bj-l8424njyLNuTwA08C79vSQ3_Nvj9X9Jn1mkBOEWgV2uTn4aL5c3NpUF15nTdnFXsUAp8dbtrOT2OWA-G7ZZG2wLbU31tv",
+   "cid": "5753304445644818536",
+   "fid": "0x47a85988cb5fb321:0x4fd7d7e93755c868",
+   "placeId": "ChIJIbNfy4hZqEcRaMhVN-nX108"
+  },
+  {
+   "position": 15,
+   "title": "Dr. med. Sophia Seidel",
+   "address": "Potsdamer Chaussee, im Bogenhaus 80, 14129 Berlin-Bezirk Steglitz-Zehlendorf, Deutschland",
+   "latitude": 52.4269615,
+   "longitude": 13.2165831,
+   "rating": 4.2,
+   "ratingCount": 17,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "https://prm-in-berlin.de/",
+   "phoneNumber": "+49 30 322902885",
+   "openingHours": {
+    "Donnerstag": "08:00–13:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00, 14:00–18:00",
+    "Dienstag": "08:00–12:00",
+    "Mittwoch": "08:00–13:00, 14:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgW7i48f-LGDVZs7ecqpPECvUojrdfVAMpk5OtwEGE6poO6NtzeR8IoTHGAihUqmkJAXYTXRxBB7IiTVigtThabtguW_F6_L8hCzfM4_aUokZGm0bIYmw93MspTXQALgxj6WJTXgQ",
+   "cid": "7738526009825066507",
+   "fid": "0x47a85988cb5fb321:0x6b64c467ccbe7e0b",
+   "placeId": "ChIJIbNfy4hZqEcRC36-zGfEZGs"
+  },
+  {
+   "position": 16,
+   "title": "Orthopädie Teltow",
+   "address": "Potsdamer Str. 7-9, 14513 Teltow, Deutschland",
+   "latitude": 52.3970285,
+   "longitude": 13.244417799999999,
+   "rating": 3.7,
+   "ratingCount": 205,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://orthopaedie-teltow.com/",
+   "phoneNumber": "+49 3328 302831",
+   "openingHours": {
+    "Donnerstag": "08:00–12:30, 14:00–19:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 14:00–17:00",
+    "Dienstag": "08:00–12:30, 14:00–19:00",
+    "Mittwoch": "08:00–13:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WicJGhTxycFAkFrLoKNbJ6KXUjTAeGYjA31i1vwilbZAFwaMOhl-6V4D0KY5dRYjEth_sp9Zx09N-alzt8m92chPqSE2QYJZ6_Gdla9A8mEeFhYaUj4mkDxSfjt5ZZbY8eBo1FJ",
+   "cid": "12774252839866306297",
+   "fid": "0x47a85bf18de9876d:0xb1474346e7418ef9",
+   "placeId": "ChIJbYfpjfFbqEcR-Y5B50ZDR7E"
+  }
+ ],
+ "credits": 3
+}

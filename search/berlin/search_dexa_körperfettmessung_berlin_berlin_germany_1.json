@@ -1,0 +1,78 @@
+{
+ "searchParameters": {
+  "q": "DEXA Körperfettmessung Berlin",
+  "gl": "de",
+  "hl": "de",
+  "type": "search",
+  "page": 1,
+  "location": "Berlin, Germany",
+  "engine": "google"
+ },
+ "organic": [
+  {
+   "title": "3D-Körperanalyse Berlin-Mitte | Körpermessung per 3D-Scan",
+   "link": "https://mein.laborberlin.com/services/3d-korperanalyse/",
+   "displayedLink": "https://mein.laborberlin.com › services",
+   "snippet": "Ihre Ergebnisse erhalten Sie innerhalb von 24 Stunden digital. Preis: 45,00 €, inkl. 19 % MwSt. für die Erstmessung. Jede weitere Messung: 30,00 €, inkl.",
+   "position": 1
+  },
+  {
+   "title": "Körperfettmessung Berlin",
+   "link": "https://www.radiologie-eins.de/koerperfettmessung-berlin/",
+   "displayedLink": "https://www.radiologie-eins.de › koerperfettmessung-be...",
+   "snippet": "In unserer Praxis in Berlin bieten wir Ihnen die Möglichkeit einer Körperfettmessung nach der DEXA-Methode sowie eine dazugehörige kompetente Beratung an.",
+   "position": 2
+  },
+  {
+   "title": "Diagnostik der Körperzusammensetzung: Zentrum für Muskel",
+   "link": "https://zmk.charite.de/leistungen/diagnostik_der_koerperzusammensetzung/",
+   "displayedLink": "https://zmk.charite.de › leistungen › diagnostik_der_ko...",
+   "snippet": "Mittels DXA lässt sich zusätzlich die Ganzkörperzusammensetzung bestimmen, d.h. es wird quantifiziert, wieviel Knochenmasse, Fettmasse und Muskelmasse im ...",
+   "position": 3
+  },
+  {
+   "title": "Körperanalyse und Knochendichtemessung in Berlin",
+   "link": "https://orthopaedie-in-berlin.com/koerperanalyse-knochendichtemessung-berlin/",
+   "displayedLink": "https://orthopaedie-in-berlin.com › koerperanalyse-kno...",
+   "snippet": "Körperanalyse & Knochendichtemessung in Berlin: InBody 580, DXA und moderne Diagnostik zur Früherkennung von Risiken und optimalen Therapieplanung.",
+   "position": 4
+  },
+  {
+   "title": "Bodycheck - Körperanalyse - Zentraleinrichtung Hochschulsport",
+   "link": "https://www.hochschulsport.fu-berlin.de/sportprogramm/UniFit/Bodyckeck---Koerperanalyse/index.html",
+   "displayedLink": "https://www.hochschulsport.fu-berlin.de › UniFit › Bod...",
+   "snippet": "Daher kann die Waage Auskunft über bspw. Muskelmasse, Körperwasseranteile, Körperfett und Knochenmasse geben. Weiterhin wird der BMI, der Grundumsatz, der ...",
+   "position": 5
+  },
+  {
+   "title": "Weiß jemand, wo ich in Berlin einen DEXA-Scan machen ...",
+   "link": "https://www.reddit.com/r/berlin/comments/1arbf6j/does_anyone_know_where_i_can_get_a_dexa_scan_to/?tl=de",
+   "displayedLink": "Ca. 10 Kommentare  ·  vor 2 Jahren",
+   "snippet": "DEXA ist ein Knochendichtemessungstest, \"Kochendichtemessung\". Sehr Standard. In Deutschland ist die Abkürzung DXA gebräuchlicher als DEXA ( ...",
+   "date": "vor 2 Jahren",
+   "position": 6
+  },
+  {
+   "title": "DXA Knochendichtemessung Berlin",
+   "link": "https://anthronuk.de/mvz/dxa-knochendichtemessung/",
+   "displayedLink": "https://anthronuk.de › mvz › dxa-knochendichtemessung",
+   "snippet": "Die DXA-Methode im MVZ AnthroNUK gilt als Goldstandard zur Messung der Knochendichte und zur Osteoporose-Früherkennung.",
+   "position": 7
+  },
+  {
+   "title": "Körperanalyse Berlin | Professionelle Messung bei Dr. Mose",
+   "link": "https://www.kardiopraxis-berlin.de/leistungen/koerperanalyse/",
+   "displayedLink": "https://www.kardiopraxis-berlin.de › Leistungen",
+   "snippet": "Die Körperanalyse mittels bioelektrischer Impedanzanalyse (BIA) liefert exakte Werte zu: Muskelmasse; Gesamtkörperfett & viszeralem Bauchfett; Wasseranteil im ...",
+   "position": 8
+  },
+  {
+   "title": "Körperfett messen lassen",
+   "link": "https://www.fairnatural.de/pages/koerperfett-messen-lassen",
+   "displayedLink": "https://www.fairnatural.de › koerperfett-messen-lassen",
+   "snippet": "DEXA steht für Dual Energy X-ray Absorptiometry (Dual-Röntgen-Absorptiometrie). Diese Methode ist die genaueste Methode zur Messung des Körperfettanteils. Durch ...",
+   "position": 9
+  }
+ ],
+ "credits": 1
+}

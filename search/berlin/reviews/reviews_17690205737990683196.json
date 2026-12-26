@@ -1,0 +1,652 @@
+{
+ "searchParameters": {
+  "cid": "17690205737990683196"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor einem Monat",
+   "isoDate": "2026-11-20T08:44:53.512Z",
+   "snippet": "Wie immer wenn ich mal wieder eingerenkt werden muss, bin ich bei Herrn Dr. Hoffmann! Eins, zwei, drei fix und ich kann wieder aufrecht stehen und gehen! Der Service ist immer freundlich und zuvorkommend! Wartezeiten trotz eines Termins gehören dazu und sollten nicht persönlich genommen werden!\nIch sage bewusst bis zum nächsten Mal, weil ich bestimmt mal wieder eingerenkt werden muss!\nDankeschön an das Team!",
+   "likes": 1,
+   "user": {
+    "name": "Georgi Stadie",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIup9lCRb5nmeEREYlYrEY8TzZeOyczxlBLAY1ttl4O3SxAXw=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/103931098333746756200/reviews?hl=de",
+    "reviews": 99,
+    "photos": 0
+   },
+   "response": {
+    "date": "vor einem Monat",
+    "snippet": "Das freut mich/uns, herzlichen Dank!"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25oeWVFSndXbkI0VEU5WWMzaEJkRk5uYmxkSVZuYxAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CAIQACodChtycF9oOnhyeEJwWnB4TE9Yc3hBdFNnbldIVnc%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25oeWVFSndXbkI0VEU5WWMzaEJkRk5uYmxkSVZuYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 10 Monaten",
+   "isoDate": "2026-02-16T12:27:36.074Z",
+   "snippet": "Ich bin vor ca. 3 Jahren, auf Empfehlung von unserem Bekannten, zu Herrn Peter gekommen. Unser Sohn hatte damals eine Fußverletzung nach einem Fußballspiel. Die gesamte Behandlung war sehr kompetent und das gesamte Team sehr freundlich.\nWir sind sehr zufrieden und empfehlen die Praxis weiter. Danke!",
+   "likes": 0,
+   "user": {
+    "name": "Kerstin Marunde",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJ69q8sQ4GlP6vFQNEvODE5n1F-iDE6_yfDq6F0FX_r1BkCHg=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/102278697274488438504/reviews?hl=de",
+    "reviews": 4,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s5d1V6VXdjamxwZGxsVWNuRkVORFI0Umpadk0xRRAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CAIQACodChtycF9oOk9wUzUwcjlpdllUcnFENDR4RjZvM1E%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2s5d1V6VXdjamxwZGxsVWNuRkVORFI0Umpadk0xRRAB"
+  },
+  {
+   "rating": 1,
+   "date": "vor 7 Monaten",
+   "isoDate": "2026-05-13T11:56:50.829Z",
+   "snippet": "Nach über zwei Stunden Wartezeit wurde die 86-jährige Patientin leider nicht aufgerufen. Eine bessere Koordination im Praxisablauf sowie eine aktivere Abstimmung durch das Praxispersonal mit dem Arzt wäre wünschenswert, insbesondere bei älteren und wartenden Patientinnen und Patienten.",
+   "likes": 1,
+   "user": {
+    "name": "Andrea Lange",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocK1sAF5j9pCnhUQX9MZ0uyaoQuJwP5kZJ2t8RT2C1zvdkKEOg=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/108174413871877987350/reviews?hl=de",
+    "reviews": 9,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xCQlYwNVFaWEZaV210c1ZFUk9Ua3RIV1d0eFFtYxAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CAIQACodChtycF9oOlBBV05QZXFZWmtsVEROTktHWWtxQmc%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCQlYwNVFaWEZaV210c1ZFUk9Ua3RIV1d0eFFtYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor einem Jahr",
+   "isoDate": "2025-11-28T16:23:38.237Z",
+   "snippet": "Wurde als Neukunde sofort angenommen. Ohne Termin in der Bestellzeit etwas über 1 Stunde nur gewartet. Der Arzt Dr. Hoffmann war sehr Professionell und nach ein paar Mal hin und her gedehnt und eine kleine Spritze war es gleich besser. Jetzt ca. 6 Stunden später kann ich mich wieder bewegen. Einfach Toll. Danke",
+   "likes": 1,
+   "user": {
+    "name": "Uwe Jachmann",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUztqjGEPAiBtF05nIH2sqC6Lpu7AShQHzu6VyBOUe9ESHLred4Fw=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/109372547569075506992/reviews?hl=de",
+    "reviews": 73,
+    "photos": 4
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21OSldYZDFNVGhXV0hST2VUbHNVSEEzVmxGUFltYxAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CAIQACodChtycF9oOmNJWXd1MThWWHROeTlsUHA3VlFPYmc%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21OSldYZDFNVGhXV0hST2VUbHNVSEEzVmxGUFltYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 11 Monaten",
+   "isoDate": "2026-01-22T16:24:01.754Z",
+   "snippet": "Seit rund 15 Jahren erhalte ich hier eine hervorragende Beratung und Betreuung.\nIch fühle mich dort immer sehr gut aufgehoben.\nEin großes Dankeschön an das gesamte Team der Arztpraxis Pirschheide.",
+   "likes": 1,
+   "user": {
+    "name": "Carsten Güttler",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVgfBJDE6CHG1A86ZiwKHjHUt3sw2Srqh229Hub8sBD4sbGy756Mg=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/117861938282000302434/reviews?hl=de",
+    "reviews": 129,
+    "photos": 1381
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xCWFUwaGljbWRhVVdZNE4yMVBlVE16ZEZaYU9WRRAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CAIQACodChtycF9oOlBXU0hicmdaUWY4N21PeTMzdFZaOVE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCWFUwaGljbWRhVVdZNE4yMVBlVE16ZEZaYU9WRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor einem Jahr",
+   "isoDate": "2025-04-01T05:14:17.944Z",
+   "snippet": "Ich kenne keine bessere Praxis. Herr Olaf Peter nimmt sich immer sehr viel Zeit. Bin mit meinem chronischen Rückenleiden seit 12 Jahren dort in Behandlung. Das ganze Team harmoniert sehr gut miteinander, so mein Eindruck.",
+   "likes": 3,
+   "user": {
+    "name": "Stefan Hirzel",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKgnJ9xtxKff5nJrcG0ynCPs14eBAjnTVP5VmGlM8Wb_uGDlw=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/108196857859191329467/reviews?hl=de",
+    "reviews": 14,
+    "photos": 1
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnTUNJNnVyT01nEAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgMCI6urOMg%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnTUNJNnVyT01nEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor einem Jahr",
+   "isoDate": "2025-01-31T10:03:50.515Z",
+   "snippet": "In heutigen Zeiten so eine tolle Praxis zu finden, ist selten. Alle Mitarbeiter sind sehr freundlich.\nIch war bei Dr. Peter - er ist extrem nett und kompetent. Und er nimmt sich Zeit.\nVielen Dank!",
+   "likes": 2,
+   "user": {
+    "name": "Tim Hermenau",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLYrQ_Dc2Id1VmVCnSHJTCPWd54Oc3iBAK_8Cw90ZmYUwiLXg=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/102977576884973935488/reviews?hl=de",
+    "reviews": 39,
+    "photos": 30
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnTUNBeHRxQTNBRRAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgMCAxtqA3AE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnTUNBeHRxQTNBRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-12-07T08:34:12.557Z",
+   "snippet": "Ich liebe diese Praxis! So einfühlsame Ärzte, super sympathische Schwestern und wenn man akut Schmerzen hat kommt man direkt an den Tropf 🍷\nBesser geht es kaum! Aufzug ist vorhanden und Parkplätze gibt es mehr als ausreichend fast direkt vor der Türe.\nDr Peter ist absolut fantastisch und so sanft beim einrenken.\nBin wirklich begeistert von dieser Praxis nach so vielen Jahren.\nKann es wirklich nur wärmstens empfehlen.\nDieses Team hat mir über die Jahre dermaßen viele Schmerzen genommen sowie erspart.\nDanke dafür ☃️",
+   "likes": 1,
+   "user": {
+    "name": "Sandra Bender",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWls3V_bL8dRZWjsum0F8GDRKcUJqQVhJavJdPivDa3jofPxHY=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/117126722674509289061/reviews?hl=de",
+    "reviews": 66,
+    "photos": 42
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNWN3QyVFR3EAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgICV7t2TTw%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNWN3QyVFR3EAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Jahren",
+   "isoDate": "2022-03-22T15:21:44.010Z",
+   "snippet": "Ich war heute auf Empfehlung meines besten Freundes und selbst Patient von Dr Peter, in dieser Praxis.\nIch kann nur sagen, super liebe hilfsbereite und sehr freundliche Damen vorne am Empfang 👍\nDann kam ich zu Dr.Peters der ebenfalls sehr freundlich ist. Er nimmt sich Zeit, erklärt\nund untersucht was man ja wirklich kaum noch findet. Ich bin sehr begeistert und fühle mich endlich mal mit meinem Problem angenommen.\nWeiter so und absolut empfehlenswert\n!",
+   "likes": 4,
+   "user": {
+    "name": "Ich bins",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLZiX0mTfTSB6ozLYE0-MoXv4SO6-LWSiMnZxhMYZFkysxG-g=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/103089198119254568588/reviews?hl=de",
+    "reviews": 8,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURXeHFyNklREAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgIDWxqr6IQ%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSURXeHFyNklREAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 2 Jahren",
+   "isoDate": "2024-08-26T21:29:19.011Z",
+   "snippet": "Meine Lieblingspraxis. Das gesamte Team freundlich und zugewandt. Habe über die Jahre immer wieder Hilfe bei meinen gesundheitlichen Problemen inclusive hilfreicher Tipps erhalten. Mein Dank geht gleichermaßen an Herrn Hoffmann und Herrn Peter für ihre „goldenen“ Hände. Vielen Dank für die stets kompetente Hilfe! Bleiben Sie gesund!",
+   "likes": 1,
+   "user": {
+    "name": "Kerstin Müller",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVKUSacFgzu8K5_eaNFoez0uIagr-hfFnKYdzG56ARyntIoLWfJAQ=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/104976429030151983412/reviews?hl=de",
+    "reviews": 70,
+    "photos": 23
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUQ3dGFQN2V3EAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgID7taP7ew%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUQ3dGFQN2V3EAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 11 Monaten",
+   "isoDate": "2025-12-29T12:53:13.165Z",
+   "snippet": "Frau Krebs vielen lieben Dank für die schnelle Bearbeitung meine Anliegen.\nSehr nette Damen an der Rezeption und vielen Dank für die Unterstützung.\nSehr schnell, praktisch, freundlich, empfehlenswert!!",
+   "likes": 0,
+   "user": {
+    "name": "Mykyta Melnyk",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLo4qIVz9JQnowa1ijjVhJ-jQ7WOz8dyFio4vcR7L7XX_rrQf1s=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/105932980310374903357/reviews?hl=de",
+    "reviews": 34,
+    "photos": 5
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21oU1MzSjJjV2gzVDNoUFFtbHJVR3d6YTE4NVlXYxAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CAIQACodChtycF9oOmhSS3J2cWh3T3hPQmlrUGwza185YWc%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21oU1MzSjJjV2gzVDNoUFFtbHJVR3d6YTE4NVlXYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor einem Jahr",
+   "isoDate": "2025-02-02T05:49:38.592Z",
+   "snippet": "Absolut herausragende Praxis in der heutigen Zeit nur sehr schwer zu finden. Bin bislang innerhalb von circa 2 Jahren 2 mal zur Behandlung dort gewesen und beide male verließ ich die Praxis um Wochen, wenn nicht Jahren, verjüngt. Hier werden Ursachen angegangen und nicht Symptome.",
+   "likes": 1,
+   "user": {
+    "name": "Sandro Istegal",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocL7b1qAtk6yaeNIouND_tKbZiVFZLNRc64XiWnkSwgVtvG7Tw=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/104518630721641694043/reviews?hl=de",
+    "reviews": 18,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnTUNBNmVlcnNRRRAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgMCA6eersQE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnTUNBNmVlcnNRRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Jahren",
+   "isoDate": "2021-12-28T20:03:50.440Z",
+   "snippet": "Ohne Zweifel: Einer der - fachlich wie menschlich zusammengenommen - besten Hausärzte, die ich als waschechter Hamburger bundesweit kennengelernt habe. Toller Arzt, stets offen, ehrlich, geradeaus und erfrischend unkompliziert sowie, wenn's denn auch noch passt, durchaus unterhaltsam, der sich für seine Patienten stets viel Zeit nimmt. Dazu ein stets freundliches und hilfsbereites Praxisteam. Einziges Manko: Selbst für Hausarztpatienten gibt es kaum Termine, verbunden mit auch für diese oft stundenlangen Wartezeiten in den Akutsprechstunden.",
+   "likes": 5,
+   "user": {
+    "name": "Soenke Braun",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocL4Wjl8HlzAdRM6PQYpYx51QBKmXNUIZ8cbRAP0ZwbPGEqhKw=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/108836457825150524667/reviews?hl=de",
+    "reviews": 5,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNtenVINGpnRRAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgICmzuH4jgE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUNtenVINGpnRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 8 Jahren",
+   "isoDate": "2018-01-09T15:09:09.556Z",
+   "snippet": "Ich war an einem Montagmorgen da. Pünktlich zur Eröffnung der Praxis war es schon sehr voll. Das ist für mich grundsätzlich ein positives Zeichen. Man geht eigentlich nur zu den Ärzten seines Vertrauens.\nIch bin dann aber doch recht zügig drangekommen und hatte ein freundliches und kompetentes Gespräch mit Herrn Hoffmann. Es konnte sofort ein großes Blutbild realisiert werden ohne zweiten Termin. Wird für mich wohl mein zukünftiger Hausarzt werden.",
+   "likes": 5,
+   "user": {
+    "name": "Solvkroben Movies",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVw540riSKMYwlqtSw8wDCRv9YMitRn6LvH_laxim4pJE6imxyR=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/114350451679493096624/reviews?hl=de",
+    "reviews": 140,
+    "photos": 250
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURBbUwzYlJnEAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgIDAmL3bRg%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSURBbUwzYlJnEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 2 Jahren",
+   "isoDate": "2024-01-16T10:31:28.291Z",
+   "snippet": "Dr. Olaf Peter. Der Chiropraktiker mit den göttlichen Händen. Einfühlsam, super nett, sehr freundlich und ein absoluter Fachmann aus medizinischer Sicht. Ganz selten wurden meine Frau und ich so kompetent behandelt. Heilung und Besserung der bestehenden Beschwerden sind vorprogrammiert. Wir fühlen uns hier absolut gut aufgehoben und schenken diesem Arzt unser vollstes Vertrauen.\nAuch ganz lieben Dank an das sehr freundliche Team am Empfangstresen, vor allem an Steffi.\nVielen lieben Dank für alles.\nManuela Kluck und Fred Böttcher.👍❤️",
+   "likes": 1,
+   "user": {
+    "name": "Fred Böttcher",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjX62skxxmRP8x6nlZv7hUMHfeD-yFUjC333OpPlidYGNrurCXml=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/115335692629401089087/reviews?hl=de",
+    "reviews": 218,
+    "photos": 723
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNOcVkzRVFREAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgICNqY3EQQ%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNOcVkzRVFREAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-01-11T16:16:53.606Z",
+   "snippet": "Ich war heute bei Herrn Dr. Olaf Peter. Ich hatte keinen Termin bekommen und habe die Akutsprechstunde besucht. Trotz einem Treppenhaus voll mit Patienten ging das Ganze recht organisiert und zügig voran. Nach nur 1 Stunde war ich im Behandlungszimmer: Dr. Peter hat sich sehr viel Zeit genommen und ich wurde trotz unangenehmer Diagnose absolut bestens behandelt. Ich bin fast schmerzfrei aus der Praxis gegangen und bin super zufrieden. Was für ein toller, empathischer, junger und hübscher Arzt. Da fahre ich jederzeit gerne von Berlin nach Potsdam! Vielen Dank!",
+   "likes": 2,
+   "user": {
+    "name": "Christian F.",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjX8F8Eo7VABWU5Yc5vsOKIG9S2TpCfV5h9L5a42t3qSfochsBs=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/117865671399430278867/reviews?hl=de",
+    "reviews": 113,
+    "photos": 56
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURCaEtYNDl3RRAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgIDBhKX49wE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURCaEtYNDl3RRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 2 Jahren",
+   "isoDate": "2024-02-26T09:44:08.453Z",
+   "snippet": "Eine super Praxis die man nur empfehlen kann und auch gerne paar Kilometer weiter fährt.\nDie Schwester sind alle super nett und einfühlsam. Auch Herr Peter und Frau Krebs sind super nett und erklären was sie tun und helfen jede Blockade zu lösen. Ich war schon 3 mal als Schmerzpatientin in der Praxis und wurde nicht unseriös behandelt wie es in Praxen wie Zossen üblich ist.\nEs werden auch Übungen übermittelt due man zu Hause selber ohne Probleme durchführen kann.\nIch würde auch gern mehr Sterne geben aks 5 weil es diese Praxis echt verdient hat.",
+   "likes": 1,
+   "user": {
+    "name": "Nicole Görler",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIs3v_5En-ltvYXpL734h53u4B-_LiTDfUhxSN5gbXW3APZ9A=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/111010786569141724607/reviews?hl=de",
+    "reviews": 2,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURkN2JuejJ3RRAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgIDd7bnz2wE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURkN2JuejJ3RRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Jahren",
+   "isoDate": "2022-09-14T07:32:01.683Z",
+   "snippet": "Vom Empfang bis zur Behandlung alles top.\nDie Dame am Empfang war sehr nett und hörte einem zu.\nDie Ärztin die mich behandelte erklärte alles ausführlich, war sehr freundlich und aufgeschlossen. Ich fühlte mich sehr gut beraten und diagnostiziert.\nKann ich nur weiterempfehlen.",
+   "likes": 1,
+   "user": {
+    "name": "Pascal Witt",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocICvj5uUJeZnlZb2a5RcqJS1CosMxktRvky8_wAlcmqP5pojQ=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/103332125325809342664/reviews?hl=de",
+    "reviews": 1,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNlenNuT0pREAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgICezsnOJQ%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNlenNuT0pREAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Jahren",
+   "isoDate": "2022-06-04T09:45:13.831Z",
+   "snippet": "Ich bin seit 2010 in den Händen des Herrn Peter. Seitdem er nun der Praxis angehört, kann ich endlich auch Freunde und Bekannte weiterleiten. Grundsätzlich lässt sich sagen: Für alle Dinge die sich behandeln lassen bekommt man hier eine neutrale, umfassende und hilfreiche Diagnose, da ergebnisoffen über den Tellerrand hinaus untersucht wird.",
+   "likes": 3,
+   "user": {
+    "name": "Henning Bommel",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUVDSy01KVtMCNr6MmVx-RLh6aTijt02VZy5Kfet369083fZAZF=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/110974751659919559926/reviews?hl=de",
+    "reviews": 35,
+    "photos": 23
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNPbkxfM1BBEAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgICOnL_3PA%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNPbkxfM1BBEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 7 Jahren",
+   "isoDate": "2019-05-20T07:41:54.793Z",
+   "snippet": "Es war eine tolle und kompetente Behandlung meines Rückens. Man wartet lange bei Akutsprechstunden, aber das ist es wert.\n\nLanges warten zeugt ja auch, wie andere schon beschrieben haben, von Qualität und Zufriedenheit der anderen Patienten.\n\nEinziger Wunsch, schnellere Termine und kürzere Wartezeiten 😉",
+   "likes": 3,
+   "user": {
+    "name": "Potsdam Westler",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocK4Pck3aflwsOfUW3gyaeh68JeU20fXWchmQ6wyim0hW3zWRg=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/115776373014065826187/reviews?hl=de",
+    "reviews": 85,
+    "photos": 84
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURZZzZldnN3RRAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgIDYg6evswE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURZZzZldnN3RRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-02-16T18:08:37.864Z",
+   "snippet": "Musste am Vortag mit Krankenwagen ins Bergmann Klinikum, wo man mir nur eine Schmerzmitteltherapie geben wollte. Nicht einmal ein MRT hat man für Notwendig gehalten. Ich konnte mich vor Schmerzen kaum bewegen und dies hat man gelöst indem man mich mit Schmerzmitteln abgeschossen hat. Die Einsicht war sogar so groß, dass man mir aufgrund der Stärke und meiner Bewegungseinschränkung Opiate gegeben hat. Am heutigen Tag bin ich dann unter Schmerzmitteln in die Praxis in der Pirschheide. Hier konnte man die Blockade innerhalb von 15 Minuten lösen und für die Entspannung der Muskeln gab es noch eine Spritze. Ich bin fast auf allen Vieren in die Praxis gekrochen und aufrecht gehend wieder raus. Eine anschließende 4 Stunden Autofahrt war kein Problem und nun kann ich mich schon fast wieder normal bewegen. Ich kann die Praxis uneingeschränkt empfehlen.",
+   "likes": 3,
+   "user": {
+    "name": "A K",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXLmiWVRYQsmCx4z3yfz93DzbSeEtm-noumMM2lw_H5GPCbfkoN=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/102004048807677225099/reviews?hl=de",
+    "reviews": 7,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNobWR6YWh3RRAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgIChmdzahwE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUNobWR6YWh3RRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-01-01T16:50:40.306Z",
+   "snippet": "Sehr gute Behandlung von Dr. Peter. Die Schwestern am Empfang sind alle sehr freundlich und hilfsbereit. Dafür möchte ich einfach mal Danke sagen.",
+   "likes": 1,
+   "user": {
+    "name": "Endless Summer",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIg-bzhzCHV0BVmiKbPjJJVTkNx-WLe4iSUbYiNnxoUuyXPEA=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/103243709227460371933/reviews?hl=de",
+    "reviews": 5,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNCcmZtdkd3EAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgICBrfmvGw%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNCcmZtdkd3EAE"
+  },
+  {
+   "rating": 1,
+   "date": "vor 9 Jahren",
+   "isoDate": "2017-04-05T09:53:55.648Z",
+   "snippet": "Mit starken Rückenschmerzen 2 Stunden im Wartezimmer gesessen, während jeder der nach mit kam, vor mir aufgerufen wurde (Privatpatienten???). Bin dann unverrichteter Dinge gegangen, da ich es vor Schmerzen nicht mehr ausgehalten habe.",
+   "likes": 2,
+   "user": {
+    "name": "Cora",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKgIusZw4Acn_Pv_ynEYG7RaGHRYhpLUfZLo8ceMwK0WAFHrQ=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/110812873074968489913/reviews?hl=de",
+    "reviews": 9,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNBaDZDNGlnRRAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgICAh6C4igE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUNBaDZDNGlnRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-12-11T11:43:48.169Z",
+   "snippet": "Ein super tolles Team! Eine tolle Atmosphäre und liebe Ärzte! So etwas gibt es leider nicht mehr, außer eben in Potsdam 🤗Danke für alles Alexandra",
+   "likes": 0,
+   "user": {
+    "name": "Alexandra",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVXvg2dKaBcDjo02DOUbcJmEKGpQVW_YwzK4vCzOARIATeW6uo=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/114693700220165918857/reviews?hl=de",
+    "reviews": 31,
+    "photos": 42
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURWekpfcjZRRRAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgIDVzJ_r6QE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURWekpfcjZRRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-11-03T05:44:19.428Z",
+   "snippet": "Frau Krebs ist die Beste :-) !\nNein, es sind alle sehr kompetent und nehmen sich Zeit. Das gesamte Team ist immer freundlich.\nIch empfehle immer wieder gern weiter!",
+   "likes": 2,
+   "user": {
+    "name": "Cindy Haehnel",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKXl34J77a3eG9KuWJsq6g47QVDqLJ6KCRwg9aT892dfLcMFw=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/102979704240178558157/reviews?hl=de",
+    "reviews": 13,
+    "photos": 1
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNGdTZ2bFBBEAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgICFu6vlPA%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNGdTZ2bFBBEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-03-24T23:00:00.459Z",
+   "snippet": "Wir fühlen uns sehr gut aufgehoben in dieser Gemeinschaftspraxis👍💯 Die Schwester, sehr freundlich und hilfsbereit... Die Ärzte lassen dich ohne gestellte Diagnose nicht gehen oder überweisen auch gleich weiter.. Weiter so 5*",
+   "likes": 0,
+   "user": {
+    "name": "Icke Wa",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKQzbPO4G4lk7d96E9UBKe9SRHR9RWE044ZJLOtyM9FTGspFuQ=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/112801836920070796957/reviews?hl=de",
+    "reviews": 41,
+    "photos": 32
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNSLU9qM2FnEAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgICR-Oj3ag%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNSLU9qM2FnEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 2 Wochen",
+   "isoDate": "2026-12-07T06:40:50.705Z",
+   "snippet": "Freundliches Personal\nSuper Arztpraxis",
+   "likes": 0,
+   "user": {
+    "name": "Karsten Geisler",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVtGHjyy-8FEBHhSVh5pM1ApCgY0QPE-D6NTC3D3n925kUGrME=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/101530765314217709704/reviews?hl=de",
+    "reviews": 7,
+    "photos": 1
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2paZlJUSlJZMlZLTVRKclFuSjFSa3BpUkU1R1pWRRAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CAIQACodChtycF9oOjZfRTJRY2VKMTJrQnJ1RkpiRE5GZVE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2paZlJUSlJZMlZLTVRKclFuSjFSa3BpUkU1R1pWRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Jahren",
+   "isoDate": "2022-06-20T07:18:09.452Z",
+   "snippet": "Ich habe lange nach einem Arzt gesucht, der die Ursache und nicht die Symptome behandelt. Doktor Hoffmann und Frau Doktor Krebs sind zweifelsohne die besten Ärzte bei denen ich je war. Ich würde nie wieder woanders hingehen.",
+   "likes": 0,
+   "user": {
+    "name": "Lena ackermann",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocI6Oy1h_wFkpgek_ZAVMwI62ON7Ms-9yCzWKWyb_Uy2xPMdxg=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/101444734304025129052/reviews?hl=de",
+    "reviews": 7,
+    "photos": 2
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNPcV9mV3d3RRAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgICOq_fWwwE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUNPcV9mV3d3RRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-06-21T09:57:56.319Z",
+   "snippet": "Freundliches Personal. Dr. Petersnimmt sich Zeit für den Patienten und erklärt behandelt ausführlich.\nKann man einfach nur weiterempfehlen!!!!",
+   "likes": 0,
+   "user": {
+    "name": "Keine Ahnung",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKqP-QY7z3lh9mo0V5TcO7Om140vwShUA07cmhIW4Sjl7Ey-Q=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/106015476021753754842/reviews?hl=de",
+    "reviews": 12,
+    "photos": 25
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNKNVBMU2N3EAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgICJ5PLScw%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNKNVBMU2N3EAE"
+  },
+  {
+   "rating": 4,
+   "date": "vor einem Jahr",
+   "isoDate": "2025-01-04T09:10:06.178Z",
+   "snippet": "Sehr kompetente und freundliche Ärzte, die sich aufmerksamer dem einzelnen Patienten zuwenden als man es gewöhnt ist.",
+   "likes": 0,
+   "user": {
+    "name": "Peter Sch",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJKMgEytYCErnju9DU8UMPveEO9GGv5NenWkbtxw3GCMAdFQw=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/100065841627618839638/reviews?hl=de",
+    "reviews": 72,
+    "photos": 59
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURmak5DQzF3RRAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgIDfjNCC1wE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURmak5DQzF3RRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 9 Jahren",
+   "isoDate": "2017-09-12T10:47:53.023Z",
+   "snippet": "Super Arzt konnte mir bis jetzt immer schnell weiterhelfen.Auch meine Tochter geht nur noch zu Herrn Hoffmann.Es ist zwar eine lange Wartezeit, aber man kommt der Reihenfolge nach dran.",
+   "likes": 0,
+   "user": {
+    "name": "Sybille",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLEO96T1BCBGt1mbHw9rcik_zGubcHH4m7nT8FRA2vl7MSnaQ=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/113509343690865022187/reviews?hl=de",
+    "reviews": 5,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNBM2JqaGZBEAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgICA3bjhfA%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNBM2JqaGZBEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 2 Jahren",
+   "isoDate": "2024-06-09T07:19:35.699Z",
+   "snippet": "Enorme Fachkompetenz, tolles Team und gute Erreichbarkeit. Behandelt jung und alt und Spitzensportler, dadurch auch immer up to date.",
+   "likes": 0,
+   "user": {
+    "name": "Rolf Quasdorf",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUNyEPwCIeRORa_ewGfkYDqTeHrJLtHSE-PWxb936MRHGUDz2ujFQ=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/107713149464832956905/reviews?hl=de",
+    "reviews": 132,
+    "photos": 95
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUR6cXMzUE5nEAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgIDzqs3PNg%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUR6cXMzUE5nEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-07-04T15:59:53.511Z",
+   "snippet": "Sehr sehr freundlich Schwestern Herr Hoffmann (behandelnder Arzt) sehr sehr kompetent die ganze Praxis einfach nur zum empfehlen 🙏🏻🙏🏻🙏🏻",
+   "likes": 0,
+   "user": {
+    "name": "Kay Friede",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjW_10_E_CkNechszekwWMEaSxZJJ1Dn-Ja9Mlz5Z5H_076gW8q1Sw=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/116973662878195098363/reviews?hl=de",
+    "reviews": 64,
+    "photos": 559
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNKcy1lZjZnRRAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgICJs-ef6gE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUNKcy1lZjZnRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Jahren",
+   "isoDate": "2022-10-10T08:13:08.106Z",
+   "snippet": "Wurde ausgiebig von Herrs Peter untersucht und beraten. Vielen Dank für die tolle Behandlung. Sehr empfehlenswert.",
+   "likes": 0,
+   "user": {
+    "name": "Nadine Lenz",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUcXLuns9l9Z7Cd3RYiEpyw_wxceJzwVJF_C1t-RKp5UmXneJc=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/105717702008721847769/reviews?hl=de",
+    "reviews": 130,
+    "photos": 102
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURlanFDbkVnEAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgIDejqCnEg%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSURlanFDbkVnEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-11-29T08:50:07.390Z",
+   "snippet": "Alles gut 👍 ,tolle Besetzung vor Ort. Freundliche und kompetente Ärzte,Ärztin und Schwestern bzw. Mitarbeiter...... ... Dankeschön",
+   "likes": 0,
+   "user": {
+    "name": "Norbert Wilczek",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocK7SQfQhakzeVJ2Mk9NBuSp3LtaWCTyWtDdk6oAiAWxWL345A=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/117816890766078050126/reviews?hl=de",
+    "reviews": 169,
+    "photos": 17
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNsdjVXMERnEAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgIClv5W0Dg%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNsdjVXMERnEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Jahren",
+   "isoDate": "2022-03-31T17:43:04.447Z",
+   "snippet": "Top Arzt und sehr nettes Praxisteam!\nImmer wieder gern,\n\nGruß vom Monte Pressore ;)",
+   "likes": 0,
+   "user": {
+    "name": "Eike H",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKXGibAukWc2TcbbRuMds3Kk5uESjM0os_aKYZNIgEciBb8ag=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/109378108009283785745/reviews?hl=de",
+    "reviews": 23,
+    "photos": 3
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURXcllTbkZ3EAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgIDWrYSnFw%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSURXcllTbkZ3EAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-07-11T06:23:12.328Z",
+   "snippet": "Sehr freundlich.\nTop Aufklärung von Anfang bis Ende.\nBehandlung einfach super.",
+   "likes": 0,
+   "user": {
+    "name": "Marcel Petri",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJdOBkWtWB4AQGK_k2bc1Cv-E0E2FqAGRwn-ZMC_3YQbrbD_A=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/104445432078747191396/reviews?hl=de",
+    "reviews": 15,
+    "photos": 3
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURKcE15Z1VBEAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgIDJpMygUA%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSURKcE15Z1VBEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Jahren",
+   "isoDate": "2022-12-15T15:41:04.010Z",
+   "snippet": "Frau Krebs war super nett ,an der Rezeption die Mädels waren auch total Freundlich!!",
+   "likes": 0,
+   "user": {
+    "name": "Franzi S",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUlWAcEICW0iwg8rni3gIF4ceKqqD_9avfvd5_5ep1ma92568CaDQ=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/104574076420634776724/reviews?hl=de",
+    "reviews": 69,
+    "photos": 223
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNCaVA3bXJRRRAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgICBiP7mrQE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUNCaVA3bXJRRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 5 Jahren",
+   "isoDate": "2021-08-30T20:47:41.583Z",
+   "snippet": "Besser geht nicht . Ein Man(n) der realistisch ist und ehrlich .\nSuper Doc und empfehlenswert. Immer .",
+   "likes": 0,
+   "user": {
+    "name": "Anke Szillat",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKiyWjJ5GsLRuK4p5tquN-_IIdHvyz852GdkMG_sllkupA92Q=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/118187668992625070426/reviews?hl=de",
+    "reviews": 20,
+    "photos": 2
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUM2eE1hQTFnRRAB!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgIC6xMaA1gE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUM2eE1hQTFnRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Jahren",
+   "isoDate": "2022-07-21T18:59:14.873Z",
+   "snippet": "Ich bin schon viele Jahre bei Herrn Hoffmann bin absolut zufrieden.Danke",
+   "likes": 0,
+   "user": {
+    "name": "Olaf Kornemann",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJHxNH_J-Pknzqr7eFRk2liH7N4oHTkeO9bSJsI8Wc0KJZbUA=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/115718257093414394242/reviews?hl=de",
+    "reviews": 10,
+    "photos": 7
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUN1bEl2Vk1nEAE!2m1!1s0x0:0xf5803c645882fa3c!3m1!1s2@1:CIHM0ogKEICAgICulIvVMg%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUN1bEl2Vk1nEAE"
+  }
+ ],
+ "credits": 2
+}

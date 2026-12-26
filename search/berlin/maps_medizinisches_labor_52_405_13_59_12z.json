@@ -1,0 +1,254 @@
+{
+ "searchParameters": {
+  "q": "Medizinisches Labor",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.405,13.59,12z",
+  "engine": "google"
+ },
+ "ll": "@52.4047531,13.5899972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "SYNLAB MVZ Berlin",
+   "address": "Reichartstraße 2/Aufgang H, 10829 Berlin, Deutschland",
+   "latitude": 52.4721341,
+   "longitude": 13.365692099999999,
+   "rating": 3.5,
+   "ratingCount": 15,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.synlab.de/lab/berlin",
+   "phoneNumber": "+49 30 4611230",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:30",
+    "Dienstag": "08:00–17:30",
+    "Mittwoch": "08:00–17:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj8_1sHQcF7AX9JJhZVIDevuw_wiIHhw_2egdLiRGBqaJpd4qVbN_BN-3zaZg5ndazrtJ49aVTJsnK48HiXkycjfeGkwQl3j4oHj1xulSIdJwtXOvXUqBQASNYZmmvceXJeC197",
+   "cid": "5669506247336743723",
+   "fid": "0x47a84e959b6d3f19:0x4eae21e4c45d532b",
+   "placeId": "ChIJGT9tm5VOqEcRK1NdxOQhrk4"
+  },
+  {
+   "position": 2,
+   "title": "vivatura Blutabnahme und Bluttests Berlin",
+   "address": "Reichartstraße 2/Aufgang H, 10829 Berlin, Deutschland",
+   "latitude": 52.4721341,
+   "longitude": 13.365692099999999,
+   "rating": 1,
+   "ratingCount": 1,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.vivatura.care/bluttest/berlin",
+   "phoneNumber": "+49 521 73069944",
+   "openingHours": {
+    "Donnerstag": "08:00–17:30",
+    "Freitag": "08:00–17:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:30",
+    "Dienstag": "08:00–17:30",
+    "Mittwoch": "08:00–17:30"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=KpLXM5JxSL_KXuvkwkFXbA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=276.07388&pitch=0&thumbfov=100",
+   "cid": "10847459317876847569",
+   "fid": "0x47a85117b3c9b0e3:0x9689eac6fd8cf3d1",
+   "placeId": "ChIJ47DJsxdRqEcR0fOM_cbqiZY"
+  },
+  {
+   "position": 3,
+   "title": "my-lab International",
+   "address": "Rudower Ch 29, 12489 Berlin-Bezirk Treptow-Köpenick, Deutschland",
+   "latitude": 52.4289424,
+   "longitude": 13.5285279,
+   "rating": 4.6,
+   "ratingCount": 11,
+   "type": "Labor",
+   "types": [
+    "Labor",
+    "Biochemisches Labor",
+    "Chemielabor",
+    "Berater für Lebensmittel und Getränke"
+   ],
+   "website": "https://my-lab.com/",
+   "phoneNumber": "+49 30 233215800",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhhuUoEEtU9l1j3_xOAGGru0FA2fUYDWB9VE9riWes02EEkdAur2qS5wAqGSB6Gzgeoh_XeRrzTUCg-bbiPcFftidw7ALQBzkUAERVkq86Ot3P8nZdNG_u5JFJLyjrOlD6l0ig",
+   "cid": "100900878347679309",
+   "fid": "0x47a8463af1c6f609:0x16678d07370364d",
+   "placeId": "ChIJCfbG8TpGqEcRTTZwc9B4ZgE"
+  },
+  {
+   "position": 4,
+   "title": "MVZ Laborverbund GmbH Zweigpraxis Rüdersdorf",
+   "address": "Seebad 82-83, 15562 Rüdersdorf bei Berlin, Deutschland",
+   "latitude": 52.4537658,
+   "longitude": 13.771854,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://ladr.de/fachlabore/ruedersdorf/kontakt",
+   "phoneNumber": "+49 3302 2060100",
+   "cid": "10756422105059119153",
+   "fid": "0x47a831b36a3e7eb1:0x95467cea22355031",
+   "placeId": "ChIJsX4-arMxqEcRMVA1Iup8RpU"
+  },
+  {
+   "position": 5,
+   "title": "Torino Style GmbH",
+   "address": "Karl-Marx-Straße 169, 12043 Berlin, Deutschland",
+   "latitude": 52.474950899999996,
+   "longitude": 13.4402464,
+   "rating": 4.8,
+   "ratingCount": 78,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Diagnose-Center",
+    "Labor"
+   ],
+   "website": "http://torinostylegmbh.de/",
+   "phoneNumber": "+49 176 84182789",
+   "openingHours": {
+    "Donnerstag": "10:00–20:00",
+    "Freitag": "10:00–20:00",
+    "Samstag": "10:00–20:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "10:00–20:00",
+    "Dienstag": "10:00–20:00",
+    "Mittwoch": "10:00–20:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjb7jJsFjKwtJ7wtu4O6wbh5q_MyEbLF__DyfGSrc1IFUYg6B-1SzULomoqUrHEGEEephl9e0VixuwZKj1C8kiofdoD_3kTDFXUWQz4wNjaoNcPO1AFpdSDcyYljIx2zWCHXY8",
+   "cid": "8284603640685103009",
+   "fid": "0x47a84fa1c1c6aa33:0x72f8d31e13f187a1",
+   "placeId": "ChIJM6rGwaFPqEcRoYfxEx7T-HI"
+  },
+  {
+   "position": 6,
+   "title": "CoronaFreepass Berlin CTB Adlershof",
+   "address": "Franz-Ehrlich-Straße 9, 12489 Berlin, Deutschland",
+   "latitude": 52.4340136,
+   "longitude": 13.5410405,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.coronafreepass.de/",
+   "phoneNumber": "+49 40 23830500",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "08:00–10:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "isUnclaimedListing": true,
+   "cid": "17053280306734522108",
+   "fid": "0x47a847d55a36a021:0xeca96c163a135efc",
+   "placeId": "ChIJIaA2WtVHqEcR_F4TOhZsqew"
+  },
+  {
+   "position": 7,
+   "title": "Hygiene-Institut für Innenraum- und Werkstoffanalytik INRA GmbH",
+   "address": "Köpenicker Str. 325, 12555 Berlin-Bezirk Treptow-Köpenick, Deutschland",
+   "latitude": 52.469606399999996,
+   "longitude": 13.5603848,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+49 30 4545998",
+   "isUnclaimedListing": true,
+   "cid": "18209093268405893929",
+   "fid": "0x47a848f70d82b70d:0xfcb3b1da094a3b29",
+   "placeId": "ChIJDbeCDfdIqEcRKTtKCdqxs_w"
+  },
+  {
+   "position": 8,
+   "title": "Abnahmestelle für medizinische Tests AT GmbH",
+   "address": "Alt-Tempelhof 43, 12103 Berlin-Bezirk Tempelhof-Schöneberg, Deutschland",
+   "latitude": 52.465375599999994,
+   "longitude": 13.381489199999999,
+   "rating": 1,
+   "ratingCount": 1,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.abstinenz-at.de/",
+   "phoneNumber": "+49 172 7681959",
+   "openingHours": {
+    "Donnerstag": "10:00–15:30",
+    "Freitag": "10:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "10:00–15:30",
+    "Dienstag": "10:00–15:30",
+    "Mittwoch": "10:00–15:30"
+   },
+   "bookingLinks": [
+    "https://reserve.belbo.com/abstinenz-at/termin/6102?rwg_token=ALcMQYYkcywdMNfblxhiJuPog1F9ZRrCGuzfFonN7LXv1l-zXhJet0dhNsuWbRGXALa0pOpblg9KSqZeBSRGBFRKoUSFWuxtrQ%3D%3D"
+   ],
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=dJKBKkhpKqaKbqD7q9-Xkw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=192.09904&pitch=0&thumbfov=100",
+   "cid": "14378028781904598375",
+   "fid": "0x47a8512158106267:0xc78904ffc3c41567",
+   "placeId": "ChIJZ2IQWCFRqEcRZxXEw_8Eicc"
+  },
+  {
+   "position": 9,
+   "title": "Gene Analysis Service GmbH",
+   "address": "Motzener Str. 49, 12277 Berlin-Bezirk Tempelhof-Schöneberg, Deutschland",
+   "latitude": 52.397572999999994,
+   "longitude": 13.3822341,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+49 30 84707430",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Vqs5Cg2x43b4QNkSWIyjew&cb_client=search.gws-prod.grass&w=80&h=92&yaw=107.70045&pitch=0&thumbfov=100",
+   "cid": "1676920819618782236",
+   "fid": "0x47a844ebbed6d765:0x17459e99c9d59c1c",
+   "placeId": "ChIJZdfWvutEqEcRHJzVyZmeRRc"
+  },
+  {
+   "position": 10,
+   "title": "K-Medical",
+   "address": "Lichtenrader Damm 35, 12305 Berlin-Bezirk Tempelhof-Schöneberg, Deutschland",
+   "latitude": 52.4110884,
+   "longitude": 13.403699,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhWzp7DGp_XKtFnkg0qfqFXXLeEXLmbgbNVO9lzGM4PvgB7E8NDGDx624RuZ0WaUpwH3pw7OWhsp-iz3A4PVondT3SuzA5abDcgwRhWRvdUl4OpWNTcZFsTaAyc2uPeMT-45tPP",
+   "cid": "13287182400941118417",
+   "fid": "0x47a845587c42a357:0xb8658dfec1ead3d1",
+   "placeId": "ChIJV6NCfFhFqEcR0dPqwf6NZbg"
+  }
+ ],
+ "credits": 3
+}

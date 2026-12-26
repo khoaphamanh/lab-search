@@ -1,0 +1,9 @@
+{
+ "site": "zuechtungskunde.de",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://www.zuechtungskunde.de/archiv/article-5587101-211232/koerperzusammensetzung-und-ebergeruch-bei-intakten-ebern-immunologisch-und-chirurgisch-kastrierten-schweinen-.html: HTTP Error 403: Forbidden",
+  "https://www.zuechtungskunde.de/: HTTP Error 403: Forbidden"
+ ]
+}

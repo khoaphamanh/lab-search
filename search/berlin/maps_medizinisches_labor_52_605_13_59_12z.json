@@ -1,0 +1,568 @@
+{
+ "searchParameters": {
+  "q": "Medizinisches Labor",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.605,13.59,12z",
+  "engine": "google"
+ },
+ "ll": "@52.6047536,13.5899972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "MVZ Laboratoriumsmedizin Berlin – Privatdozent Dr. med. Olav A. Gressner | Dres. med. Wisplinghoff und Kollegen",
+   "address": "Ostseestraße 111, 10409 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.5461083,
+   "longitude": 13.4438441,
+   "rating": 4.7,
+   "ratingCount": 112,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.wisplinghoff.de/das-labor/standort-berlin-mpu",
+   "phoneNumber": "+49 30 400064863",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–15:00",
+    "Dienstag": "08:00–15:00",
+    "Mittwoch": "08:00–15:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi-bISpxgvWp0_eT0Ad0GaGdLOd_e2HclfzYhuMtA92msRDgqL6f_QWVk4mV8m43xTJLVbp28tuuCqzvSBaV7jK47gBy3EBf4pcP0xtB38Qk1y6QQaRZq-6BFUWmS9HpXAO9H7_GmQviEhk",
+   "cid": "5581977750000293278",
+   "fid": "0x47a84de68e09da0b:0x4d772b3064e6d59e",
+   "placeId": "ChIJC9oJjuZNqEcRntXmZDArd00"
+  },
+  {
+   "position": 2,
+   "title": "Hauptstadtlabor Berlin",
+   "address": "Flottenstraße 24, 13407 Berlin, Deutschland",
+   "latitude": 52.5783193,
+   "longitude": 13.3544702,
+   "rating": 4.4,
+   "ratingCount": 51,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+49 30 23323930",
+   "openingHours": {
+    "Donnerstag": "08:00–20:00",
+    "Freitag": "08:00–20:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–20:00",
+    "Dienstag": "08:00–20:00",
+    "Mittwoch": "08:00–20:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiaAJ0KMMfScNQGBwERS-zIldmLohBpuQ0D9sDdQfyjFPAA6YjknUJxONpiA_oBPyzeQQHHJx4_UhzXgeg8R_x9TXzwvc0y3Z3Ef2-Phmq0NIIY-hNAP5_AHXgfLqeSLZad8HyE",
+   "cid": "10924006537046800364",
+   "fid": "0x47a85204807ee6cb:0x9799de114cb837ec",
+   "placeId": "ChIJy-Z-gARSqEcR7De4TBHemZc"
+  },
+  {
+   "position": 3,
+   "title": "Mein Direktlabor - Labor Berlin-Marzahn",
+   "address": "Mehrower Allee 22, 12687 Berlin, Deutschland",
+   "latitude": 52.5554591,
+   "longitude": 13.561332199999999,
+   "rating": 5,
+   "ratingCount": 41,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.meindirektlabor.de/standorte/standort/bioscientia-berlin-marzahn/",
+   "phoneNumber": "+49 30 48526128",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–16:00",
+    "Dienstag": "08:00–12:00, 13:00–16:00",
+    "Mittwoch": "08:00–12:00, 13:00–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgCB0bTUrpErYW_EYdUSTyxYrBk2Om5zAMSNJ5RdkCGrV043nGfF4FMKRh0DzKeGrbi57b0WklwZp026CMcAv5nR7VKPGYCBn5JJEQKJ_D9tUzK6LusVYDL3Duio3Yf2dZrVNEycK8ZECXe",
+   "cid": "11331211799907098023",
+   "fid": "0x47a84ba5fb9fe5cf:0x9d408d18c02d5da7",
+   "placeId": "ChIJz-Wf-6VLqEcRp10twBiNQJ0"
+  },
+  {
+   "position": 4,
+   "title": "MDI Limbach Berlin GmbH",
+   "address": "Aroser Allee 68, 13407 Berlin-Bezirk Reinickendorf, Deutschland",
+   "latitude": 52.562925899999996,
+   "longitude": 13.354610399999999,
+   "rating": 4.2,
+   "ratingCount": 179,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.mdi-limbach-berlin.de/",
+   "phoneNumber": "+49 30 4433640",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–15:30",
+    "Dienstag": "08:00–15:30",
+    "Mittwoch": "08:00–15:30"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/labor/berlin/testzentrum-limbach-berlin?pid=practice-142896&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYY0FdnSOQlaBnPMQ6LuOKPcSZZKJi8tsInlbgtsjFga7OAhiVXPdD-CtrCqB_ged95r-eRp_rl-MlE8TF6o-tN6Y-vG-g%3D%3D",
+    "https://www.mdi-limbach-berlin.de/metanavigation/kontakt/oeffnungszeiten/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WguZEwAeu9AFVzpNBDCKk3agPrNzjkC1aYEz8u5bLOIt9foAOSHM_RgRbb5T_c8o6lgss6OY1dF7zQ907h8kWUTdI0sYEvnXLFVGlffDAQwxaHaNMfKRssbPZf7G2EZVdd9CArX",
+   "cid": "16484255063400992226",
+   "fid": "0x416523989bed831d:0xe4c3d6a490f34de2",
+   "placeId": "ChIJHYPtm5gjZUER4k3zkKTWw-Q"
+  },
+  {
+   "position": 5,
+   "title": "MVZ MIB (Medizinisches Infektiologiezentrum Berlin)",
+   "address": "Oudenarder Str. 16, 13347 Berlin, Deutschland",
+   "latitude": 52.553140799999994,
+   "longitude": 13.360054,
+   "rating": 3.2,
+   "ratingCount": 9,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.mvz-mib.de/",
+   "phoneNumber": "+49 30 344091040",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=O4rVXtdc5Npc41K2MlOQTg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=165.77267&pitch=0&thumbfov=100",
+   "cid": "6010096360007764461",
+   "fid": "0x47a8517b510c3ec7:0x536826cbec2189ed",
+   "placeId": "ChIJxz4MUXtRqEcR7Ykh7MsmaFM"
+  },
+  {
+   "position": 6,
+   "title": "MVZ Diagnostik und Schmerztherapie „Helle-Mitte“ GmbH",
+   "address": "Hellersdorfer Str. 237, 12627 Berlin-Bezirk Marzahn-Hellersdorf, Deutschland",
+   "latitude": 52.536517599999996,
+   "longitude": 13.603477799999999,
+   "rating": 3.5,
+   "ratingCount": 210,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://www.radiologie-neurochirurgie.de/radiologie/radiologie.html",
+   "phoneNumber": "+49 30 818779220",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–19:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "bookingLinks": [
+    "https://www.conradia-berlin.de/standorte-kontakt/berlin-hohenschoenhausen.html"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiQEQFNgCbwGB3asSgQXdhm964H5UeH7VipHAFGJHwiIvDJUw-JccVlNz6QeOyo6r3VzZQb0CQ3cDFuAHl-zNF62CBcVM5I9382IvG_4RP7szycP8nDVa2cCzSNPKclbcxzUKiE",
+   "cid": "11639423104695350782",
+   "fid": "0x47a84ba74e8e59f7:0xa18789a539d735fe",
+   "placeId": "ChIJ91mOTqdLqEcR_jXXOaWJh6E"
+  },
+  {
+   "position": 7,
+   "title": "Labservice GmbH",
+   "address": "Flottenstraße 24, 13407 Berlin, Deutschland",
+   "latitude": 52.5780822,
+   "longitude": 13.35408,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.lab-service.de/",
+   "phoneNumber": "+49 30 23323930",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=udmSXvONSVGJQ2LD16fB1A&cb_client=search.gws-prod.grass&w=80&h=92&yaw=36.66798&pitch=0&thumbfov=100",
+   "cid": "6893864923993889361",
+   "fid": "0x47a84df1691d35fb:0x5fabed9f842e5a51",
+   "placeId": "ChIJ-zUdafFNqEcRUVouhJ_tq18"
+  },
+  {
+   "position": 8,
+   "title": "Haar und Urinanalyse (MPU) – PD Dr. med. Olav A. Gressner | Dres. med. Wisplinghoff und Kollegen",
+   "address": "Ostseestraße 111, 10409 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.546260499999995,
+   "longitude": 13.443944499999999,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Ärztehaus"
+   ],
+   "website": "https://mpu.wisplinghoff.de/",
+   "phoneNumber": "+49 30 400064862",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–17:00",
+    "Dienstag": "08:30–17:00",
+    "Mittwoch": "08:30–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgZTj-3US86oA8MYt7akNCLyKn4-tWnkoB_Ug6xGn7x_sdnYDK_5_8gjPE_J9uxVY4DI1upJiw8wDqXIK7nG6-Ihe5CeU_zwK9Su5gXPmrAyVSocH3DCiekrV71i8JGmHBt7Ii7IikUJrp0",
+   "cid": "11150427312736721355",
+   "fid": "0x47a84d004fc52759:0x9abe46903d7c59cb",
+   "placeId": "ChIJWSfFTwBNqEcRy1l8PZBGvpo"
+  },
+  {
+   "position": 9,
+   "title": "Haus 222 - Labormedizin/ Mikrobiologie/ Hämatologisches Speziallabor",
+   "address": "Schwanebecker Ch 50, 13125 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.6313324,
+   "longitude": 13.508169599999999,
+   "rating": 3.8,
+   "ratingCount": 4,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "isUnclaimedListing": true,
+   "cid": "11635580434570815611",
+   "fid": "0x47a9b36d439236f5:0xa179e2c1de14287b",
+   "placeId": "ChIJ9TaSQ22zqUcReygU3sHieaE"
+  },
+  {
+   "position": 10,
+   "title": "Cellcolab - Berlin",
+   "address": "Robert-Rössle-Straße 10/Haus D95, 13125 Berlin, Deutschland",
+   "latitude": 52.625161,
+   "longitude": 13.5000313,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Biochemisches Labor",
+    "Co-Working-Fläche",
+    "Labor",
+    "Pharmazeutisches Labor",
+    "Forschung und Produktentwicklung"
+   ],
+   "website": "https://www.cellcolab.com/",
+   "phoneNumber": "+49 176 24203951",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjYxbzzWPXuOC_xU1eeR9occk3Svre5x6gU6TK2YmtxNf_thYSuZliJrtDXyxdr59ku25rgHq02dfFnBIGOuLHQc8DY50MEWOTrTpPpkApDgu7nmbmNSM-DolYWS1tQI330Sxe3URG3Dv9F",
+   "cid": "2564779112532874582",
+   "fid": "0x47a9b3e58b9ab715:0x2397ed0399dd1556",
+   "placeId": "ChIJFbeai-WzqUcRVhXdmQPtlyM"
+  },
+  {
+   "position": 11,
+   "title": "Corona Testzentrum Prenzlauer Allee",
+   "address": "Prenzlauer Allee 42, 10405 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.5359525,
+   "longitude": 13.422854899999999,
+   "rating": 2.6,
+   "ratingCount": 11,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+49 30 84518223",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhxJ1893rneWBESFLO6-cgCN3RFquFUirD_CgGCbMyZYY7E3qOkFafpqzHtr_W_TtqBbuUwWFKONBgLYrqAEGd0M-Xj35oohgHVUN9Z4F1doxkYcvu6fB26c4zFaJQxk-7eP2dv",
+   "cid": "15687887659577885150",
+   "fid": "0x47a84f946b7249e1:0xd9b692b5595fc1de",
+   "placeId": "ChIJ4Ulya5RPqEcR3sFfWbWSttk"
+  },
+  {
+   "position": 12,
+   "title": "Caritas-MVZ in der Villa am Markt | Kardiologie | Caritas Gesundheit Berlin",
+   "address": "Breite Str. 33, 13187 Berlin, Deutschland",
+   "latitude": 52.5697234,
+   "longitude": 13.406154899999999,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Kardiologe",
+    "Arzt",
+    "Ärztehaus",
+    "Poliklinik"
+   ],
+   "website": "https://www.caritas-gesundheit.de/ambulante-medizin-mvz-berlin/caritas-mvz-breite-str-33/leistungen/kardiologie?utm_source=yext&utm_medium=organisch&utm_campaign=website",
+   "phoneNumber": "+49 30 4857588",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 15:00–18:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 15:00–18:00",
+    "Dienstag": "08:00–12:00, 15:00–18:00",
+    "Mittwoch": "08:00–12:00, 15:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg2BQtscMthko_1jD9d0rO2563h7yReyOjztOjO4dKWRjHyuNzLZ8zhUmv48me8V0lk9LnLC3AacjTa6sVCHozRcU-citbxqOtM7_T_ZDD03ulgNb3L6JsRS-3hfjEn66GscESxcA",
+   "cid": "7628842957890046490",
+   "fid": "0x47a8537bce75b159:0x69df18403846ca1a",
+   "placeId": "ChIJWbF1zntTqEcRGspGOEAY32k"
+  },
+  {
+   "position": 13,
+   "title": "E.r.d.e.-aak-diagnostik GmbH",
+   "address": "Robert-Rössle-Straße 10, 13125 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.6274757,
+   "longitude": 13.5061881,
+   "rating": 5,
+   "ratingCount": 3,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.aak-diagnostik.de/",
+   "phoneNumber": "+49 30 94892226",
+   "isUnclaimedListing": true,
+   "cid": "6574972199271683503",
+   "fid": "0x47a9b2d0225d1c35:0x5b3efe6129a855af",
+   "placeId": "ChIJNRxdItCyqUcRr1WoKWH-Pls"
+  },
+  {
+   "position": 14,
+   "title": "Docs Service Ärzte- und Laborbedarf GmbH",
+   "address": "Flottenstraße 24, 13407 Berlin, Deutschland",
+   "latitude": 52.578018699999994,
+   "longitude": 13.354098899999999,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Anbieter von medizinischer Ausrüstung",
+    "Laborbedarf-Fachhandel",
+    "Pharmazeutischer Großhandel"
+   ],
+   "website": "https://docsservice.de/",
+   "phoneNumber": "+49 30 233239380",
+   "openingHours": {
+    "Donnerstag": "09:00–16:00",
+    "Freitag": "09:00–15:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–16:00",
+    "Dienstag": "09:00–16:00",
+    "Mittwoch": "09:00–16:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=udmSXvONSVGJQ2LD16fB1A&cb_client=search.gws-prod.grass&w=80&h=92&yaw=46.05643&pitch=0&thumbfov=100",
+   "cid": "5960540736691425111",
+   "fid": "0x47a85204807ee6cb:0x52b818383fbccf57",
+   "placeId": "ChIJy-Z-gARSqEcRV8-8PzgYuFI"
+  },
+  {
+   "position": 15,
+   "title": "Caritas Kardiozentrum Berlin",
+   "address": "Breite Str. 46/47, 13187 Berlin, Deutschland",
+   "latitude": 52.5717807,
+   "longitude": 13.414033799999999,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Kardiologe",
+    "Arzt",
+    "Krankenhaus",
+    "Ärztehaus",
+    "Poliklinik"
+   ],
+   "website": "https://www.caritas-gesundheit.de/kliniken/caritas-klinik-maria-heimsuchung/fachbereiche/kardiozentrum-berlin?utm_source=yext&utm_medium=organisch&utm_campaign=website",
+   "phoneNumber": "+49 30 47517321",
+   "openingHours": {
+    "Donnerstag": "09:00–14:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "11:00–13:00",
+    "Mittwoch": "13:00–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Who2fJkw1pRUVP5WJ_2cfan_sfl_FyRtVjK2mc87JqI0Mya4ZROyuAKMMmo-eb-xAnioO-bRLWVIgAWLrtS83Qf0Rx0U8EqRGDfhHVN9h0BJIi0fm56U7Uo0jylI5MW1dAp2eIqiA",
+   "cid": "5119721300180600456",
+   "fid": "0x47a853408ad2e361:0x470ce765a6440688",
+   "placeId": "ChIJYePSikBTqEcRiAZEpmXnDEc"
+  },
+  {
+   "position": 16,
+   "title": "Pcr",
+   "address": "Bezirk Pankow, 10437 Berlin, Deutschland",
+   "latitude": 52.5417449,
+   "longitude": 13.4125461,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ajAFkx2W66ZGljJKpz5AHQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=128.57758&pitch=-0.36367506&thumbfov=100",
+   "cid": "4168911247449982427",
+   "fid": "0x47a851ff7bbeaa73:0x39daf2b1146305db",
+   "placeId": "ChIJc6q-e_9RqEcR2wVjFLHy2jk"
+  },
+  {
+   "position": 17,
+   "title": "mib Dienstleistung GmbH",
+   "address": "Oudenarder Str. 16, 13347 Berlin, Deutschland",
+   "latitude": 52.5533874,
+   "longitude": 13.360726099999999,
+   "type": "Computer",
+   "types": [
+    "Computer"
+   ],
+   "website": "https://www.labor-mib.de/",
+   "phoneNumber": "+49 30 344091040",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ZZac-uzbt2twx6W3v8hUsQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=203.34062&pitch=0&thumbfov=100",
+   "cid": "8431618976532887762",
+   "fid": "0x47a8517ca3296ff5:0x750320c959af78d2",
+   "placeId": "ChIJ9W8po3xRqEcR0nivWckgA3U"
+  },
+  {
+   "position": 18,
+   "title": "Helios MVZ Berlin-Hellersdorf GmbH",
+   "address": "Janusz-Korczak-Straße 9, 12627 Berlin-Bezirk Marzahn-Hellersdorf, Deutschland",
+   "latitude": 52.5374165,
+   "longitude": 13.601630499999999,
+   "rating": 2.8,
+   "ratingCount": 83,
+   "type": "Ärztehaus",
+   "types": [
+    "Ärztehaus",
+    "Arzt"
+   ],
+   "website": "https://www.helios-gesundheit.de/ambulant/herzzentrum-fachaerzte-berlin-hellersdorf/",
+   "phoneNumber": "+49 30 55490532",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "09:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:30",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–15:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/berlin/helios-gesundheitszentrum-berlin-hellersdorf-berlin?pid=practice-597953&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYbk_SJsuMbbBgFYEPMUlEqrc582XDfPw-pkbzgvk2SxzXyWvk3hfQHh6p8ApDE-pPhrcsOEa5hejS97VGwOGM-fM2Hb9A%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhLFvKZ5xFN9Oi9VWtDNVX_8Q7CH1B0E8qlpprGpBFz0vgyTluQdQ3AiEStlBw0nYPjG8GU3USxaqz0HAB7BaEb8h04DIHvpQdfARGkuOjLWn26oG10nWX4rSD4UBOG7KCacb0v",
+   "cid": "5785427516818382292",
+   "fid": "0x47a84a34b19fb303:0x5049f7ac8dbaddd4",
+   "placeId": "ChIJA7OfsTRKqEcR1N26jaz3SVA"
+  },
+  {
+   "position": 19,
+   "title": "Caritas-MVZ im Ärztehaus (Pankow) | Kardiologie | Caritas Gesundheit Berlin",
+   "address": "Breite Str. 41/41A, 13187 Berlin, Deutschland",
+   "latitude": 52.570786299999995,
+   "longitude": 13.410337,
+   "rating": 4.2,
+   "ratingCount": 5,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Kardiologe",
+    "Arzt",
+    "Ärztehaus",
+    "Poliklinik"
+   ],
+   "website": "https://www.caritas-gesundheit.de/ambulante-medizin/caritas-mvz-breite-str-41-41a/leistungen/kardiologie?utm_source=yext&utm_medium=organisch&utm_campaign=website",
+   "phoneNumber": "+49 30 47537507",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:30–16:30",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:30, 13:30–17:00",
+    "Dienstag": "08:00–12:30, 13:30–17:00",
+    "Mittwoch": "08:00–12:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhOGRZYFQzUcq-JnVsKAkFQfbo2HscCb3ZB003PfRQwUKMnlRCUG9P4CmwL96mSPEfHPbamc1c_Jx3o3qcsIzKp06iDz_xl1ExFmiqvASa1MzUcurmZ5_QeoVac1KCe_GjR7PhoDA",
+   "cid": "11230140867450017403",
+   "fid": "0x47a8533dcb355387:0x9bd9799e7df4967b",
+   "placeId": "ChIJh1M1yz1TqEcRe5b0fZ552Zs"
+  },
+  {
+   "position": 20,
+   "title": "Hausarztpraxis GERMEDICA",
+   "address": "Reginhardstraße 34, 13409 Berlin-Bezirk Reinickendorf, Deutschland",
+   "latitude": 52.5608626,
+   "longitude": 13.371973299999999,
+   "rating": 4.8,
+   "ratingCount": 229,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Gesundheitsberater",
+    "Arzt für ganzheitliche Medizin",
+    "Internist",
+    "Ärztehaus",
+    "Allgemeinmediziner",
+    "Arztpraxis",
+    "Arzt für Schmerztherapie",
+    "Kinderarzt",
+    "Öffentliches Gesundheitszentrum"
+   ],
+   "website": "https://www.praxis-germedica.de/",
+   "phoneNumber": "+49 30 4919195",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–15:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJX0QD1DNSqEcRrRXeDLhm_j8/mid/%2Fg%2F1q6698hmm?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DMedizinisches%2BLabor%26pb%3D!4m9!1m3!1d77537.36468071486!2d13.59!3d52.605!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgdfncVZ22nZBv1LkiaRaLZWC4TvHGQ1FS3gGgEtJJPzoNeN6t-Sj2gzoc_aNFRxcsRSVzGnhAPg0E2DkRA40haD1vjeygVyQZKmJo25nQ6omJ3CCGw3k16ghUNAKRNpeutRmWK3O71sBac",
+   "cid": "4611236009149863341",
+   "fid": "0x47a85233d403445f:0x3ffe66b80cde15ad",
+   "placeId": "ChIJX0QD1DNSqEcRrRXeDLhm_j8"
+  }
+ ],
+ "credits": 3
+}

@@ -1,0 +1,646 @@
+{
+ "searchParameters": {
+  "q": "Sportmedizin",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.51,13.38,12z",
+  "engine": "google"
+ },
+ "ll": "@52.5097534,13.3799972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Sportsclinic Berlin",
+   "address": "Friedrichstraße 63, 10117 Berlin, Deutschland",
+   "latitude": 52.511710199999996,
+   "longitude": 13.3898636,
+   "rating": 4.9,
+   "ratingCount": 44,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis"
+   ],
+   "website": "https://sportsclinic-berlin.com/",
+   "phoneNumber": "+49 30 80909955",
+   "openingHours": {
+    "Donnerstag": "08:00–16:30",
+    "Freitag": "08:00–16:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:30",
+    "Dienstag": "08:00–16:30",
+    "Mittwoch": "08:00–16:30"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJPzoPOFxRqEcRuogVLym1wRw/mid/%2Fg%2F11ybx7yh2x?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d77705.44031645177!2d13.38!3d52.51!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhdbuzAQebKGmOi-BoBrQVrvO93n9saJc3fLLmQuSTxhsqzQtFPR49ieeAtTbXV9p5N8Y4DsqDPmdwPTV_F75FrSFd3WhgtrnvIVmldkY5XD_XvmxUUeQigE6Wz1SR134EFqoo",
+   "cid": "2072136492055365818",
+   "fid": "0x47a8515c380f3a3f:0x1cc1b5292f1588ba",
+   "placeId": "ChIJPzoPOFxRqEcRuogVLym1wRw"
+  },
+  {
+   "position": 2,
+   "title": "Zentrum für Sportmedizin & Sport-Gesundheitspark Berlin e.V. - Charlottenburg",
+   "address": "Hanns-Braun-Straße 1, 14053 Berlin-Bezirk Charlottenburg-Wilmersdorf, Deutschland",
+   "latitude": 52.519873,
+   "longitude": 13.2413245,
+   "rating": 4.6,
+   "ratingCount": 41,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Sportverein"
+   ],
+   "website": "http://www.sportgesundheitspark.de/",
+   "phoneNumber": "+49 30 818120",
+   "openingHours": {
+    "Donnerstag": "10:00–13:00, 14:00–18:30",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 14:00–17:00",
+    "Dienstag": "10:00–13:00, 14:00–18:00",
+    "Mittwoch": "08:00–12:00, 14:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh88SjoMLsltyFpxCQJhqbhjeUGhgF7oLan2B7d1VoJ6BCHtTAzxjCYuQVQIzTztVpMTyZ-7t5SnZX4wz_BEkBMyoZjltWu4dLd2goNC-aD6yVOaldLe-aPhKb6z8a_RvjhhG4q8w",
+   "cid": "5770474474922226009",
+   "fid": "0x47a856e3d561633d:0x5014d7f62f32b159",
+   "placeId": "ChIJPWNh1eNWqEcRWbEyL_bXFFA"
+  },
+  {
+   "position": 3,
+   "title": "Sporthopaedicum Berlin",
+   "address": "Bismarckstraße 45-47, 10627 Berlin, Deutschland",
+   "latitude": 52.51177,
+   "longitude": 13.304739999999999,
+   "rating": 3.4,
+   "ratingCount": 371,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik"
+   ],
+   "website": "http://www.sporthopaedicum.de/",
+   "phoneNumber": "+49 30 92105993",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJ_UbmE_xRqEcR5qgZoa6WYUs/mid/%2Fg%2F11lh65x577?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d77705.44031645177!2d13.38!3d52.51!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgbXrDSo2ERTIlegIBIHACoi6cdqHKkg9s7mfRQ4edVpTArLv7YkQ2G8cfrmbCzo-SjFIZ-OA_TZ2gTOyVbaIeijYQckMxjA53VC44hLUewDa0ebIdCcDY6rdi3haP97_g2Kp_3cKe9CSsN",
+   "cid": "5431788302356818150",
+   "fid": "0x47a851fc13e646fd:0x4b6196aea119a8e6",
+   "placeId": "ChIJ_UbmE_xRqEcR5qgZoa6WYUs"
+  },
+  {
+   "position": 4,
+   "title": "sportsmed.berlin",
+   "address": "Markgrafenstraße 19, 10969 Berlin, Deutschland",
+   "latitude": 52.506824599999995,
+   "longitude": 13.394642,
+   "rating": 4.4,
+   "ratingCount": 500,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Arzt",
+    "Orthopäde",
+    "Chirurgische Klinik"
+   ],
+   "website": "https://sportsmed.berlin/",
+   "phoneNumber": "+49 30 2510777",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 14:00–17:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 14:00–17:00",
+    "Dienstag": "08:00–12:00, 14:00–18:00",
+    "Mittwoch": "08:00–12:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJI_my6tZRqEcRVh6krTHquOk/mid/%2Fg%2F11g9vm816s?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d77705.44031645177!2d13.38!3d52.51!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjueqNQ3RoAPqwXz2eVDRk3qeifmRZwPZcRoNW9lX4n-FAP9odgNCC8Is8KKFv39L2IQChro4wddCKcK3gPZD8tC2YdYULv20wlckBWhzDKde_Y-CYMUM0skMC8pOGT4h6usC2Egq6M0d4j",
+   "cid": "16841468305639480918",
+   "fid": "0x47a851d6eab2f923:0xe9b8ea31ada41e56",
+   "placeId": "ChIJI_my6tZRqEcRVh6krTHquOk"
+  },
+  {
+   "position": 5,
+   "title": "Abteilung Sportmedizin der Charité - Universitätsmedizin Berlin",
+   "address": "Philippstraße 13, Haus 11, 10115 Berlin, Deutschland",
+   "latitude": 52.527208099999996,
+   "longitude": 13.3828477,
+   "rating": 4.5,
+   "ratingCount": 95,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Internist",
+    "Ernährungsberater",
+    "Orthopädische Klinik",
+    "Orthopäde",
+    "Sportmedizinische Klinik"
+   ],
+   "website": "http://sportmedizin.charite.de/",
+   "phoneNumber": "+49 30 209346090",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–14:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/krankenhaus/berlin/charite-sportmedizin?pid=practice-884168&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYbbOddpDwFe59UFRHaDvghuLQp4JQZMgzs4Qzn7vG0fRcFQCyh6Dc55xLdZ9z1KZyVlPNyRtUl3_JRX4tY_Ssoi34hn8A%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjseTA4MPYy20ZshXvcRQs7sTau6o7J4BcATPLlWFIk12izCWNwGC2zE4mCRU3CMV4VvoDwxkH5vmxKN6Q9OBZBFI-ZO5KrY5U52PRfxIiceUBYbyZ8mYGaFpbZyaf_Tn9NFXb4",
+   "cid": "3633842438606749315",
+   "fid": "0x47a851eba91a2569:0x326e0071eae4fe83",
+   "placeId": "ChIJaSUaqetRqEcRg_7k6nEAbjI"
+  },
+  {
+   "position": 6,
+   "title": "Zentrum für Sportmedizin & Sport-Gesundheitspark Berlin e.V. - Hohenschönhausen",
+   "address": "Fritz-Lesch-Straße 29, 13053 Bezirk Lichtenberg, Deutschland",
+   "latitude": 52.541957599999996,
+   "longitude": 13.473304299999999,
+   "rating": 4.5,
+   "ratingCount": 45,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Sportverein"
+   ],
+   "website": "http://www.sportgesundheitspark.de/",
+   "phoneNumber": "+49 30 72626720",
+   "openingHours": {
+    "Donnerstag": "10:00–12:30, 13:30–19:00",
+    "Freitag": "08:00–12:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:45, 13:45–17:00",
+    "Dienstag": "10:00–12:30, 13:30–19:00",
+    "Mittwoch": "08:00–12:45, 13:45–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgcBzMsXy9nxx7MYWEHezg_PTBFQltaydz1YnhmGQG0HX_kofVU1bynj19LPf3j8o_KUod_5q21Mu6DLZDX3JiQcZ_adQ4cnoqARRlrgXchp2mSz4P9peTZF7X4QzUkup9IP4Lokg",
+   "cid": "4657173405193911793",
+   "fid": "0x47a84dd3c01df9e1:0x40a19a8989fabdf1",
+   "placeId": "ChIJ4fkdwNNNqEcR8b36iYmaoUA"
+  },
+  {
+   "position": 7,
+   "title": "SMS Sportmedizin Berlin",
+   "address": "Hauptstraße 87, 12159 Berlin-Bezirk Tempelhof-Schöneberg, Deutschland",
+   "latitude": 52.4746173,
+   "longitude": 13.339429899999999,
+   "rating": 4.1,
+   "ratingCount": 23,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Arzt"
+   ],
+   "website": "https://www.sms-berlin.de/",
+   "phoneNumber": "+49 30 200038117",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–14:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–14:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhpkEM8rPeQO1myBQCY7WLfPeNOYdZml0NkXu2G6p1qN45EUTTXKR0A4XiMWTJXSdWvHQyEQvOVwiTMV6pRup3Q2e8PxX_cqz-eg8JYlWUkfslBCnSOuNNiepp-2wVQBz1iUqg7",
+   "cid": "1760062363398261351",
+   "fid": "0x47a8506fe04728b9:0x186cff64f0e34a67",
+   "placeId": "ChIJuShH4G9QqEcRZ0rj8GT_bBg"
+  },
+  {
+   "position": 8,
+   "title": "sportslab.berlin",
+   "address": "Markgrafenstraße 19/1. OG, 10969 Berlin, Deutschland",
+   "latitude": 52.5067946,
+   "longitude": 13.3946737,
+   "rating": 4.6,
+   "ratingCount": 14,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik"
+   ],
+   "website": "https://www.sportslab.berlin/?utm_source=local&utm_medium=organic&utm_campaign=gmb",
+   "phoneNumber": "+49 30 209953687",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:00",
+    "Dienstag": "08:00–12:00, 13:00–17:00",
+    "Mittwoch": "08:00–12:00, 13:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/gemeinschaftspraxis/berlin/sportslab-berlin-biomechanik-laufanalyse-trainingstherapie?pid=practice-753515&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYprCKf73tSt0vnpdPKv5ShyArwzSifaFyY6139UT8_99aoZbC9KLWHx4cswv3YkTqZ9eUPvHGKxYIDK9ESg4NbljAOPg%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjfgmIL67dQWR_wgOeDLI0phjzlyObA9n_jTo33eJTSZRFOQWT6dqP8S4_EesMs8PSvuMZQ6Y2t98B4-IDYsO2hu20pR7L4iVv7m268NibgqY9wxov73uVEGTDaH2S_MQjTnuukKe-6VlHf",
+   "cid": "7676781783971420929",
+   "fid": "0x4aaa4eb5d40fe46d:0x6a89685bf3ce5b01",
+   "placeId": "ChIJbeQP1LVOqkoRAVvO81toiWo"
+  },
+  {
+   "position": 9,
+   "title": "Dr. med. Nicolai Rutkowski Facharzt für Orthopädie und Sportmedizin",
+   "address": "Rankestraße 2, 10789 Berlin, Deutschland",
+   "latitude": 52.5036333,
+   "longitude": 13.334500499999999,
+   "rating": 4.8,
+   "ratingCount": 142,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Sportmedizinische Klinik"
+   ],
+   "website": "https://www.docnick.de/",
+   "phoneNumber": "+49 30 30105010",
+   "openingHours": {
+    "Donnerstag": "09:00–12:00, 13:00–16:00",
+    "Freitag": "09:00–14:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–12:00, 14:00–18:00",
+    "Dienstag": "09:00–14:00",
+    "Mittwoch": "09:00–12:00, 14:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/orthopadie/berlin/nicolai-rutkowski?pid=practice-202549&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYaPN7bJi8EDosWUvx50iZe2Xm52zVY3Nghxlgh3sPva0qnRtwVYcJlMQPT_5-7lzt_1fkVQf06C4I6dAYMaVXA-11phfw%3D%3D",
+    "https://www.doctolib.de/orthopadie/berlin/nicolai-rutkowski?utm_campaign=website-button&utm_source=nicolai-rutkowski-website-button&utm_medium=referral&utm_content=option-8&utm_term=nicolai-rutkowski"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjP4m7in8P2itP18bGmrVU5KQ7Fvxf9HvFtsBBT28IucxV1kCwlyWhmGk-3i0L5zuYEtZLsDBPnKX8DeuDY32_yVE1vOphIs0vbwCkxQ_pwUkoXtSm8FaZlEv7BhJoTsMgP6jp9",
+   "cid": "11700763715262577717",
+   "fid": "0x47a85119cce21d9f:0xa261769b11017c35",
+   "placeId": "ChIJnx3izBlRqEcRNXwBEZt2YaI"
+  },
+  {
+   "position": 10,
+   "title": "Dr. med. Alexander Moser, Hüftspezialist und Sportorthopäde - Privatsprechstunde",
+   "address": "Kurfürstendamm 61, 10707 Berlin, Deutschland",
+   "latitude": 52.5012328,
+   "longitude": 13.3128067,
+   "rating": 5,
+   "ratingCount": 167,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Arztpraxis",
+    "Sportmediziner"
+   ],
+   "website": "https://sportorthopaedie.berlin/",
+   "phoneNumber": "+49 1512 5394870",
+   "openingHours": {
+    "Donnerstag": "09:00–14:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–15:00",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "09:00–15:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJ48fDwDZPqEcR5jRjUC9kZJE/mid/%2Fg%2F11h6n78n5q?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d77705.44031645177!2d13.38!3d52.51!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhQHwHNw1xAZwX1CwBht1R9_WO89Fi3j05UNxGVh08TA930N9hh0rIkU-8a_7CZFxOcy9J4Ld7lzb03Nwn-ljyXri5FPUUabeydcQIcRFHBN116ZJoTOu45dTATbAZFEpyPwfA",
+   "cid": "10476608787545535718",
+   "fid": "0x47a84f36c0c3c7e3:0x9164642f506334e6",
+   "placeId": "ChIJ48fDwDZPqEcR5jRjUC9kZJE"
+  },
+  {
+   "position": 11,
+   "title": "Sportmedizinisches Institut Berlin",
+   "address": "Reichsstraße 108, 14052 Berlin-Bezirk Charlottenburg-Wilmersdorf, Deutschland",
+   "latitude": 52.510036899999996,
+   "longitude": 13.2707903,
+   "rating": 4.3,
+   "ratingCount": 6,
+   "type": "Physiotherapeut",
+   "types": [
+    "Physiotherapeut"
+   ],
+   "website": "http://www.siberlin.de/",
+   "phoneNumber": "+49 30 30612600",
+   "openingHours": {
+    "Donnerstag": "08:00–19:00",
+    "Freitag": "08:00–15:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:30",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–19:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg6v9QAZ6b5ILkI7-1g25NFPnBsSDwr-758V5vQ2DQAU2FAglaSqnv33uVGjQGvwnEmWLNOxgeXYghm27yaWeJS45B5Q3bLf10mdgyF-cAGkL47qbm2-nkKClm_HWZAQBnBmz_7",
+   "cid": "8061079337451938582",
+   "fid": "0x47a8572bfbb890e1:0x6fdeb4f2af106316",
+   "placeId": "ChIJ4ZC4-ytXqEcRFmMQr_K03m8"
+  },
+  {
+   "position": 12,
+   "title": "sportsmedpro.berlin",
+   "address": "Markgrafenstraße 19/EG, 10969 Berlin, Deutschland",
+   "latitude": 52.5067946,
+   "longitude": 13.3946737,
+   "rating": 5,
+   "ratingCount": 10,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner"
+   ],
+   "website": "https://www.sportsmedpro.berlin/",
+   "phoneNumber": "+49 30 209953680",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 14:00–17:00",
+    "Dienstag": "08:00–12:00, 14:00–17:00",
+    "Mittwoch": "08:00–12:00, 14:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/gemeinschaftspraxis/berlin/sportsmedpro-berlin-traumatologie-sportmedizin-private-krankenkassen-honorarbasis?pid=practice-753510&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYa9Kefkk9UKrv_L_LHEkQVBZ5K9BYjthtvhePEwJksUabXl-2rrD40xXTnE7AWGqw1dugO6ioLF45RW9FkHerLSfei0kg%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgZpFbic1XsKnvryyfKPPLcPCIshqFLKgKcIs2FGm3lylNPnfK17uJn9wEQdqFxpqVeGzkrtrNlWUFP4haFFEMrFw6EZzTab2Kuq5t1TMZ5wRJU9Qg4bmEqUGwhIKGEZUzqywqz6wi0rxsv",
+   "cid": "7050815545317555138",
+   "fid": "0x24700d7b3fccd57:0x61d98761b3747bc2",
+   "placeId": "ChIJV838s9cARwIRwnt0s2GH2WE"
+  },
+  {
+   "position": 13,
+   "title": "Gemeinschaftspraxis Dr. Sebastian Bierke / Meike Joepgen-Riecke",
+   "address": "Aßmannshauser Str. 10A, 14197 Berlin-Bezirk Charlottenburg-Wilmersdorf, Deutschland",
+   "latitude": 52.475141799999996,
+   "longitude": 13.313896399999999,
+   "rating": 3.9,
+   "ratingCount": 106,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://www.sportmedizin-ruedesheimer-platz.de/",
+   "phoneNumber": "+49 30 8212312",
+   "openingHours": {
+    "Donnerstag": "08:00–16:30",
+    "Freitag": "08:00–12:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:30",
+    "Dienstag": "09:00–17:30",
+    "Mittwoch": "08:00–12:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgQMxyMHr1dqPs3fzERRm0b4ybG1cEAz_qLLXMygXXTmQM_OjBeiwxlWJNUF05RpJiYpkUaekHYJpwca1hIhzEuV-k3Il-TXor3PwJOL-QWeUChAR-NtRpsYKspKKpdBoBWCrvRCczM5Op_",
+   "cid": "8046650429765932896",
+   "fid": "0x47a85085d18f1e81:0x6fab71eed1f15760",
+   "placeId": "ChIJgR6P0YVQqEcRYFfx0e5xq28"
+  },
+  {
+   "position": 14,
+   "title": "Privatpraxis für Orthopädie, Sportmedizin und Osteopathie Dr. Carl Neisser und Dr. Katja Weise.",
+   "address": "Chausseestraße 105, 10115 Berlin, Deutschland",
+   "latitude": 52.5318696,
+   "longitude": 13.381178199999999,
+   "rating": 4.7,
+   "ratingCount": 58,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Akupunkteur",
+    "Osteopath",
+    "Sportmediziner"
+   ],
+   "website": "http://www.berlin-orthopaede.com/",
+   "phoneNumber": "+49 30 24781661",
+   "openingHours": {
+    "Donnerstag": "08:00–13:30, 14:00–19:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "13:00–18:30",
+    "Dienstag": "08:00–13:00, 13:30–19:00",
+    "Mittwoch": "08:00–13:30, 15:00–19:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/privatpraxis/berlin/privatpraxis-fuer-orthopaedie-dr-neisser?pid=practice-606459&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYbpLr2zXdvGc5SfUdokoNtvxAjR6XKfbiEKHvGfFPGLjHR0Cm45D8dvP1BHFF4MnO1honhBTWvmYgz8dY77TW29UZsk7w%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj_0_rylgGpl8KVc-JLh6MtdZ2yJdr-WH1ZRZjigBk8vPLntrQa6jagoF49LRWCwOzwrdz8NWWlg37FeTEo6KdOjvL6LGWYgRf88JTryMAEPgJHopYG15Z865Z6Yj8Gk93OkK-S",
+   "cid": "8292250251763789286",
+   "fid": "0x47a851ecd35b1e21:0x7313fdab75062de6",
+   "placeId": "ChIJIR5b0-xRqEcR5i0Gdav9E3M"
+  },
+  {
+   "position": 15,
+   "title": "SportOrtho Berlin - Privatpraxis für Orthopädie & Sportmedizin Dr. med. Martin Hölzemann",
+   "address": "Kollwitzstraße 52, 10405 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.53469,
+   "longitude": 13.4166869,
+   "rating": 4.8,
+   "ratingCount": 40,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Akupunkteur",
+    "Sportmediziner"
+   ],
+   "website": "http://www.sport-ortho-berlin.de/",
+   "phoneNumber": "+49 30 44013939",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/teilfachgebiet-orthopaedie/berlin/martin-hoelzemann-berlin?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg4JNRYaqyb8W93qWXtOPGvx_8UnmQZbQr0jIZdc21RvEVo5bXxxDP3z-Vd7wzBgfzEM64DBSXI5Jy3dk6Z0eK9ersR3bZ8EeoO11KFTNUm4t8xqAbohyP-EKF2zy4ZvUmG7SMA7g",
+   "cid": "10896864181475182392",
+   "fid": "0x47a84f7bf6911409:0x9739703d2e818738",
+   "placeId": "ChIJCRSR9ntPqEcROIeBLj1wOZc"
+  },
+  {
+   "position": 16,
+   "title": "IM:PULS - Praxis für Innere Medizin, Kardiologie und hausärztliche Versorgung",
+   "address": "Auguststraße 1, 10117 Berlin, Deutschland",
+   "latitude": 52.525809699999996,
+   "longitude": 13.390632799999999,
+   "rating": 4.3,
+   "ratingCount": 167,
+   "type": "Internist",
+   "types": [
+    "Internist",
+    "Kardiologe",
+    "Hausarzt",
+    "Allgemeinmediziner",
+    "Arztpraxis",
+    "Sportmediziner"
+   ],
+   "website": "http://www.impulsberlin.de/",
+   "phoneNumber": "+49 30 20615300",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://app.cituro.com/booking/9275416?presetLocation=11f10cca10b6f9eea4c6256f5002e62a"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgUIC1sc9zBJF1Kt9qN3olulOD3zNna2HjBIyW8-Iny6dEZWAmZROvbH0MdWDcVu8labbVirmRL0hgIlKSE9bd4MGAkFmaW81_LGE3bohJCl-Q7WsoG4VMG0JQJGz4XAkpA-foPhQ",
+   "cid": "3012212251924417396",
+   "fid": "0x47a851e8f8f6454b:0x29cd87157008cb74",
+   "placeId": "ChIJS0X2-OhRqEcRdMsIcBWHzSk"
+  },
+  {
+   "position": 17,
+   "title": "Berliner Sportärztebund e. V.",
+   "address": "Forckenbeckstraße 21, 14199 Berlin-Bezirk Charlottenburg-Wilmersdorf, Deutschland",
+   "latitude": 52.48137,
+   "longitude": 13.29994,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Verein",
+   "types": [
+    "Verein"
+   ],
+   "website": "https://www.sportaerztebund-berlin-brandenburg.de/",
+   "phoneNumber": "+49 30 8232056",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bT5Vs6YA8rHofx0-P90VDg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=17.321173&pitch=0&thumbfov=100",
+   "cid": "13746156581827867519",
+   "fid": "0x47a85097195d6269:0xbec42894b6bf737f",
+   "placeId": "ChIJaWJdGZdQqEcRf3O_tpQoxL4"
+  },
+  {
+   "position": 18,
+   "title": "Dr. Nikolaus Peter Höllen",
+   "address": "Kyffhäuserstraße 11, 10781 Berlin-Bezirk Tempelhof-Schöneberg, Deutschland",
+   "latitude": 52.4925162,
+   "longitude": 13.3512423,
+   "rating": 4.7,
+   "ratingCount": 153,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Notarzt",
+    "Hausarzt",
+    "Allgemeinmediziner",
+    "Sportmediziner"
+   ],
+   "website": "http://www.xn--hllen-jua.com/de/",
+   "phoneNumber": "+49 30 2164494",
+   "openingHours": {
+    "Donnerstag": "08:00–11:30, 17:00–17:30",
+    "Freitag": "08:00–11:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–11:30",
+    "Dienstag": "08:00–11:30",
+    "Mittwoch": "08:00–11:30"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJxdMFskVQqEcRS8aWGsay2eQ/mid/%2Fg%2F1tnjhm0y?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d77705.44031645177!2d13.38!3d52.51!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde",
+    "https://www.jameda.de/profil/nikolaus-peter-hoellen?prevent-patient-app-banner=true&utm_source=google&utm_medium=gmb&utm_campaign=337196&utm_content=book_visit&rwg_token=ALcMQYbcPOcDv5LUOU4rO1jFMekhZehwhC_kBHnMJ5XKu2dkqpcQOhfCJMTFNeWI1_V3hv8msecjSYvzcsJeet6Inj9TJ7UPOA%3D%3D#highlight-calendar",
+    "https://www.doctolib.de/internist/berlin/nikolaus-peter-hoellen?pid=practice-8697&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYbrmFxKM5gyxNByY39DOssaJh_mHOwH_kfLs4d3UjryBh_nDEcbHrq4AdTJRIoLIcxd-5Uc5GrtMAOZisM3AQ3OfK77yg%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgbyM3J8Tg-RGzcE5phB4yFj8W9ardZ2TRfmcJhXrE0ua55TqhElwjy5QYCsL1Uu5CWOltgc6fYLIGGkm7MkVQhlNqLPHY-nWwxY7wlKdmIt7oGmCTcxyEtNHEXRMPsOY1wOyg",
+   "cid": "16490408074513139275",
+   "fid": "0x47a85045b205d3c5:0xe4d9b2c61a96c64b",
+   "placeId": "ChIJxdMFskVQqEcRS8aWGsay2eQ"
+  },
+  {
+   "position": 19,
+   "title": "Capital Orthopedics Berlin",
+   "address": "Tauentzienstraße 5, 10789 Berlin, Deutschland",
+   "latitude": 52.502853099999996,
+   "longitude": 13.3408748,
+   "rating": 4.6,
+   "ratingCount": 138,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Akupunkteur",
+    "Handchirurg",
+    "Orthopädische Klinik",
+    "Arzt für Schmerztherapie",
+    "Sportmediziner",
+    "Chirurg",
+    "Chirurgische Klinik"
+   ],
+   "website": "https://www.capital-orthopedics.de/",
+   "phoneNumber": "+49 30 208985020",
+   "openingHours": {
+    "Donnerstag": "08:30–13:00, 14:00–18:00",
+    "Freitag": "08:30–14:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–13:00, 14:00–18:00",
+    "Dienstag": "08:30–13:00, 14:00–18:00",
+    "Mittwoch": "08:30–13:00, 14:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJqRP0Z1hRqEcR77RknV3Smbo/mid/%2Fg%2F11n9j5jhzp?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d77705.44031645177!2d13.38!3d52.51!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgu-TDgnJydpIkOy0Xsyo9BRURCG3T416yJRsimUExwYGWRDjihSI1zx5kACN-n_t7eMbdkzE36kWELMYnB3GAGLBgiAQIvd_gwHexjfMY3FL8mygotfChEUGKYIgdMzQULoCt-IdSvlD8",
+   "cid": "13446009462005740783",
+   "fid": "0x47a8515867f413a9:0xba99d25d9d64b4ef",
+   "placeId": "ChIJqRP0Z1hRqEcR77RknV3Smbo"
+  },
+  {
+   "position": 20,
+   "title": "Orthovid, Praxis für Orthopädie, Sportmedizin Unfall- und Wirbelsäulenchirurgie",
+   "address": "Drakestraße 32, 12205 Berlin, Deutschland",
+   "latitude": 52.442679999999996,
+   "longitude": 13.29758,
+   "rating": 3.9,
+   "ratingCount": 85,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://orthovid.de/",
+   "phoneNumber": "+49 30 8334048",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–17:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:00",
+    "Dienstag": "08:00–12:00, 13:00–17:00",
+    "Mittwoch": "08:00–13:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg76E7fuC59x-91FZ7tt_JdGsP6Yx_BlvTKzOABF5iwLdGBcBssr2SkQ_-6uCkIuEIfYDdzLtlEIh1m_h7XUI5FmN9u_sL7rLO4_wbvQJtquiu1rceWJmORcamIpdZ4Zqb3FPXBnQ",
+   "cid": "13718875626059412519",
+   "fid": "0x47a85a5c16f074e7:0xbe633cb239093427",
+   "placeId": "ChIJ53TwFlxaqEcRJzQJObI8Y74"
+  }
+ ],
+ "credits": 3
+}

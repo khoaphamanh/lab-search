@@ -1,0 +1,88 @@
+{
+ "searchParameters": {
+  "q": "Blutlabor Selbstzahler",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.405,13.59,12z",
+  "engine": "google"
+ },
+ "ll": "@52.4047531,13.5899972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "vivatura Blutabnahme und Bluttests Berlin",
+   "address": "Reichartstraße 2/Aufgang H, 10829 Berlin, Deutschland",
+   "latitude": 52.4721341,
+   "longitude": 13.365692099999999,
+   "rating": 1,
+   "ratingCount": 1,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.vivatura.care/bluttest/berlin",
+   "phoneNumber": "+49 521 73069944",
+   "openingHours": {
+    "Donnerstag": "08:00–17:30",
+    "Freitag": "08:00–17:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:30",
+    "Dienstag": "08:00–17:30",
+    "Mittwoch": "08:00–17:30"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=KpLXM5JxSL_KXuvkwkFXbA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=276.07388&pitch=0&thumbfov=100",
+   "cid": "10847459317876847569",
+   "fid": "0x47a85117b3c9b0e3:0x9689eac6fd8cf3d1",
+   "placeId": "ChIJ47DJsxdRqEcR0fOM_cbqiZY"
+  },
+  {
+   "position": 2,
+   "title": "SYNLAB MVZ Berlin",
+   "address": "Reichartstraße 2/Aufgang H, 10829 Berlin, Deutschland",
+   "latitude": 52.4721341,
+   "longitude": 13.365692099999999,
+   "rating": 3.5,
+   "ratingCount": 15,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.synlab.de/lab/berlin",
+   "phoneNumber": "+49 30 4611230",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:30",
+    "Dienstag": "08:00–17:30",
+    "Mittwoch": "08:00–17:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj8_1sHQcF7AX9JJhZVIDevuw_wiIHhw_2egdLiRGBqaJpd4qVbN_BN-3zaZg5ndazrtJ49aVTJsnK48HiXkycjfeGkwQl3j4oHj1xulSIdJwtXOvXUqBQASNYZmmvceXJeC197",
+   "cid": "5669506247336743723",
+   "fid": "0x47a84e959b6d3f19:0x4eae21e4c45d532b",
+   "placeId": "ChIJGT9tm5VOqEcRK1NdxOQhrk4"
+  },
+  {
+   "position": 3,
+   "title": "MVZ Laborverbund GmbH Zweigpraxis Rüdersdorf",
+   "address": "Seebad 82-83, 15562 Rüdersdorf bei Berlin, Deutschland",
+   "latitude": 52.4537658,
+   "longitude": 13.771854,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://ladr.de/fachlabore/ruedersdorf/kontakt",
+   "phoneNumber": "+49 3302 2060100",
+   "cid": "10756422105059119153",
+   "fid": "0x47a831b36a3e7eb1:0x95467cea22355031",
+   "placeId": "ChIJsX4-arMxqEcRMVA1Iup8RpU"
+  }
+ ],
+ "credits": 3
+}

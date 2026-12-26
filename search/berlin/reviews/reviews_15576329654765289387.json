@@ -1,0 +1,56 @@
+{
+ "searchParameters": {
+  "cid": "15576329654765289387"
+ },
+ "reviews": [
+  {
+   "rating": 1,
+   "date": "vor 2 Jahren",
+   "isoDate": "2024-02-26T07:47:45.679Z",
+   "snippet": "Diese Labor hat es nicht einmal nötig eine Warteschlange bei der Telefonie anzubieten. Man wird direkt rausgeschmissen. Das ist sehr Kundenunfreundlich.",
+   "likes": 1,
+   "user": {
+    "name": "Jennifer Karg",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJhqXJeitHdAO_lhqv_wCAF8Zg3ymVEG6uE2HiLRLSo9XHELzQ=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/117563421476625650731/reviews?hl=de",
+    "reviews": 22,
+    "photos": 2
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURkcmJuQlh3EAE!2m1!1s0x0:0xd82a3d4b48aaffab!3m1!1s2@1:CIHM0ogKEICAgIDdrbnBXw%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSURkcmJuQlh3EAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Jahren",
+   "isoDate": "2022-11-16T22:25:49.998Z",
+   "snippet": "L’équipe est super, tout de suite une très bonne prise en charge; nous recommandons vivement !",
+   "translatedSnippet": "Das Team ist großartig, sie haben sofort hervorragende Unterstützung geleistet; wir können sie wärmstens empfehlen!",
+   "likes": 1,
+   "user": {
+    "name": "Caruescostudios",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXABZggTx8gb0vv19vKb3ZXJcjC6EWhftt_KRilu70M2i_xnEeT=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/103089370896581699185/reviews?hl=de",
+    "reviews": 25,
+    "photos": 7
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUMtci1ha0xREAE!2m1!1s0x0:0xd82a3d4b48aaffab!3m1!1s2@1:CIHM0ogKEICAgIC-r-akLQ%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUMtci1ha0xREAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Jahren",
+   "isoDate": "2022-05-25T06:17:34.817Z",
+   "likes": 0,
+   "user": {
+    "name": "sajjad mehralizadeh",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjU5Exjpw-Lp0eid76B3RaNeFKqYhLgBfNzxgCeLQCW4rEmxALOS2g=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/114219235297566357617/reviews?hl=de",
+    "reviews": 0,
+    "photos": 1
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUQyeS1Xa21BRRAB!2m1!1s0x0:0xd82a3d4b48aaffab!3m1!1s2@1:CIHM0ogKEICAgID2y-WkmAE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUQyeS1Xa21BRRAB"
+  }
+ ],
+ "credits": 1
+}

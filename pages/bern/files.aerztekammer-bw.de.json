@@ -1,0 +1,8 @@
+{
+ "site": "files.aerztekammer-bw.de",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://files.aerztekammer-bw.de/: HTTP Error 403: Forbidden"
+ ]
+}

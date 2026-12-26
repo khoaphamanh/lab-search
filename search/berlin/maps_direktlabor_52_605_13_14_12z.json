@@ -1,0 +1,189 @@
+{
+ "searchParameters": {
+  "q": "Direktlabor",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.605,13.14,12z",
+  "engine": "google"
+ },
+ "ll": "@52.6047536,13.1399972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Bioscientia Labor Berlin",
+   "address": "Siemensdamm 50, 13629 Bezirk Spandau, Deutschland",
+   "latitude": 52.5351599,
+   "longitude": 13.273983099999999,
+   "rating": 3.6,
+   "ratingCount": 81,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "https://bioscientia.de/",
+   "phoneNumber": "+49 30 48526100",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "08:00–16:30",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj-h7FpnI9JEYnVmCBu9U6Ky1h_6GmCmUQXEf4EfcFMRGsbH-JtmIbJnYbdI9yHONcLFxBn4euKYUoRA7o4wQ35-ykiLfGnkGod3K-2rNc-4i02VmfpHF8lFJWZodbFTe2VSMg8qA",
+   "cid": "13809991234031048375",
+   "fid": "0x47a85242dba85ced:0xbfa6f1dbdfadd6b7",
+   "placeId": "ChIJ7Vyo20JSqEcRt9at39vxpr8"
+  },
+  {
+   "position": 2,
+   "title": "Mein Direktlabor - Labor Berlin-Marzahn",
+   "address": "Mehrower Allee 22, 12687 Berlin, Deutschland",
+   "latitude": 52.5554591,
+   "longitude": 13.561332199999999,
+   "rating": 5,
+   "ratingCount": 41,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.meindirektlabor.de/standorte/standort/bioscientia-berlin-marzahn/",
+   "phoneNumber": "+49 30 48526128",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–16:00",
+    "Dienstag": "08:00–12:00, 13:00–16:00",
+    "Mittwoch": "08:00–12:00, 13:00–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgCB0bTUrpErYW_EYdUSTyxYrBk2Om5zAMSNJ5RdkCGrV043nGfF4FMKRh0DzKeGrbi57b0WklwZp026CMcAv5nR7VKPGYCBn5JJEQKJ_D9tUzK6LusVYDL3Duio3Yf2dZrVNEycK8ZECXe",
+   "cid": "11331211799907098023",
+   "fid": "0x47a84ba5fb9fe5cf:0x9d408d18c02d5da7",
+   "placeId": "ChIJz-Wf-6VLqEcRp10twBiNQJ0"
+  },
+  {
+   "position": 3,
+   "title": "Mein Direktlabor - Labor Berlin-Spandau",
+   "address": "Siemensdamm 50, 13629 Bezirk Spandau, Deutschland",
+   "latitude": 52.5346311,
+   "longitude": 13.275188799999999,
+   "rating": 5,
+   "ratingCount": 19,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.meindirektlabor.de/",
+   "phoneNumber": "+49 30 48526208",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–16:30",
+    "Dienstag": "08:00–12:00, 13:00–16:30",
+    "Mittwoch": "08:00–12:00, 13:00–16:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhISZXwHDXpd_UHPimSzUQaXeGy6W5obZ8n6jJ82YGsb9fA1CjVO7qq5RpWqr0xz31Jro12CH5RZkoOgyIvomjBe_KDoEpPFMkj2qDBlwzYFOMUSznEAc_gndthcWy2mXU_ofen_tXGneSp",
+   "cid": "1865938512204789637",
+   "fid": "0x47a857b0625e14f5:0x19e52530d0aff785",
+   "placeId": "ChIJ9RReYrBXqEcRhfev0DAl5Rk"
+  },
+  {
+   "position": 4,
+   "title": "Labor Berlin - Charité Vivantes GmbH",
+   "address": "Sylter Str. 2, 13353 Berlin, Deutschland",
+   "latitude": 52.5417092,
+   "longitude": 13.339257799999999,
+   "rating": 4.1,
+   "ratingCount": 37,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "http://www.laborberlin.com/",
+   "phoneNumber": "+49 30 4050260",
+   "openingHours": {
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet",
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh4qQ8201gMi44C6WThEfHenEdU5qeWIUFMbSwhgFUOnMQUIrUHWnTj6C6Hu1_iDEY0MlKrYW6zixSvFDMEA-OTBkO3r40p6e1p_v2oyBmiJTV4kehYGolLE3K_YS4hOAkg7w1jYQ",
+   "cid": "6840417022442367564",
+   "fid": "0x47a8517964f02981:0x5eee0b0a32366a4c",
+   "placeId": "ChIJgSnwZHlRqEcRTGo2MgoL7l4"
+  },
+  {
+   "position": 5,
+   "title": "Hauptstadtlabor Berlin",
+   "address": "Flottenstraße 24, 13407 Berlin, Deutschland",
+   "latitude": 52.5783193,
+   "longitude": 13.3544702,
+   "rating": 4.4,
+   "ratingCount": 51,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+49 30 23323930",
+   "openingHours": {
+    "Donnerstag": "08:00–20:00",
+    "Freitag": "08:00–20:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–20:00",
+    "Dienstag": "08:00–20:00",
+    "Mittwoch": "08:00–20:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whx5hYvp-KTyWQ8zeOuy6OXz5Df5-gdML2CCc2rugRakDxbMlaLm5t4X2iZsGeRRkyGoYGrO_ix8TIX1dN50LfrcWs-ykc2PSouohkOdRZ2ldhYPQvnjpZQAtxpvraS0dYQrV1v2w",
+   "cid": "10924006537046800364",
+   "fid": "0x47a85204807ee6cb:0x9799de114cb837ec",
+   "placeId": "ChIJy-Z-gARSqEcR7De4TBHemZc"
+  },
+  {
+   "position": 6,
+   "title": "MDI Limbach Berlin GmbH",
+   "address": "Aroser Allee 68, 13407 Berlin-Bezirk Reinickendorf, Deutschland",
+   "latitude": 52.562925899999996,
+   "longitude": 13.354610399999999,
+   "rating": 4.2,
+   "ratingCount": 179,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.mdi-limbach-berlin.de/",
+   "phoneNumber": "+49 30 4433640",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–15:30",
+    "Dienstag": "08:00–15:30",
+    "Mittwoch": "08:00–15:30"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/labor/berlin/testzentrum-limbach-berlin?pid=practice-142896&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYZbvdDBguqaLwuzqv59FoHp796Dvblls8pMDRRCxKXs_oLuc1MSDUyXuyMirQGX-GDDld8ywAUR_aCz_5Ozw7aeKZcdRA%3D%3D",
+    "https://www.mdi-limbach-berlin.de/metanavigation/kontakt/oeffnungszeiten/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg4-1N_cykYf_CkP_hNZ0UZgs3fBbzU_EXZEcN5nNOsPo5cQXDFzUW2T8H2AmWHT3P_YjFSt7OFkw3S-oaD62NCJ1N44deCq6vO0bEXfwfKld4WJfGjoaArRivGwVKjYzZjAOd-4g",
+   "cid": "16484255063400992226",
+   "fid": "0x416523989bed831d:0xe4c3d6a490f34de2",
+   "placeId": "ChIJHYPtm5gjZUER4k3zkKTWw-Q"
+  }
+ ],
+ "credits": 3
+}

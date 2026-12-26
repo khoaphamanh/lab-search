@@ -1,0 +1,8 @@
+{
+ "site": "link.springer.com",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://link.springer.com/: HTTP Error 503: Backend is unhealthy"
+ ]
+}

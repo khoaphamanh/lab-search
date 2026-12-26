@@ -1,0 +1,89 @@
+{
+ "searchParameters": {
+  "q": "Blutabnahme ohne Arzt Bern Selbstzahler Termin",
+  "gl": "ch",
+  "hl": "de",
+  "type": "search",
+  "page": 1,
+  "location": "Bern, Switzerland",
+  "engine": "google"
+ },
+ "organic": [
+  {
+   "title": "https://app.healthadvisor.ch/bookings/82749aac1519...",
+   "link": "https://app.healthadvisor.ch/bookings/82749aac1519404e880ba74e6d3c7a30",
+   "displayedLink": "https://app.healthadvisor.ch › bookings",
+   "snippet": "Für diese Seite sind keine Informationen verfügbar.",
+   "sitelinks": [
+    {
+     "title": "Weitere Informationen",
+     "link": "https://support.google.com/webmasters/answer/7489871?hl=de"
+    }
+   ],
+   "position": 1
+  },
+  {
+   "title": "DE",
+   "link": "https://www.onedoc.ch/de/widget/82584be59a5f6fb1eebb10d52e5053282859b862bde7ae6d0a4116cf342dd62b",
+   "displayedLink": "https://www.onedoc.ch › widget",
+   "snippet": "Buchen Sie einen Termin online Monvia Gesundheitszentrum Bern. DE Auf OneDoc öffnen. 1. Wählen Sie eine Fachrichtung. Fachrichtung.",
+   "position": 2
+  },
+  {
+   "title": "DE",
+   "link": "https://www.onedoc.ch/de/widget/c8b67b1eb80cc8c87b0e672362864a2fab040b5f968cf74df92ae84cfbe0560a/book",
+   "displayedLink": "https://www.onedoc.ch › widget › book",
+   "snippet": "Medbase Bern Zentrum. Buchen Sie einen Termin online Medbase Bern Zentrum. DE Auf OneDoc öffnen. 1. Wählen Sie eine Fachrichtung. Fachrichtung.",
+   "position": 3
+  },
+  {
+   "title": "Buchen Sie einen Termin online",
+   "link": "https://www.onedoc.ch/de/widget/4919ad33e46adae2c8ea217a16658c41330eaee5969e190c2b8f7162bfb6e075",
+   "displayedLink": "https://www.onedoc.ch › widget",
+   "snippet": "Buchen Sie einen Termin online. Zentrum für Naturmedizin - IHHT (Bern) ... Termin buchen. Ihre Buchung wird über die OneDoc AG durchgeführt. Datenschutzzentrum.",
+   "position": 4
+  },
+  {
+   "title": "Zentrum für Naturmedizin - IHHT (Bern)",
+   "link": "https://www.onedoc.ch/de/widget/987cdeb598a4b7389fcae69e376b6369af683ed691e63841788d34aef331a9ea/book",
+   "displayedLink": "https://www.onedoc.ch › widget › book",
+   "snippet": "Zentrum für Naturmedizin - IHHT (Bern). Online-Terminbuchung nicht verfügbar. Es stehen momentan keine Online-Termine zur Verfügung.",
+   "position": 5
+  },
+  {
+   "title": "https://booking.denteo.com/042a7db508d5283f023596b...",
+   "link": "https://booking.denteo.com/042a7db508d5283f023596b6e2c54ea2",
+   "displayedLink": "https://booking.denteo.com › ...",
+   "snippet": "Für diese Seite sind keine Informationen verfügbar.",
+   "sitelinks": [
+    {
+     "title": "Weitere Informationen",
+     "link": "https://support.google.com/webmasters/answer/7489871?hl=de"
+    }
+   ],
+   "position": 6
+  },
+  {
+   "title": "Medical laboratory in Bern: book an appointment online",
+   "link": "https://www.onedoc.ch/en/medical-laboratory/bern",
+   "displayedLink": "https://www.onedoc.ch › bern",
+   "snippet": "Find a medical laboratory in Bern (or a practitioner specialized in medical laboratory services) who offers online appointment booking.",
+   "position": 7
+  },
+  {
+   "title": "Book your appointment online",
+   "link": "https://www.onedoc.ch/en/widget/a8650a1a90118288e5daaf5d560e508a5f2f88754cad70da613cc09dc1ab77ce/book",
+   "displayedLink": "https://www.onedoc.ch › widget",
+   "snippet": "Book your appointment online Medbase Bern Bahnhof. EN Open on OneDoc. 1. Specialty. Select a specialty. Your booking is made by OneDoc SA Privacy center |",
+   "position": 8
+  },
+  {
+   "title": "IHHT Bern",
+   "link": "https://www.onedoc.ch/de/widget/b2b8a228815dda97943f31508358eae285d8ec3bdbe90ac1e3b3680be4081fc0/book",
+   "displayedLink": "https://www.onedoc.ch › widget › book",
+   "snippet": "Buchen Sie einen Termin online. IHHT Bern. Deutsch · Français · Italiano · English · Auf OneDoc öffnen. 1. Ihr Patient:innenstatus. Ich bin Neupatient:in bei ...",
+   "position": 9
+  }
+ ],
+ "credits": 1
+}

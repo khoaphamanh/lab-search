@@ -1,0 +1,664 @@
+{
+ "searchParameters": {
+  "q": "Knochendichtemessung DXA",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@48.2085,11.4625,12z",
+  "engine": "google"
+ },
+ "ll": "@48.2082463,11.4624969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "DIE RADIOLOGIE - München Zentrum",
+   "address": "Sonnenstraße 17, 80331 München-Altstadt-Lehel, Deutschland",
+   "latitude": 48.1368258,
+   "longitude": 11.5656349,
+   "rating": 4,
+   "ratingCount": 405,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Kernspintomografiezentrum"
+   ],
+   "website": "http://www.die-radiologie.de/standorte/muenchen-zentrum.html",
+   "phoneNumber": "+49 89 5505960",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.die-radiologie.de/standorte/uebersicht?mtm_campaign=GMB-Tracking-Termin&mtm_source=GMB-Termin&mtm_content=Muc"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh738XvKbj2lGkIQ3lHE22-Il0J69TmDlde0XpxSnfLzkEH-VXP-UCJ8Q4O99eEwk5imvWtejOOb8CdgYUwrKqFvP6fBCpCjGPAyz0uzv7-FL8ZIHN67Gm67Albse21G5hmSqLe",
+   "cid": "17542818737484632379",
+   "fid": "0x479e75f6368cf821:0xf3749cb226d6913b",
+   "placeId": "ChIJIfiMNvZ1nkcRO5HWJrKcdPM"
+  },
+  {
+   "position": 2,
+   "title": "DIE RADIOLOGIE Fürstenfeldbruck",
+   "address": "Leonhardspl. 2, 82256 Fürstenfeldbruck, Deutschland",
+   "latitude": 48.1764284,
+   "longitude": 11.2553738,
+   "rating": 4,
+   "ratingCount": 152,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://fuerstenfeldbruck.die-radiologie.de/",
+   "phoneNumber": "+49 8141 50190",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://fuerstenfeldbruck.die-radiologie.de/standorte/uebersicht?mtm_campaign=GMB-Tracking-Termin&mtm_source=GMB-Termin&mtm_content=FFB"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgn3n3IqH6PQOvves-5fxIEJi58zmVHafcD7k9fwe1c2qQhFCTgP662YUovmJc1qgkd7_jF53Dsxfu71Fb0T_MbC-EWW-jHvRT15-qaDEZF8H5jSBdjDZMlZEuL8hogXhy9Wmok",
+   "cid": "891084683189007387",
+   "fid": "0x479e7a5b9c96755d:0xc5dc4cc5645b41b",
+   "placeId": "ChIJXXWWnFt6nkcRG7RFVszEXQw"
+  },
+  {
+   "position": 3,
+   "title": "DIE RADIOLOGIE Schwabing",
+   "address": "Leopoldstraße 82 in/GALERIA | 5. Stock, 80802 München, Deutschland",
+   "latitude": 48.161293199999996,
+   "longitude": 11.586839999999999,
+   "rating": 4.1,
+   "ratingCount": 269,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Mammographie-Service",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Kernspintomografiezentrum"
+   ],
+   "website": "https://www.die-radiologie.de/radiologie-schwabing",
+   "phoneNumber": "+49 89 5505960",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.die-radiologie.de/standorte/uebersicht?mtm_campaign=GMB-Tracking-Termin&mtm_source=GMB-Termin&mtm_content=Muc"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjnKYksbAU0HFMOjADMRoGpGEy-lFPRa7Vsng0kBsHVMYKgO-_ys2MgpmW9QhK6D_uX_JaFmObJcXo2E2sP0xawc8gKT0WMu_vqXeGSMB5u0vMeEzhEC2HVilH9l7Aqy1JJz7NcvA",
+   "cid": "11819991240163511045",
+   "fid": "0x479e75b8f44da391:0xa4090b686e2ccb05",
+   "placeId": "ChIJkaNN9Lh1nkcRBcssbmgLCaQ"
+  },
+  {
+   "position": 4,
+   "title": "RADIOLOGIE MÜNCHEN Unterschleißheim",
+   "address": "Alfred-Nobel-Straße 1, 85716 Unterschleißheim-Lohhof, Deutschland",
+   "latitude": 48.2762293,
+   "longitude": 11.5616415,
+   "rating": 4,
+   "ratingCount": 122,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Radiologe"
+   ],
+   "website": "http://www.radiologie-muenchen.de/",
+   "phoneNumber": "+49 89 31203436",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJv1qMDLZxnkcREKfGDvE35lM/mid/%2Fg%2F11c2y8716m?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d85084.86986583426!2d11.4625!3d48.2085!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whyq0J3RSHaZBVznUuSIoZfsYOOliOTutt08UDGcwFjeA47_nssAdhdMgJVDNbzkt7eeH-gDSnyrevrJBbnrEHIRjvC6VOieiFf4Lzn1qCdJKuX98iE_6xTNYONAZRfNxeGF8LIiA",
+   "cid": "6045581058266015504",
+   "fid": "0x479e71b60c8c5abf:0x53e637f10ec6a710",
+   "placeId": "ChIJv1qMDLZxnkcREKfGDvE35lM"
+  },
+  {
+   "position": 5,
+   "title": "RADIOLOGIE MÜNCHEN am Marienplatz",
+   "address": "Burgstraße 7, 80331 München-Altstadt-Lehel, Deutschland",
+   "latitude": 48.137747399999995,
+   "longitude": 11.5774907,
+   "rating": 3.4,
+   "ratingCount": 148,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Ärztehaus",
+    "Arztpraxis"
+   ],
+   "website": "https://www.radiologie-muenchen.de/",
+   "phoneNumber": "+49 89 2121960",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJj3tEEIt1nkcR4QXXMn_szx8/mid/%2Fg%2F11fxvplx49?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d85084.86986583426!2d11.4625!3d48.2085!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgRwfoqES1s_QSSIfvdHI0ChLjDEsaiggNxzv6m8iP0YlOuIM5t_zSYe_sDvR0ZQH71lQuHNvRkcumTGq9NZ6mfDh6b4hGj0XgjX9FUFjXFI-JJxdOrhv1gNy5Wg1HjmDP-X1cWAw",
+   "cid": "2292310766412826081",
+   "fid": "0x479e758b10447b8f:0x1fcfec7f32d705e1",
+   "placeId": "ChIJj3tEEIt1nkcR4QXXMn_szx8"
+  },
+  {
+   "position": 6,
+   "title": "RADIOLOGIE MÜNCHEN im Alten Hof",
+   "address": "Dienerstraße 12, 80331 München-Altstadt-Lehel, Deutschland",
+   "latitude": 48.1386718,
+   "longitude": 11.577855999999999,
+   "rating": 4.3,
+   "ratingCount": 59,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt",
+    "Ärztehaus",
+    "Arztpraxis"
+   ],
+   "website": "https://www.radiologie-muenchen.de/standorte/radiologie-alter-hof/",
+   "phoneNumber": "+49 89 21219696",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/gemeinschaftspraxis/munchen/radiologie-muenchen-gbr?pid=practice-220349&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYaY9Nz2NR3b4yNUufrI3W9L3sPaTgz1xwVkdPLTj5k5CEx_WK8OK1tjrUn39Bss6o6pZl4_hScS3vScI8ID7FIH1dVPGQ%3D%3D",
+    "https://termin.radiologie-muenchen.de/portal/planer.html"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjreYtuh-bigLeCgzmdFu-X-DA1KlfxGZA8b-IDlxhpS7dZ9Lc81AJ4dgw53YOx5tNQ6dqQl7hg9MAYmsIlS2QstDmttUrj-mLdsStO0FXWVP1mIyf0KMrtHPEbEhwsBV0km_YO",
+   "cid": "13542496909450229469",
+   "fid": "0x479e758b69f8e0ff:0xbbf09d301b9b36dd",
+   "placeId": "ChIJ_-D4aYt1nkcR3TabGzCd8Ls"
+  },
+  {
+   "position": 7,
+   "title": "RADIOLOGIE MÜNCHEN im Rotkreuzklinikum",
+   "address": "Nymphenburger Str. 163, 80634 München-Neuhausen-Nymphenburg, Deutschland",
+   "latitude": 48.1540691,
+   "longitude": 11.5316229,
+   "rating": 4.4,
+   "ratingCount": 77,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Arzt",
+    "Ärztehaus",
+    "Arztpraxis"
+   ],
+   "website": "https://www.radiologie-muenchen.de/standorte/rotkreuzplatz",
+   "phoneNumber": "+49 89 18939830",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/gemeinschaftspraxis/munchen/radiologie-muenchen-gbr?pid=practice-220346&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYY5yV4uzz7qAQFOqpzjM7iYXLpJfNjP9JGbJno7CZ56UG_ptfmB33wqdy0zHJWM6B_EBjAadjYRXkSb0C7GGVwQ5kisMw%3D%3D",
+    "https://termin.radiologie-muenchen.de/portal/planer.html"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhcllGJGN6lU32RPkUOdjmtVFXCe43pOiecc8RO5Fq3t8dq3Vk9d2RInEOo21BfYoU58BHkUGNbgODG-XRiHpX_tSjO5tfi8d0GDHbgAQwZ5siYJRr8EGL5EdxrVFoGqxXNoWp3HA",
+   "cid": "15965528319020100742",
+   "fid": "0x479e76142abd7f03:0xdd90f36acaa1ec86",
+   "placeId": "ChIJA3-9KhR2nkcRhuyhymrzkN0"
+  },
+  {
+   "position": 8,
+   "title": "Radiologie München Süd West",
+   "address": "Fürstenrieder Str. 62, 80686 München, Deutschland",
+   "latitude": 48.135886199999995,
+   "longitude": 11.5025864,
+   "rating": 4.7,
+   "ratingCount": 164,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt",
+    "Mammographie-Service",
+    "Ärztehaus",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Arztpraxis",
+    "Kernspintomografiezentrum",
+    "Zentrum für Schmerztherapie",
+    "Arzt für Schmerztherapie",
+    "Röntgenlabor"
+   ],
+   "website": "https://radiologie-muenchen-suedwest.de/standort-muenchen-west/",
+   "phoneNumber": "+49 89 461331510",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:00",
+    "Dienstag": "07:30–18:00",
+    "Mittwoch": "07:30–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/munchen/radiologie-muenchen-sued-west?pid=practice-186077&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYZ2hjEjm60CY-hdyg6I2XtFLwApAm4guymyI_ltL7gkt8vHOJPrlkCnyHzoFgcu2xg8IGvyKLsr7awRf5Cu2OSurq8r4g%3D%3D",
+    "https://www.doctolib.de/radiologie-zentrum/muenchen/radiologie-muenchen-sued-west?utm_campaign=website-button&utm_source=radiologie-muenchen-sued-west-website-button&utm_medium=referral&utm_content=option-3&utm_term=radiologie-muenchen-sued-west"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhrE3Vom4XuN5_B068NUXFg4ROehUgPdVGVNUHr-uX2VOJcn5c7xgbNiUlUusJaTjMDMyFZ-Je6KIlToa0mIKnwwwCwt1szDxGu4zM218G9dnlUoRG9Gyvb2qxvTLfqVOF7r8k",
+   "cid": "17317857365023937642",
+   "fid": "0x479dd884185817b1:0xf05563850122546a",
+   "placeId": "ChIJsRdYGITYnUcRalQiAYVjVfA"
+  },
+  {
+   "position": 9,
+   "title": "Orthopädiezentrum München City | Dr. med. Michael Nager und Kollegen",
+   "address": "Bayerstraße 3, 80335 München-Ludwigsvorstadt-Isarvorstadt, Deutschland",
+   "latitude": 48.1390564,
+   "longitude": 11.5636871,
+   "rating": 4.6,
+   "ratingCount": 143,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Allgemeinmediziner",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Sportmediziner",
+    "Chirurg"
+   ],
+   "website": "http://www.orthopaede.org/",
+   "phoneNumber": "+49 89 20609960",
+   "openingHours": {
+    "Donnerstag": "08:00–12:30, 14:00–18:00",
+    "Freitag": "08:00–13:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:45, 14:00–18:00",
+    "Dienstag": "08:00–12:45, 14:00–18:00",
+    "Mittwoch": "08:00–13:30"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJOZ8Mbvd1nkcRxwMYYT5T1fg/mid/%2Fg%2F12hnmswss?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d85084.86986583426!2d11.4625!3d48.2085!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh4apDhvlVaTHnTogBsiC-O0lAUM2caRqkgCC9_njEURZgAXruYcTMNM3lzkWApKTZ-3eSpAIm61IF7hQUE3KEVNw7k7JMNk8P4yZwyZQ-0vAm1G7KWBVKgrXf_tWV-vT6iIyXV",
+   "cid": "17930329018827539399",
+   "fid": "0x479e75f76e0c9f39:0xf8d5533e611803c7",
+   "placeId": "ChIJOZ8Mbvd1nkcRxwMYYT5T1fg"
+  },
+  {
+   "position": 10,
+   "title": "Gemeinschaftspraxis für Radiologie Dr. Böheim & Dres. Vaitl",
+   "address": "Sendlinger Str. 37, 80331 München-Altstadt-Lehel, Deutschland",
+   "latitude": 48.1345276,
+   "longitude": 11.568956499999999,
+   "rating": 3.4,
+   "ratingCount": 16,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://radiologie-sendlingerstrasse.de/",
+   "phoneNumber": "+49 89 268295",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "bookingLinks": [
+    "http://www.doctolib.de/praxis/muenchen/gemeinschaftspraxis-fuer-radiologie-sendlinger-strasse?utm_campaign=google-maps&utm_content=muenchen&utm_medium=organic&utm_source=google&utm_term=praxis"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=jVhmuUULc-9qDyVBu5T6Bw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=152.9521&pitch=0&thumbfov=100",
+   "cid": "16242813513564242273",
+   "fid": "0x479ddf5f422602a7:0xe16a10d51ce94161",
+   "placeId": "ChIJpwImQl_fnUcRYUHpHNUQauE"
+  },
+  {
+   "position": 11,
+   "title": "Dr. Johannes Vaitl, Dr. Andreas Vaitl, Dr. Matthias Böheim | Radiologie Sendlinger Straße",
+   "address": "37 Sendlinger Straße, Sendlinger Str. 37, 80331 München-Altstadt-Lehel, Deutschland",
+   "latitude": 48.1345276,
+   "longitude": 11.568956499999999,
+   "rating": 4.7,
+   "ratingCount": 34,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "https://radiologie-sendlingerstrasse.de/",
+   "phoneNumber": "+49 89 268295",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–14:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/praxis/munchen-/gemeinschaftspraxis-fuer-radiologie-sendlinger-strasse?pid=practice-40978&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYZ3CFNRCLeYNOHB-wmJOADnaPe7N23BMyFTvrP1szWCMAKfOpNgZ8rOYBCgTNHnLXKfHuZOjErAT-hfN8CHU0O1G2ORqg%3D%3D",
+    "http://www.doctolib.de/praxis/muenchen/gemeinschaftspraxis-fuer-radiologie-sendlinger-strasse?utm_campaign=google-maps&utm_content=muenchen&utm_medium=organic&utm_source=google&utm_term=praxis"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhpxoacLaevZhDzeWLKTYbxLbA12AC1ik98yxmUdG6FrbkbfKpLizGL1zRUonX40a20sN4zHn6KriA9cNgDC21gl8NmNnceAM1oe4OvUC0QUITp9z9NzHNk7zK-OVKPhO_T6YGWm7p3KdW_",
+   "cid": "16479110194940538261",
+   "fid": "0x479ddf5f422602a7:0xe4b18f6987f2ed95",
+   "placeId": "ChIJpwImQl_fnUcRle3yh2mPseQ"
+  },
+  {
+   "position": 12,
+   "title": "Dr. med. Ernst Heinrich Habersbrunner",
+   "address": "Sonnenstraße 17, 80331 München-Altstadt-Lehel, Deutschland",
+   "latitude": 48.136814199999996,
+   "longitude": 11.565666499999999,
+   "rating": 1,
+   "ratingCount": 2,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "phoneNumber": "+49 89 5505960",
+   "openingHours": {
+    "Donnerstag": "07:00–21:00",
+    "Freitag": "07:00–21:00",
+    "Samstag": "08:00–16:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–21:00",
+    "Dienstag": "07:00–21:00",
+    "Mittwoch": "07:00–21:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=5MZgwmQIze7G-GEfKyQECg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=102.14441&pitch=0&thumbfov=100",
+   "cid": "12306238743810131571",
+   "fid": "0x410901f1c2dc1a41:0xaac88aefadf3c673",
+   "placeId": "ChIJQRrcwvEBCUERc8bzre-KyKo"
+  },
+  {
+   "position": 13,
+   "title": "Orthopädie , Sonnenstrasse 17",
+   "address": "Altstadt-Lehel, 80331 München, Deutschland",
+   "latitude": 48.136784,
+   "longitude": 11.565437099999999,
+   "rating": 3.8,
+   "ratingCount": 40,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Sportmediziner"
+   ],
+   "website": "https://unfallarzt.net/12641-orthopadie-sonnenstrasse-17",
+   "phoneNumber": "+49 89 532523",
+   "openingHours": {
+    "Donnerstag": "07:00–11:00, 14:00–17:00",
+    "Freitag": "07:00–11:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–11:00, 14:00–17:00",
+    "Dienstag": "07:00–11:00, 14:00–17:00",
+    "Mittwoch": "07:00–11:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhTss-BpvyfuZUKLVOPviMqWFSdgoZy-RBzGYDeEQ-nEy0c4FMYM23D4JU4V5N_I81mWf9_Cp0-6oEev-FAR-dJMbMMaXE4L8cr-F-QBDwuyvnPSk3zu_uqvOzsdx09yDD9lWk",
+   "cid": "11323015887932819854",
+   "fid": "0x479e75f540000001:0x9d236ef54a57098e",
+   "placeId": "ChIJAQAAQPV1nkcRjglXSvVuI50"
+  },
+  {
+   "position": 14,
+   "title": "Dr. med. Michael Schröder",
+   "address": "Zweibrückenstraße 2, 80331 München-Ludwigsvorstadt-Isarvorstadt, Deutschland",
+   "latitude": 48.133665199999996,
+   "longitude": 11.582777,
+   "rating": 4.5,
+   "ratingCount": 23,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://www.orthosportiv.online/dr-michael-schr%C3%B6der",
+   "phoneNumber": "+49 89 223087",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 14:00–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 14:00–18:00",
+    "Dienstag": "08:00–12:00, 14:00–18:00",
+    "Mittwoch": "08:00–12:00, 14:00–18:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=OYhE_5DaI65aewBmx-UAQQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=235.29613&pitch=0&thumbfov=100",
+   "cid": "11720702887811596286",
+   "fid": "0x479ddf62798431b1:0xa2a84d2d71e7bffe",
+   "placeId": "ChIJsTGEeWLfnUcR_r_ncS1NqKI"
+  },
+  {
+   "position": 15,
+   "title": "Dr. med. Joachim Döring",
+   "address": "Theatinerstraße 36, 80333 München-Altstadt-Lehel, Deutschland",
+   "latitude": 48.1404183,
+   "longitude": 11.5764587,
+   "rating": 3.6,
+   "ratingCount": 24,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://orthopaedie-theatinerstrasse.de/aerzte/dr-doering/",
+   "phoneNumber": "+49 89 222266",
+   "openingHours": {
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet",
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/teilfachgebiet-orthopaedie/munchen/joachim-doering?pid=practice-44908&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYv7hlM8rOVXkYF8X9zlRN2V-cvFnNPp0qCTBEMuVAZihyrN97uX-QpRY3GeRcaef8fqwGfWQkvtVPPdHGw3MIkMHwdxg%3D%3D",
+    "https://www.doctolib.de/teilfachgebiet-orthopaedie/muenchen/joachim-doering?utm_source=google&utm_medium=organic&utm_term=teilfachgebiet-orthopaedie&utm_content=muenchen&utm_campaign=google-maps-termin-button"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgoQVHHYrSpmi6lYR5sQL9ZQY-cgFTyUbUjomIBDzuV72j8tnpCR5WNZEMmlCyHgsnneCXYb71Q8iePcfQodwVe34neTPoH8_mRE0ZLwtMlqyi3NeIlE8mb_rpR9JzZLyNXjfgW",
+   "cid": "5845395745280482757",
+   "fid": "0x479e758cb253260b:0x511f0475c905ddc5",
+   "placeId": "ChIJCyZTsox1nkcRxd0FyXUEH1E"
+  },
+  {
+   "position": 16,
+   "title": "Klepsch Mathias Dr.med.",
+   "address": "Zweibrückenstraße 2 / Rgb, 80331 München-Ludwigsvorstadt-Isarvorstadt, Deutschland",
+   "latitude": 48.1336722,
+   "longitude": 11.5827257,
+   "rating": 5,
+   "ratingCount": 20,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.orthosportiv.de/",
+   "phoneNumber": "+49 89 223087",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 14:00–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 14:00–18:00",
+    "Dienstag": "08:00–12:00, 14:00–18:00",
+    "Mittwoch": "08:00–12:00, 14:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/orthopadie/munchen/lars-faerber?pid=practice-222026&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYZsww-ZuqDHOgxEivineJU07hECubZPIY-jEcpAp8dZGLoV9oCw88MvxCUItoYLS2nfAw1BOJp44AcjEtHS2NXNrGvYJA%3D%3D",
+    "https://www.doctolib.de/orthopadie/muenchen/matthias-klepsch?pid=practice-222026?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=pLiAYizIDABwYIotE41_rg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=120.03617&pitch=0&thumbfov=100",
+   "cid": "2035099543676175329",
+   "fid": "0x479ddf62798431b1:0x1c3e2040a760c3e1",
+   "placeId": "ChIJsTGEeWLfnUcR4cNgp0AgPhw"
+  },
+  {
+   "position": 17,
+   "title": "Orthopäde Dr. Markus Kellner",
+   "address": "Josephspl. 4, 80798 München, Deutschland",
+   "latitude": 48.1554522,
+   "longitude": 11.566050299999999,
+   "rating": 3.6,
+   "ratingCount": 117,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://www.orthopaedie-in-schwabing.de/",
+   "phoneNumber": "+49 89 2713111",
+   "openingHours": {
+    "Donnerstag": "08:00–13:00, 14:30–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00, 14:30–18:00",
+    "Dienstag": "08:00–13:00",
+    "Mittwoch": "08:00–13:00, 14:30–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg-FDfxw4oOaDGmvaEY3DvgVcQIrzG0DpGqOzEAYBT_zOO1BSGkNsG4GNgKI2iHOcF-1Cuhey02ewcdZhxnHwuBdEnkyCKEF2Yl_lRymzTFpHJO1qrRxuRnNTsTLHeC7QWd1Cqy",
+   "cid": "14418644546978016601",
+   "fid": "0x479e75e778d69d03:0xc81950d27d3f6d59",
+   "placeId": "ChIJA53WeOd1nkcRWW0_fdJQGcg"
+  },
+  {
+   "position": 18,
+   "title": "Dr. med. Carl Peter Meschede - Orthopädie",
+   "address": "Theatinerstraße 36, 80333 München-Nähe Odeonsplatz, Deutschland",
+   "latitude": 48.1404389,
+   "longitude": 11.5765405,
+   "rating": 4.4,
+   "ratingCount": 83,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://orthopaedie-theatinerstrasse.de/",
+   "phoneNumber": "+49 89 222266",
+   "openingHours": {
+    "Donnerstag": "09:00–12:00, 13:30–17:30",
+    "Freitag": "09:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–12:30, 14:00–17:30",
+    "Dienstag": "08:00–12:00, 13:00–16:30",
+    "Mittwoch": "09:00–12:00, 13:30–17:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/praxis/munchen/orthopaedie-dr-meschede-und-kollegen?pid=practice-44908&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYaonCf-XYw5mKmYn4ZcW4pkMrvNSdBC3-cSCafU8j5Ru8OHADEwlw9I2kOP5GmOb-LAUxNke0fvGYgNeMpsMWU6fsufaQ%3D%3D",
+    "https://orthopaedie-theatinerstrasse.de/",
+    "https://www.doctolib.de/teilfachgebiet-orthopaedie/muenchen/carl-peter-meschede?utm_source=google&utm_medium=organic&utm_term=teilfachgebiet-orthopaedie&utm_content=muenchen&utm_campaign=google-maps-termin-button"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wis3kSOF_3sDh9H-VMzup05JSHixH5qRjXH4Epc_-8GpAN0-qTtkoSfcvGDrfVuu5ZQyOeZ8Qf26296FhOmQhOJAGSdyo-6yUMbeca71iTPK4qPQ2PitIYts2f5VsZ7rsT2mnP_NQ",
+   "cid": "17548269609178480927",
+   "fid": "0x479e75aa126344a5:0xf387fa3c1dddc11f",
+   "placeId": "ChIJpURjEqp1nkcRH8HdHTz6h_M"
+  },
+  {
+   "position": 19,
+   "title": "Orthopädische Praxis Dr. Sickinger München",
+   "address": "Milbertshofener Str. 90, 80807 München, Deutschland",
+   "latitude": 48.184011299999995,
+   "longitude": 11.5787845,
+   "rating": 3.6,
+   "ratingCount": 86,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Orthoptist",
+    "Chirurgische Klinik"
+   ],
+   "website": "http://www.orthopraxis-muenchen.de/index.php/kontakt",
+   "phoneNumber": "+49 89 3596031",
+   "openingHours": {
+    "Donnerstag": "08:30–13:30",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–13:30",
+    "Dienstag": "13:00–18:00",
+    "Mittwoch": "08:30–13:30"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WipY4eFI-HtStjHgThFE2P6oLm9aqgBnFn3iOkx38lzAXXXNtcwzqH4qsWoIaBrxD9lx9geYtuleYbarwJiw2AtQsAiFC9lGVyOMsoddXd8wzlETaWPtgJiNdUwczZm2vwZbHREFQ",
+   "cid": "573339587188585020",
+   "fid": "0x479e742f91cfd4a3:0x7f4e9511e0b723c",
+   "placeId": "ChIJo9TPkS90nkcRPHILHlHp9Ac"
+  },
+  {
+   "position": 20,
+   "title": "Dr. med. Tobias Gebhardt Orthopäde und Unfallchirurg",
+   "address": "Altheimer Eck 10, 80331 München-Altstadt-Lehel, Deutschland",
+   "latitude": 48.1375481,
+   "longitude": 11.5703324,
+   "rating": 3.8,
+   "ratingCount": 17,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.orthomuenchen.com/",
+   "phoneNumber": "+49 89 20005960",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/orthopadie/munchen/tobias-gebhardt?pid=practice-46503&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYRqNcLQR5fa2blaZrM-otH92PE91xXV64luHNSCUCW1daqmi3VHkKv3ehCevrH-u-JmZUU2lrysFKK1tKmGAMCqimagQ%3D%3D",
+    "https://www.doctolib.de/orthopadie/muenchen/tobias-gebhardt"
+   ],
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=mCjuzFo_yXiS9voqT963Tg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=0.8159603&pitch=0&thumbfov=100",
+   "cid": "13681167801551111680",
+   "fid": "0x479e75cb047b5411:0xbddd45a12bf74600",
+   "placeId": "ChIJEVR7BMt1nkcRAEb3K6FF3b0"
+  }
+ ],
+ "credits": 3
+}

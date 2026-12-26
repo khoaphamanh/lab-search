@@ -1,0 +1,565 @@
+{
+ "searchParameters": {
+  "q": "Medizinisches Labor",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.2885,8.695,12z",
+  "engine": "google"
+ },
+ "ll": "@47.2882455,8.6949969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "LAB TO GO",
+   "address": "Falkenstrasse 14, 8008 Zürich, Schweiz",
+   "latitude": 47.3649111,
+   "longitude": 8.5477628,
+   "rating": 4.7,
+   "ratingCount": 23,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "https://labtogo.ch/",
+   "phoneNumber": "+41 44 250 50 00",
+   "openingHours": {
+    "Donnerstag": "07:30–17:00",
+    "Freitag": "07:30–17:00",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–17:00",
+    "Dienstag": "07:30–17:00",
+    "Mittwoch": "07:30–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh1Vws7Vi-5dDxWYn8TWfctKhp7sQaKVKKkxTNkDeOCG0BQBDuYOm6trZhU36hV3UapjC6NaykklZJZAFDGU_Des373sLN6yf5GSYpCbXKUseh8c2dGfwkzLUZOxvjBV4dIdV0F",
+   "cid": "11679473330365077148",
+   "fid": "0x479aa7d5a798b6b5:0xa215d31d0c0f169c",
+   "placeId": "ChIJtbaYp9WnmkcRnBYPDB3TFaI"
+  },
+  {
+   "position": 2,
+   "title": "Analytica",
+   "address": "Falkenstrasse 14, 8008 Zürich, Schweiz",
+   "latitude": 47.364925899999996,
+   "longitude": 8.5477943,
+   "rating": 3.9,
+   "ratingCount": 85,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "http://www.analytica.ch/",
+   "phoneNumber": "+41 44 250 50 50",
+   "openingHours": {
+    "Donnerstag": "07:30–17:00",
+    "Freitag": "07:30–17:00",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–17:00",
+    "Dienstag": "07:30–17:00",
+    "Mittwoch": "07:30–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjqbqFY8x7MUDny3w29QFzI8iLlWvBAFFlaq2UURZn4nlcZ8cvSnWRHtu2muWSh5tD1uxen-46J9kYR9ZJdOTQQi3t674rJF7ZiqtSAufCOSXLlSdMTVt1y6thxT90CoUvIzIGYWC9p1wsC",
+   "cid": "2371444012274497327",
+   "fid": "0x479aa75315875b45:0x20e90fc3c459372f",
+   "placeId": "ChIJRVuHFVOnmkcRLzdZxMMP6SA"
+  },
+  {
+   "position": 3,
+   "title": "A-Labs Switzerland AG",
+   "address": "Kilchbergstrasse 6, 8134 Adliswil, Schweiz",
+   "latitude": 47.312085499999995,
+   "longitude": 8.5280156,
+   "rating": 4.8,
+   "ratingCount": 51,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "https://a-labs-switzerland.ch/",
+   "phoneNumber": "+41 44 442 00 09",
+   "openingHours": {
+    "Donnerstag": "08:00–13:00, 14:00–17:00",
+    "Freitag": "08:00–13:00, 14:00–17:00",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00, 14:00–17:00",
+    "Dienstag": "08:00–13:00, 14:00–17:00",
+    "Mittwoch": "08:00–13:00, 14:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgSUdFZSIX4hDxCf7ajdGAIZTZgP1obx6yu1oU0dKGtuq03L_Ql3L4ZC48E3hPIjGEHxwRoIp3xH3mRdwUTGsluDHHgTerDQ-8PvB5BdBLtKw5nyTrsVZORaZYv6Q3bpkuECQAX",
+   "cid": "10871392929981129552",
+   "fid": "0x479aa71c14631739:0x96def2454d37e350",
+   "placeId": "ChIJORdjFBynmkcRUOM3TUXy3pY"
+  },
+  {
+   "position": 4,
+   "title": "ZLZ Zentrallabor AG",
+   "address": "Forchstrasse 454, 8702 Zollikon, Schweiz",
+   "latitude": 47.3477949,
+   "longitude": 8.588093599999999,
+   "rating": 3.6,
+   "ratingCount": 45,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "https://www.zlz.ch/",
+   "phoneNumber": "+41 44 386 45 45",
+   "openingHours": {
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet",
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgr7o7OKTXG091Xz3ZD2qXQbOtywRCKtnrMkNLZmQKNvLOs4zfL1aY0_L_CCov0Sz0AV-KE2MJRNUIA9lbqt_EWwXcazAglEDT_Da5V2rzciljMA_htoS1ETIgFr9tPjURIhYXSHQ",
+   "cid": "3762637889238145523",
+   "fid": "0x479aa725f2a21577:0x34379339967719f3",
+   "placeId": "ChIJdxWi8iWnmkcR8xl3ljmTNzQ"
+  },
+  {
+   "position": 5,
+   "title": "ZetLab AG",
+   "address": "Forchstrasse 452, 8702 Zollikon, Schweiz",
+   "latitude": 47.347874999999995,
+   "longitude": 8.587861,
+   "rating": 4.3,
+   "ratingCount": 13,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Blutbank",
+    "Labor"
+   ],
+   "website": "http://www.zetlab.ch/",
+   "phoneNumber": "+41 44 386 44 88",
+   "openingHours": {
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet",
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet"
+   },
+   "bookingLinks": [
+    "https://www.local.ch/d/AsdwtEn1Jbq9TCVJZ2xwbg#open-booking"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh7J4LL_hbfNGMEuwmtc1lELiq54GuAKHYd7vHSinecuGdxfAMI-hLd_gsgvEpT8E4nIKyCsCcN1ORGspUC3EO89eJcRS5MmHHN-G0FZ-x-YEUe1lEjrjbaxXTMuHsoEhkBpD-QYA",
+   "cid": "3217675151603943773",
+   "fid": "0x479aa7259255ad4b:0x2ca77a809df4495d",
+   "placeId": "ChIJS61VkiWnmkcRXUn0nYB6pyw"
+  },
+  {
+   "position": 6,
+   "title": "MEDISYN Stadelhofen",
+   "address": "Gottfried-Keller-Strasse 7, 8001 Zürich, Schweiz",
+   "latitude": 47.366473199999994,
+   "longitude": 8.5474119,
+   "rating": 3.4,
+   "ratingCount": 16,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+41 800 393 393",
+   "openingHours": {
+    "Donnerstag": "08:00–20:00",
+    "Freitag": "08:00–20:00",
+    "Samstag": "09:00–16:00",
+    "Sonntag": "11:00–16:00",
+    "Montag": "08:00–20:00",
+    "Dienstag": "08:00–20:00",
+    "Mittwoch": "08:00–20:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgli9De-vF9PRf6GoO51cZ2DffyZiOz16Q-gQ8Uam0yJIPOlUY0RA3XWIJMTcJXMfjNcAx2O9Z9iSjhfyMMsEFoNMIM1V9rXRiYlvTtL85SblTg1aNZZbm6JCRTDSKKpw5KbTcR",
+   "cid": "15909273312922120370",
+   "fid": "0x479aa1a900b82af7:0xdcc917c9835330b2",
+   "placeId": "ChIJ9yq4AKmhmkcRsjBTg8kXydw"
+  },
+  {
+   "position": 7,
+   "title": "Credimed AG",
+   "address": "Mühlebachstrasse 52, 8008 Zürich, Schweiz",
+   "latitude": 47.3634768,
+   "longitude": 8.5519272,
+   "rating": 4,
+   "ratingCount": 1,
+   "type": "Laborbedarf-Fachhandel",
+   "types": [
+    "Laborbedarf-Fachhandel"
+   ],
+   "website": "http://www.credimed.ch/",
+   "phoneNumber": "+41 44 250 60 60",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–17:30",
+    "Freitag": "08:00–12:00, 13:00–17:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:30",
+    "Dienstag": "08:00–12:00, 13:00–17:30",
+    "Mittwoch": "08:00–12:00, 13:00–17:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhQFfpIlUFzq5rco7hWTEuHp2UDyeEhwwetKl76-SBA0xtgHg0bDcGsI2p1tCJd1Pt4OODDc9_XDq9XzhSMcZrrR3HBbP2lDlz4-41p4L5pZhxLSbYMZMjNkfUA6DVf_vDAK5BJdXzXc3Kr",
+   "cid": "15350766520101176354",
+   "fid": "0x479aa74d7efbddf9:0xd508e0d174970422",
+   "placeId": "ChIJ-d37fk2nmkcRIgSXdNHgCNU"
+  },
+  {
+   "position": 8,
+   "title": "Speedy",
+   "address": "Grütstrasse 60, 8802 Kilchberg, Schweiz",
+   "latitude": 47.3198708,
+   "longitude": 8.5361093,
+   "rating": 5,
+   "ratingCount": 3,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "isUnclaimedListing": true,
+   "cid": "4952423115668596739",
+   "fid": "0x479aa76ce813f271:0x44ba8a95aadc2803",
+   "placeId": "ChIJcfIT6GynmkcRAyjcqpWKukQ"
+  },
+  {
+   "position": 9,
+   "title": "swissbiomechanics ag",
+   "address": "Giesshübelstrasse 15, 8045 Zürich, Schweiz",
+   "latitude": 47.3594973,
+   "longitude": 8.5231239,
+   "rating": 3.9,
+   "ratingCount": 58,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Fachhandel für orthopädische Schuhe",
+    "Medizintechnikhersteller",
+    "Forschungsinstitut",
+    "Laufsportgeschäft",
+    "Schuhreparatur-Geschäft",
+    "Schuhgeschäft",
+    "Sportgeschäft"
+   ],
+   "website": "http://www.swissbiomechanics.ch/",
+   "phoneNumber": "+41 55 418 70 60",
+   "openingHours": {
+    "Donnerstag": "09:00–13:30, 14:00–18:30",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:30, 14:00–17:30",
+    "Dienstag": "09:00–13:30, 14:00–18:30",
+    "Mittwoch": "08:00–13:30, 14:00–17:30"
+   },
+   "bookingLinks": [
+    "https://www.swissbiomechanics.ch/produktfinder/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgqOcJtEL3IWk2Ow9uxkIAOPHzfv23hJC4xKGnJN6B7jW0RK-Fh_iOWcQezti_U2-6YagVLndfYTeqQVMgvUyQdofqJ_IyaRRPHoI_UXAMTHacqdU1XNsgDemmbqktp_K0WlESNUA",
+   "cid": "10251479761446164695",
+   "fid": "0x479009f1b4ac9c15:0x8e449287431ad8d7",
+   "placeId": "ChIJFZystPEJkEcR19gaQ4eSRI4"
+  },
+  {
+   "position": 10,
+   "title": "Blitz+est",
+   "address": "8038 Zürich, Schweiz",
+   "latitude": 47.3445489,
+   "longitude": 8.5331732,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=NwbUwmTIpNt_SYHgDKW6zQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=193.23543&pitch=0&thumbfov=100",
+   "cid": "5395934345911744237",
+   "fid": "0x479009df7ae233cb:0x4ae235b2df6636ed",
+   "placeId": "ChIJyzPiet8JkEcR7TZm37I14ko"
+  },
+  {
+   "position": 11,
+   "title": "Corona Testcenter",
+   "address": "8002 Zürich, Schweiz",
+   "latitude": 47.3635496,
+   "longitude": 8.5331493,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=iPt0oiaHB7rPI38GayNteg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=4.6104116&pitch=-1.984719&thumbfov=100",
+   "cid": "14981412694219007922",
+   "fid": "0x479009f9358828f1:0xcfe8ab787073a7b2",
+   "placeId": "ChIJ8SiINfkJkEcRsqdzcHir6M8"
+  },
+  {
+   "position": 12,
+   "title": "A. Stamos Silikontechnik",
+   "address": "Florastrasse 18B, 8610 Uster, Schweiz",
+   "latitude": 47.347080399999996,
+   "longitude": 8.7206878,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Poliklinik"
+   ],
+   "phoneNumber": "+41 44 940 27 76",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–18:00",
+    "Freitag": "08:00–12:00, 13:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–18:00",
+    "Dienstag": "08:00–12:00, 13:00–18:00",
+    "Mittwoch": "08:00–12:00, 13:00–18:00"
+   },
+   "isUnclaimedListing": true,
+   "cid": "6163702417570862915",
+   "fid": "0x479aa4aedc39480d:0x5589deb12c871743",
+   "placeId": "ChIJDUg53K6kmkcRQxeHLLHeiVU"
+  },
+  {
+   "position": 13,
+   "title": "Röntgeninstitut Jona AG",
+   "address": "St. Gallerstrasse 163, 8645 Jona SG, Schweiz",
+   "latitude": 47.2305784,
+   "longitude": 8.852516399999999,
+   "rating": 4.3,
+   "ratingCount": 13,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Fitnessstudio",
+    "Gesundheit",
+    "Krankenversicherungsagentur",
+    "Radiologe",
+    "Psychiatrische Klinik",
+    "Wellness-Center"
+   ],
+   "website": "http://www.radnet.ch/",
+   "phoneNumber": "+41 58 401 15 00",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgPy7yVCsvQCkRZGm-SP7KF2Tm7gTlWr0MpNGceF2xJKMCxIL7PGCN0IgjbJNzsW2ynH2Wfa-HL8xvXvgmmkfio6RqYqUWwNWK8Wbj6Ptw-hqqCNLZLv_e9ILGx9CXvjxVA6tWM",
+   "cid": "11973750319725385145",
+   "fid": "0x479ab7b1e8aa6103:0xa62b4e79e47395b9",
+   "placeId": "ChIJA2Gq6LG3mkcRuZVz5HlOK6Y"
+  },
+  {
+   "position": 14,
+   "title": "Hausarztpraxis Zürich am Seefeld",
+   "address": "Seefeldstrasse 187, 8008 Zürich, Schweiz",
+   "latitude": 47.3546611,
+   "longitude": 8.5576855,
+   "rating": 4.3,
+   "ratingCount": 33,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Arzt",
+    "Allgemeinmediziner",
+    "Arztpraxis"
+   ],
+   "website": "https://www.praxis-seefeld.ch/",
+   "phoneNumber": "+41 44 422 24 13",
+   "openingHours": {
+    "Donnerstag": "08:30–12:30, 14:00–20:00",
+    "Freitag": "08:30–14:00",
+    "Samstag": "10:00–14:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–12:30, 14:00–18:00",
+    "Dienstag": "08:30–12:30, 14:00–18:00",
+    "Mittwoch": "08:30–14:00"
+   },
+   "bookingLinks": [
+    "https://app.arzt-direkt.de/hausarztpraxis-zuerich/booking"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjIRU-I9LQV0kyuh3efUN00XM5JlosC301W76MW7UZHL_UAhdchIX1Wey4P32uOYpxmi-sxRLPDk-kALXNxnlw1EDs7OPdpDcs__WBTqukYxnD0YXubr2AGiwiNqArrGE-apZ65-tu6J1iG",
+   "cid": "7852939877024924161",
+   "fid": "0x479aa74634052353:0x6cfb3f3624920201",
+   "placeId": "ChIJUyMFNEanmkcRAQKSJDY_-2w"
+  },
+  {
+   "position": 15,
+   "title": "Praxis Interna: Dr.med. Andrea Brabetz-Höfliger",
+   "address": "Burgeraustrasse 38, 8640 Rapperswil-Jona, Schweiz",
+   "latitude": 47.232622799999994,
+   "longitude": 8.8205701,
+   "rating": 4.5,
+   "ratingCount": 26,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Alternativmediziner",
+    "Endokrinologe",
+    "Arzt für ganzheitliche Medizin",
+    "Naturheilpraktiker",
+    "Arzt für Schmerztherapie"
+   ],
+   "website": "http://www.allgemeinpraxis-rapperswil.ch/",
+   "phoneNumber": "+41 55 220 63 00",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:30–17:30",
+    "Freitag": "08:00–12:00, 13:30–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:30–17:30",
+    "Dienstag": "08:00–12:00, 13:30–17:00",
+    "Mittwoch": "08:00–12:00, 13:30–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiANLQRbk9LV9fRsmyKlhTvWmuYRHQg3_hWSCDltKRKlEQLoj-e1tUCX1W1Fn-gpdrnlUFNXEexp42tXKtd9_hIknFzl_MJKgVOtPX3CQfuZNiV0W54_oOI2O-FY-sQTJU3uSE",
+   "cid": "16212130539766929006",
+   "fid": "0x479ab71948507fb1:0xe0fd0ed49311d66e",
+   "placeId": "ChIJsX9QSBm3mkcRbtYRk9QO_eA"
+  },
+  {
+   "position": 16,
+   "title": "Corona Test Center Uster",
+   "address": "8610 Uster, Schweiz",
+   "latitude": 47.3468878,
+   "longitude": 8.7176805,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_FrRj2P95tUr-Jo2sgYenQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=119.7885&pitch=2.4888463&thumbfov=100",
+   "cid": "8041473672095293179",
+   "fid": "0x479aa4af668b8f71:0x6f990db2ffe55efb",
+   "placeId": "ChIJcY-LZq-kmkcR-17l_7INmW8"
+  },
+  {
+   "position": 17,
+   "title": "Neuromedex GmbH",
+   "address": "Gheistrasse 28a, 8634 Hombrechtikon, Schweiz",
+   "latitude": 47.2518214,
+   "longitude": 8.7506039,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.neuromedex.com/",
+   "phoneNumber": "+41 44 390 38 00",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=83YUYJGN_Vu2-QXtZ-mstg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=355.6959&pitch=0&thumbfov=100",
+   "cid": "13326335907789231118",
+   "fid": "0x479ab0f5575d1a1b:0xb8f0a7e6f54f540e",
+   "placeId": "ChIJGxpdV_WwmkcRDlRP9ean8Lg"
+  },
+  {
+   "position": 18,
+   "title": "brunner medical gmbh",
+   "address": "Claridapark 1, 8636 Wald, Schweiz",
+   "latitude": 47.274532199999996,
+   "longitude": 8.9123741,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Röntgenanlagenanbieter",
+   "types": [
+    "Röntgenanlagenanbieter",
+    "Weiterbildungszentrum",
+    "Laden für medizinische Fachbücher",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Schule",
+    "Röntgenlabor"
+   ],
+   "website": "http://www.roentgenkurse-schweiz.ch/",
+   "phoneNumber": "+41 76 796 29 29",
+   "isUnclaimedListing": true,
+   "cid": "16455026496251339954",
+   "fid": "0xa6175c485821489d:0xe45bff6a76b3a4b2",
+   "placeId": "ChIJnUghWEhcF6YRsqSzdmr_W-Q"
+  },
+  {
+   "position": 19,
+   "title": "aprioris Soforthilfe-Praxis Morgental",
+   "address": "TopPharm Apotheke, Albisstrasse 44, 8038 Zürich, Schweiz",
+   "latitude": 47.343855999999995,
+   "longitude": 8.5298565,
+   "rating": 4.6,
+   "ratingCount": 10,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Allgemeinmediziner",
+    "HNO-Klinik",
+    "Zentrum für Reisemedizin",
+    "Notfallambulanz",
+    "Walk-in-Klinik"
+   ],
+   "website": "https://www.aprioris.ch/?utm_source=google&utm_medium=organic&utm_campaign=gbp_zh_morgental&utm_content=website",
+   "phoneNumber": "+41 44 442 28 02",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–13:00, 14:00–18:00",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "09:00–13:00, 14:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.onedoc.ch/de/medizinische-praxis/zurich/ebaj4/aprioris-soforthilfe-praxis-morgental?rwg_token=ALcMQYYbXg6KAHjoqP8pNzrtkwOA20KM4WIbpD_t8VSaRdO2pUPtSG1EzFDT-nbe81R90PWnEdoJk5lN322cbYKGTNenGcdh9w%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjgdj19IZh9JInWL3UHPM91wJqkUrfeYKz8reZ_LcPqIyPMinZ9BXKre_Z7ixI4x-7gF5UfH_eZ4DOPLi7oRMM_A_76IVbdRT0XXrg3x1tLhz4J0jmYhaKvcmWDJNisNM7bOYRYNA",
+   "cid": "12378347841027092471",
+   "fid": "0x4790098a6831736d:0xabc8b9c732a4aff7",
+   "placeId": "ChIJbXMxaIoJkEcR96-kMse5yKs"
+  },
+  {
+   "position": 20,
+   "title": "Affidea Uroviva - Andrologiezentrum Zürich",
+   "address": "Stadelhoferstrasse 22, 8001 Zürich, Schweiz",
+   "latitude": 47.3671228,
+   "longitude": 8.5474106,
+   "rating": 4.3,
+   "ratingCount": 45,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Arzt",
+    "Arzt für Fruchtbarkeitsuntersuchungen",
+    "Örtlicher medizinischer Dienst",
+    "Urologe",
+    "Arztpraxis",
+    "Androloge",
+    "Testservice für sexuell übertragbare Erkrankungen"
+   ],
+   "website": "https://www.maennerarzt.ch/",
+   "phoneNumber": "+41 44 365 10 70",
+   "openingHours": {
+    "Donnerstag": "08:00–13:00, 14:00–15:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00, 14:00–17:00",
+    "Dienstag": "08:00–13:00, 14:00–17:00",
+    "Mittwoch": "08:00–13:00, 14:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjG7Oy8otS6k7lP2EeLKiZNL0CCBMkZ3aOHqPS61Bz1axh0ou9XxeY-wqpE4w8UliYU2bYzarIqkS0Wjfj7AGAO9tdq1uPURx0OOsUjC6fHF-KmcjI6V19Ui3yBwVM2843dNWp4",
+   "cid": "9923269045761016627",
+   "fid": "0x47900a80995068f9:0x89b6889f13370333",
+   "placeId": "ChIJ-WhQmYAKkEcRMwM3E5-Itok"
+  }
+ ],
+ "credits": 3
+}

@@ -1,0 +1,9 @@
+{
+ "site": "drks.de",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://drks.de/search/de/trial/DRKS00033172: blocked by robots.txt",
+  "https://drks.de/: blocked by robots.txt"
+ ]
+}

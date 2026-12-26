@@ -1,0 +1,325 @@
+{
+ "searchParameters": {
+  "q": "Medizinisches Labor",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.85,13.0975,12z",
+  "engine": "google"
+ },
+ "ll": "@47.8497459,13.0974969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Medilab Dr. Mustafa, Dr. Richter Labor für medizinisch-chemische und mikrobiologische Diagnostik",
+   "address": "Strubergasse 20, 5020 Salzburg, Österreich",
+   "latitude": 47.8097832,
+   "longitude": 13.032025599999999,
+   "rating": 3.7,
+   "ratingCount": 158,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Chemielabor",
+    "Labor"
+   ],
+   "website": "http://www.medilab.at/",
+   "phoneNumber": "+43 662 2205",
+   "openingHours": {
+    "Donnerstag": "07:30–12:00, 13:00–16:00",
+    "Freitag": "07:30–12:00, 13:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–12:00, 13:00–16:00",
+    "Dienstag": "07:30–12:00, 13:00–16:00",
+    "Mittwoch": "07:30–12:00, 13:00–16:00"
+   },
+   "bookingLinks": [
+    "https://www.medilab.at/termin/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whz1Xwlvq8YJoou_joUH8MC8sIpDYFqfijdYNbBK45Tymd43stMGeEaV-evCU6GuVkZL3TQbqea9YVcpFIW8rzjWDvS-sNUBQLe7K--UAKO0lIz59DKXOs5gkvPo984PBJLhjZtLHkoy4id",
+   "cid": "9158544178497041172",
+   "fid": "0x47769073b9f4b341:0x7f19af680309b314",
+   "placeId": "ChIJQbP0uXOQdkcRFLMJA2ivGX8"
+  },
+  {
+   "position": 2,
+   "title": "Medilab GmbH",
+   "address": "Strubergasse 20, 5020 Salzburg, Österreich",
+   "latitude": 47.8096919,
+   "longitude": 13.0320831,
+   "rating": 5,
+   "ratingCount": 5,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.medilab.at/kontakt/#termin"
+   ],
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=EGJFy4Z_qlUDVPAzC81Uhw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=31.163223&pitch=0&thumbfov=100",
+   "cid": "2507703232840121435",
+   "fid": "0x47769073ea455555:0x22cd26cdcb88bc5b",
+   "placeId": "ChIJVVVF6nOQdkcRW7yIy80mzSI"
+  },
+  {
+   "position": 3,
+   "title": "Zytodiagnostisches Labor DDr.Kronberger",
+   "address": "Innsbrucker Bundesstraße 35, Haus B, 2. Stock, Top, 225020 Salzburg, Österreich",
+   "latitude": 47.8044498,
+   "longitude": 13.0200079,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+43 662 872355",
+   "openingHours": {
+    "Donnerstag": "07:00–16:00",
+    "Freitag": "07:00–15:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–16:00",
+    "Dienstag": "07:00–16:00",
+    "Mittwoch": "07:00–16:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7nGYslqNLpQ6P7EiV9dKqw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=229.04633&pitch=0&thumbfov=100",
+   "cid": "5351366610407649880",
+   "fid": "0x477691ac9fe22227:0x4a43df94543bf258",
+   "placeId": "ChIJJyLin6yRdkcRWPI7VJTfQ0o"
+  },
+  {
+   "position": 4,
+   "title": "Tech-Med Labor GmbH",
+   "address": "Peilsteinerstraße 5, 5020 Salzburg, Österreich",
+   "latitude": 47.816396499999996,
+   "longitude": 13.0211667,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "phoneNumber": "+43 662 435035",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=y0x4j_qDsiIkkpcx4m_uCA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=340.51862&pitch=0&thumbfov=100",
+   "cid": "8591463506060514119",
+   "fid": "0x47769009c314cda3:0x773b028a0b781347",
+   "placeId": "ChIJo80UwwmQdkcRRxN4C4oCO3c"
+  },
+  {
+   "position": 5,
+   "title": "Analytec - Labor für Lebensmitteluntersuchung und Umweltanalytik ZT-GmbH",
+   "address": "Rottfeld 9, 5020 Salzburg, Österreich",
+   "latitude": 47.835429999999995,
+   "longitude": 12.9997416,
+   "rating": 4.3,
+   "ratingCount": 3,
+   "type": "Vereinigung / Organisation",
+   "types": [
+    "Vereinigung / Organisation"
+   ],
+   "phoneNumber": "+43 662 434109",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh7T9ZIWQvHH9S1bEk3K0g07Ap1i-j-aynslFx5vugf7QPRYKBzBBBH1EaOOK6vTxrUuAy5sESz4QlFt-ZLAsE1fxuNJGuVXCdQ9gWKkOiDxbEiIIwBrUpdzs7_NGHV8PFZIRn8",
+   "cid": "17325460028057938349",
+   "fid": "0x47768548aec226c1:0xf0706619ee9f69ad",
+   "placeId": "ChIJwSbCrkiFdkcRrWmf7hlmcPA"
+  },
+  {
+   "position": 6,
+   "title": "PATHOLAB - Labor für Pathologie Salzburg",
+   "address": "Strubergasse 20, 5020 Salzburg, Österreich",
+   "latitude": 47.809692999999996,
+   "longitude": 13.032084399999999,
+   "rating": 5,
+   "ratingCount": 2,
+   "type": "Pathologe",
+   "types": [
+    "Pathologe"
+   ],
+   "website": "http://www.pathologie-salzburg.at/",
+   "phoneNumber": "+43 662 8477990",
+   "openingHours": {
+    "Donnerstag": "09:00–13:00",
+    "Freitag": "09:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–13:00",
+    "Dienstag": "09:00–13:00",
+    "Mittwoch": "09:00–13:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=EGJFy4Z_qlUDVPAzC81Uhw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=31.255487&pitch=0&thumbfov=100",
+   "cid": "3638886182277083906",
+   "fid": "0x47769073c7f7a58b:0x327febb400b3f302",
+   "placeId": "ChIJi6X3x3OQdkcRAvOzALTrfzI"
+  },
+  {
+   "position": 7,
+   "title": "Biospectra Labor GmbH",
+   "address": "Griesfeldweg 19a, 5101 Muntigl, Österreich",
+   "latitude": 47.8629326,
+   "longitude": 13.0085442,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Laborbedarf-Fachhandel"
+   ],
+   "website": "http://www.biospectra.at/",
+   "phoneNumber": "+43 662 450325",
+   "openingHours": {
+    "Donnerstag": "08:30–12:00, 12:30–17:00",
+    "Freitag": "08:00–15:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–12:00, 12:30–17:00",
+    "Dienstag": "08:30–12:00, 12:30–17:00",
+    "Mittwoch": "08:30–12:00, 12:30–17:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bsL55HitkhrAx_CxbyCy_g&cb_client=search.gws-prod.grass&w=80&h=92&yaw=264.32822&pitch=0&thumbfov=100",
+   "cid": "18186942455574621648",
+   "fid": "0x477684d99a4c5f19:0xfc64ffce06feedd0",
+   "placeId": "ChIJGV9MmtmEdkcR0O3-Bs7_ZPw"
+  },
+  {
+   "position": 8,
+   "title": "Wellcon Arbeitsmedizin Untersuchung",
+   "address": "Südtiroler Pl, Bahnsteig 1/Nord, 5020 Salzburg, Österreich",
+   "latitude": 47.812392599999995,
+   "longitude": 13.044757899999999,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjPuMdD-Fu4PjMt_RW1dGFzP1NoZ0dnTUA6WiZuFplpHFtRUTt3hx19Rcaziy4PyHwZyJ7YNoyGvtSN3dI6UuY8pkP0aY_vynT1gLmgvKS_MQ7h6tVbP_Y_tCNExjzTl6g7BAZPvaW2Wwfe",
+   "cid": "18226849111898515364",
+   "fid": "0x477691003f43ca9b:0xfcf2c6b2815ae7a4",
+   "placeId": "ChIJm8pDPwCRdkcRpOdagbLG8vw"
+  },
+  {
+   "position": 9,
+   "title": "pressure med - Druckkammerzentrum Salzburg",
+   "address": "Guggenmoosstraße 1, 5020 Salzburg, Österreich",
+   "latitude": 47.8070686,
+   "longitude": 13.018594199999999,
+   "rating": 5,
+   "ratingCount": 6,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Hyperbarmediziner"
+   ],
+   "website": "http://pressuremed.at/",
+   "phoneNumber": "+43 662 278078250",
+   "openingHours": {
+    "Donnerstag": "07:30–17:00",
+    "Freitag": "07:30–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–17:00",
+    "Dienstag": "07:30–17:00",
+    "Mittwoch": "07:30–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjJve-QurnI7y-vTig7dNl_wgRyyAAT1OPI34m862awYfivyEWBtkaLLJtLlVWpqaC0_IMiPSa5Pnn4Y0ULPL0BTur_mDiwpwIzMx7d_el93E_zjAvW0wMQGudkpZt-wyuYUnvl",
+   "cid": "1417797082008409561",
+   "fid": "0x477691007d73d59b:0x13ad06ef2cb255d9",
+   "placeId": "ChIJm9VzfQCRdkcR2VWyLO8GrRM"
+  },
+  {
+   "position": 10,
+   "title": "Krankenhaus der Barmherzigen Brüder Salzburg",
+   "address": "Kajetanerpl. 1, 5010 Salzburg, Österreich",
+   "latitude": 47.797431599999996,
+   "longitude": 13.051016899999999,
+   "rating": 4.5,
+   "ratingCount": 268,
+   "type": "Krankenhaus",
+   "types": [
+    "Krankenhaus",
+    "Allgemeinkrankenhaus"
+   ],
+   "website": "https://www.bbsalz.at/",
+   "phoneNumber": "+43 662 80880",
+   "openingHours": {
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet",
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WikBF7RESj-3kq6z2yy7WBmS4lXsnAaGJ0Mx5Ae_eO15qz600DyWItiZMvdbwR4c_Hz3IF2N345cjOYZx5idb2xRsnGb_xQGAsVKzRGJz3pCONajZMwkDHIDE4EEOmYFpygSSZ58w",
+   "cid": "12531194694867718664",
+   "fid": "0x4776908a356e6bcb:0xade7bf2e8ed99208",
+   "placeId": "ChIJy2tuNYqQdkcRCJLZji6_560"
+  },
+  {
+   "position": 11,
+   "title": "Salzburger Abfallbeseitigung GmbH.",
+   "address": "Aupoint 15, 5101 Bergheim bei Salzburg, Österreich",
+   "latitude": 47.8625725,
+   "longitude": 12.9994262,
+   "rating": 4.2,
+   "ratingCount": 46,
+   "type": "Geschäftsstelle",
+   "types": [
+    "Geschäftsstelle"
+   ],
+   "website": "https://www.umweltschutzanlagen.at/",
+   "phoneNumber": "+43 662 469490",
+   "openingHours": {
+    "Donnerstag": "07:00–16:00",
+    "Freitag": "07:00–16:00",
+    "Samstag": "07:00–11:30",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–16:00",
+    "Dienstag": "07:00–16:00",
+    "Mittwoch": "07:00–16:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WielA2HpvNuZ0LCUgpWEm58EEvIPPFhHwdyKvUdBgrxsfm-8HORYcs0VJm1EfLeRwHQBcO3zp2OubvC-Zb2rGwIOv3dUA7vg0TLT-7ezojCUcMTkM614-rNGJaOk2GmUMh8bHRe",
+   "cid": "16227804902106763438",
+   "fid": "0x477685e1217f26c3:0xe134be94726a90ae",
+   "placeId": "ChIJwyZ_IeGFdkcRrpBqcpS-NOE"
+  },
+  {
+   "position": 12,
+   "title": "Genosense Diagnostics",
+   "latitude": 51.175807,
+   "longitude": 10.4541194,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Service establishment"
+   ],
+   "phoneNumber": "+43 662 42509933",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "cid": "14453813869538526475",
+   "fid": "0x47768544be19dc0b:0xc89643227f75450b",
+   "placeId": "ChIJC9wZvkSFdkcRC0V1fyJDlsg"
+  }
+ ],
+ "credits": 3
+}

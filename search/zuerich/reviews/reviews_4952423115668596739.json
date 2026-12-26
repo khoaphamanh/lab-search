@@ -1,0 +1,53 @@
+{
+ "searchParameters": {
+  "cid": "4952423115668596739"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 2 Monaten",
+   "isoDate": "2026-09-25T19:06:31.822Z",
+   "likes": 0,
+   "user": {
+    "name": "Sher Afghan",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLAxfJ8bOnTfneZLQVgVLeCdTEIniYT5hnvU7vX0FCv0I3iPA=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/100091467950558041654/reviews?hl=de",
+    "reviews": 0,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xOaGRFUkdRbUV3ZG5kR05qRjFkMkkwWkVSNlZYYxAB!2m1!1s0x0:0x44ba8a95aadc2803!3m1!1s2@1:CAIQACodChtycF9oOlNhdERGQmEwdndGNjF1d2I0ZER6VXc%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOaGRFUkdRbUV3ZG5kR05qRjFkMkkwWkVSNlZYYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Monaten",
+   "isoDate": "2026-09-20T22:32:38.816Z",
+   "likes": 0,
+   "user": {
+    "name": "حسین حسینی",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLiAcUaIwsa_yVRR_jZlVN5Vqt1iSjtyN_Tvs-64buNsZhVlA=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/101573056946172668720/reviews?hl=de",
+    "reviews": 0,
+    "photos": 3
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2w5V1JXbEJaRmxSUm00d1MyUkxTM0JaZW1kNVVVRRAB!2m1!1s0x0:0x44ba8a95aadc2803!3m1!1s2@1:CAIQACodChtycF9oOl9WRWlBZFlRRm4wS2RLS3BZemd5UUE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5V1JXbEJaRmxSUm00d1MyUkxTM0JaZW1kNVVVRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor einem Jahr",
+   "isoDate": "2025-09-20T09:27:14.589Z",
+   "likes": 0,
+   "user": {
+    "name": "Roman Yadgaar",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLBznj0SwyVykNfStE39RDYCy3Ad5SQDhrBLzghuM-riulBMw=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/103832398586242027989/reviews?hl=de",
+    "reviews": 0,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25BdGRqRlZXRTEyY1RBek9TMVZUSFpuTlVzMGMxRRAB!2m1!1s0x0:0x44ba8a95aadc2803!3m1!1s2@1:CAIQACodChtycF9oOnAtdjFVWE12cTAzOS1VTHZnNUs0c1E%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25BdGRqRlZXRTEyY1RBek9TMVZUSFpuTlVzMGMxRRAB"
+  }
+ ],
+ "credits": 1
+}

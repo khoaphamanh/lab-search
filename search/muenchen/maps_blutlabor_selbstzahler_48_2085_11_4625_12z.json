@@ -1,0 +1,338 @@
+{
+ "searchParameters": {
+  "q": "Blutlabor Selbstzahler",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@48.2085,11.4625,12z",
+  "engine": "google"
+ },
+ "ll": "@48.2082463,11.4624969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Mein Direktlabor - Labor München",
+   "address": "Paul-Wassermann-Straße 1, 81829 München, Deutschland",
+   "latitude": 48.137355799999995,
+   "longitude": 11.6855268,
+   "rating": 4.9,
+   "ratingCount": 146,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.meindirektlabor.de/",
+   "phoneNumber": "+49 89 630238980",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjy-YQQs_sRRVKprlRNJgIALClPLh0e96q2qephtjEvzCOix19znhd0EMA4dUKf1EIHyAalEMSL84yUm1UmHGSRkTKG8MJGehY27bumVExYINDlbUQXmvYRoIZ3Y4YK4sXtnv0Q",
+   "cid": "11472769224249536946",
+   "fid": "0x479ddfda9c2c821f:0x9f3776d2f96d71b2",
+   "placeId": "ChIJH4IsnNrfnUcRsnFt-dJ2N58"
+  },
+  {
+   "position": 2,
+   "title": "SYNLAB MVZ Labor München Zentrum",
+   "address": "Schwanthalerstraße 115, 80339 München, Deutschland",
+   "latitude": 48.1376128,
+   "longitude": 11.546321299999999,
+   "rating": 3,
+   "ratingCount": 66,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.synlab.de/lab/muenchen-lmz",
+   "phoneNumber": "+49 89 543080",
+   "openingHours": {
+    "Donnerstag": "08:00–19:00",
+    "Freitag": "08:00–19:00",
+    "Samstag": "08:00–14:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjzPLLP9C6EnXPiFV1m93KcVYXwbVhGvA68UFrownxJhpfshrxTtTqVIMGMufWK-AjBGrDhWyP03-Fpg5k2Zl8XxpOvgk0UnpxyXZu-DOc43tzrVcR_hxP9rQK_ifsItRWt9tESZQ",
+   "cid": "15334612132185913781",
+   "fid": "0x479e75f8d5c40b31:0xd4cf7c7ceb5639b5",
+   "placeId": "ChIJMQvE1fh1nkcRtTlW63x8z9Q"
+  },
+  {
+   "position": 3,
+   "title": "Labor Staber München",
+   "address": "Paul-Wassermann-Straße 1, 81829 München, Deutschland",
+   "latitude": 48.1375001,
+   "longitude": 11.685813399999999,
+   "rating": 4,
+   "ratingCount": 87,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labor-staber.de/",
+   "phoneNumber": "+49 89 6302380",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgse3eoIxlfF7X93Lmv5VIGlJHQECTjGWsxdaBNETRY9JeoZmCm3laSvu9YInDNF5kSBLwPzcFoaizM6QtqNvjcifu8W2xTPpVaZ00JwOxZ8znCP-FrmTXzSFgV8StRq5YiE-AvecbAF38",
+   "cid": "10144239471424832172",
+   "fid": "0x479ddfd5a07dda33:0x8cc7940d82c602ac",
+   "placeId": "ChIJM9p9oNXfnUcRrALGgg2Ux4w"
+  },
+  {
+   "position": 4,
+   "title": "Labor Becker (Blutabnahmestelle)",
+   "address": "Marienplatz 18/III, 80331 München, Deutschland",
+   "latitude": 48.1367573,
+   "longitude": 11.5762906,
+   "rating": 4,
+   "ratingCount": 125,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "https://www.labor-becker.de/",
+   "phoneNumber": "+49 89 450917800",
+   "openingHours": {
+    "Donnerstag": "07:00–11:30",
+    "Freitag": "08:00–12:30, 13:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:30, 13:00–16:00",
+    "Dienstag": "08:00–12:30, 13:00–16:00",
+    "Mittwoch": "08:00–12:30, 13:00–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiYinudVxcexWYs_IcgxYCrjo9MXSgimc2ywAVxF2QK0U3uITqmlKeMIm09je3pcdQlgd-Jqov6EUo4ToP44s7JYGHWIjHEyIhUOJ-Ef3YFcpZatTr7QVb07zFxH0tTjVZeSkNx",
+   "cid": "3050925203386741620",
+   "fid": "0x479e758ade5c422b:0x2a57104ed8273374",
+   "placeId": "ChIJK0Jc3op1nkcRdDMn2E4QVyo"
+  },
+  {
+   "position": 5,
+   "title": "MVZ Labor Limbach München GmbH",
+   "address": "Richard-Strauss-Straße 80 - 82, 81679 München-Bogenhausen, Deutschland",
+   "latitude": 48.1483913,
+   "longitude": 11.618412099999999,
+   "rating": 3.8,
+   "ratingCount": 10,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labor-limbach-muenchen.de/",
+   "phoneNumber": "+49 89 99929700",
+   "openingHours": {
+    "Donnerstag": "09:00–16:00",
+    "Freitag": "09:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–16:00",
+    "Dienstag": "09:00–16:00",
+    "Mittwoch": "09:00–16:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/labor/munchen/limbach-mvz-medizinische-labore-limbach-muenchen-rosenheim-gmbh?pid=practice-715640&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYb6tjMAIhDmZxbiv55D7A3iNn1UUVVTaFUYOod7ktcHiDqPliEYTHBjNc51XxikQYRG6lBdX0OkPXqribFq1TgxE2YhDA%3D%3D",
+    "https://pro.doctolib.de/configuration/profiles/limbach-mvz-medizinische-labore-limbach-muenchen-rosenheim-gmbh/?utm_campaign=website-button&utm_source=-website-button&utm_medium=referral&utm_content=custom&utm_term="
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgBAhvJYA_wNzBc7Y3nvik1ZxiBjKiD3t9Cjf9LoLnqZclFg-ZSRyx70BA-LA5FjnSeMR5ciSpztjf8XQfMSszL9eIx-KiBLmyeDdYQffFljLrNSIZxZEfmAigq5GZGE3cWVdXAvPXPVLPI",
+   "cid": "10305146471776304843",
+   "fid": "0x479e757285a0210b:0x8f033c1df898becb",
+   "placeId": "ChIJCyGghXJ1nkcRy76Y-B08A48"
+  },
+  {
+   "position": 6,
+   "title": "MVZ Ärztliche Laboratorien München-Land",
+   "address": "Gruber Str. 46/A-B, 85586 Poing, Deutschland",
+   "latitude": 48.1715783,
+   "longitude": 11.8054436,
+   "rating": 4.1,
+   "ratingCount": 13,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labor-poing.de/",
+   "phoneNumber": "+49 8121 99120",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=WMSo7Lj9HLYqxuzEmGi7jw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=333.03638&pitch=0&thumbfov=100",
+   "cid": "9566750130275335307",
+   "fid": "0x479e093e2050c6fd:0x84c3ec8e81fbbc8b",
+   "placeId": "ChIJ_cZQID4JnkcRi7z7gY7sw4Q"
+  },
+  {
+   "position": 7,
+   "title": "Mvz Labor Bavariahaus",
+   "address": "Karlstraße 46, 80333 München-Maxvorstadt, Deutschland",
+   "latitude": 48.1448969,
+   "longitude": 11.5610965,
+   "rating": 4.8,
+   "ratingCount": 9,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.laborbavariahaus.de/",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=duHkFuBIef11tcUoIAdLsw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=321.24957&pitch=-0.4527647&thumbfov=100",
+   "cid": "11147615110371731892",
+   "fid": "0x479e75fb1893e84b:0x9ab448e15a7be9b4",
+   "placeId": "ChIJS-iTGPt1nkcRtOl7WuFItJo"
+  },
+  {
+   "position": 8,
+   "title": "SYNLAB MVZ Dachau",
+   "address": "Hochstraße 27, 85221 Dachau, Deutschland",
+   "latitude": 48.2659757,
+   "longitude": 11.4291523,
+   "rating": 1.5,
+   "ratingCount": 4,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.synlab.de/lab/dachau",
+   "phoneNumber": "+49 8131 332230",
+   "openingHours": {
+    "Donnerstag": "08:00–19:00",
+    "Freitag": "08:00–19:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj0L6Lxe0TgADnjQS4dmhtgZiBORzSX3NgDPxfIsnIveE50NrdufxXFplpyMS1JMFmSQzzaNuaCrbU7kvLg0qFxrHc7760TSyxHsW0mVvonKqyIUtwrTkisgASYUZAXsMFpc_J0",
+   "cid": "1721814342578981731",
+   "fid": "0x479e7ba6100916cb:0x17e51d05a297cb63",
+   "placeId": "ChIJyxYJEKZ7nkcRY8uXogUd5Rc"
+  },
+  {
+   "position": 9,
+   "title": "TOX-Labor",
+   "address": "Leopoldstraße 50, 80802 München-Schwabing-Freimann, Deutschland",
+   "latitude": 48.1579617,
+   "longitude": 11.5852188,
+   "rating": 2,
+   "ratingCount": 4,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "phoneNumber": "+49 89 32968277",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgI8-shOnsvVVVDYITgVvBFwUVrPX5fEwNd0ihAbZtukZ8oOcFwR1ctYP_0L8Z00ArQK5bFwhtwqeQVA3JL_Mp3zVLlXPFCWWQQ-j6eCVfBTk8PTJ97aLy4TCUg6mSKtrHi441S",
+   "cid": "1651582388496125586",
+   "fid": "0x479e75bf38a55555:0x16eb996e8f9a4e92",
+   "placeId": "ChIJVVWlOL91nkcRkk6aj26Z6xY"
+  },
+  {
+   "position": 10,
+   "title": "Labor Dr. Böhm",
+   "address": "Schragenhofstraße 35, 80992 München, Deutschland",
+   "latitude": 48.1687339,
+   "longitude": 11.4953977,
+   "rating": 5,
+   "ratingCount": 10,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "https://www.labor-dr-boehm.de/",
+   "phoneNumber": "+49 89 1471830",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjFuQCmke3xfpJPIKU5HyUEbJj0WqZJid3JFZTm1ZzahqdmaJl_cJjeiOOUy6g1hWQUPRbnoll4oA5iF97nd3eUD7Quo0IxqsnQu4zezSv2Lr2LXE2ZmGAz5vvW3Qr4kL9Rzwf5",
+   "cid": "17352050748573639804",
+   "fid": "0x479e77ba74a7c8d3:0xf0cede388148647c",
+   "placeId": "ChIJ08indLp3nkcRfGRIgTjezvA"
+  },
+  {
+   "position": 11,
+   "title": "Labor-Praxisklinik Dr. Kübler",
+   "address": "Weltenburger Str. 70, 81677 München, Deutschland",
+   "latitude": 48.14693,
+   "longitude": 11.62853,
+   "rating": 4.9,
+   "ratingCount": 15,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://gesundheitspraxisdrkuebler.de/",
+   "phoneNumber": "+49 89 18944630",
+   "openingHours": {
+    "Donnerstag": "09:00–16:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–16:00",
+    "Dienstag": "09:00–16:00",
+    "Mittwoch": "09:00–16:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=T89brx7a253wTwpYSPa1Ug&cb_client=search.gws-prod.grass&w=80&h=92&yaw=124.67382&pitch=0&thumbfov=100",
+   "cid": "14915979985649263577",
+   "fid": "0x479e759ce0625c31:0xcf0034c4c975e3d9",
+   "placeId": "ChIJMVxi4Jx1nkcR2eN1ycQ0AM8"
+  },
+  {
+   "position": 12,
+   "title": "Mikrobiologisches Labor für Umwelt, Lebensmittel und Industrie",
+   "address": "Wilhelm-Maigatter-Weg 1, 85221 Dachau-Holzgarten, Deutschland",
+   "latitude": 48.246914,
+   "longitude": 11.4237592,
+   "rating": 3.9,
+   "ratingCount": 7,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "http://www.micdac.de/",
+   "phoneNumber": "+49 8131 906574",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Xp1RAIOFIYirF3RcPVkNcA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=57.256355&pitch=0&thumbfov=100",
+   "cid": "16830171765268691189",
+   "fid": "0x479e7bc8bcefb775:0xe990c80ce9a638f5",
+   "placeId": "ChIJdbfvvMh7nkcR9Tim6QzIkOk"
+  },
+  {
+   "position": 13,
+   "title": "Medtrac Laborbetriebsgesellschaft mbH",
+   "address": "Gruber Str. 46 b, 85586 Poing, Deutschland",
+   "latitude": 48.1716471,
+   "longitude": 11.8049144,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+49 8121 99120",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=YBAluHGR0QFZOJoN0Kq6DQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=311.69897&pitch=0&thumbfov=100",
+   "cid": "7508192854957798981",
+   "fid": "0x479e093e2050c6fd:0x6832759f18e2b645",
+   "placeId": "ChIJ_cZQID4JnkcRRbbiGJ91Mmg"
+  }
+ ],
+ "credits": 3
+}

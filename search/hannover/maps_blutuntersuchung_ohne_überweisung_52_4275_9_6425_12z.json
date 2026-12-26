@@ -1,0 +1,34 @@
+{
+ "searchParameters": {
+  "q": "Blutuntersuchung ohne Überweisung",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.4275,9.6425,12z",
+  "engine": "google"
+ },
+ "ll": "@52.40569,9.7358451,18.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Laborgemeinschaft",
+   "address": "Großer Kolonnenweg 18 C, 30163 Hannover-Vahrenwald-List, Deutschland",
+   "latitude": 52.40569,
+   "longitude": 9.73842,
+   "rating": 4,
+   "ratingCount": 4,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "phoneNumber": "+49 511 85625711",
+   "isUnclaimedListing": true,
+   "cid": "16554171785390941481",
+   "fid": "0x47b073411e9e97bd:0xe5bc3b87f3056529",
+   "placeId": "ChIJvZeeHkFzsEcRKWUF84c7vOU"
+  }
+ ],
+ "credits": 3
+}

@@ -1,0 +1,9 @@
+{
+ "site": "firmenabc.at",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://www.firmenabc.at/medilab-dr-mustafa-dr-richter-labor-fuer-medizinisch-chemisc_BAHtd: HTTP Error 429: Too Many Requests",
+  "https://www.firmenabc.at/: HTTP Error 429: Too Many Requests"
+ ]
+}

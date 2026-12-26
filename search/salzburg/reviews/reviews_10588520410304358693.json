@@ -1,0 +1,24 @@
+{
+ "searchParameters": {
+  "cid": "10588520410304358693"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 2 Jahren",
+   "isoDate": "2024-07-29T07:11:07.288Z",
+   "snippet": "Wurde recht Freundlich empfangen, kam sofort dran. Kann ich nur weiter empfehlen. Kann kritik mancher Patienten nicht nachvollziehn.",
+   "likes": 0,
+   "user": {
+    "name": "Karl-Heinz Pfau",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjULFhrLzdbGejsjlb3sn60MOs5_97CEZGEeCm_ujz-zMwvesKQ=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/115002521289633739885/reviews?hl=de",
+    "reviews": 3,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNiLWZ1elBREAE!2m1!1s0x0:0x92f1fb36792a2925!3m1!1s2@1:CIHM0ogKEICAgICb-fuzPQ%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNiLWZ1elBREAE"
+  }
+ ],
+ "credits": 1
+}

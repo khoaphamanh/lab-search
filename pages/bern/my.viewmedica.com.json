@@ -1,0 +1,12 @@
+{
+ "site": "my.viewmedica.com",
+ "pages": [
+  {
+   "url": "https://my.viewmedica.com/",
+   "title": "ViewMedica",
+   "text": "Sign In\nAccount Username\nPassword\nShow Typing\nRemember Me\nLogin\nForgot Your Password?\nNot a Member Yet?\nViewMedica On-Demand\nVideos for your website, exam room and more.\nSign Up Now\nLearn More\nVMcast\nTake control of your waiting room TV.\nSign Up Now\nLearn More\nViewMedica Stock\nMedical images for websites, print, and more.\nSign Up Now\nBrowse the Image Library"
+  }
+ ],
+ "contact": [],
+ "errors": []
+}

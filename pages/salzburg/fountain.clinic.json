@@ -1,0 +1,9 @@
+{
+ "site": "fountain.clinic",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://fountain.clinic/directory/locations/gesundheitszentrum-wolfgangsee-strobl: HTTP Error 429: Too Many Requests",
+  "https://fountain.clinic/: HTTP Error 429: Too Many Requests"
+ ]
+}

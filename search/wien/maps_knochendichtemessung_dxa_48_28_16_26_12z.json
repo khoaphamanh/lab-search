@@ -1,0 +1,44 @@
+{
+ "searchParameters": {
+  "q": "Knochendichtemessung DXA",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@48.28,16.26,12z",
+  "engine": "google"
+ },
+ "ll": "@48.3320568,16.0574691,18.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Dr. Rainer & Partner Radiologie OG",
+   "address": "Langenlebarner Str. 9, 3430 Tulln an der Donau, Österreich",
+   "latitude": 48.3320568,
+   "longitude": 16.060043999999998,
+   "rating": 4.5,
+   "ratingCount": 93,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologie-rainer.at/",
+   "phoneNumber": "+43 2272 62448",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=y6PHYyWg_QjT893xGqrbDQ&cb_client=search.gws-prod.grass&w=360&h=120&yaw=346.31796&pitch=0&thumbfov=100",
+   "cid": "547329174187754302",
+   "fid": "0x476d73e5d8b2f46f:0x79880fbeaab433e",
+   "placeId": "ChIJb_Sy2OVzbUcRPkOr6vuAmAc"
+  }
+ ],
+ "credits": 3
+}

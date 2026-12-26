@@ -1,0 +1,589 @@
+{
+ "searchParameters": {
+  "q": "Sportmedizin",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.2885,8.445,12z",
+  "engine": "google"
+ },
+ "ll": "@47.2882455,8.4449969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "med-sportiv GmbH Sportmedizin - Training - Physiotherapie",
+   "address": "Holbeinstrasse 22, 8008 Zürich, Schweiz",
+   "latitude": 47.363972999999994,
+   "longitude": 8.549615,
+   "rating": 4.7,
+   "ratingCount": 35,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Allgemeinmediziner",
+    "Personal Trainer",
+    "Physiotherapeut"
+   ],
+   "website": "https://med-sportiv.ch/",
+   "phoneNumber": "+41 44 320 03 03",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.local.ch/de/d/vw1oGhYqYIpm9pkflDqWZw#open-booking"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjsJ2Ub7ToZqXDcsEHApjINXE5kFf8Ccz6s71vK3Cjf_Ro9gjmgR1FzEvApMWsYS9QpaDlM8q2BHGdFasv8cvzgisqn1umvgbHxFCrU4tft4N1ojPBFCqcxu47kt9LGY0Ryzxr1",
+   "cid": "15628077701019260058",
+   "fid": "0x479aa724e61978c3:0xd8e215de3374d49a",
+   "placeId": "ChIJw3gZ5iSnmkcRmtR0M94V4tg"
+  },
+  {
+   "position": 2,
+   "title": "Dr. med. Elisabeth Aschl / Praxis für Sport- und Schmerzmedizin",
+   "address": "Mühlebachstrasse 7, 8008 Zürich, Schweiz",
+   "latitude": 47.365851899999996,
+   "longitude": 8.5494606,
+   "rating": 4.6,
+   "ratingCount": 31,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis"
+   ],
+   "website": "https://www.dr-aschl.ch/",
+   "phoneNumber": "+41 44 506 84 60",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–18:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–18:00",
+    "Dienstag": "08:00–12:00, 13:00–18:00",
+    "Mittwoch": "08:00–12:00, 13:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.onedoc.ch/de/medizinische-praxis/zurich/e8n6/praxis-dr-elisabeth-aschl?rwg_token=ALcMQYbWt_BT2FW_axBaPOaT8zgdYWuhrdpCD3aRWGXUIpQBlH0bJTMigFJ_1cH75wvYVoRVQkul7rCz7ad4GxO1pALRIxhfJg%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiCupQTzfG1l1JstwZMDggUwuHI8XBANbxjKIi8meaCHDMAzAecge3sxH4HBa_bk9etBzqmxro0luAbxkYQSbZPhMY-lUMYWkELBCsVf47gTKigznZ1SnixGNtqjpd9DA3Zmi1hyjBbOI7D",
+   "cid": "7797556444792798352",
+   "fid": "0x479aa7596288d125:0x6c367c45f7eebc90",
+   "placeId": "ChIJJdGIYlmnmkcRkLzu90V8Nmw"
+  },
+  {
+   "position": 3,
+   "title": "Universitäres Zentrum für Prävention und Sportmedizin",
+   "address": "Forchstrasse 319, 8008 Zürich, Schweiz",
+   "latitude": 47.3552878,
+   "longitude": 8.5747207,
+   "rating": 4.3,
+   "ratingCount": 31,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik"
+   ],
+   "website": "https://www.balgrist.ch/sportmedizin",
+   "phoneNumber": "+41 44 386 52 52",
+   "openingHours": {
+    "Donnerstag": "07:00–20:30",
+    "Freitag": "07:00–20:00",
+    "Samstag": "08:30–15:00",
+    "Sonntag": "08:30–15:00",
+    "Montag": "07:00–20:30",
+    "Dienstag": "07:00–20:30",
+    "Mittwoch": "07:00–20:30"
+   },
+   "bookingLinks": [
+    "https://yellow.local.ch/d/aJW4Gd3x6UXe0RMNmfYCSQ#open-booking"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjraAlMlSiKiQ1EJF5uZZsXW0snHY1wWtQsFXAr1LPWGYpWHBBw8BJ8uDcn_vv-DaWnL5GVFhOuzBCxBU7-hljwvlbObTJHcUz08WfLX5g1yn9Azx0i1L0iGOGAFMlGdC-MxyIKaQ",
+   "cid": "17900107944538383056",
+   "fid": "0x479aa72febc05db3:0xf869f556335ba2d0",
+   "placeId": "ChIJs13A6y-nmkcR0KJbM1b1afg"
+  },
+  {
+   "position": 4,
+   "title": "SportClinic Zurich Hirslanden",
+   "address": "Witellikerstrasse 40, 8032 Zürich, Schweiz",
+   "latitude": 47.3510853,
+   "longitude": 8.576294899999999,
+   "rating": 4.3,
+   "ratingCount": 38,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik"
+   ],
+   "website": "http://www.sportclinic.ch/de/661/Hirslanden.htm?Standort=19246",
+   "phoneNumber": "+41 44 527 47 50",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "isUnclaimedListing": true,
+   "cid": "2805293950864412366",
+   "fid": "0x479aa70eaa7e5daf:0x26ee67fc37d34ece",
+   "placeId": "ChIJr11-qg6nmkcRzk7TN_xn7iY"
+  },
+  {
+   "position": 5,
+   "title": "Dr. med. Cyril Inauen SportClinic Zurich | Kniechirurgie | FMH Orthopädie | Sportmedizin SEMS | Manuelle Medizin SAMM",
+   "address": "Witellikerstrasse 40, 8032 Zürich, Schweiz",
+   "latitude": 47.351186999999996,
+   "longitude": 8.5764932,
+   "rating": 5,
+   "ratingCount": 195,
+   "type": "Orthopädische Klinik",
+   "types": [
+    "Orthopädische Klinik"
+   ],
+   "website": "https://www.sportclinic.ch/de/662/Dr-med-Cyril-Inauen.htm?Mitglied=28545&LinkID=662&Standort=19246",
+   "phoneNumber": "+41 44 527 47 50",
+   "openingHours": {
+    "Donnerstag": "08:00–17:30",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:30",
+    "Dienstag": "08:00–17:30",
+    "Mittwoch": "08:00–17:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjBdsZxN0vy1Q_evTDhgyqw9ELIL6ls13sw_9cBQ5cwBclF4UTlp-i5FqUZBDOAzYYdBWPEY_WRCr5buqdoBcYA36Gz8JHUFHeBvXBCpkt30ub_JXuYtsutke3ak_B1ipGP6crw0nPXGIAf",
+   "cid": "11636216096853368207",
+   "fid": "0x479aa72167ecfac7:0xa17c24e386a09d8f",
+   "placeId": "ChIJx_rsZyGnmkcRj52ghuMkfKE"
+  },
+  {
+   "position": 6,
+   "title": "SportClinic Zurich Sihlcity Arztpraxis",
+   "address": "SportClinic Zurich Sihlcity, Giesshübelstrasse 15, 8045 Zürich, Schweiz",
+   "latitude": 47.359817199999995,
+   "longitude": 8.523047799999999,
+   "rating": 4,
+   "ratingCount": 44,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis"
+   ],
+   "website": "http://www.sportclinic.ch/htm/661/de/Standorte.htm?Standort=19249",
+   "phoneNumber": "+41 44 287 86 50",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–17:00",
+    "Freitag": "08:00–12:00, 13:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:00",
+    "Dienstag": "08:00–12:00, 13:00–17:00",
+    "Mittwoch": "08:00–12:00, 13:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh-OdUJ_eFMuiTMZ7Q6V56jGpTeNlV7C-SCim1atbTfDo6bB-skGy7jLAWr0KNGJuRJUnscRo-MoAHM2ukRvPZMQ8qzXJCsS5QGAYWplsFyUf0GGREglao8D9m0VwJrLEymrTWB",
+   "cid": "2176110480983160452",
+   "fid": "0x479009f04b3420af:0x1e3318f3f3017684",
+   "placeId": "ChIJryA0S_AJkEcRhHYB8_MYMx4"
+  },
+  {
+   "position": 7,
+   "title": "Leistungsdiagnostik | Swiss Olympic Medical Center",
+   "address": "Schulthess Klinik, Lengghalde 6, 8008 Zürich, Schweiz",
+   "latitude": 47.3514109,
+   "longitude": 8.574351,
+   "rating": 5,
+   "ratingCount": 28,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik",
+    "Orthopädische Klinik",
+    "Sportmediziner"
+   ],
+   "website": "https://www.schulthess-klinik.ch/de/leistungsdiagnostik",
+   "phoneNumber": "+41 44 385 75 62",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.schulthess-klinik.ch/de/anmeldung-leistungsdiagnostik"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj9G3AKoX1LU2Ryig9dI9mdqQekhAbojhu--cucNOxwRKfowQbK-vxei7NMZsa-xpX5rnRmCN6daHTEP-whToiHmoim3kalrOfLhvpbdC_lVWxBWyZDD5zJXhiH5EpfAIIeaiVZeA",
+   "cid": "14552842050733385465",
+   "fid": "0x479aa7841729e98f:0xc9f614bdaa54a6f9",
+   "placeId": "ChIJj-kpF4SnmkcR-aZUqr0U9sk"
+  },
+  {
+   "position": 8,
+   "title": "reCOVER.ch | Sportmedizin & Sportphysiotherapie",
+   "address": "Seestrasse 97, 8942 Oberrieden, Schweiz",
+   "latitude": 47.2700691,
+   "longitude": 8.5867491,
+   "rating": 4.7,
+   "ratingCount": 13,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik"
+   ],
+   "website": "https://recover.ch/",
+   "phoneNumber": "+41 44 728 18 18",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–19:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "bookingLinks": [
+    "https://www.onedoc.ch/de/physiotherapiepraxis/oberrieden/ebdj9/sport-physiotherapie-recover?rwg_token=ALcMQYZa7p4341Gjw1CYgjSJtSn1Wjr1duWdquwEjUoG50KfsK2xXhSTa2LwuB4-tBZrUT4VFSY5JaUYyM4Q6HDYBpUu74KXVQ%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjiHzHgrsc93dI2dQtlox0odipA7hm_lrblw52yKOgAmfT-nsO22hxG36Dm_iXhAx-yYBCsnJDTFOGaIa0EZPQrVcEtLZQyG1joT-S13qCBNByELWeYb0fpPMLX1SFI1nXkwIvBMWbBXNJS",
+   "cid": "4130275453393325156",
+   "fid": "0x479aa992bf55adbb:0x3951afa448064c64",
+   "placeId": "ChIJu61Vv5KpmkcRZEwGSKSvUTk"
+  },
+  {
+   "position": 9,
+   "title": "SportClinic Zürich",
+   "address": "Tödistrasse 49, 8002 Zürich, Schweiz",
+   "latitude": 47.3676829,
+   "longitude": 8.5330342,
+   "rating": 4,
+   "ratingCount": 33,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis"
+   ],
+   "website": "http://www.sportclinic.ch/",
+   "phoneNumber": "+41 44 209 60 30",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–17:00",
+    "Freitag": "08:00–12:00, 13:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:00",
+    "Dienstag": "08:00–12:00, 13:00–17:00",
+    "Mittwoch": "08:00–12:00, 13:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiMa0826Me3t2Xb5r7Ne_cs4u2CUsEaVhYRi34FAhcE_10v-rNz48vQpkAPE7ZHWHypHSfvGgVVSaQgHGrsBuUv-J43C6WUyQSQfPi6Y6wb7PCGVS3f5TQUEvjFdGb8_wV4pseK",
+   "cid": "12906658967506947088",
+   "fid": "0x47900a0273187225:0xb31da9f2d35c8c10",
+   "placeId": "ChIJJXIYcwIKkEcREIxc0_KpHbM"
+  },
+  {
+   "position": 10,
+   "title": "Zentrum für Orthopädie & Sport | Prof. Dr. med. Oliver Kessler",
+   "address": "Zürcherstrasse 59, 8800 Thalwil, Schweiz",
+   "latitude": 47.2847216,
+   "longitude": 8.566893799999999,
+   "rating": 4.4,
+   "ratingCount": 44,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Orthopädische Klinik",
+    "Orthopäde",
+    "Chirurg"
+   ],
+   "website": "http://www.sportorthopaede.ch/",
+   "phoneNumber": "+41 43 931 72 73",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–17:00",
+    "Freitag": "08:00–12:00, 13:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:00",
+    "Dienstag": "08:00–12:00, 13:00–17:00",
+    "Mittwoch": "08:00–12:00, 13:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjQoySrTBPxZsXFhIN1p0dkkVT57_PfjRBWj0HwT2u70qrHiZPwSE6Z9o5zFA2NPuHaBp9ddHzlw5SRyLIJirrZvGy4uQWfXxBG8Lp1Wg0zgTiblVnMeDYFEvNlKNelkXkbFZZB",
+   "cid": "557987988396740963",
+   "fid": "0x47900bd2c90a9b41:0x7be5f1e7d529163",
+   "placeId": "ChIJQZsKydILkEcRY5FSfR5fvgc"
+  },
+  {
+   "position": 11,
+   "title": "Sportmedizin – Dr. med. Gery Büsser, Senior Consultant",
+   "address": "Schulthess Klinik, Lengghalde 2, 8008 Zürich, Schweiz",
+   "latitude": 47.351946,
+   "longitude": 8.5734025,
+   "rating": 4.5,
+   "ratingCount": 6,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik",
+    "Orthopädische Klinik",
+    "Sportmediziner"
+   ],
+   "website": "https://www.schulthess-klinik.ch/de/fachbereich/sportmedizin",
+   "phoneNumber": "+41 44 385 74 53",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.schulthess-klinik.ch/de/form/patient"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgTh6rs3W6K_Mw3Bc83NcA4X_xSZ7qeqvOp6rD-nGzMeI9OeKFOKLXLIY2PXaO-fBQ9OGVLtR5vn_yn9rwGSS0FNjm7wkqhKXYp1fEPRIMEs98-xm7nZtbTiDUaQQ9kyFZQqYmSyw",
+   "cid": "3590397303503920280",
+   "fid": "0x479aa725279bbc81:0x31d3a75325df1c98",
+   "placeId": "ChIJgbybJyWnmkcRmBzfJVOn0zE"
+  },
+  {
+   "position": 12,
+   "title": "Praxis für Orthopädie Traumatologie Sportmedizin",
+   "address": "Klosbachstrasse 116, 8032 Zürich, Schweiz",
+   "latitude": 47.3683975,
+   "longitude": 8.562064099999999,
+   "rating": 4.3,
+   "ratingCount": 4,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://orthopaedie-wiwi.ch/",
+   "phoneNumber": "+41 43 244 81 61",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7WSWzfSRswj-ZPaY3OGLkw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=114.87872&pitch=0&thumbfov=100",
+   "cid": "2228462776784935608",
+   "fid": "0x479aa0b44c70f111:0x1eed1716ad725ab8",
+   "placeId": "ChIJEfFwTLSgmkcRuFpyrRYX7R4"
+  },
+  {
+   "position": 13,
+   "title": "Dr. med. Alessandro Lai - Sportmedizin",
+   "address": "Giesshübelstrasse 15, 8045 Zürich, Schweiz",
+   "latitude": 47.3596279,
+   "longitude": 8.523090999999999,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Physiater"
+   ],
+   "website": "https://www.sportclinic.ch/de/Team/705/Sihlcity/dr-med-alessandro-lai/Detail.htm",
+   "phoneNumber": "+41 44 287 86 50",
+   "bookingLinks": [
+    "https://www.sportclinic.ch/de/Team/705/Sihlcity/dr-med-alessandro-lai/Detail.htm"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjotB2uLsAEUOubV9re6f_xl_3-woSBmIvFrOwP4OAvPgvvDi4gUaEpnRpyRy_ok81bAWAeZ28xECHUj2tRUpckKfkY8WpAQlM8fRhb_8-ql-_hEZVij2iUyY7lBEkQMhsPih0_FeelSOJ5",
+   "cid": "12061957828016833496",
+   "fid": "0x479009b99e647ca7:0xa764aebcd2af83d8",
+   "placeId": "ChIJp3xknrkJkEcR2IOv0ryuZKc"
+  },
+  {
+   "position": 14,
+   "title": "Sportclinic Zurich",
+   "address": "Witellikerstrasse 40, 8032 Zürich, Schweiz",
+   "latitude": 47.351292099999995,
+   "longitude": 8.5762077,
+   "rating": 5,
+   "ratingCount": 3,
+   "type": "Orthopädische Klinik",
+   "types": [
+    "Orthopädische Klinik"
+   ],
+   "website": "http://www.sportclinic.ch/",
+   "phoneNumber": "+41 44 387 29 77",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "cid": "10752559113732298102",
+   "fid": "0x479aa7244e435e57:0x9538c38b60671576",
+   "placeId": "ChIJV15DTiSnmkcRdhVnYIvDOJU"
+  },
+  {
+   "position": 15,
+   "title": "Orthopädie Uster - Ortho Reha Sport",
+   "address": "Brunnenstrasse 1, 8610 Uster, Schweiz",
+   "latitude": 47.350198899999995,
+   "longitude": 8.7196088,
+   "rating": 3.8,
+   "ratingCount": 31,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik"
+   ],
+   "website": "https://www.ortho-reha-sport.ch/",
+   "phoneNumber": "+41 44 943 55 00",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjqKNDGJXVKDRoniFha4Lj6tsTs-tmj229qTCMVqGg_WkvZbiH_uMQaDteENwx1nXfCy5ez8M9hlrLCsbdAXyIAn81zZFrhkqidTTJVjb0rRPAxQoXEhQwA0Kl3_kxb2rYrb-oY3YlFKB0a",
+   "cid": "6027257215397939101",
+   "fid": "0x479aa4a8f31d8b0d:0x53a51e80edb4479d",
+   "placeId": "ChIJDYsd86ikmkcRnUe07YAepVM"
+  },
+  {
+   "position": 16,
+   "title": "Dr. med. Walter O. Frey",
+   "address": "Witellikerstrasse 40, 8032 Zürich, Schweiz",
+   "latitude": 47.351041599999995,
+   "longitude": 8.575709999999999,
+   "website": "http://www.walterofrey.ch/",
+   "phoneNumber": "+41 44 387 39 30",
+   "isUnclaimedListing": true,
+   "cid": "14597422295730711751",
+   "fid": "0x479aa742858b6035:0xca94763ccd656cc7",
+   "placeId": "ChIJNWCLhUKnmkcRx2xlzTx2lMo"
+  },
+  {
+   "position": 17,
+   "title": "Sportmedizin – Dr. med. Stefan Sannwald, Chefarzt",
+   "address": "Schulthess Klinik, Lengghalde 2, 8008 Zürich, Schweiz",
+   "latitude": 47.3518131,
+   "longitude": 8.5733373,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Orthopädische Klinik",
+    "Sportmediziner"
+   ],
+   "website": "https://www.schulthess-klinik.ch/de/fachbereich/sportmedizin",
+   "phoneNumber": "+41 44 385 74 53",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjXxnR_3d5T39Zi-hz_40zakA_EYqPu9vxyiWbhrZwT1wGKaka9xMUvyf0PqHfgOXjR2OMS9iRtFXmZCAaL-Pr_cyJGZMTCtc_tPPQCUYL2_1Cduv6GNlJ8arviPme9dhcP4D2nZ2yt53lC",
+   "cid": "10525469953565553485",
+   "fid": "0x479aa78bceaa7c15:0x9211fb280c52734d",
+   "placeId": "ChIJFXyqzounmkcRTXNSDCj7EZI"
+  },
+  {
+   "position": 18,
+   "title": "Ortho Clinic Zürich - Orthopädie und Sportmedizin",
+   "address": "Seestrasse 315, 8038 Zürich, Schweiz",
+   "latitude": 47.3482165,
+   "longitude": 8.5328403,
+   "rating": 4,
+   "ratingCount": 36,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Arzt",
+    "Poliklinik"
+   ],
+   "website": "https://www.orthoclinic-zuerich.com/",
+   "phoneNumber": "+41 44 201 40 04",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.onedoc.ch/de/gruppenpraxis/zurich/exc3/ortho-clinic-zurich?rwg_token=ALcMQYZdxJ0s-xJX-lVJOW6W3J5MCBKQBvfRkEvnKnMn7TbIVFT6mJc54u8oj_xakq7vMRH7hyUALdQtrDydbXpYvA43KCQRLA%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj03gvFA89oqpmKWLB8iqHwGIywMxUiVUH0tTfcXP42PL45IYHBb1QcVb44O0Qo0gV2U26tTgm0XT-3Tc7xcwJIqOWKLSRg6PIg-RijIuVkFlraI_AVy8qyF-4ftgxz7prYUfYpJH4yanE",
+   "cid": "5916617728095405338",
+   "fid": "0x479009e06f07d5cb:0x521c0c79e2e7c51a",
+   "placeId": "ChIJy9UHb-AJkEcRGsXn4nkMHFI"
+  },
+  {
+   "position": 19,
+   "title": "Chirurgische Praxis Dr. Paech Zürich",
+   "address": "Bellerivestrasse 3, 8008 Zürich, Schweiz",
+   "latitude": 47.3611503,
+   "longitude": 8.548242199999999,
+   "rating": 4.6,
+   "ratingCount": 44,
+   "type": "Chirurg",
+   "types": [
+    "Chirurg",
+    "Handchirurg",
+    "Orthopäde",
+    "Physiotherapeut",
+    "Sportmediziner"
+   ],
+   "website": "http://www.chirurgie-paech.ch/",
+   "phoneNumber": "+41 44 251 11 77",
+   "openingHours": {
+    "Donnerstag": "09:00–18:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "09:00–18:00",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.onedoc.ch/de/medizinische-praxis/zurich/ebcx8/chirurgische-praxis-zurich?rwg_token=ALcMQYbBBboTLWcjCpeoPiWwrJXGwkojlGqC60wK1hfW6W59pShJdAUz_UJwDoW2jdmVPqrFEJNdsrMKdpG7c7kw5Dawt51oIA%3D%3D",
+    "https://www.chirurgie-paech.ch/online-termine-buchen/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiJrFFdHiA7S8O72tr_0wkYN-klPrli2iVjA6s-vBj97ksThLVNFYZZfAIwlySVAVkrGurxMLJ67ZjQ7gJW0zbbpJ-QiwVfVBUis8-mt2EWTR1tcj7AKyz8tOHLc8S7OO0oMq-iuD6gRjc",
+   "cid": "4909701384403123922",
+   "fid": "0x479aa0ab6b7320a9:0x4422c3657a977ed2",
+   "placeId": "ChIJqSBza6ugmkcR0n6XemXDIkQ"
+  },
+  {
+   "position": 20,
+   "title": "ZOTZ AG - Zentrum für Orthopädie und Traumatologie Zürichsee",
+   "address": "Dorfstrasse 94, 8706 Meilen, Schweiz",
+   "latitude": 47.2693377,
+   "longitude": 8.643235599999999,
+   "rating": 5,
+   "ratingCount": 18,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis",
+    "Ärztehaus",
+    "Orthopäde",
+    "Chirurg"
+   ],
+   "website": "https://zotz.ch/",
+   "phoneNumber": "+41 44 922 70 70",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgcszttlq6TWSTVp5i-kVqxPc-tO6nGietIIRtEaGYeNOIZ5OHQHd_2wW89wMBbJw08kmhmqpp1g3JsKPExTTMGOyR0_nyrLg-Mtzcy48wTouqtYFSv1HMEHDNl5dliBw6vlu4a",
+   "cid": "3650473329448821705",
+   "fid": "0x479aafa7596a24bd:0x32a91626efd5a3c9",
+   "placeId": "ChIJvSRqWaevmkcRyaPV7yYWqTI"
+  }
+ ],
+ "credits": 3
+}

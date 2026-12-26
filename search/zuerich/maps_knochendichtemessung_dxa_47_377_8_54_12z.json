@@ -1,0 +1,116 @@
+{
+ "searchParameters": {
+  "q": "Knochendichtemessung DXA",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.377,8.54,12z",
+  "engine": "google"
+ },
+ "ll": "@47.3643536,8.4946085,14.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Medizinisch Radiologisches Institut (MRI) Bahnhofplatz",
+   "address": "Bahnhofplatz 3, 8001 Zürich, Schweiz",
+   "latitude": 47.376743399999995,
+   "longitude": 8.5407551,
+   "rating": 4.7,
+   "ratingCount": 264,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.mri-roentgen.ch/",
+   "phoneNumber": "+41 44 225 20 90",
+   "openingHours": {
+    "Donnerstag": "07:00–20:00",
+    "Freitag": "07:00–20:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–20:00",
+    "Dienstag": "07:00–20:00",
+    "Mittwoch": "07:00–20:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgioEEcNZ8SjtrTdF_oUcHVRi6kziI9VbU81y9vXk5K2sX9jxh22RKfyObuCV2-XbPRoD9LKUpraOc4-2wee-hg0u1Mz5BiPybTY1tAwcnLCfriBZr2pPjWqQVxE1AQhrzEn8jFgQ",
+   "cid": "7542555764059405218",
+   "fid": "0x47900a087f246be3:0x68ac8a815755fba2",
+   "placeId": "ChIJ42skfwgKkEcRovtVV4GKrGg"
+  },
+  {
+   "position": 2,
+   "title": "Medizinisch Radiologisches Institut (MRI) Stadelhofen",
+   "address": "Goethestrasse 18, 8001 Zürich, Schweiz",
+   "latitude": 47.3660127,
+   "longitude": 8.548041999999999,
+   "rating": 4.4,
+   "ratingCount": 149,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.mri-roentgen.ch/",
+   "phoneNumber": "+41 44 226 20 90",
+   "openingHours": {
+    "Donnerstag": "07:00–20:00",
+    "Freitag": "07:00–20:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–20:00",
+    "Dienstag": "07:00–20:00",
+    "Mittwoch": "07:00–20:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wibc8LLJbBxCFdm0Onb0yFJrr4OWBB7t0EofY1z6OmwN3t2_zj4EEuc0Yjnu0-CpyqDlHn-cW-xAt-YYBnIW2YTC_qHo8cmWPN2eN7vyYWIDdIgdZ3E86GG8BJ6YGox5zcUjGwAOA",
+   "cid": "5373708024976607465",
+   "fid": "0x479aa75334424149:0x4a933efa436588e9",
+   "placeId": "ChIJSUFCNFOnmkcR6YhlQ_o-k0o"
+  },
+  {
+   "position": 3,
+   "title": "Medizinisch Radiologisches Institut (MRI) Schulthess Klinik",
+   "address": "Lengghalde 2, 8008 Zürich, Schweiz",
+   "latitude": 47.3519785,
+   "longitude": 8.5733459,
+   "rating": 4.5,
+   "ratingCount": 34,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.mri-roentgen.ch/",
+   "phoneNumber": "+41 44 542 20 90",
+   "openingHours": {
+    "Donnerstag": "07:00–20:00",
+    "Freitag": "07:00–20:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–20:00",
+    "Dienstag": "07:00–20:00",
+    "Mittwoch": "07:00–20:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjsjv1Dzu77lMhnVKWkXjusd6nUjanPCiua1-F1N4ISj5hMEejHly2bmfUPu4uMpjEbFP46e16Oqf8pp1lyzhqxQVNW-TwXa9nP8oCQgb2AMiSnLt26KGC70FIDvfU7gDHIl5e8",
+   "cid": "17379084416473616727",
+   "fid": "0x479aa7b4de900b05:0xf12ee932cd6fd157",
+   "placeId": "ChIJBQuQ3rSnmkcRV9FvzTLpLvE"
+  },
+  {
+   "position": 4,
+   "title": "Institut für Nuklearmedizin, Stadtspital Zürich Triemli",
+   "address": "Birmensdorferstrasse 497, 8063 Zürich, Schweiz",
+   "latitude": 47.365885999999996,
+   "longitude": 8.498272,
+   "type": "Poliklinik",
+   "types": [
+    "Poliklinik"
+   ],
+   "phoneNumber": "+41 44 416 55 20",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgbfKbELIcOJGEnNl_MD9LVNLLyzIfj5iIfvJzZHR6YmkGk1gNTjM3isrtoaZMOeSPtSkigjssAjHqodw_cy-lwUSsuWlw9zQT-ahHEwvRE7rSYyRapmsh4QY6Dp0G3av35DNZY",
+   "cid": "13566730961284404666",
+   "fid": "0x479009814bac5c2b:0xbc46b5edfea695ba",
+   "placeId": "ChIJK1ysS4EJkEcRupWm_u21Rrw"
+  }
+ ],
+ "credits": 3
+}

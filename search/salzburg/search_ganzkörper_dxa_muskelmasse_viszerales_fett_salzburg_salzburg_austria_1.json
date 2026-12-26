@@ -1,0 +1,83 @@
+{
+ "searchParameters": {
+  "q": "Ganzkörper DXA Muskelmasse viszerales Fett Salzburg",
+  "gl": "at",
+  "hl": "de",
+  "type": "search",
+  "page": 1,
+  "location": "Salzburg, Austria",
+  "engine": "google"
+ },
+ "searchInformation": {
+  "showingResultsFor": "Ganzkörper DEXA Muskelmasse viszerales Fett Salzburg"
+ },
+ "organic": [
+  {
+   "title": "Knochendichte-/ Fettmessung (DEXA)",
+   "link": "https://diagnostikum.at/de/service/dexamessung/",
+   "displayedLink": "https://diagnostikum.at › service › dexamessung",
+   "snippet": "DEXA Scan eignet sich für: Messung der Knochendichte und damit Vorbeugung der Osteoporose; Messung des Fettanteils und der Muskelmasse im Körper; Zuverlässige ...",
+   "position": 1
+  },
+  {
+   "title": "Bodyscan & 3D Analyse Insights",
+   "link": "https://sportssupport.at/services/bodyscan-3d-analyse-insights/",
+   "displayedLink": "https://sportssupport.at › services",
+   "snippet": "Viszerales Fett: Das sogenannte viszerale Fett ist besonders negativ für die Gesundheit, da es in der Regel mit einer Verfettung der inneren ...",
+   "date": "20.10.2023",
+   "position": 2
+  },
+  {
+   "title": "DEXA Scan (DXA Bodyscan): Körperfett & Muskeln messen",
+   "link": "https://www.chaimowicz.at/dxa-bodyscan/",
+   "displayedLink": "https://www.chaimowicz.at › dxa-bodyscan",
+   "snippet": "DEXA Scan in Kössen: präzise Messung von Muskel-, Fett- und Knochenanteil mit dem DXA Bodyscan. Ideal für Prävention, Training und Osteoporose-Vorsorge.",
+   "position": 3
+  },
+  {
+   "title": "Ganzkörperfettmessung - DZ Baden",
+   "link": "https://www.dzbaden.at/ganzkoerperfettmessung/",
+   "displayedLink": "https://www.dzbaden.at › ganzkoerperfettmessung",
+   "snippet": "Die Ganzkörperfettmessung ist ein spezielles Verfahren zur Bestimmung von Körperfett, Muskelmasse und eingeschränkt der Knochendichte.",
+   "position": 4
+  },
+  {
+   "title": "Körperfettmessung Salzburg | BIA Messung - POWER4YOU",
+   "link": "https://www.powerforyou.at/leistungen/koerperfettmessung-salzburg",
+   "displayedLink": "https://www.powerforyou.at › leistungen › koerperfettme...",
+   "snippet": "Körperfettmessung in Salzburg bei POWER4YOU: Präzise Bioimpedanzanalyse von Körperfett, Muskelmasse, Körperwasser und Körperzusammensetzung – in nur 15 Minuten.",
+   "position": 5
+  },
+  {
+   "title": "BIA Messung - Salzburg",
+   "link": "https://www.ordinationhaas.at/bia-messung/",
+   "displayedLink": "https://www.ordinationhaas.at › Aktuelles",
+   "snippet": "Bei der BIA-Messung wird ein minimaler, völlig unspürbarer elektrischer Strom durch den Körper geleitet. Da Muskeln, Fett und Wasser den Strom ...",
+   "date": "09.07.2026",
+   "position": 6
+  },
+  {
+   "title": "Ganzkörperfettmessung mittels DEXA",
+   "link": "https://www.radiologie-rainer.at/ganzkoerperfettmessung/",
+   "displayedLink": "https://www.radiologie-rainer.at › ganzkoerperfettmessu...",
+   "snippet": "Bei dieser Untersuchungsmethode wird die Zusammensetzung Ihres Körpergewebes bestimmt. Der Gehalt an Muskel- und Fettmasse sowie die Verteilung ...",
+   "date": "11.08.2025",
+   "position": 7
+  },
+  {
+   "title": "Leistungsdiagnostik Salzburg | VO2max & Körperanalyse",
+   "link": "https://www.bodypilot.at/leistungsdiagnostik-salzburg",
+   "displayedLink": "https://www.bodypilot.at › leistungsdiagnostik-salzburg",
+   "snippet": "Muskelmasse & Fettmasse: Basis für Kraft und Rücken. Viszerales Fett: wichtiger Gesundheitsmarker. Wasserhaushalt und Zellgesundheit.",
+   "position": 8
+  },
+  {
+   "title": "Körperanalyse Graz: Körperfett & Muskelmasse messen",
+   "link": "https://www.xn--rntgen-am-kai-imb.at/koerperanalyse-graz",
+   "displayedLink": "https://www.röntgen-am-kai.at › koerperanalyse-graz",
+   "snippet": "Fachlich genau misst DEXA die magere beziehungsweise fettfreie Weichteilmasse. Sie wird als aussagekräftiger Näherungswert für die Muskelmasse verwendet.",
+   "position": 9
+  }
+ ],
+ "credits": 1
+}

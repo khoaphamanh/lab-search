@@ -1,0 +1,89 @@
+{
+ "searchParameters": {
+  "q": "DEXA Body Composition Scan Bern",
+  "gl": "ch",
+  "hl": "de",
+  "type": "search",
+  "page": 2,
+  "location": "Bern, Switzerland",
+  "engine": "google"
+ },
+ "organic": [
+  {
+   "title": "Clinic locations",
+   "link": "https://www.aheadhealth.com/ch/en/locations",
+   "displayedLink": "https://www.aheadhealth.com › l...",
+   "snippet": "Murtenstrasse 143A, 3008 Bern. Book check-up · Horgen. Unilabs See ... DEXA scan · Body composition · Brain analysis · Heart health · Metabolism · Female ...",
+   "position": 1
+  },
+  {
+   "title": "Early detection with MRI in Zürich",
+   "link": "https://aeon.life/en-ch/mri-zuerich-mri-bern-location-how-it-works/",
+   "displayedLink": "https://aeon.life › en-ch › mri-z...",
+   "snippet": "If a DEXA scan is included, it will take an additional 10 minutes and is performed after the MRI. This scan measures bone mineral density and body composition ...",
+   "position": 2
+  },
+  {
+   "title": "Metabolic Health in Switzerland: What Really Helps",
+   "link": "https://eatbyalex.com/blogs/news/what-is-metabolic-health-my-takeaways?srsltid=AY6E9631lbuJs86x8NEw2EL_o0aP7aFonmjyTAf6nHTDHHRdnfIPdOzh",
+   "displayedLink": "https://eatbyalex.com › news",
+   "snippet": "A DEXA scan, which many people use to track body composition, does not measure liver fat, but it does show how much visceral fat you carry ...",
+   "date": "04.11.2026",
+   "position": 3
+  },
+  {
+   "title": "Accuracy and Robustness of Bone Volume Fraction ...",
+   "link": "https://boris-portal.unibe.ch/bitstreams/70b87940-4ea6-470b-9c18-f6445f697f81/download",
+   "displayedLink": "https://boris-portal.unibe.ch › download",
+   "snippet": "von P Wili · 2025 · Zitiert von: 6 — Abstract. Purpose We aimed to quantitatively compare different computed tomography (CT)-based bone volume fraction (BV/TV) measurements.",
+   "position": 4
+  },
+  {
+   "title": "Wie (un)genau messen Körperfettwaagen für den ...",
+   "link": "https://www.galaxus.ch/de/page/wie-ungenau-messen-koerperfettwaagen-fuer-den-hausgebrauch-34909",
+   "displayedLink": "https://www.galaxus.ch › page › wie-ungenau-messen-k...",
+   "snippet": "Körperfettwaagen sollen dir zeigen, wie dein Körper sich aus Wasser, Fett, Muskeln und Knochen zusammensetzt. Wie genau oder ungenau sie das ...",
+   "date": "26.09.2024",
+   "position": 5
+  },
+  {
+   "title": "MRI in Berlin Charlottenburg - Aeon",
+   "link": "https://aeon.life/en-de/berlin-charlottenburg-mri-bern-location-how-it-works/",
+   "displayedLink": "https://aeon.life › en-de › berlin...",
+   "snippet": "This scan measures bone mineral density and body composition to provide further insights into your health. Note: A DEXA scan involves radiation. Do I need a ...",
+   "position": 6
+  },
+  {
+   "title": "(PDF) Updated practice guideline for dual-energy X-ray ...",
+   "link": "https://www.researchgate.net/publication/384290783_Updated_practice_guideline_for_dual-energy_X-ray_absorptiometry_DXA",
+   "displayedLink": "https://www.researchgate.net › 3...",
+   "snippet": "Body composition measurements (body mass, fat mass, lean mass, and waist circumference), OS biomarkers (F2-isoprostane, total antioxidant ...",
+   "date": "24.09.2024",
+   "position": 7
+  },
+  {
+   "title": "Longevity and Precision Medicine Clinics in Switzerland",
+   "link": "https://analytics.dkv.global/longevity-and-precision-medicine-clinics-switzerland/Report.pdf",
+   "displayedLink": "https://analytics.dkv.global › Report",
+   "snippet": "Bern University Hospital (Bern). 3. Geneva University Hospitals (Geneva). 4 ... DEXA scan, Sonography,. Nutritional health screening,. Comprehensive blood ...",
+   "position": 8
+  },
+  {
+   "title": "Gültigkeit und Relevanz des Body-Mass-Index (BMI) als ...",
+   "link": "https://gesundheitsfoerderung.ch/sites/default/files/migration/documents/Arbeitspapier_008_GFCH_2013-08_-_Gueltigkeit_und_Relevanz_Body_Mass_Index.pdf",
+   "displayedLink": "https://gesundheitsfoerderung.ch › files › documents",
+   "snippet": "Gesundheitsförderung Schweiz ist eine Stiftung, die von Kantonen und Versicherern getragen wird. Mit gesetzlichem Auftrag.",
+   "date": "08.08.2013",
+   "position": 9
+  },
+  {
+   "title": "Comparison of bone mineral density between female ...",
+   "link": "https://journals.sagepub.com/doi/10.1177/00368504241261844",
+   "displayedLink": "https://journals.sagepub.com › doi",
+   "snippet": "Regarding body composition, amateur athletes presented higher lean mass (p = 0.018) and lower fat mass (p < 0.001) than nonactive women. Table 1 ...",
+   "date": "25.07.2024",
+   "position": 10
+  }
+ ],
+ "credits": 1
+}

@@ -1,0 +1,68 @@
+{
+ "searchParameters": {
+  "cid": "16554171785390941481"
+ },
+ "reviews": [
+  {
+   "rating": 1,
+   "date": "vor 2 Monaten",
+   "isoDate": "2026-10-01T13:05:58.083Z",
+   "likes": 0,
+   "user": {
+    "name": "Detlef Langner",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUxML80Z-5llDLbu_YF_6dDDkpwpV0rT6JR9H-yIapFXa_CJixr=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/108170778387322443888/reviews?hl=de",
+    "reviews": 7,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wWFZXdERNalZQYURKU1dsQnhjVlV4YldGTU1XYxAB!2m1!1s0x0:0xe5bc3b87f3056529!3m1!1s2@1:CAIQACodChtycF9oOmpXVWtDMjVPaDJSWlBxcVUxbWFMMWc%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21wWFZXdERNalZQYURKU1dsQnhjVlV4YldGTU1XYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-09-05T17:11:00.940Z",
+   "likes": 0,
+   "user": {
+    "name": "NG199",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWe8ZYL_WgA0Tz6BqlE2FERnUTROL4pWZHmM74g7SdDdqlJoaM=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/115202854033381132615/reviews?hl=de",
+    "reviews": 7,
+    "photos": 10
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNaek1PRlFBEAE!2m1!1s0x0:0xe5bc3b87f3056529!3m1!1s2@1:CIHM0ogKEICAgICZzMOFQA%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNaek1PRlFBEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Jahren",
+   "isoDate": "2022-10-09T12:00:07.176Z",
+   "likes": 0,
+   "user": {
+    "name": "Bote Gottes",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXWBqSSISXPscnlbaM93GyWKkG8bwRfM8VBDqnUEYC6wsE7ADW0Ug=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/104598036547358571981/reviews?hl=de",
+    "reviews": 46,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURlNXZXVE9nEAE!2m1!1s0x0:0xe5bc3b87f3056529!3m1!1s2@1:CIHM0ogKEICAgIDe5vWTOg%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSURlNXZXVE9nEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 7 Jahren",
+   "isoDate": "2019-06-01T19:03:42.571Z",
+   "likes": 0,
+   "user": {
+    "name": "K P",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXx8BKD7zQ2vHnzqOBuveueVqa6bUD5qispUvMfO4fIDihoAGWD9Q=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/110258263491058556430/reviews?hl=de",
+    "reviews": 54,
+    "photos": 681
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUM0dUpEOGV3EAE!2m1!1s0x0:0xe5bc3b87f3056529!3m1!1s2@1:CIHM0ogKEICAgIC4uJD8ew%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUM0dUpEOGV3EAE"
+  }
+ ],
+ "credits": 1
+}

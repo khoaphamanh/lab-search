@@ -1,0 +1,9 @@
+{
+ "site": "epdf.pub",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://epdf.pub/gesundheit.html: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "https://epdf.pub/: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ ]
+}

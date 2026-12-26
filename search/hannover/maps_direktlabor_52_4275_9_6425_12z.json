@@ -1,0 +1,152 @@
+{
+ "searchParameters": {
+  "q": "Direktlabor",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.4275,9.6425,12z",
+  "engine": "google"
+ },
+ "ll": "@52.4272532,9.6424972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "LADR Medizinisches Versorgungszentrum Hannover",
+   "address": "Oldenburger Allee 31, 30659 Hannover-Bothfeld-Vahrenheide, Deutschland",
+   "latitude": 52.42028,
+   "longitude": 9.824449999999999,
+   "rating": 2.8,
+   "ratingCount": 16,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Arzt"
+   ],
+   "website": "https://ladr.de/fachlabore/hannover/kontakt",
+   "phoneNumber": "+49 511 901360",
+   "openingHours": {
+    "Donnerstag": "07:30–19:00",
+    "Freitag": "07:30–19:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–19:00",
+    "Dienstag": "07:30–19:30",
+    "Mittwoch": "07:30–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhWg0JwCzjR_kzi_9Hk5hhz8JGiJvXSG3TRVuZgqRjqKHU-01XF7wTXQO6kYVdN74jvpRZ3Z8fs5h5wx2iCZUcJcoaXCWPO5RkoANirWqYR-_1bFq-44sMb2lzdx2C65alimX5I",
+   "cid": "11433537893660826370",
+   "fid": "0x47b00cff9d88e031:0x9eac1623059f1b02",
+   "placeId": "ChIJMeCInf8MsEcRAhufBSMWrJ4"
+  },
+  {
+   "position": 2,
+   "title": "Limbach Nord GmbH",
+   "address": "Auf den Pohläckern 12, 31275 Lehrte, Deutschland",
+   "latitude": 52.366157099999995,
+   "longitude": 9.9932251,
+   "rating": 4.1,
+   "ratingCount": 40,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labor-limbach-lehrte.de/",
+   "phoneNumber": "+49 5132 86950",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/labor/lehrte/mvz-labor-limbach-hannover-laborambulanz?pid=practice-141536&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYbQZhVW9P_FTGGfJzhh2ifDcwUIg_yqSl2Ws3YFjYL40X6MRtZLcFsWymvS2bOrEUe7Rt4ceLcay81dTaMMxyA_m4w8Rw%3D%3D",
+    "https://www.doctolib.de/testzentrum-covid/lehrte/mvz-labor-limbach-hannover-laborambulanz?insurance_sector=public"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg5-ELhbsAyQCg9RfzKHVx-cU6Zr7lp_ni-u8DEuBFAvbzf3zpslFPHnS3E55TbtNHYq1nLAcC8UhGviIuuPBMUqihpsE9VVgLFpbf2qMY0t1J6izQHfh3O0bI7HdbGAK0QmA9f",
+   "cid": "13918842498939575357",
+   "fid": "0x47b0093ac1e9a72d:0xc129a981f1e75c3d",
+   "placeId": "ChIJLafpwToJsEcRPVzn8YGpKcE"
+  },
+  {
+   "position": 3,
+   "title": "Labor Hannover MVZ GmbH",
+   "address": "Großer Kolonnenweg 18C, 30163 Hannover-Vahrenwald-List, Deutschland",
+   "latitude": 52.406109,
+   "longitude": 9.738871,
+   "rating": 4.4,
+   "ratingCount": 9,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://labor-augsburg-mvz.de/laborgruppe/labor-hannover-mvz",
+   "phoneNumber": "+49 511 8562570",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh9suGjF3PNd1Wi1jurJj_YFDEG7Ey5PowWptnI1eqfWuRFhteXQLS0D0WVn5GFowkpX_PcOlULk_mJcsPkwx9IWZpc0CnW7JZKPJat2g2oEei-C_x9iWjcxyDWdTJ8Oau1qJYbXw",
+   "cid": "245327924976634718",
+   "fid": "0x47b074a41b72139d:0x3679472adb74b5e",
+   "placeId": "ChIJnRNyG6R0sEcRXku3rXKUZwM"
+  },
+  {
+   "position": 4,
+   "title": "MAZ - Medizinisches Analyse-Zentrum",
+   "address": "Oldenburger Allee 31, 30659 Hannover-Bothfeld-Vahrenheide, Deutschland",
+   "latitude": 52.42028,
+   "longitude": 9.824449999999999,
+   "rating": 1,
+   "ratingCount": 1,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "https://ladr.de/basislabore/ansprechpartner",
+   "phoneNumber": "+49 511 8562080",
+   "openingHours": {
+    "Donnerstag": "07:30–19:00",
+    "Freitag": "07:30–19:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–19:00",
+    "Dienstag": "07:30–19:00",
+    "Mittwoch": "07:30–19:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=n-c9Q1RhPYqstbrRjf_4IQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=245.15022&pitch=0&thumbfov=100",
+   "cid": "10374450521847322296",
+   "fid": "0x47b00b4d84ca6eaf:0x8ff973c88e9356b8",
+   "placeId": "ChIJr27KhE0LsEcRuFaTjshz-Y8"
+  },
+  {
+   "position": 5,
+   "title": "SYNLAB MVZ Pathologie Hannover",
+   "address": "Feodor-Lynen-Straße 21, 30625 Hannover-Buchholz-Kleefeld, Deutschland",
+   "latitude": 52.3895431,
+   "longitude": 9.799683199999999,
+   "rating": 1,
+   "ratingCount": 1,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.synlab.de/lab/hannover",
+   "phoneNumber": "+49 511 2351010",
+   "openingHours": {
+    "Donnerstag": "07:30–15:30",
+    "Freitag": "07:30–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–15:30",
+    "Dienstag": "07:30–15:30",
+    "Mittwoch": "07:30–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgrkh9jzdWxIwheKGuDD3Jb1AyXEMtq6pZKocgKAXTkMNMQLpUuF7sKu-cFx4Bn3lFa_uK5wIEIdZvvJ5vGtLL2a-7oLkDtwSKX13Tg8RzHTF4CxFu18XqsWqm1DRRdgNvEcAVu",
+   "cid": "3733809219682558529",
+   "fid": "0x47b00b96bfc3d7d9:0x33d127b3e641e241",
+   "placeId": "ChIJ2dfDv5YLsEcRQeJB5rMn0TM"
+  }
+ ],
+ "credits": 3
+}

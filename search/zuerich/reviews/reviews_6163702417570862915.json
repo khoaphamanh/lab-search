@@ -1,0 +1,24 @@
+{
+ "searchParameters": {
+  "cid": "6163702417570862915"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 11 Jahren",
+   "isoDate": "2015-03-08T18:47:49.100Z",
+   "snippet": "Weltweit einzigartige Dienstleistung...",
+   "likes": 0,
+   "user": {
+    "name": "Damian Buchmüller",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjX4_lvGIlyk6Z6Wm10N1oeZ2pcQ_7auO06lDwsPtv7o-iY_vqaD=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/117924705013229014860/reviews?hl=de",
+    "reviews": 16,
+    "photos": 7
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURBbTZLOWlnRRAB!2m1!1s0x0:0x5589deb12c871743!3m1!1s2@1:CIHM0ogKEICAgIDAm6K9igE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURBbTZLOWlnRRAB"
+  }
+ ],
+ "credits": 1
+}

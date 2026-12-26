@@ -1,0 +1,525 @@
+{
+ "searchParameters": {
+  "q": "Medizinisches Labor",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.4275,9.6425,12z",
+  "engine": "google"
+ },
+ "ll": "@52.4272532,9.6424972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "LADR Medizinisches Versorgungszentrum Hannover",
+   "address": "Oldenburger Allee 31, 30659 Hannover-Bothfeld-Vahrenheide, Deutschland",
+   "latitude": 52.42028,
+   "longitude": 9.824449999999999,
+   "rating": 2.8,
+   "ratingCount": 16,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Arzt"
+   ],
+   "website": "https://ladr.de/fachlabore/hannover/kontakt",
+   "phoneNumber": "+49 511 901360",
+   "openingHours": {
+    "Donnerstag": "07:30–19:00",
+    "Freitag": "07:30–19:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–19:00",
+    "Dienstag": "07:30–19:30",
+    "Mittwoch": "07:30–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhWg0JwCzjR_kzi_9Hk5hhz8JGiJvXSG3TRVuZgqRjqKHU-01XF7wTXQO6kYVdN74jvpRZ3Z8fs5h5wx2iCZUcJcoaXCWPO5RkoANirWqYR-_1bFq-44sMb2lzdx2C65alimX5I",
+   "cid": "11433537893660826370",
+   "fid": "0x47b00cff9d88e031:0x9eac1623059f1b02",
+   "placeId": "ChIJMeCInf8MsEcRAhufBSMWrJ4"
+  },
+  {
+   "position": 2,
+   "title": "Labor Hannover MVZ GmbH",
+   "address": "Großer Kolonnenweg 18C, 30163 Hannover-Vahrenwald-List, Deutschland",
+   "latitude": 52.406109,
+   "longitude": 9.738871,
+   "rating": 4.4,
+   "ratingCount": 9,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://labor-augsburg-mvz.de/laborgruppe/labor-hannover-mvz",
+   "phoneNumber": "+49 511 8562570",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh9suGjF3PNd1Wi1jurJj_YFDEG7Ey5PowWptnI1eqfWuRFhteXQLS0D0WVn5GFowkpX_PcOlULk_mJcsPkwx9IWZpc0CnW7JZKPJat2g2oEei-C_x9iWjcxyDWdTJ8Oau1qJYbXw",
+   "cid": "245327924976634718",
+   "fid": "0x47b074a41b72139d:0x3679472adb74b5e",
+   "placeId": "ChIJnRNyG6R0sEcRXku3rXKUZwM"
+  },
+  {
+   "position": 3,
+   "title": "MAZ - Medizinisches Analyse-Zentrum",
+   "address": "Oldenburger Allee 31, 30659 Hannover-Bothfeld-Vahrenheide, Deutschland",
+   "latitude": 52.42028,
+   "longitude": 9.824449999999999,
+   "rating": 1,
+   "ratingCount": 1,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "https://ladr.de/basislabore/ansprechpartner",
+   "phoneNumber": "+49 511 8562080",
+   "openingHours": {
+    "Donnerstag": "07:30–19:00",
+    "Freitag": "07:30–19:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–19:00",
+    "Dienstag": "07:30–19:00",
+    "Mittwoch": "07:30–19:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=n-c9Q1RhPYqstbrRjf_4IQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=245.15022&pitch=0&thumbfov=100",
+   "cid": "10374450521847322296",
+   "fid": "0x47b00b4d84ca6eaf:0x8ff973c88e9356b8",
+   "placeId": "ChIJr27KhE0LsEcRuFaTjshz-Y8"
+  },
+  {
+   "position": 4,
+   "title": "amedes MVZ Trägergesellschaft Göttingen mbH",
+   "address": "Georgstraße 50, 30159 Hannover, Deutschland",
+   "latitude": 52.3717353,
+   "longitude": 9.7402777,
+   "rating": 2.8,
+   "ratingCount": 6,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.wagnerstibbe.de/",
+   "phoneNumber": "+49 511 3017950",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=X21Yk7AS6CahLKpEpOQ8-g&cb_client=search.gws-prod.grass&w=80&h=92&yaw=237.95276&pitch=0&thumbfov=100",
+   "cid": "10412223583164242354",
+   "fid": "0x47b074b124c18029:0x907fa62ebc7319b2",
+   "placeId": "ChIJKYDBJLF0sEcRshlzvC6mf5A"
+  },
+  {
+   "position": 5,
+   "title": "Laborgemeinschaft",
+   "address": "Großer Kolonnenweg 18 C, 30163 Hannover-Vahrenwald-List, Deutschland",
+   "latitude": 52.40569,
+   "longitude": 9.73842,
+   "rating": 4,
+   "ratingCount": 4,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "phoneNumber": "+49 511 85625711",
+   "isUnclaimedListing": true,
+   "cid": "16554171785390941481",
+   "fid": "0x47b073411e9e97bd:0xe5bc3b87f3056529",
+   "placeId": "ChIJvZeeHkFzsEcRKWUF84c7vOU"
+  },
+  {
+   "position": 6,
+   "title": "Limbach Nord GmbH",
+   "address": "Auf den Pohläckern 12, 31275 Lehrte, Deutschland",
+   "latitude": 52.366157099999995,
+   "longitude": 9.9932251,
+   "rating": 4.1,
+   "ratingCount": 40,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labor-limbach-lehrte.de/",
+   "phoneNumber": "+49 5132 86950",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/labor/lehrte/mvz-labor-limbach-hannover-laborambulanz?pid=practice-141536&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYuij2D7uJZrJ_7iyRe8h_2mOmt_NwixYayDlr3XGXnzFgRrAaWN885dkSmVJ2velF8S8bRLnO8J0MaRqW59dvzwiD7Wg%3D%3D",
+    "https://www.doctolib.de/testzentrum-covid/lehrte/mvz-labor-limbach-hannover-laborambulanz?insurance_sector=public"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhwyRHxe9VCBzXKIjLaR99LGfDtw2rkl65CJMjbbKlpmQCoizq0ot9qHhM2E-dYFz0mCuOkj-OuWbx3xFPRiKjQUQ0wdyzWEHLKqE7GPVJvIu_JNVWzgL30SWcs03M6RksHRecMqw",
+   "cid": "13918842498939575357",
+   "fid": "0x47b0093ac1e9a72d:0xc129a981f1e75c3d",
+   "placeId": "ChIJLafpwToJsEcRPVzn8YGpKcE"
+  },
+  {
+   "position": 7,
+   "title": "MVZ Wagner & Stibbe für Laboratoriumsmedizin",
+   "address": "Georgstraße 50, 30159 Hannover, Deutschland",
+   "latitude": 52.3718,
+   "longitude": 9.74048,
+   "rating": 4.4,
+   "ratingCount": 7,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "https://www.wagnerstibbe-hannover.de/",
+   "phoneNumber": "+49 511 3017950",
+   "openingHours": {
+    "Donnerstag": "08:00–20:00",
+    "Freitag": "08:00–20:00",
+    "Samstag": "09:00–13:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–20:00",
+    "Dienstag": "08:00–20:00",
+    "Mittwoch": "08:00–20:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=X21Yk7AS6CahLKpEpOQ8-g&cb_client=search.gws-prod.grass&w=80&h=92&yaw=235.11154&pitch=0&thumbfov=100",
+   "cid": "3301404274732066011",
+   "fid": "0x47b074b0d875a37b:0x2dd0f1b23f5c64db",
+   "placeId": "ChIJe6N12LB0sEcR22RcP7Lx0C0"
+  },
+  {
+   "position": 8,
+   "title": "Aware Lab Hannover",
+   "address": "Ernst-August-Platz 10, 30159 Hannover, Deutschland",
+   "latitude": 52.3755586,
+   "longitude": 9.7427145,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Bluttest-Service",
+    "Diagnose-Center"
+   ],
+   "website": "https://www.aware.app/",
+   "openingHours": {
+    "Donnerstag": "09:30–11:30",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "09:30–11:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiXYp3hJuwe0qZMwqCvT1m9BVRaOfxQA9ePCzxfdtZ5h41WDuai6QAIq5cP98_fYWw25-6LU9nas-WNct0jERN-iX3ZGo9_INDPzpO4y2IIfRh6VsHHL7iVpKOSb3la21mjt6t1fg0mt1Ix",
+   "cid": "11636775854520374526",
+   "fid": "0x47b07539d19c5a39:0xa17e21fc438794fe",
+   "placeId": "ChIJOVqc0Tl1sEcR_pSHQ_whfqE"
+  },
+  {
+   "position": 9,
+   "title": "amedes genetics Labor",
+   "address": "Georgstraße 50, 30159 Hannover, Deutschland",
+   "latitude": 52.3718,
+   "longitude": 9.74048,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.amedes-genetics.de/",
+   "phoneNumber": "+49 511 301795185",
+   "openingHours": {
+    "Donnerstag": "08:00–13:00",
+    "Freitag": "08:00–12:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00",
+    "Dienstag": "08:00–13:00",
+    "Mittwoch": "08:00–13:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=X21Yk7AS6CahLKpEpOQ8-g&cb_client=search.gws-prod.grass&w=80&h=92&yaw=235.11154&pitch=0&thumbfov=100",
+   "cid": "6767202857643102992",
+   "fid": "0x47b074b13b5be5ab:0x5de9ef2514d35310",
+   "placeId": "ChIJq-VbO7F0sEcREFPTFCXv6V0"
+  },
+  {
+   "position": 10,
+   "title": "CoronaFreepass Hannover",
+   "address": "c/o The Escape Room, Röselerstraße 1a, 30159 Hannover, Deutschland",
+   "latitude": 52.3712088,
+   "longitude": 9.7385216,
+   "rating": 3.6,
+   "ratingCount": 33,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "openingHours": {
+    "Donnerstag": "16:00–19:30",
+    "Freitag": "16:00–19:30",
+    "Samstag": "16:00–19:30",
+    "Sonntag": "16:00–19:30",
+    "Montag": "16:00–19:30",
+    "Dienstag": "16:00–19:30",
+    "Mittwoch": "16:00–19:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgWM9-j0JKapb0sbJHuNfG-IC8HmXW_njr75akgBN4qpIqXFZkuTA-cJGid_5qmcDjCEapv3paDXFgpxEu3YH9ee0GsefgwvekMqe_0NfetX2W9lneJgeJFB-FUpFT36RqGrfYbOQ",
+   "cid": "2971254678633767802",
+   "fid": "0x47b075af93a2a083:0x293c0463492ee37a",
+   "placeId": "ChIJg6Cik691sEcReuMuSWMEPCk"
+  },
+  {
+   "position": 11,
+   "title": "MVZ proGesundheit",
+   "address": "Schillerstraße 23, 30159 Hannover, Deutschland",
+   "latitude": 52.375685399999995,
+   "longitude": 9.737947199999999,
+   "rating": 4.5,
+   "ratingCount": 91,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis",
+    "Arzt"
+   ],
+   "phoneNumber": "+49 511 3305990",
+   "openingHours": {
+    "Donnerstag": "08:00–12:30, 13:00–17:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:30, 13:00–17:00",
+    "Dienstag": "08:00–12:30, 13:00–17:00",
+    "Mittwoch": "08:00–12:30, 13:00–17:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgUoq1rGdkd2s4Go1rea4c_Xy_Gpuo3QUeOqx1ywWUsx7dU8-NJLv6GCCkl27OkJ0tJn6UVCRvG_8wyUO2JB42m-ATMlqp4CxtxGNmD_Fxm9dlppPXjqjrRb64pzxFGrbv6MZPd",
+   "cid": "17552541130268017734",
+   "fid": "0x47b00b782acc32f9:0xf39727291f0f0446",
+   "placeId": "ChIJ-TLMKngLsEcRRgQPHyknl_M"
+  },
+  {
+   "position": 12,
+   "title": "MHH-Zentrallabor",
+   "address": "Carl-Neuberg-Straße 1, 30625 Hannover, Deutschland",
+   "latitude": 52.384223299999995,
+   "longitude": 9.803194699999999,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.mhh.de/zentrallabor-zla",
+   "phoneNumber": "+49 511 95857714",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=gmasH74qBH6X8IXCXn5ZQQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=168.63997&pitch=0&thumbfov=100",
+   "cid": "1728122061506795984",
+   "fid": "0x47b00d5bfab0b409:0x17fb85dbe4a0d9d0",
+   "placeId": "ChIJCbSw-lsNsEcR0Nmg5NuF-xc"
+  },
+  {
+   "position": 13,
+   "title": "LaborService HannoMed GmbH",
+   "address": "Röpkestraße 12, 30173 Hannover, Deutschland",
+   "latitude": 52.3671836,
+   "longitude": 9.7758598,
+   "rating": 4.8,
+   "ratingCount": 6,
+   "type": "Transportdienst",
+   "types": [
+    "Transportdienst",
+    "Grosshändler"
+   ],
+   "website": "http://www.hannomed.de/",
+   "phoneNumber": "+49 511 2346722",
+   "openingHours": {
+    "Donnerstag": "06:30–17:30",
+    "Freitag": "06:30–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "06:30–17:30",
+    "Dienstag": "06:30–17:30",
+    "Mittwoch": "06:30–17:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=psb0r8L9Gs8EgDo7-lo7yw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=185.64978&pitch=0&thumbfov=100",
+   "cid": "11029889545465318068",
+   "fid": "0x47b0754f4ea99d73:0x99120a1a4d414ab4",
+   "placeId": "ChIJc52pTk91sEcRtEpBTRoKEpk"
+  },
+  {
+   "position": 14,
+   "title": "Labor Prof. Böhm",
+   "address": "Röpkestraße 12, 30173 Hannover-Südstadt-Bult, Deutschland",
+   "latitude": 52.36638,
+   "longitude": 9.77567,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "phoneNumber": "+49 511 8487900",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=S8bgyzbYNEm0AyNDcyHWqw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=78.80828&pitch=0&thumbfov=100",
+   "cid": "10914592783742438443",
+   "fid": "0x47b00b41c061e7c7:0x97786c4f0f028c2b",
+   "placeId": "ChIJx-dhwEELsEcRK4wCD09seJc"
+  },
+  {
+   "position": 15,
+   "title": "IPgD - Institut für Pharmakogenetik und genetische Dispositon",
+   "address": "Ostpassage 9, 30853 Langenhagen, Deutschland",
+   "latitude": 52.4389702,
+   "longitude": 9.7421098,
+   "rating": 4,
+   "ratingCount": 1,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "http://www.ipgd-labore.de/",
+   "phoneNumber": "+49 511 2030448",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjPajE7GDYRhYKv2aIz03VG0fZd3Bg4JNu1-UqIkDj_fVWU1R5ktJP7eOiD2QODVBUWffOVvCnUbAU7TB1lp3NtUhHzqYvq2RHab79-saYGVAs8rIrCfed_3I9IMRhCVXTLFdRB",
+   "cid": "13333013168858576502",
+   "fid": "0x47b072e7b60355f3:0xb90860d5f36bb676",
+   "placeId": "ChIJ81UDtudysEcRdrZr89VgCLk"
+  },
+  {
+   "position": 16,
+   "title": "Testzentrum EMBH + PCR Tests",
+   "address": "Osteriede 1, 30827 Garbsen-Berenbostel, Deutschland",
+   "latitude": 52.428364599999995,
+   "longitude": 9.6118784,
+   "rating": 5,
+   "ratingCount": 16,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "phoneNumber": "+49 1573 0211595",
+   "openingHours": {
+    "Donnerstag": "11:00–18:00",
+    "Freitag": "11:00–18:00",
+    "Samstag": "11:00–15:00",
+    "Sonntag": "12:00–15:00",
+    "Montag": "12:00–16:00",
+    "Dienstag": "11:00–18:00",
+    "Mittwoch": "11:00–18:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whyh0fvWe82rTJl_oYx1fYN6c7bf9BB9_Pn6tp8vw43-1fUMoY8xqINA_lVB7EZBhK_lQwKDSynXfRVcYCVh9CFzM_x2PiPxuNdo1dv1kntnkIKVhQDzs1EVmAoutSWc5sMEr7H",
+   "cid": "7415739064810872312",
+   "fid": "0x47b071fdfc0f50a5:0x66e9ff63a10a1df8",
+   "placeId": "ChIJpVAP_P1xsEcR-B0KoWP_6WY"
+  },
+  {
+   "position": 17,
+   "title": "AvantiCare",
+   "address": "Königsworther Pl. 1, 30167 Hannover, Deutschland",
+   "latitude": 52.378422,
+   "longitude": 9.724359999999999,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "openingHours": {
+    "Donnerstag": "07:30–18:30",
+    "Freitag": "07:30–18:30",
+    "Samstag": "08:00–18:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:30",
+    "Dienstag": "07:30–18:30",
+    "Mittwoch": "07:30–18:30"
+   },
+   "isUnclaimedListing": true,
+   "cid": "15848062704142741745",
+   "fid": "0x47b0758b034d37ef:0xdbefa110128b70f1",
+   "placeId": "ChIJ7zdNA4t1sEcR8XCLEhCh79s"
+  },
+  {
+   "position": 18,
+   "title": "SYNLAB MVZ Pathologie Hannover",
+   "address": "Feodor-Lynen-Straße 21, 30625 Hannover-Buchholz-Kleefeld, Deutschland",
+   "latitude": 52.3895431,
+   "longitude": 9.799683199999999,
+   "rating": 1,
+   "ratingCount": 1,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.synlab.de/lab/hannover",
+   "phoneNumber": "+49 511 2351010",
+   "openingHours": {
+    "Donnerstag": "07:30–15:30",
+    "Freitag": "07:30–15:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–15:30",
+    "Dienstag": "07:30–15:30",
+    "Mittwoch": "07:30–15:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgrkh9jzdWxIwheKGuDD3Jb1AyXEMtq6pZKocgKAXTkMNMQLpUuF7sKu-cFx4Bn3lFa_uK5wIEIdZvvJ5vGtLL2a-7oLkDtwSKX13Tg8RzHTF4CxFu18XqsWqm1DRRdgNvEcAVu",
+   "cid": "3733809219682558529",
+   "fid": "0x47b00b96bfc3d7d9:0x33d127b3e641e241",
+   "placeId": "ChIJ2dfDv5YLsEcRQeJB5rMn0TM"
+  },
+  {
+   "position": 19,
+   "title": "MVZ wagnerstibbe für Laboratoriumsmedizin, Gynäkologie, Humangenetik und Pathologie GmbH",
+   "address": "Theaterstraße 14, 30159 Hannover, Deutschland",
+   "latitude": 52.374199999999995,
+   "longitude": 9.74278,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "https://www.wagnerstibbe.de/",
+   "phoneNumber": "+49 511 3017950",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=AdxZL3pZifr5Jd7YYAYqkw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=325.78864&pitch=0&thumbfov=100",
+   "cid": "14080702165907694726",
+   "fid": "0x47b074b190a2a21b:0xc368b40463006486",
+   "placeId": "ChIJG6KikLF0sEcRhmQAYwS0aMM"
+  },
+  {
+   "position": 20,
+   "title": "BioDoc - Labor für biomedizinische Diagnostik",
+   "address": "Feodor-Lynen-Straße 23, 30625 Hannover-Buchholz-Kleefeld, Deutschland",
+   "latitude": 52.3895979,
+   "longitude": 9.799046299999999,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "http://www.biodoc-online.de/",
+   "phoneNumber": "+49 511 548885",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=I0n-7hakzDVm65mbzpaifw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=195.7252&pitch=0&thumbfov=100",
+   "cid": "10998136188240193031",
+   "fid": "0x47b00c9b22cde6b7:0x98a13a97b36ce607",
+   "placeId": "ChIJt-bNIpsMsEcRB-Zss5c6oZg"
+  }
+ ],
+ "credits": 3
+}

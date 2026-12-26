@@ -1,0 +1,55 @@
+{
+ "site": "orthoanalytic.ch",
+ "pages": [
+  {
+   "url": "https://www.orthoanalytic.ch/de-de/Kontakt/Blutentnahmezentren",
+   "title": "Blutentnahmezentren",
+   "text": "de | fr\nOrtho-Analytic\nTeam\nFachbereiche\nDas Sonic Suisse Netzwerk\nQualität\nDienstleistungen\ne-SONIC\nLabGUIDE\nNützliche Infos für Patienten\nNeukundenregistrierung\nDokumentation\nKontakt\nBlutentnahmezentren\nNews\nWeiterbildungsprogramm\nStellenangebote\nConnect\nde\n|\nfr\nBlutentnahmezentren\nKontakt Blutentnahmezentren"
+  },
+  {
+   "url": "https://www.orthoanalytic.ch/de-de/",
+   "title": "Ortho-Analytic - Ihr Labor für integrative Medizin",
+   "text": "de | fr\nOrtho-Analytic\nTeam\nFachbereiche\nDas Sonic Suisse Netzwerk\nQualität\nDienstleistungen\ne-SONIC\nLabGUIDE\nNützliche Infos für Patienten\nNeukundenregistrierung\nDokumentation\nKontakt\nBlutentnahmezentren\nNews\nWeiterbildungsprogramm\nStellenangebote\nConnect\nde\n|\nfr"
+  },
+  {
+   "url": "https://www.orthoanalytic.ch/de-de/Dienstleistungen",
+   "title": "Alle Dienstleistungen von Ortho-Analytic",
+   "text": "de | fr\nOrtho-Analytic\nTeam\nFachbereiche\nDas Sonic Suisse Netzwerk\nQualität\nDienstleistungen\ne-SONIC\nLabGUIDE\nNützliche Infos für Patienten\nNeukundenregistrierung\nDokumentation\nKontakt\nBlutentnahmezentren\nNews\nWeiterbildungsprogramm\nStellenangebote\nConnect\nde\n|\nfr\nAlle Dienstleistungen von Ortho-Analytic\nDienstleistungen"
+  },
+  {
+   "url": "https://www.orthoanalytic.ch/de-de/Dienstleistungen/e-SONIC",
+   "title": "e-SONIC",
+   "text": "de | fr\nOrtho-Analytic\nTeam\nFachbereiche\nDas Sonic Suisse Netzwerk\nQualität\nDienstleistungen\ne-SONIC\nLabGUIDE\nNützliche Infos für Patienten\nNeukundenregistrierung\nDokumentation\nKontakt\nBlutentnahmezentren\nNews\nWeiterbildungsprogramm\nStellenangebote\nConnect\nde\n|\nfr\ne-SONIC\nDienstleistungen e-SONIC"
+  },
+  {
+   "url": "https://www.orthoanalytic.ch/de-de/Dienstleistungen/LabGUIDE",
+   "title": "labguide",
+   "text": "de | fr\nOrtho-Analytic\nTeam\nFachbereiche\nDas Sonic Suisse Netzwerk\nQualität\nDienstleistungen\ne-SONIC\nLabGUIDE\nNützliche Infos für Patienten\nNeukundenregistrierung\nDokumentation\nKontakt\nBlutentnahmezentren\nNews\nWeiterbildungsprogramm\nStellenangebote\nConnect\nde\n|\nfr\nlabguide\nDienstleistungen LabGUIDE"
+  },
+  {
+   "url": "https://www.orthoanalytic.ch/de-de/Dienstleistungen/Neukundenregistrierung",
+   "title": "Ortho Analytic - Neukundenregistrierung",
+   "text": "de | fr\nOrtho-Analytic\nTeam\nFachbereiche\nDas Sonic Suisse Netzwerk\nQualität\nDienstleistungen\ne-SONIC\nLabGUIDE\nNützliche Infos für Patienten\nNeukundenregistrierung\nDokumentation\nKontakt\nBlutentnahmezentren\nNews\nWeiterbildungsprogramm\nStellenangebote\nConnect\nde\n|\nfr\nOrtho Analytic - Neukundenregistrierung\nDienstleistungen Neukundenregistrierung"
+  },
+  {
+   "url": "https://www.orthoanalytic.ch/de-de/Dienstleistungen/Dokumentation",
+   "title": "Ortho Analytic -  Dokumentation und Formulare",
+   "text": "de | fr\nOrtho-Analytic\nTeam\nFachbereiche\nDas Sonic Suisse Netzwerk\nQualität\nDienstleistungen\ne-SONIC\nLabGUIDE\nNützliche Infos für Patienten\nNeukundenregistrierung\nDokumentation\nKontakt\nBlutentnahmezentren\nNews\nWeiterbildungsprogramm\nStellenangebote\nConnect\nde\n|\nfr\nOrtho Analytic - Dokumentation und Formulare\nDienstleistungen Dokumentation"
+  }
+ ],
+ "contact": [
+  {
+   "url": "https://www.orthoanalytic.ch/de-de/Kontakt",
+   "text": ""
+  },
+  {
+   "url": "https://www.orthoanalytic.ch/de-de/Kontakt/Blutentnahmezentren",
+   "text": ""
+  },
+  {
+   "url": "https://www.orthoanalytic.ch/de-de/Kontakt/'+data.url+'",
+   "text": ""
+  }
+ ],
+ "errors": []
+}

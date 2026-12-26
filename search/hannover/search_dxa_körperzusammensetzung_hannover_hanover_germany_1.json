@@ -1,0 +1,79 @@
+{
+ "searchParameters": {
+  "q": "DXA Körperzusammensetzung Hannover",
+  "gl": "de",
+  "hl": "de",
+  "type": "search",
+  "page": 1,
+  "location": "Hanover, Germany",
+  "engine": "google"
+ },
+ "organic": [
+  {
+   "title": "Knochendichtemessung (DEXA)",
+   "link": "https://www.radiologie-nuklearmedizin-roentgenpraxis-hannover.de/leistungen/knochendichtemessung-dexa/",
+   "displayedLink": "https://www.radiologie-nuklearmedizin-roentgenpraxis-hannover.de › ...",
+   "snippet": "Die Knochendichtemessung ist ein Verfahren, um die Knochenfestigkeit zu untersuchen. Falls die Knochenfestigkeit reduziert ist, spricht man von einer ...",
+   "position": 1
+  },
+  {
+   "title": "DEXA-Ganzkörperanalyse (Body Composition) - Leistungen",
+   "link": "https://www.radiologie-zentrum-hameln.de/leistungen/ganzkoerperanalyse.htm",
+   "displayedLink": "https://www.radiologie-zentrum-hameln.de › leistungen",
+   "snippet": "DEXA-Ganzkörperanalyse (Body Composition) - Bestimmung der Dichte, bzw. des Kalkgehaltes des Knochens. Knochendichtemessung wird mit Röntgenstrahlen, ...",
+   "position": 2
+  },
+  {
+   "title": "Stoffwechselanalyse",
+   "link": "https://gesundeshannover.de/stoffwechselanalyse/",
+   "displayedLink": "https://gesundeshannover.de › stoffwechselanalyse",
+   "snippet": "Mit einer Stoffwechselanalyse in Hannover können wir ihren Grund- und Ruheumsatz genau bestimmen. Anders als auf Formeln basierende Rechner im Internet wird ihr ...",
+   "position": 3
+  },
+  {
+   "title": "Osteologie",
+   "link": "https://www.endokrinologikum-hannover.de/osteologie.html",
+   "displayedLink": "https://www.endokrinologikum-hannover.de › osteologie",
+   "snippet": "Im nächsten Schritt wird durch Messung der Knochendichte mittels DXA-Methode (dual X-ray absorbency) an der Lendenwirbelsäule und an der Hüfte die Diagnose ggf.",
+   "position": 4
+  },
+  {
+   "title": "Knochendichtemessung (DPX/Dexa)",
+   "link": "https://orthopaedieamraschplatz.de/knochendichtemessung-dpx-dexa-und-pqct/",
+   "displayedLink": "https://orthopaedieamraschplatz.de › knochendichtemes...",
+   "snippet": "Zur Knochendichtemessung führen wir eine radiologische Messung nach höchstem technischem Standard mittels DPX/Dexa-Verfahren durch, deren ...",
+   "date": "06.10.2022",
+   "position": 5
+  },
+  {
+   "title": "Knochendichtemessung (DEXA / DXA-Messung)",
+   "link": "https://www.top-ortho.de/knochendichtemessung-dexa-dxa-messung/",
+   "displayedLink": "https://www.top-ortho.de › knochendichtemessung-dex...",
+   "snippet": "Und mit denen arbeiten wir in den Bereichen Computer- (CT) und Kernspintomographie sowie der Knochendichtemessung sowie der 3/4D- ...",
+   "date": "07.08.2025",
+   "position": 6
+  },
+  {
+   "title": "Körperanalyse Hannover mit 3D Bodyscan",
+   "link": "https://www.weight-doctors.de/adipositaszentrum/hannover/koerperanalyse/",
+   "displayedLink": "https://www.weight-doctors.de › ...",
+   "snippet": "Körperanalyse im Adipositaszentrum Hannover: Der 3D Bodyscan misst in rund 30 Sekunden berührungslos Körperzusammensetzung, Umfänge und Haltung.",
+   "position": 7
+  },
+  {
+   "title": "Knochendichtemessung DXA",
+   "link": "https://orthopaedie-langenhorn.de/knochendichtemessung-dxa-2/",
+   "displayedLink": "https://orthopaedie-langenhorn.de › knochendichtemessu...",
+   "snippet": "Die Ganzkörperuntersuchung liefert präzise Resultate für Knochendichte und Körperzusammensetzung (Fett, mageres Gewebe, Knochengewebe) in einem Scan.",
+   "position": 8
+  },
+  {
+   "title": "BIAS Waage – Körperzusammensetzung - Hannover",
+   "link": "https://www.spine-sport.de/diagnostik/bias-waage-koerperzusammensetzung.html",
+   "displayedLink": "https://www.spine-sport.de › diagnostik › bias-waage-k...",
+   "snippet": "Mit einer Körperzusammensetzungsanalyse sehen wir unter anderem, aus wieviel Muskelmasse, Fettmasse und Wasser sich Ihr Körper zusammensetzt. Somit erlangen wir ...",
+   "position": 9
+  }
+ ],
+ "credits": 1
+}

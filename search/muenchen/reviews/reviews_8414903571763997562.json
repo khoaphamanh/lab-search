@@ -1,0 +1,40 @@
+{
+ "searchParameters": {
+  "cid": "8414903571763997562"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 7 Jahren",
+   "isoDate": "2019-01-16T10:23:12.524Z",
+   "snippet": "Nice",
+   "translatedSnippet": "Hübsch",
+   "likes": 0,
+   "user": {
+    "name": "Ahmed Zaid (Pŕįňçě Møøñ)",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXQclydtkSapIJ_9AHKJH5NmIuYQMbOzzZkMT-19h4jUh12I21T=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/105711843504831562307/reviews?hl=de",
+    "reviews": 82,
+    "photos": 225
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURJcmVtOHp3RRAB!2m1!1s0x0:0x74c7be36e628ab7a!3m1!1s2@1:CIHM0ogKEICAgIDIrem8zwE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURJcmVtOHp3RRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 7 Jahren",
+   "isoDate": "2019-06-19T18:46:06.015Z",
+   "likes": 0,
+   "user": {
+    "name": "سـطوڤ٢2",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjV5mwNqDx-a5M6_JXD6p-cpUyGenrIJiQP4pm6V-O_DL0F_HRr2=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/100901509312459805244/reviews?hl=de",
+    "reviews": 18,
+    "photos": 10
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURFcG9LVnJBRRAB!2m1!1s0x0:0x74c7be36e628ab7a!3m1!1s2@1:CIHM0ogKEICAgIDEpoKVrAE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURFcG9LVnJBRRAB"
+  }
+ ],
+ "credits": 1
+}

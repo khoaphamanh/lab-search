@@ -1,0 +1,15 @@
+{
+ "searchParameters": {
+  "q": "DEXA Körperfettmessung",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.85,12.9975,12z",
+  "engine": "google"
+ },
+ "ll": "@47.85,12.9975,12z",
+ "places": [],
+ "credits": 3
+}

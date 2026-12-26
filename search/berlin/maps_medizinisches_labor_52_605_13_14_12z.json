@@ -1,0 +1,540 @@
+{
+ "searchParameters": {
+  "q": "Medizinisches Labor",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.605,13.14,12z",
+  "engine": "google"
+ },
+ "ll": "@52.6047536,13.1399972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "MVZ Laboratoriumsmedizin Berlin – Privatdozent Dr. med. Olav A. Gressner | Dres. med. Wisplinghoff und Kollegen",
+   "address": "Ostseestraße 111, 10409 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.5461083,
+   "longitude": 13.4438441,
+   "rating": 4.7,
+   "ratingCount": 112,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.wisplinghoff.de/das-labor/standort-berlin-mpu",
+   "phoneNumber": "+49 30 400064863",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–15:00",
+    "Dienstag": "08:00–15:00",
+    "Mittwoch": "08:00–15:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi-bISpxgvWp0_eT0Ad0GaGdLOd_e2HclfzYhuMtA92msRDgqL6f_QWVk4mV8m43xTJLVbp28tuuCqzvSBaV7jK47gBy3EBf4pcP0xtB38Qk1y6QQaRZq-6BFUWmS9HpXAO9H7_GmQviEhk",
+   "cid": "5581977750000293278",
+   "fid": "0x47a84de68e09da0b:0x4d772b3064e6d59e",
+   "placeId": "ChIJC9oJjuZNqEcRntXmZDArd00"
+  },
+  {
+   "position": 2,
+   "title": "Hauptstadtlabor Berlin",
+   "address": "Flottenstraße 24, 13407 Berlin, Deutschland",
+   "latitude": 52.5783193,
+   "longitude": 13.3544702,
+   "rating": 4.4,
+   "ratingCount": 51,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+49 30 23323930",
+   "openingHours": {
+    "Donnerstag": "08:00–20:00",
+    "Freitag": "08:00–20:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–20:00",
+    "Dienstag": "08:00–20:00",
+    "Mittwoch": "08:00–20:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiaAJ0KMMfScNQGBwERS-zIldmLohBpuQ0D9sDdQfyjFPAA6YjknUJxONpiA_oBPyzeQQHHJx4_UhzXgeg8R_x9TXzwvc0y3Z3Ef2-Phmq0NIIY-hNAP5_AHXgfLqeSLZad8HyE",
+   "cid": "10924006537046800364",
+   "fid": "0x47a85204807ee6cb:0x9799de114cb837ec",
+   "placeId": "ChIJy-Z-gARSqEcR7De4TBHemZc"
+  },
+  {
+   "position": 3,
+   "title": "Labor Berlin - Charité Vivantes GmbH",
+   "address": "Sylter Str. 2, 13353 Berlin, Deutschland",
+   "latitude": 52.5417092,
+   "longitude": 13.339257799999999,
+   "rating": 4.1,
+   "ratingCount": 37,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "http://www.laborberlin.com/",
+   "phoneNumber": "+49 30 4050260",
+   "openingHours": {
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet",
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjCw-gJMJGwI4xtwjW5VU9YL5mCn21GbaS2-gRdPEXHqLZ9OugWyjhd2IeDTs2VBFhXJMu9bwpeUIEJZvLF7MnO2ZkSP4nJpWr63FAkTmY7uf7H7bV8r2ZoTrIBSQPPKmjS91q1",
+   "cid": "6840417022442367564",
+   "fid": "0x47a8517964f02981:0x5eee0b0a32366a4c",
+   "placeId": "ChIJgSnwZHlRqEcRTGo2MgoL7l4"
+  },
+  {
+   "position": 4,
+   "title": "Mein Labor Berlin",
+   "address": "Sylter Str. 2, 13353 Berlin, Deutschland",
+   "latitude": 52.541562899999995,
+   "longitude": 13.338062599999999,
+   "rating": 5,
+   "ratingCount": 7,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://mein.laborberlin.com/",
+   "phoneNumber": "+49 30 405026800",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiUkUTAeCR-TuHoGMjtP-LbckkQ0Z08isRDHYZWsfeDJZ9FqpPsmDHyVuQx_0xAxhW-xptmZNEKVb2cIyTTybfMbvvqcCxJo8Ov5Li16h7CdZsQVooqXqutRVrA3d_5wmL5hG1Slo4D2OYE",
+   "cid": "11020217952090326870",
+   "fid": "0x47a851c76f6a26b9:0x98efadd6fdba0756",
+   "placeId": "ChIJuSZqb8dRqEcRVge6_dat75g"
+  },
+  {
+   "position": 5,
+   "title": "Bioscientia Labor Berlin",
+   "address": "Siemensdamm 50, 13629 Bezirk Spandau, Deutschland",
+   "latitude": 52.5351599,
+   "longitude": 13.273983099999999,
+   "rating": 3.6,
+   "ratingCount": 81,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "https://bioscientia.de/",
+   "phoneNumber": "+49 30 48526100",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "08:00–16:30",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj-h7FpnI9JEYnVmCBu9U6Ky1h_6GmCmUQXEf4EfcFMRGsbH-JtmIbJnYbdI9yHONcLFxBn4euKYUoRA7o4wQ35-ykiLfGnkGod3K-2rNc-4i02VmfpHF8lFJWZodbFTe2VSMg8qA",
+   "cid": "13809991234031048375",
+   "fid": "0x47a85242dba85ced:0xbfa6f1dbdfadd6b7",
+   "placeId": "ChIJ7Vyo20JSqEcRt9at39vxpr8"
+  },
+  {
+   "position": 6,
+   "title": "MDI Limbach Berlin GmbH",
+   "address": "Aroser Allee 68, 13407 Berlin-Bezirk Reinickendorf, Deutschland",
+   "latitude": 52.562925899999996,
+   "longitude": 13.354610399999999,
+   "rating": 4.2,
+   "ratingCount": 179,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.mdi-limbach-berlin.de/",
+   "phoneNumber": "+49 30 4433640",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–15:30",
+    "Dienstag": "08:00–15:30",
+    "Mittwoch": "08:00–15:30"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/labor/berlin/testzentrum-limbach-berlin?pid=practice-142896&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYZlz3F0Fe_TYOtv32ePPp_kDDKVMbPFqdHlstU5M0CwSiqu9bWfSNPuopQC13lpHdOueaMhSR_ZXupiMikR4R4iKdU9BA%3D%3D",
+    "https://www.mdi-limbach-berlin.de/metanavigation/kontakt/oeffnungszeiten/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WguZEwAeu9AFVzpNBDCKk3agPrNzjkC1aYEz8u5bLOIt9foAOSHM_RgRbb5T_c8o6lgss6OY1dF7zQ907h8kWUTdI0sYEvnXLFVGlffDAQwxaHaNMfKRssbPZf7G2EZVdd9CArX",
+   "cid": "16484255063400992226",
+   "fid": "0x416523989bed831d:0xe4c3d6a490f34de2",
+   "placeId": "ChIJHYPtm5gjZUER4k3zkKTWw-Q"
+  },
+  {
+   "position": 7,
+   "title": "Mein Direktlabor - Labor Berlin-Marzahn",
+   "address": "Mehrower Allee 22, 12687 Berlin, Deutschland",
+   "latitude": 52.5554591,
+   "longitude": 13.561332199999999,
+   "rating": 5,
+   "ratingCount": 41,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.meindirektlabor.de/standorte/standort/bioscientia-berlin-marzahn/",
+   "phoneNumber": "+49 30 48526128",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–16:00",
+    "Dienstag": "08:00–12:00, 13:00–16:00",
+    "Mittwoch": "08:00–12:00, 13:00–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgCB0bTUrpErYW_EYdUSTyxYrBk2Om5zAMSNJ5RdkCGrV043nGfF4FMKRh0DzKeGrbi57b0WklwZp026CMcAv5nR7VKPGYCBn5JJEQKJ_D9tUzK6LusVYDL3Duio3Yf2dZrVNEycK8ZECXe",
+   "cid": "11331211799907098023",
+   "fid": "0x47a84ba5fb9fe5cf:0x9d408d18c02d5da7",
+   "placeId": "ChIJz-Wf-6VLqEcRp10twBiNQJ0"
+  },
+  {
+   "position": 8,
+   "title": "Mein Direktlabor - Labor Berlin-Spandau",
+   "address": "Siemensdamm 50, 13629 Bezirk Spandau, Deutschland",
+   "latitude": 52.5346311,
+   "longitude": 13.275188799999999,
+   "rating": 5,
+   "ratingCount": 19,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.meindirektlabor.de/",
+   "phoneNumber": "+49 30 48526208",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–16:30",
+    "Dienstag": "08:00–12:00, 13:00–16:30",
+    "Mittwoch": "08:00–12:00, 13:00–16:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhISZXwHDXpd_UHPimSzUQaXeGy6W5obZ8n6jJ82YGsb9fA1CjVO7qq5RpWqr0xz31Jro12CH5RZkoOgyIvomjBe_KDoEpPFMkj2qDBlwzYFOMUSznEAc_gndthcWy2mXU_ofen_tXGneSp",
+   "cid": "1865938512204789637",
+   "fid": "0x47a857b0625e14f5:0x19e52530d0aff785",
+   "placeId": "ChIJ9RReYrBXqEcRhfev0DAl5Rk"
+  },
+  {
+   "position": 9,
+   "title": "Fluentes Labor für integrierte Diagnostik GmbH",
+   "address": "Neue Bergstraße 6A, 13585 Bezirk Spandau, Deutschland",
+   "latitude": 52.550045999999995,
+   "longitude": 13.205110399999999,
+   "rating": 2.3,
+   "ratingCount": 12,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "http://www.fluentes.de/",
+   "phoneNumber": "+49 30 3309673",
+   "openingHours": {
+    "Donnerstag": "08:00–18:30",
+    "Freitag": "08:00–18:30",
+    "Samstag": "10:00–14:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:30",
+    "Dienstag": "08:00–18:30",
+    "Mittwoch": "08:00–18:30"
+   },
+   "cid": "16563765093716109535",
+   "fid": "0x47a8566c9100189d:0xe5de509819f6a8df",
+   "placeId": "ChIJnRgAkWxWqEcR36j2GZhQ3uU"
+  },
+  {
+   "position": 10,
+   "title": "Labservice GmbH",
+   "address": "Flottenstraße 24, 13407 Berlin, Deutschland",
+   "latitude": 52.5780822,
+   "longitude": 13.35408,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.lab-service.de/",
+   "phoneNumber": "+49 30 23323930",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=udmSXvONSVGJQ2LD16fB1A&cb_client=search.gws-prod.grass&w=80&h=92&yaw=36.66798&pitch=0&thumbfov=100",
+   "cid": "6893864923993889361",
+   "fid": "0x47a84df1691d35fb:0x5fabed9f842e5a51",
+   "placeId": "ChIJ-zUdafFNqEcRUVouhJ_tq18"
+  },
+  {
+   "position": 11,
+   "title": "MVZ Laborverbund GmbH",
+   "address": "Blaues Wunder, Neuendorfstraße 16B, 16761 Hennigsdorf, Deutschland",
+   "latitude": 52.63267,
+   "longitude": 13.20736,
+   "rating": 3,
+   "ratingCount": 2,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.hospital-laborverbund.com/",
+   "phoneNumber": "+49 30 3440977265",
+   "openingHours": {
+    "Donnerstag": "07:00–21:30",
+    "Freitag": "07:00–21:30",
+    "Samstag": "07:00–21:30",
+    "Sonntag": "07:00–21:30",
+    "Montag": "07:00–21:30",
+    "Dienstag": "07:00–21:30",
+    "Mittwoch": "07:00–21:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhfQWmt8SgfHfRnDKR5DVdu_-zSI56DjvIhmhgRVjBANTUCSid8rFaQr02ERG4ZAPrvFVIgXZDL2CAEmcuvh8Dl4NhZU_En2hdGjXingoGPokl2Ds3xO9Wsw2nIh5DPjI0lDZxp",
+   "cid": "12309917720770006498",
+   "fid": "0x47a858e0ac746063:0xaad59cf240c84de2",
+   "placeId": "ChIJY2B0rOBYqEcR4k3IQPKc1ao"
+  },
+  {
+   "position": 12,
+   "title": "BZkG Berliner Zentrum für künstliche Gesichtsteile",
+   "address": "Mittelallee 2, 13353 Berlin, Deutschland",
+   "latitude": 52.541744699999995,
+   "longitude": 13.3451332,
+   "rating": 5,
+   "ratingCount": 2,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "cid": "465663192384583302",
+   "fid": "0x47a851b12feb9c61:0x6765e34cf0eb686",
+   "placeId": "ChIJYZzrL7FRqEcRhrYOzzRedgY"
+  },
+  {
+   "position": 13,
+   "title": "MVZ MIB (Medizinisches Infektiologiezentrum Berlin)",
+   "address": "Oudenarder Str. 16, 13347 Berlin, Deutschland",
+   "latitude": 52.553140799999994,
+   "longitude": 13.360054,
+   "rating": 3.2,
+   "ratingCount": 9,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.mvz-mib.de/",
+   "phoneNumber": "+49 30 344091040",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=O4rVXtdc5Npc41K2MlOQTg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=165.77267&pitch=0&thumbfov=100",
+   "cid": "6010096360007764461",
+   "fid": "0x47a8517b510c3ec7:0x536826cbec2189ed",
+   "placeId": "ChIJxz4MUXtRqEcR7Ykh7MsmaFM"
+  },
+  {
+   "position": 14,
+   "title": "Haus 222 - Labormedizin/ Mikrobiologie/ Hämatologisches Speziallabor",
+   "address": "Schwanebecker Ch 50, 13125 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.6313324,
+   "longitude": 13.508169599999999,
+   "rating": 3.8,
+   "ratingCount": 4,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "isUnclaimedListing": true,
+   "cid": "11635580434570815611",
+   "fid": "0x47a9b36d439236f5:0xa179e2c1de14287b",
+   "placeId": "ChIJ9TaSQ22zqUcReygU3sHieaE"
+  },
+  {
+   "position": 15,
+   "title": "Meine Laborwerte",
+   "address": "Neue Bergstraße 6A, 13585 Bezirk Spandau, Deutschland",
+   "latitude": 52.550045999999995,
+   "longitude": 13.205110399999999,
+   "rating": 5,
+   "ratingCount": 2,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.meinelaborwerte.com/",
+   "phoneNumber": "+49 30 23592753",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "cid": "942268552847226263",
+   "fid": "0x47a857547273c503:0xd139c41a77af597",
+   "placeId": "ChIJA8VzclRXqEcRl_V6p0GcEw0"
+  },
+  {
+   "position": 16,
+   "title": "Pro Healthcare Hermsdorf",
+   "address": "Berliner Str. 102, 13467 Berlin, Deutschland",
+   "latitude": 52.62114,
+   "longitude": 13.312949999999999,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+49 173 5140991",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "08:00–18:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=VCRokq6B4cjl3vYVmsnFIQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=258.36972&pitch=0&thumbfov=100",
+   "cid": "5740252284766811688",
+   "fid": "0x47a85533e346a68b:0x4fa9790a32a67628",
+   "placeId": "ChIJi6ZG4zNVqEcRKHamMgp5qU8"
+  },
+  {
+   "position": 17,
+   "title": "Landenberg Medical Institute LMI",
+   "address": "Veltener Str. 12, 16761 Hennigsdorf, Deutschland",
+   "latitude": 52.6514184,
+   "longitude": 13.2048863,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://lmi-medical.de/",
+   "phoneNumber": "+49 3302 8667373",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgQqQfi7TVb603bO47QLEPqR731CIj5v2YCxLLPc3ZV2jJS7iPw4z1MQpICWGqek8v9LrA-oazzY_jcr0d26mwG1nbA_aM9r80l4PfaP0olkSN--efnJdmaVNKg2Z-lzFRlxQA8dOtXtJE",
+   "cid": "16229998857952117508",
+   "fid": "0x47a8ff15b66e78e1:0xe13c89f8993b4304",
+   "placeId": "ChIJ4XhuthX_qEcRBEM7mfiJPOE"
+  },
+  {
+   "position": 18,
+   "title": "Medizinisches Labor Dr. M. Haßfeld",
+   "address": "Poststraße 48, 14612 Falkensee, Deutschland",
+   "latitude": 52.5613317,
+   "longitude": 13.0862535,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+49 3322 422936",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhoUW6puTxaNqU91PTeE8wLC9rfjPfWbCkoIY2bHYR9esc06KAz1_ERn0VVJMxfwOo8b8Z96uvayWMnU3VLInAKxd5I8K8zrWXbKGDonoeiUXREODALL4_XzdWl_dSDEzaM1G6QeH60Ev-Y",
+   "cid": "9493725091053829676",
+   "fid": "0x47a8f9409eec65f3:0x83c07cab9f79fe2c",
+   "placeId": "ChIJ82XsnkD5qEcRLP55n6t8wIM"
+  },
+  {
+   "position": 19,
+   "title": "Cellcolab - Berlin",
+   "address": "Robert-Rössle-Straße 10/Haus D95, 13125 Berlin, Deutschland",
+   "latitude": 52.625161,
+   "longitude": 13.5000313,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Biochemisches Labor",
+    "Co-Working-Fläche",
+    "Labor",
+    "Pharmazeutisches Labor",
+    "Forschung und Produktentwicklung"
+   ],
+   "website": "https://www.cellcolab.com/",
+   "phoneNumber": "+49 176 24203951",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjYxbzzWPXuOC_xU1eeR9occk3Svre5x6gU6TK2YmtxNf_thYSuZliJrtDXyxdr59ku25rgHq02dfFnBIGOuLHQc8DY50MEWOTrTpPpkApDgu7nmbmNSM-DolYWS1tQI330Sxe3URG3Dv9F",
+   "cid": "2564779112532874582",
+   "fid": "0x47a9b3e58b9ab715:0x2397ed0399dd1556",
+   "placeId": "ChIJFbeai-WzqUcRVhXdmQPtlyM"
+  },
+  {
+   "position": 20,
+   "title": "PCR-am-Leo bei Diagnostic HealthCare Solutions",
+   "address": "Nazarethkirchstraße 50A/Aufgang 2, 13347 Berlin, Deutschland",
+   "latitude": 52.5479646,
+   "longitude": 13.3592404,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.dhs-lab.de/",
+   "phoneNumber": "+49 30 28690892",
+   "openingHours": {
+    "Donnerstag": "08:30–16:00",
+    "Freitag": "08:30–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–16:00",
+    "Dienstag": "08:30–16:30",
+    "Mittwoch": "08:30–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjzdLPAOf9H9nFz_IjVnbHQTyKQwnU-E4R20d7_OHfHJxIUih6iMN-Yai_QPVDDsFDNPWLv6g2mSXTdoHGexbfhPM41AQdQO2mUMa4niG1EDPkZVIS-aK-4i_y2z2a0owYeAglKznP4eP8",
+   "cid": "5984307562853402939",
+   "fid": "0x47a851b6a9c2367d:0x530c8805ae8f893b",
+   "placeId": "ChIJfTbCqbZRqEcRO4mPrgWIDFM"
+  }
+ ],
+ "credits": 3
+}

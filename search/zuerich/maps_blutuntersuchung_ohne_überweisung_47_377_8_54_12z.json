@@ -1,0 +1,341 @@
+{
+ "searchParameters": {
+  "q": "Blutuntersuchung ohne Überweisung",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.377,8.54,12z",
+  "engine": "google"
+ },
+ "ll": "@47.3767455,8.5399969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Laborgemeinschaft 1 – medizinisches Labor in Zürich",
+   "address": "Rautistrasse 11, 8047 Zürich, Schweiz",
+   "latitude": 47.3798032,
+   "longitude": 8.4941525,
+   "rating": 3.8,
+   "ratingCount": 17,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "http://www.lg1.ch/",
+   "phoneNumber": "+41 44 404 20 80",
+   "openingHours": {
+    "Donnerstag": "07:30–19:00",
+    "Freitag": "07:30–19:00",
+    "Samstag": "09:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–19:00",
+    "Dienstag": "07:30–19:00",
+    "Mittwoch": "07:30–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjvvIb7b9JfrMjG6QMwbBpxJbh6Mrhdon4F72mwfDGtk3qQKVQ2C_MWbn9pJpNE9ewYx1HRu-ztL4KnoNCSh6klu0kEKLQu2B6Pz9_R4RGj0u1ZC4ZZlA5NIpxPkmSYQqzFBOcHng",
+   "cid": "14115354485472804662",
+   "fid": "0x47900bd29f6f532f:0xc3e3d01e4152bf36",
+   "placeId": "ChIJL1Nvn9ILkEcRNr9SQR7Q48M"
+  },
+  {
+   "position": 2,
+   "title": "Walk-in Labor Albisriederplatz Zürich",
+   "address": "Albisriederstrasse 5, 8003 Zürich, Schweiz",
+   "latitude": 47.3779574,
+   "longitude": 8.5097004,
+   "rating": 4.5,
+   "ratingCount": 91,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "HIV-Testzentrum",
+    "Labor"
+   ],
+   "website": "http://www.walkin-labor.ch/",
+   "phoneNumber": "+41 43 434 81 40",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–19:00"
+   },
+   "bookingLinks": [
+    "https://walkin-labor.ch/termin-buchen/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi60PoHd7DKD_OqmkLBUp1KVzJ6y5XyjdsWrN5V46RR5cK4wjoCxdIZ96HtXv9VY0vY2sSlKxdjVT-5Kpnm6baXR3-Dvv-xEF07VBFUt2IDe0lQ8fArMzgctIaJ6XeQIOMMLpVDbg",
+   "cid": "2481696612762492356",
+   "fid": "0x47900a248da0c105:0x2270c1ebb3ff9dc4",
+   "placeId": "ChIJBcGgjSQKkEcRxJ3_s-vBcCI"
+  },
+  {
+   "position": 3,
+   "title": "MEDICA Medizinische Laboratorien AG",
+   "address": "Wolfbachstrasse 17, 8032 Zürich, Schweiz",
+   "latitude": 47.370636,
+   "longitude": 8.551253599999999,
+   "rating": 3.3,
+   "ratingCount": 98,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Bluttest-Service",
+    "HIV-Testzentrum",
+    "Labor",
+    "Servicestelle für Vaterschaftstests"
+   ],
+   "website": "https://medica.ch/",
+   "phoneNumber": "+41 44 269 99 99",
+   "openingHours": {
+    "Donnerstag": "07:30–18:00",
+    "Freitag": "07:30–18:00",
+    "Samstag": "07:30–11:30",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:00",
+    "Dienstag": "07:30–18:00",
+    "Mittwoch": "07:30–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhTjBLbAXoTiahU-6MwS06NSjvCVSdWOXqoveFuELvfQCwcz6h9YC0QmxRZOiEJ49bHe3dpGAoLPIR2hbjHAdUmXOwX2rCh-eBsBs34jH0fJ8JkdKR6KFw1WWPLcMEa4XHl-8nAzw",
+   "cid": "15483521623770854359",
+   "fid": "0x479aa0ac2dd7b6bd:0xd6e084e1b0f0f3d7",
+   "placeId": "ChIJvbbXLaygmkcR1_PwsOGE4NY"
+  },
+  {
+   "position": 4,
+   "title": "Walk-in Labor Zollhaus Zürich",
+   "address": "Zollstrasse 115, 8005 Zürich, Schweiz",
+   "latitude": 47.3815215,
+   "longitude": 8.5302373,
+   "rating": 4.3,
+   "ratingCount": 30,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "HIV-Testzentrum",
+    "Labor"
+   ],
+   "website": "http://www.walkin-labor.ch/",
+   "phoneNumber": "+41 44 515 28 00",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–13:00",
+    "Dienstag": "08:00–12:00, 13:00–17:00",
+    "Mittwoch": "07:00–13:00"
+   },
+   "bookingLinks": [
+    "https://walkin-labor.ch/termin-buchen/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgokAyhHJ5nl8BSsYEASR31QjYFdg22nqVIAtUdZB7Mo_bhahuaEOUfsWqHrMKW8dWSAab9ypi7bbczCXkeW4SJZ-ZqRCaPSgzccmMaAipSoqvilBMYF60AJnxKnSGKqPSuvTtZSzTmEFGn",
+   "cid": "10611635976261109249",
+   "fid": "0x47900b218f584df1:0x93441ab292cc8601",
+   "placeId": "ChIJ8U1YjyELkEcRAYbMkrIaRJM"
+  },
+  {
+   "position": 5,
+   "title": "LAB TO GO",
+   "address": "Falkenstrasse 14, 8008 Zürich, Schweiz",
+   "latitude": 47.3649111,
+   "longitude": 8.5477628,
+   "rating": 4.7,
+   "ratingCount": 23,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "https://labtogo.ch/",
+   "phoneNumber": "+41 44 250 50 00",
+   "openingHours": {
+    "Donnerstag": "07:30–17:00",
+    "Freitag": "07:30–17:00",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–17:00",
+    "Dienstag": "07:30–17:00",
+    "Mittwoch": "07:30–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhGvAXOqgooktPWTbjd27kziAJp8dnNxEI6MIRV7TiQPIXk-TjbRjmZYQrkvSj1AYp9eodWGxHiMqPUld0WNxo3KgxkizeY_8TJXjShVNtgFwVLu0w3xZkkAg4ns9PIXqBoLx3JUg",
+   "cid": "11679473330365077148",
+   "fid": "0x479aa7d5a798b6b5:0xa215d31d0c0f169c",
+   "placeId": "ChIJtbaYp9WnmkcRnBYPDB3TFaI"
+  },
+  {
+   "position": 6,
+   "title": "Labor sviz. AG, Blutentnahme Zürich",
+   "address": "Seidengasse 17, 8001 Zürich, Schweiz",
+   "latitude": 47.375422099999994,
+   "longitude": 8.5370141,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Bluttest-Service",
+   "types": [
+    "Bluttest-Service"
+   ],
+   "website": "https://www.laborsviz.ch/",
+   "phoneNumber": "+41 41 552 55 15",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "07:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "07:00–13:00",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=gBbOymYda0SoPe-kkVm4yg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=257.6373&pitch=0&thumbfov=100",
+   "cid": "5045136252262805873",
+   "fid": "0x47900bf9ae4b7deb:0x4603ecb0ef91f171",
+   "placeId": "ChIJ631LrvkLkEcRcfGR77DsA0Y"
+  },
+  {
+   "position": 7,
+   "title": "Labor Veritas AG",
+   "address": "Engimattstrasse 11, 8002 Zürich, Schweiz",
+   "latitude": 47.3598863,
+   "longitude": 8.5250801,
+   "rating": 4.6,
+   "ratingCount": 10,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "https://laborveritas.ch/",
+   "phoneNumber": "+41 44 283 29 30",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–17:00",
+    "Freitag": "08:00–12:00, 13:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:00",
+    "Dienstag": "08:00–12:00, 13:00–17:00",
+    "Mittwoch": "08:00–12:00, 13:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgRXeQ6ZEh9HlCSonw3OYpFqIFHNbCDg8fCe9YE-_gYyDjW6_ojf6G70LgHSu5GmF8QaeNeYuPD6RcBRiiQMjmmitaBgF5Z-0oAsiwI195t60XHQarqeSJlRkkc8rcW-Q9u8DJ5",
+   "cid": "2161958378616486066",
+   "fid": "0x479009f066160f03:0x1e00d1b0d89d78b2",
+   "placeId": "ChIJAw8WZvAJkEcRsnid2LDRAB4"
+  },
+  {
+   "position": 8,
+   "title": "Unilabs Dübendorf - Labor für Medizinische Analytik",
+   "address": "Ringstrasse 12, 8600 Dübendorf, Schweiz",
+   "latitude": 47.4001239,
+   "longitude": 8.6054525,
+   "rating": 1.6,
+   "ratingCount": 120,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "https://unilabs.ch/de?utm_campaign=websiteclick&utm_medium=organic&utm_source=partoo",
+   "phoneNumber": "+41 58 864 58 58",
+   "openingHours": {
+    "Donnerstag": "07:30–18:30",
+    "Freitag": "07:30–18:30",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:30",
+    "Dienstag": "07:30–18:30",
+    "Mittwoch": "07:30–18:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiJRqcKHNHpv0-YeBF3Z4NqqFAblCTnULbN0SCaVGaSZ-V9RwBbOHx_-63xBhFieyWjEnpKu5EdzBFYAuXHvPgquYZ3gvX9UykBRrrk4hruc486d-_x-j6UnG-P3SGQhUqMRggU",
+   "cid": "17473298715460488509",
+   "fid": "0x479aa1074a15418f:0xf27da09aad4fcd3d",
+   "placeId": "ChIJj0EVSgehmkcRPc1PrZqgffI"
+  },
+  {
+   "position": 9,
+   "title": "AERZTE-LABOR Dr. K. Furrer AG",
+   "address": "Wolfbachstrasse 17, 8032 Zürich, Schweiz",
+   "latitude": 47.3706568,
+   "longitude": 8.5512733,
+   "rating": 5,
+   "ratingCount": 5,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.medica.ch/",
+   "phoneNumber": "+41 44 269 99 99",
+   "openingHours": {
+    "Donnerstag": "07:30–18:00",
+    "Freitag": "07:30–18:00",
+    "Samstag": "07:30–11:30",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:00",
+    "Dienstag": "07:30–18:00",
+    "Mittwoch": "07:30–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiMq4PICoUj9JaRab0ls2BEfRfQ9BqtDiiijwhzbiw2HFRRNzEVYgdsAXy48OA_pGTg8i7bTORuQjAzFpm9sR0E22E434wn7c5clsliICPBmNDrsPmOdiAPc-W_idlRH73Gdw301g",
+   "cid": "6847108675548410276",
+   "fid": "0x479aa0add6f85bfd:0x5f05d110188ef1a4",
+   "placeId": "ChIJ_Vv41q2gmkcRpPGOGBDRBV8"
+  },
+  {
+   "position": 10,
+   "title": "A-Labs Switzerland AG",
+   "address": "Kilchbergstrasse 6, 8134 Adliswil, Schweiz",
+   "latitude": 47.312085499999995,
+   "longitude": 8.5280156,
+   "rating": 4.8,
+   "ratingCount": 51,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "https://a-labs-switzerland.ch/",
+   "phoneNumber": "+41 44 442 00 09",
+   "openingHours": {
+    "Donnerstag": "08:00–13:00, 14:00–17:00",
+    "Freitag": "08:00–13:00, 14:00–17:00",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00, 14:00–17:00",
+    "Dienstag": "08:00–13:00, 14:00–17:00",
+    "Mittwoch": "08:00–13:00, 14:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgSUdFZSIX4hDxCf7ajdGAIZTZgP1obx6yu1oU0dKGtuq03L_Ql3L4ZC48E3hPIjGEHxwRoIp3xH3mRdwUTGsluDHHgTerDQ-8PvB5BdBLtKw5nyTrsVZORaZYv6Q3bpkuECQAX",
+   "cid": "10871392929981129552",
+   "fid": "0x479aa71c14631739:0x96def2454d37e350",
+   "placeId": "ChIJORdjFBynmkcRUOM3TUXy3pY"
+  },
+  {
+   "position": 11,
+   "title": "Analytica",
+   "address": "Falkenstrasse 14, 8008 Zürich, Schweiz",
+   "latitude": 47.364925899999996,
+   "longitude": 8.5477943,
+   "rating": 3.9,
+   "ratingCount": 85,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "http://www.analytica.ch/",
+   "phoneNumber": "+41 44 250 50 50",
+   "openingHours": {
+    "Donnerstag": "07:30–17:00",
+    "Freitag": "07:30–17:00",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–17:00",
+    "Dienstag": "07:30–17:00",
+    "Mittwoch": "07:30–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjqbqFY8x7MUDny3w29QFzI8iLlWvBAFFlaq2UURZn4nlcZ8cvSnWRHtu2muWSh5tD1uxen-46J9kYR9ZJdOTQQi3t674rJF7ZiqtSAufCOSXLlSdMTVt1y6thxT90CoUvIzIGYWC9p1wsC",
+   "cid": "2371444012274497327",
+   "fid": "0x479aa75315875b45:0x20e90fc3c459372f",
+   "placeId": "ChIJRVuHFVOnmkcRLzdZxMMP6SA"
+  }
+ ],
+ "credits": 3
+}

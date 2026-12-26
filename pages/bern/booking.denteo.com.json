@@ -1,0 +1,9 @@
+{
+ "site": "booking.denteo.com",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://booking.denteo.com/042a7db508d5283f023596b6e2c54ea2: blocked by robots.txt",
+  "https://booking.denteo.com/: blocked by robots.txt"
+ ]
+}

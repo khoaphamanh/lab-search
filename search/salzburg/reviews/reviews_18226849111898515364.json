@@ -1,0 +1,23 @@
+{
+ "searchParameters": {
+  "cid": "18226849111898515364"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 2 Wochen",
+   "isoDate": "2026-12-09T18:05:58.063Z",
+   "likes": 0,
+   "user": {
+    "name": "Goran Simić",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLzZxiFt-plVWRqvb4uujIxijvhKoUpuPzPf90vJD9mLW5qoA=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/113051270892851605310/reviews?hl=de",
+    "reviews": 1,
+    "photos": 41
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25ka1RVbFFiM0JSZVhWQ2JtWnRZbXRoT1RWV1ZVRRAB!2m1!1s0x0:0xfcf2c6b2815ae7a4!3m1!1s2@1:CAIQACodChtycF9oOndkTUlQb3BReXVCbmZtYmthOTVWVUE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25ka1RVbFFiM0JSZVhWQ2JtWnRZbXRoT1RWV1ZVRRAB"
+  }
+ ],
+ "credits": 1
+}

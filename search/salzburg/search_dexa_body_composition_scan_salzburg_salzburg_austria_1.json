@@ -1,0 +1,86 @@
+{
+ "searchParameters": {
+  "q": "DEXA Body Composition Scan Salzburg",
+  "gl": "at",
+  "hl": "de",
+  "type": "search",
+  "page": 1,
+  "location": "Salzburg, Austria",
+  "engine": "google"
+ },
+ "organic": [
+  {
+   "title": "DEXA Scan (DXA Bodyscan): Körperfett & Muskeln messen",
+   "link": "https://www.chaimowicz.at/dxa-bodyscan/",
+   "displayedLink": "https://www.chaimowicz.at › dxa-bodyscan",
+   "snippet": "DEXA Scan in Kössen: präzise Messung von Muskel-, Fett- und Knochenanteil mit dem DXA Bodyscan. Ideal für Prävention, Training und Osteoporose-Vorsorge.",
+   "position": 1
+  },
+  {
+   "title": "Knochendichte-/ Fettmessung (DEXA)",
+   "link": "https://diagnostikum.at/de/service/dexamessung/",
+   "displayedLink": "https://diagnostikum.at › service › dexamessung",
+   "snippet": "DEXA Scan eignet sich für: Messung der Knochendichte und damit Vorbeugung der Osteoporose; Messung des Fettanteils und der Muskelmasse im Körper; Zuverlässige ...",
+   "position": 2
+  },
+  {
+   "title": "Bodyscan & 3D Analyse Insights",
+   "link": "https://sportssupport.at/services/bodyscan-3d-analyse-insights/",
+   "displayedLink": "https://sportssupport.at › services › bodyscan-3d-analys...",
+   "snippet": "Scaneca stellt somit nicht nur Werte des Körperinneren als 2-Kompartiment-Modell mit einer dem Gold-Standard (Unterwasserwiegen, DEXA) ...",
+   "date": "20.10.2023",
+   "position": 3
+  },
+  {
+   "title": "Körperfettmessung Salzburg | BIA Messung - POWER4YOU",
+   "link": "https://www.powerforyou.at/leistungen/koerperfettmessung-salzburg",
+   "displayedLink": "https://www.powerforyou.at › leistungen › koerperfettme...",
+   "snippet": "Bei der BIA Messung bei POWER4YOU können unter anderem folgende Werte bestimmt werden: Körperfett in Prozent und Kilogramm; Muskelmasse; fettfreie Masse ...",
+   "position": 4
+  },
+  {
+   "title": "Ganzkörperfettmessung mittels DEXA",
+   "link": "https://www.radiologie-rainer.at/ganzkoerperfettmessung/",
+   "displayedLink": "https://www.radiologie-rainer.at › ganzkoerperfettmessu...",
+   "snippet": "Diese Untersuchung ist nur als Privatleistung möglich (keine Kostenübernahme durch die Krankenkassen). Kosten EUR 100,– (sofort in der ...",
+   "date": "11.08.2025",
+   "position": 5
+  },
+  {
+   "title": "Radiologie Doringer — MRT · CT · Röntgen · Salzburg & Hallein",
+   "link": "https://www.doringer.at/",
+   "displayedLink": "https://www.doringer.at",
+   "snippet": "Alles zur Mammographie · DEXA. Knochendichte & KörperanalyseAlles zur DEXA ... Salzburg. Innsbrucker Bundesstr. 83a 5020 Salzburg. +43 50 994. Röntgen & CT.",
+   "position": 6
+  },
+  {
+   "title": "BIA-Messung | Analyse der Körperzusammensetzung",
+   "link": "https://www.salvida.at/leistungen/bia-messung/",
+   "displayedLink": "https://www.salvida.at › Leistungen",
+   "snippet": "Die BIA-Messung analysiert Ihre Körperzusammensetzung und bestimmt Werte wie Muskelmasse, Körperfett und Wasseranteil.",
+   "position": 7
+  },
+  {
+   "title": "Knochendichte — Röntgen Mirabell Salzburg",
+   "link": "https://www.roentgen-mirabell.at/knochendichte",
+   "displayedLink": "https://www.roentgen-mirabell.at › knochendichte",
+   "snippet": "Bei der DXA-Methode werden 2 sehr schwache Röntgenimpulse durch den zu untersuchenden Knochen gesendet, um deren Schwächung zu messen (poröser Knochen lässt ...",
+   "position": 8
+  },
+  {
+   "title": "DEXA — Knochendichte, TBS & Körperanalyse",
+   "link": "https://www.doringer.at/leistungen/dexa",
+   "displayedLink": "https://www.doringer.at › Leistungen",
+   "snippet": "Full-Body-Composition-Messung: exakte Bestimmung von Körperfett- und Muskelanteil — ideal für Vorsorge, Fitness und Sportmedizin. TYPISCHE INDIKATIONEN.",
+   "position": 9
+  },
+  {
+   "title": "3D BODY SCAN",
+   "link": "https://medsa.at/3d-body-scan/",
+   "displayedLink": "https://medsa.at › 3d-body-scan",
+   "snippet": "SCANECA ermittelt wichtige Körperwerte wie Gewicht, Körperfettanteil, BMI, fettfreie Masse-Index und den Grundumsatz. Die Analyse des Viszeralfettes erfolgt ...",
+   "position": 10
+  }
+ ],
+ "credits": 1
+}

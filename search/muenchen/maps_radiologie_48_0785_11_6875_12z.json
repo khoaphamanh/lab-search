@@ -1,0 +1,640 @@
+{
+ "searchParameters": {
+  "q": "Radiologie",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@48.0785,11.6875,12z",
+  "engine": "google"
+ },
+ "ll": "@48.0782461,11.6874969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Radiologie am Reischlhof",
+   "address": "Sieghartstraße 25, 85560 Ebersberg, Deutschland",
+   "latitude": 48.0808429,
+   "longitude": 11.9696603,
+   "rating": 4.3,
+   "ratingCount": 133,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologie-reischlhof.de/",
+   "phoneNumber": "+49 8092 247000",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "08:00–16:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi31SGbIMcl_OmWrcoDLxMUgqLKS3-ZHlv1PAfz-zggoJKrIiwVl0Ev7FfRwFQbKa1jcUIr-6PYkGW_hrTETDhByFOJGSNiGC5yEt2WnsiYBCR0hKsalbdPg4OgCvYNMmm7MRtBQMXbfpg",
+   "cid": "9844706887751926989",
+   "fid": "0x4108fee3f4d66557:0x889f6cc1424b84cd",
+   "placeId": "ChIJV2XW9OP-CEERzYRLQsFsn4g"
+  },
+  {
+   "position": 2,
+   "title": "Radiologie Ottobrunn MVZ GmbH",
+   "address": "Haidgraben 2, 85521 Ottobrunn-Unterbiberg, Deutschland",
+   "latitude": 48.074189999999994,
+   "longitude": 11.65242,
+   "rating": 4.7,
+   "ratingCount": 101,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Kernspintomografiezentrum"
+   ],
+   "website": "http://www.radiologie-ottobrunn.de/",
+   "phoneNumber": "+49 89 6659090",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.radiologie-ottobrunn.de/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiuG2_gLzNVHwsqZnz2UNoO-woQlox4QYnS5nYhwJFgGDU0KcG36mCnsbdlXHM7y0CI2awhx25UW1xq72fIe04CE_0W8We3QDfiBWNnhyZAYQ20R9BpuX9EOBifRgp1jC-OxXtQFg",
+   "cid": "6438092670468903735",
+   "fid": "0x479de093202b9d8f:0x5958b32c5e585337",
+   "placeId": "ChIJj50rIJPgnUcRN1NYXiyzWFk"
+  },
+  {
+   "position": 3,
+   "title": "MVZ Radiologisches Zentrum Unterhaching GmbH",
+   "address": "Hauptstraße 2, 82008 Unterhaching, Deutschland",
+   "latitude": 48.06596,
+   "longitude": 11.61403,
+   "rating": 3.7,
+   "ratingCount": 207,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt"
+   ],
+   "website": "http://www.gruschka-hellemann.com/",
+   "phoneNumber": "+49 89 64275333",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–21:30",
+    "Dienstag": "07:30–21:30",
+    "Mittwoch": "07:30–21:30"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/unterhaching/mvz-radiologisches-zentrum-unterhaching-gmbh?pid=practice-508350&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYbFSDtcqNWy0YZ3g-m6WH7-s6z8JsGOlvvnSOmrY4lbtsnqvGAAqjNT5n8-E_9fceOrNrY0HLkqVUlLbJT94s4pHPwnNQ%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgoDuAfWvgDplYtP0hDoa0ep1N8MNwhJjBYoHgUyHDqOQ449QT2qF5jOi0rRZd_QOLqTPtxM1AcjixnlVP2NQv37mEWMMgkkaze4-vDPdH6K5eJSTIoyxAnu7ezmEtFKFz7-_6cBU0ON6nN",
+   "cid": "14773640122246167344",
+   "fid": "0x479dde199ae15dc3:0xcd06836ac5f0fb30",
+   "placeId": "ChIJw13hmhnenUcRMPvwxWqDBs0"
+  },
+  {
+   "position": 4,
+   "title": "DIE RADIOLOGIE am Arabellapark",
+   "address": "Rosenkavalierpl. 5, 81925 München-Bogenhausen, Deutschland",
+   "latitude": 48.152288,
+   "longitude": 11.619995,
+   "rating": 4.2,
+   "ratingCount": 106,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Kernspintomografiezentrum"
+   ],
+   "website": "https://www.die-radiologie.de/radiologie-arabellapark",
+   "phoneNumber": "+49 89 5505960",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.die-radiologie.de/standorte/uebersicht?mtm_campaign=GMB-Tracking-Termin&mtm_source=GMB-Termin&mtm_content=Muc"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhwD0dQOWnI8xu47PESDzowxs1yzIRZmxotMr85OREv6VrCY2myKUGGjKg-Df78yO3IttZB10afZ2jffe-aZ1K45PQzPo_-bOd_0yE8pAgG3INLbrXbueASjh54_OHcWQjPoGTm1A",
+   "cid": "16422653564613418622",
+   "fid": "0x479e750d49b2dc61:0xe3e8fc67f415de7e",
+   "placeId": "ChIJYdyySQ11nkcRft4V9Gf86OM"
+  },
+  {
+   "position": 5,
+   "title": "Radiologie München – Haar",
+   "address": "Münchener Str. 11, 85540 Haar, Deutschland",
+   "latitude": 48.1089104,
+   "longitude": 11.7233792,
+   "rating": 4.5,
+   "ratingCount": 84,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://radiologie-muenchen-haar.de/",
+   "phoneNumber": "+49 89 42045017",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/praxis/haar/wzmo-dr-samer-ismail-haar?pid=practice-362671&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYb_g8SMyRvByi5sLkA0Iz9qECD_1X-Xe5N9QpllDUZH2wff2orSX91VzMs205HH7b-HGrQy22i-0fHj8B3b_rqURpG-yg%3D%3D",
+    "https://www.doctolib.de/praxis/haar/wzmo-dr-samer-ismail-haar"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiO_NOVS_rQekOvOWQ6rBCGrRERwT_72mNMtQPahoPM-e157lv7lkgoMc6JjyU7xRXMqpZKpQjDjd0TnSVVIF5aX8EvfuPkARpgtoaB_fMBLQuLYxttHyfIhvMhaMk9aKJ6qCE",
+   "cid": "16805981479108688490",
+   "fid": "0x474751f64d09f56d:0xe93ad71d04113a6a",
+   "placeId": "ChIJbfUJTfZRR0cRajoRBB3XOuk"
+  },
+  {
+   "position": 6,
+   "title": "Radiologie München Ost MVZ GmbH",
+   "address": "Wasserburger Landstraße 182, 81827 München-Trudering-Riem, Deutschland",
+   "latitude": 48.1153811,
+   "longitude": 11.694784799999999,
+   "rating": 4.7,
+   "ratingCount": 328,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.radiologie-muenchen-ost.de/",
+   "phoneNumber": "+49 89 5203470",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/munchen/radiologie-muenchen-ost-mvz-gmbh?pid=practice-326358&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYPXQC0NU_nZFpLVovE7wQNkWZ6ywoHiJ4qDCUPv8EA7jNe6AYnFpZR4oaNCsuyVYs0uA2jyWuviM75g7a9kxQQA9_QBg%3D%3D",
+    "https://www.radiologie-muenchen-ost.de/kontakt",
+    "https://www.doctolib.de/gemeinschaftspraxis/muenchen/radiologie-muenchen-ost-mvz-gmbh/booking/specialities"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhrmDYCjQASpkEtpXU5jUdwdUYeoIqnM_hSd9tNgblNRhyTY_QjunmmUyfSMyVKs7zHhjLNvq4rSqQTyt0eIGYkfgB0gs55Mbe18XWjuRTTg_N_BhcGPmqUOikwcLWd87cOo76J",
+   "cid": "2448050929052049616",
+   "fid": "0x479de02cfb60252f:0x21f93959823660d0",
+   "placeId": "ChIJLyVg-yzgnUcR0GA2glk5-SE"
+  },
+  {
+   "position": 7,
+   "title": "rdtm, Radiologisches Zentrum für Diagnostik und Therapie München, Standort Herkomerplatz",
+   "address": "Oberföhringer Str. 2, 81679 München-Bogenhausen, Deutschland",
+   "latitude": 48.1512472,
+   "longitude": 11.608837,
+   "rating": 4.6,
+   "ratingCount": 112,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt"
+   ],
+   "website": "http://www.rdtm.de/",
+   "phoneNumber": "+49 89 4196930",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:00",
+    "Dienstag": "07:30–18:00",
+    "Mittwoch": "07:30–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi9tukv0_hzpb7KtWe94RGFh2BfYux18Obh3wcL2maRsCSNFmiscpDbBw-2jTgVW3vutBRtdNvrFRzUr9pLpeVzjh1VlIY_C3vjub_8Aus2a-hQRH0U_E4xyc6HJQcf3dMZ2LCopw",
+   "cid": "18208296583215131380",
+   "fid": "0x479e7575350e16c7:0xfcb0dd454f7f2af4",
+   "placeId": "ChIJxxYONXV1nkcR9Cp_T0XdsPw"
+  },
+  {
+   "position": 8,
+   "title": "MVZ Radiologie und Diagnosticum München/Taufkirchen",
+   "address": "Eschenstraße 2, 82024 Taufkirchen-Am Wald, Deutschland",
+   "latitude": 48.051888899999994,
+   "longitude": 11.606242799999999,
+   "rating": 3.8,
+   "ratingCount": 9,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://orthopaede.com/?utm_source=organic&utm_campaign=gmb-radiologie",
+   "phoneNumber": "+49 89 61451054",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJHwwA5QfenUcR7IQHOyXE7kY/mid/%2Fg%2F1vp72ry7?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DRadiologie%26pb%3D!4m9!1m3!1d85300.63143909618!2d11.6875!3d48.0785!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj-1B_1wB1fRg0-U6xXeBpgl8AS37ttMAXt4R1wB2WmgVu6GEbyaS-8Ormhxt_KN2JR5OTQLrgeyk0-7sVr1-HMVxjb51kwqoOLDCJ_YOx-kqkLeIQEcSLmNJqh0RHhLW0cwto_",
+   "cid": "5111238291295274220",
+   "fid": "0x479dde07e5000c1f:0x46eec4253b0784ec",
+   "placeId": "ChIJHwwA5QfenUcR7IQHOyXE7kY"
+  },
+  {
+   "position": 9,
+   "title": "Dr. med Regina Auer, FÄ für Nuklearmedizin und diagnostische Radiologie",
+   "address": "Würmtalstraße 100, 81375 München-Hadern, Deutschland",
+   "latitude": 48.1149686,
+   "longitude": 11.4827754,
+   "rating": 4.7,
+   "ratingCount": 113,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt"
+   ],
+   "website": "http://www.radiologie-grosshadern-muenchen.de/",
+   "phoneNumber": "+49 89 54726580",
+   "openingHours": {
+    "Donnerstag": "08:00–20:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–20:00",
+    "Dienstag": "08:00–20:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgDatpCz6ji2_krlyC9XP-BHkQ2qLyVLllP4t7JAe-UGrFRRd-vA0gKUktWYu7ABCdpV0gXRYqVkJBpCxGgInUCL_ZopibBWgDYTUX3uEXYP0Y6hYQ9_xna-B9lSOSZ6KurWON2",
+   "cid": "813888720188951596",
+   "fid": "0x479dd853b114f357:0xb4b837a958f4c2c",
+   "placeId": "ChIJV_MUsVPYnUcRLEyPlXqDSws"
+  },
+  {
+   "position": 10,
+   "title": "MVZ-Radiologie Elisenhof",
+   "address": "Prielmayerstraße 1, 80335 München, Deutschland",
+   "latitude": 48.141077599999996,
+   "longitude": 11.561552299999999,
+   "rating": 4.7,
+   "ratingCount": 78,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Akupunkteur",
+    "Allgemeinmediziner",
+    "Hämatologe",
+    "Internist",
+    "Onkologe"
+   ],
+   "website": "http://www.radiologie-elisenhof.de/",
+   "phoneNumber": "+49 89 45225628",
+   "openingHours": {
+    "Donnerstag": "08:00–20:00",
+    "Freitag": "08:00–20:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–20:00",
+    "Dienstag": "08:00–18:30",
+    "Mittwoch": "08:00–20:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi14vpq1-RSek-GEt9ATVh6m-v7MCMIzdbZ-Mo2UOzP7M-20X2i0JVyJDGLZ72xz9ynyCngRguYXx7tvvDco39ZWcw7jzLkZ142zAxjKbvQvOXxy0jDbYBLqWaH2XhVAEDzvN6-00tKw4YU",
+   "cid": "12719673789574356033",
+   "fid": "0x479e75f98b54a079:0xb0855beb7e6d1c41",
+   "placeId": "ChIJeaBUi_l1nkcRQRxtfutbhbA"
+  },
+  {
+   "position": 11,
+   "title": "RADIOLOGIE MÜNCHEN in Großhadern",
+   "address": "Max-Lebsche-Platz 30, 81377 München-Hadern, Deutschland",
+   "latitude": 48.108079499999995,
+   "longitude": 11.474768599999999,
+   "rating": 4.7,
+   "ratingCount": 163,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt",
+    "Ärztehaus",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Arztpraxis"
+   ],
+   "website": "https://www.radiologie-muenchen.de/standorte/radiologie-am-max-lebsche-platz",
+   "phoneNumber": "+49 89 2121960",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJv35EuGnZnUcRHvf612TjSs0/mid/%2Fg%2F11g18zcsqp?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DRadiologie%26pb%3D!4m9!1m3!1d85300.63143909618!2d11.6875!3d48.0785!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiAbO2HgEDnVGX0GnSBKHvZLckeiDA2NdgqGlp4W3nP4BRo0GxLXmp5XUdupVX05_6JWurVuUWwE6uQwrM04tqdnC0b8ywpPpDMQm104iMlX4reLMZJvmm6gE5pf5BD64hsCbuK",
+   "cid": "14792885948311598878",
+   "fid": "0x479dd969b8447ebf:0xcd4ae364d7faf71e",
+   "placeId": "ChIJv35EuGnZnUcRHvf612TjSs0"
+  },
+  {
+   "position": 12,
+   "title": "DIE RADIOLOGIE Giesing",
+   "address": "Giesinger Bahnhofpl. 8, 81539 München-Obergiesing-Fasangarten, Deutschland",
+   "latitude": 48.111100699999994,
+   "longitude": 11.5957691,
+   "rating": 4.2,
+   "ratingCount": 151,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Diagnose-Center",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Kernspintomografiezentrum"
+   ],
+   "website": "https://www.die-radiologie.de/radiologie-giesing",
+   "phoneNumber": "+49 89 5505960",
+   "openingHours": {
+    "Donnerstag": "07:00–18:00",
+    "Freitag": "07:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–18:00",
+    "Dienstag": "07:00–18:00",
+    "Mittwoch": "07:00–20:00"
+   },
+   "bookingLinks": [
+    "https://www.die-radiologie.de/standorte/uebersicht?mtm_campaign=GMB-Tracking-Termin&mtm_source=GMB-Termin&mtm_content=Muc"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj2KQto5INPexAQ1kyOMJwbSDnJMqlp1HI5P_z3TMnJPXhvuHHzcLuEyd2AxpEw1jCfxMYWUvb4MajLj91Xm0Y3nq9H7PZuJqY0VGBcLKuqmte718L1xZEFAUxpM-JiQZZgHP47",
+   "cid": "1515576013865351501",
+   "fid": "0x479ddfa195151759:0x1508685ad08bf94d",
+   "placeId": "ChIJWRcVlaHfnUcRTfmL0FpoCBU"
+  },
+  {
+   "position": 13,
+   "title": "RZM Radiologie München Pasing",
+   "address": "Pippinger Str. 25, 81245 München-Pasing-Obermenzing, Deutschland",
+   "latitude": 48.1525043,
+   "longitude": 11.4563148,
+   "rating": 4.7,
+   "ratingCount": 430,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Mammographie-Service",
+    "Röntgenlabor"
+   ],
+   "website": "https://rzm.de/",
+   "phoneNumber": "+49 89 8960000",
+   "openingHours": {
+    "Donnerstag": "08:00–11:45, 13:00–17:00",
+    "Freitag": "08:00–11:45",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–11:45, 13:00–17:00",
+    "Dienstag": "08:00–11:45, 13:00–17:00",
+    "Mittwoch": "08:00–11:45"
+   },
+   "bookingLinks": [
+    "https://rzm.de/terminvereinbarung/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whm_3vgeDh2UOGFWwnZPzl_aSLneM-M4-_CU7ehAxix8cpaK9s_0hcHNU9RpFQYybs-IxkZjQNjS5HObH355aMVFGJG9c4-An0Ih0Hy0XegCGytqqJtS6rruFDnZF_sYExgTWtNxg",
+   "cid": "7775462281457118504",
+   "fid": "0x479e77f95809c4a3:0x6be7fdbfb2b32d28",
+   "placeId": "ChIJo8QJWPl3nkcRKC2zsr_952s"
+  },
+  {
+   "position": 14,
+   "title": "Klinikum Ebersberg München Ost Abteilung Diagnostische und Interventionelle Radiologie",
+   "address": "Pfarrer-Guggetzer-Straße 3, 85560 Ebersberg, Deutschland",
+   "latitude": 48.0767405,
+   "longitude": 11.9611289,
+   "rating": 4.5,
+   "ratingCount": 2,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.klinik-ebe.de/medfachabteil/hauptabteilungen/radiologie/index.php",
+   "phoneNumber": "+49 8092 822551",
+   "cid": "5433519549741364605",
+   "fid": "0x479dfe129412853f:0x4b67bd3e1279757d",
+   "placeId": "ChIJP4USlBL-nUcRfXV5Ej69Z0s"
+  },
+  {
+   "position": 15,
+   "title": "DIE RADIOLOGIE - München Zentrum",
+   "address": "Sonnenstraße 17, 80331 München-Altstadt-Lehel, Deutschland",
+   "latitude": 48.1368258,
+   "longitude": 11.5656349,
+   "rating": 4,
+   "ratingCount": 405,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Kernspintomografiezentrum"
+   ],
+   "website": "http://www.die-radiologie.de/standorte/muenchen-zentrum.html",
+   "phoneNumber": "+49 89 5505960",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.die-radiologie.de/standorte/uebersicht?mtm_campaign=GMB-Tracking-Termin&mtm_source=GMB-Termin&mtm_content=Muc"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh738XvKbj2lGkIQ3lHE22-Il0J69TmDlde0XpxSnfLzkEH-VXP-UCJ8Q4O99eEwk5imvWtejOOb8CdgYUwrKqFvP6fBCpCjGPAyz0uzv7-FL8ZIHN67Gm67Albse21G5hmSqLe",
+   "cid": "17542818737484632379",
+   "fid": "0x479e75f6368cf821:0xf3749cb226d6913b",
+   "placeId": "ChIJIfiMNvZ1nkcRO5HWJrKcdPM"
+  },
+  {
+   "position": 16,
+   "title": "Privatpraxis für Upright-Kernspintomographie, Dr. med. Andreas Förg",
+   "address": "Einsteinring 28, 85609 Aschheim-Dornach, Deutschland",
+   "latitude": 48.1477599,
+   "longitude": 11.6859392,
+   "rating": 4.6,
+   "ratingCount": 45,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Kernspintomografiezentrum"
+   ],
+   "website": "https://www.mrtmuenchen.de/",
+   "phoneNumber": "+49 89 95951190",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.mrtmuenchen.de/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgfBncK-DEQEawajO5h3t4l54RxWZQ2LccetG8r7OAXtw4u4UE1Mp_-vi0ZjKE3slyPBIzsWH7Xl975DDsBowU9YWI70YsYbK9phjajXX2eeHkvWX9m2Kz2pcDKVxOqKXTtiiz5",
+   "cid": "15964510476607040194",
+   "fid": "0x479e0aea11565da7:0xdd8d55b1e32a2ac2",
+   "placeId": "ChIJp11WEeoKnkcRwioq47FVjd0"
+  },
+  {
+   "position": 17,
+   "title": "DIE RADIOLOGIE Bogenhausen - Privatpraxis für MRT und CT",
+   "address": "Törringstraße 6, 81675 München-Bogenhausen, Deutschland",
+   "latitude": 48.148708,
+   "longitude": 11.6042661,
+   "rating": 4.1,
+   "ratingCount": 70,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Kernspintomografiezentrum"
+   ],
+   "website": "https://www.die-radiologie.de/radiologie-bogenhausen",
+   "phoneNumber": "+49 89 5505960",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.die-radiologie.de/standorte/uebersicht?mtm_campaign=GMB-Tracking-Termin&mtm_source=GMB-Termin&mtm_content=Muc"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhuMdCqoh9VJcOkeQVy5BmzTcKbcT9pB_97ykws2ns3woxc5hLKJyMIp8ctje-JATt_8jiDJLBWhwzitgIz0XTV44ApkkdJ7fZF-fxDu1z8KsWrgZwGE8TXW6xfreY3yse3PArtRw",
+   "cid": "1492342685062276135",
+   "fid": "0x479e759e37f828bd:0x14b5ddc3ea4a2427",
+   "placeId": "ChIJvSj4N551nkcRJyRK6sPdtRQ"
+  },
+  {
+   "position": 18,
+   "title": "DIE RADIOLOGIE - MRT in der Lucile-Grahn-Straße",
+   "address": "Lucile-Grahn-Straße 36A, 81675 München-Au-Haidhausen, Deutschland",
+   "latitude": 48.1373128,
+   "longitude": 11.607115199999999,
+   "rating": 4.2,
+   "ratingCount": 79,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Kernspintomografiezentrum"
+   ],
+   "website": "https://www.die-radiologie.de/standorte/lucile-grahn-strasse.html",
+   "phoneNumber": "+49 89 5505960",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.die-radiologie.de/standorte/uebersicht?mtm_campaign=GMB-Tracking-Termin&mtm_source=GMB-Termin&mtm_content=Muc"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgzbYNPQ9_6t2xP06Zgw2zeUnswcmmvBqJPqbfbrp5aIYaDTWyAtcOlpLIH-n1lmvCcxlSLT1FnwrrtzPdT4GrNLwstaIcrUc6OHu_X8uIdbXSKR5m8P64R-44nNrwGmIOUZBKa",
+   "cid": "17432341918877125994",
+   "fid": "0x479e757944d2f0d5:0xf1ec1e9d5dd28d6a",
+   "placeId": "ChIJ1fDSRHl1nkcRao3SXZ0e7PE"
+  },
+  {
+   "position": 19,
+   "title": "Conradia Radiologie München | Standort Schwabing",
+   "address": "Augustenstraße 115, 80798 München, Deutschland",
+   "latitude": 48.154306999999996,
+   "longitude": 11.5660442,
+   "rating": 4,
+   "ratingCount": 264,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.conradia.de/radiologie-muenchen-schwabing/",
+   "phoneNumber": "+49 89 520550",
+   "openingHours": {
+    "Donnerstag": "06:30–19:00",
+    "Freitag": "06:30–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "06:30–19:00",
+    "Dienstag": "06:30–19:00",
+    "Mittwoch": "06:30–19:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/muenchen/conradia-muenchen-teil-der-med360/booking/patient-insurance-sector?specialityId=1291&telehealth=false&placeId=practice-749508&source=deep_link"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgBjoz2Q5ojjl0CHK0ny2dE0DqO9CCW0tM-oMD8JyVMPROMAHHgIBEJ3eILNGHiYRh8XWU6mmgw-miycFLhDrZJIh-NpNXx9shV1hBMcKuqeNezRcjEY9GZnCVtdoi7CKru5l02-g",
+   "cid": "14110686586293830501",
+   "fid": "0x479e75e7a2e857b5:0xc3d33ab048e9c365",
+   "placeId": "ChIJtVfooud1nkcRZcPpSLA608M"
+  },
+  {
+   "position": 20,
+   "title": "Petra Meyer Fachärztin für Radiologie",
+   "address": "Sieghartstraße 25, 85560 Ebersberg, Deutschland",
+   "latitude": 48.080412599999995,
+   "longitude": 11.9700207,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "https://www.radiologie-reischlhof.de/team/",
+   "phoneNumber": "+49 8092 247000",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_XHlhKuoyukBkfmJYz9MSw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=264.6399&pitch=0&thumbfov=100",
+   "cid": "13808897580620170077",
+   "fid": "0x479dfe16ee18ad8b:0xbfa30f2fd89dc35d",
+   "placeId": "ChIJi60Y7hb-nUcRXcOd2C8Po78"
+  }
+ ],
+ "credits": 3
+}

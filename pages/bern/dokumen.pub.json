@@ -1,0 +1,9 @@
+{
+ "site": "dokumen.pub",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://dokumen.pub/biomedizinische-technik-band-6-medizinische-informatik-9783110252224-9783110252040.html: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "https://dokumen.pub/: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ ]
+}

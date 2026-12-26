@@ -1,0 +1,12 @@
+{
+ "site": "phaidra.univie.ac.at",
+ "pages": [
+  {
+   "url": "https://phaidra.univie.ac.at/api/object//o:1301146/download",
+   "title": "Dein Browser wird geprüft!",
+   "text": "Dein Browser wird geprüft!\nWird geladen …\nAnubis konnte sein JavaScript nicht laden. Der Server ist möglicherweise überlastet. Bitte lade die Seite neu, um es erneut zu versuchen.\nDies ist eine Schutzmaßnahme gegen Bots und schädliche Anfragen, ähnlich einem CAPTCHA. Anstatt selbst eine Aufgabe lösen zu müssen, bekommt dein Browser eine Rechenaufgabe, die er lösen muss, um sicherzustellen, dass es sich um einen gültigen Client handelt. Dieses Konzept nennt sich Proof of Work . Die Aufgabe wird innerhalb weniger Sekunden berechnet und du erhältst Zugang zur Website. Danke für dein Verständnis und deine Geduld.\nAnubis benötigt moderne JavaScript-Funktionen, die von Plugins wie JShelter deaktiviert werden. Bitte deaktiviere JShelter oder ähnliche Plugins für diese Domain."
+  }
+ ],
+ "contact": [],
+ "errors": []
+}

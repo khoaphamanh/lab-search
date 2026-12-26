@@ -1,0 +1,9 @@
+{
+ "site": "ht-mb.de",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://www.ht-mb.de/forum/printthread.php?t=1282228&pp=50: HTTP Error 403: Forbidden",
+  "https://www.ht-mb.de/: HTTP Error 403: Forbidden"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "searchParameters": {
+  "cid": "17312915536544660535"
+ },
+ "reviews": [
+  {
+   "rating": 1,
+   "date": "vor 5 Jahren",
+   "isoDate": "2021-07-20T04:58:49.648Z",
+   "likes": 0,
+   "user": {
+    "name": "Besnik „Kotzai“ Koxhaj",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUty8t-FFIqps7d2cxuMljX5ajevHFrZGOSKgW7Q-KL_EecK8yPJw=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/109897089932046054732/reviews?hl=de",
+    "reviews": 314,
+    "photos": 963
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURxdjRXcjJRRRAB!2m1!1s0x0:0xf043d4f3e615fc37!3m1!1s2@1:CIHM0ogKEICAgIDqv4Wr2QE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURxdjRXcjJRRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 7 Jahren",
+   "isoDate": "2019-07-10T07:55:41.520Z",
+   "likes": 0,
+   "user": {
+    "name": "Johannes K. Mühl",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUMJoTz9OcgdCLvqeTjHLSXf_m05ebcDFV1oMD0d5p2bqjCWgg=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/112997399125333603212/reviews?hl=de",
+    "reviews": 8,
+    "photos": 7
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURrcDc3UG1nRRAB!2m1!1s0x0:0xf043d4f3e615fc37!3m1!1s2@1:CIHM0ogKEICAgIDkp77PmgE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURrcDc3UG1nRRAB"
+  }
+ ],
+ "credits": 1
+}

@@ -1,0 +1,9 @@
+{
+ "site": "mcl.ch",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://www.mcl.ch/: page says that the crawler is blocked",
+  "https://www.mcl.ch/de-de/Dienstleistungen/F%C3%BCr-Patientinnen-und-Patienten: page says that the crawler is blocked"
+ ]
+}

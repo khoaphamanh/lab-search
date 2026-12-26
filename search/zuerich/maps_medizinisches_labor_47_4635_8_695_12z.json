@@ -1,0 +1,420 @@
+{
+ "searchParameters": {
+  "q": "Medizinisches Labor",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.4635,8.695,12z",
+  "engine": "google"
+ },
+ "ll": "@47.4632456,8.6949969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Unilabs Dübendorf - Labor für Medizinische Analytik",
+   "address": "Ringstrasse 12, 8600 Dübendorf, Schweiz",
+   "latitude": 47.4001239,
+   "longitude": 8.6054525,
+   "rating": 1.6,
+   "ratingCount": 120,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "website": "https://unilabs.ch/de?utm_campaign=websiteclick&utm_medium=organic&utm_source=partoo",
+   "phoneNumber": "+41 58 864 58 58",
+   "openingHours": {
+    "Donnerstag": "07:30–18:30",
+    "Freitag": "07:30–18:30",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:30",
+    "Dienstag": "07:30–18:30",
+    "Mittwoch": "07:30–18:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjAK7jNDOIvPrMatI98yhw9fmEJVtzHzrtzAbcIUoUXSa79lrA4TGYp6IQO_ZNb1KWyupNcNlSbbebWGE8KQ1bKfvI60Ss0NR-Vg7nrFKnq-ROibo3spoAHOOpftS-oHA8UyQVo",
+   "cid": "17473298715460488509",
+   "fid": "0x479aa1074a15418f:0xf27da09aad4fcd3d",
+   "placeId": "ChIJj0EVSgehmkcRPc1PrZqgffI"
+  },
+  {
+   "position": 2,
+   "title": "Labor Toggweiler AG",
+   "address": "Hertistrasse 1, 8304 Wallisellen, Schweiz",
+   "latitude": 47.4137487,
+   "longitude": 8.5855382,
+   "rating": 3.2,
+   "ratingCount": 22,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.labortoggweiler.ch/",
+   "phoneNumber": "+41 44 877 39 39",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "08:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhhZPl1ziIuyHNcuzLLyXQ4X7BooDbfLWY0v5ZahyCFd3SRwy5VasgMMi8yXwkNb7mi3AZmP99-VYpUG-JfNosyNJbmU-GvsQm4Nm6Oe2iJtu3hhc-vtjVKNi8CLhijtR9tAG2XWw",
+   "cid": "8799421401631977309",
+   "fid": "0x479aa044a1e16ea9:0x7a1dd324b93e6f5d",
+   "placeId": "ChIJqW7hoUSgmkcRXW8-uSTTHXo"
+  },
+  {
+   "position": 3,
+   "title": "Viollier Zürich AG",
+   "address": "Hardturmstrasse 133, 8005 Zürich, Schweiz",
+   "latitude": 47.3930102,
+   "longitude": 8.5133449,
+   "rating": 1.9,
+   "ratingCount": 28,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.viollier.ch/de/viollier-zuerich-ag-hardturmstrasse-133-8005-zuerich",
+   "phoneNumber": "+41 44 253 68 00",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiSziu23xV0Z_w3GWbjk3w5bv0nUUAQFWNbcijwrPK3Tzoqc6hMUJ7ptNpu81pjMdHj__jMdsXEZohbYILtA43I7rwkjH-NmJsEfhv_kJ6Q2pWYjyrXnSShVQm2kM_C1NeNg3tOxN9ErHA7",
+   "cid": "10186372802882167384",
+   "fid": "0x479aa0bcacc0b17d:0x8d5d4418317de258",
+   "placeId": "ChIJfbHArLygmkcRWOJ9MRhEXY0"
+  },
+  {
+   "position": 4,
+   "title": "Invenimus Medizinische Laboratorien AG",
+   "address": "Industriestrasse 30, 8302 Kloten, Schweiz",
+   "latitude": 47.4500785,
+   "longitude": 8.592418799999999,
+   "rating": 4.1,
+   "ratingCount": 22,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.invenimus.ch/",
+   "phoneNumber": "+41 44 800 10 20",
+   "openingHours": {
+    "Donnerstag": "08:00–11:45, 12:45–16:45",
+    "Freitag": "08:00–11:45, 12:45–16:45",
+    "Samstag": "08:00–11:30",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–11:45, 12:45–16:45",
+    "Dienstag": "08:00–11:45, 12:45–16:45",
+    "Mittwoch": "08:00–11:45, 12:45–16:45"
+   },
+   "bookingLinks": [
+    "https://www.invenimus.ch/kontakt"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgvbdeaknYgVmLETyJZPf6RDAuLbUhJrY8kU5ylBt4_YUbDYRpQd2sgXW0PieK6GZeN6f7ltY_BG74cRAzSgIsxxmva4h-WX9XUah8vMWvMP03B7NAMQ3Eu3EPtWwNPxZ_2vhCB",
+   "cid": "11742212262948152780",
+   "fid": "0x479a9f8d0ec21f3d:0xa2f4b7d71a42a5cc",
+   "placeId": "ChIJPR_CDo2fmkcRzKVCGte39KI"
+  },
+  {
+   "position": 5,
+   "title": "MEDISYN Winterthur",
+   "address": "Strickerstrasse 3 Einkaufszentrum Neuwiesen, 4. OG, 8400 Winterthur, Schweiz",
+   "latitude": 47.4991427,
+   "longitude": 8.720993,
+   "rating": 3.3,
+   "ratingCount": 15,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://booking.mymediservice.ch/en/labs/6/labor-winterthur/",
+   "phoneNumber": "+41 800 393 393",
+   "openingHours": {
+    "Donnerstag": "10:00–12:00, 14:00–17:00",
+    "Freitag": "10:00–12:00, 14:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "10:00–12:00, 14:00–17:00",
+    "Dienstag": "10:00–12:00, 14:00–17:00",
+    "Mittwoch": "10:00–12:00, 14:00–17:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=jK0ythwS76zSnCFSzaOEVA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=148.39043&pitch=0&thumbfov=100",
+   "cid": "244508041364514930",
+   "fid": "0x479a99d78672fb71:0x364aac4a6422872",
+   "placeId": "ChIJcftyhteZmkcRcihCpsSqZAM"
+  },
+  {
+   "position": 6,
+   "title": "Prevision Medicine",
+   "address": "Südstrasse 1, 8952 Schlieren, Schweiz",
+   "latitude": 47.400124299999995,
+   "longitude": 8.4648606,
+   "rating": 5,
+   "ratingCount": 2,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://previsionmedicine.com/",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh5TXQU9fQ0VYcu20N6Rplzo2o6n_UKPrNNiVCGgFSn84KYK_svELtBZfVWhFq5DGxOEzSgp9oJDKpmvkcsBu6tqNjBQOwV61FH6_RM0wc_pTnxos096xQsIV4O-sxy9ANigRgDBZQRrLFo",
+   "cid": "10142993571609662919",
+   "fid": "0x6f4b6f7801a7431b:0x8cc326e9dadd55c7",
+   "placeId": "ChIJG0OnAXhvS28Rx1Xd2ukmw4w"
+  },
+  {
+   "position": 7,
+   "title": "Genetica AG",
+   "address": "Bändliweg 30, 8048 Zürich, Schweiz",
+   "latitude": 47.393803299999995,
+   "longitude": 8.4834135,
+   "rating": 3.3,
+   "ratingCount": 18,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "https://www.genetica.ch/",
+   "phoneNumber": "+41 44 250 50 30",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjxj3uorNvtYUwxgZCrM2tbBFvysSHtTzwys2zcbQR4KcQVm0p8vB02iu5627DKezsy84TJPcvmLInnq300qI6LUhf0VhkkycAY3-YPiB9norYv4qm4rctJPyf_kW5vtv_gwfEixhgRCJxB",
+   "cid": "12282572933405159297",
+   "fid": "0x479aa0a78eabb80d:0xaa747701cf712f81",
+   "placeId": "ChIJDbirjqegmkcRgS9xzwF3dKo"
+  },
+  {
+   "position": 8,
+   "title": "Ortho-Analytic AG",
+   "address": "Hertistrasse 1, 8304 Wallisellen, Schweiz",
+   "latitude": 47.4136939,
+   "longitude": 8.585568199999999,
+   "rating": 5,
+   "ratingCount": 2,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.orthoanalytic.ch/",
+   "phoneNumber": "+41 55 210 90 16",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:30–17:00",
+    "Freitag": "08:00–12:00, 13:30–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:30–17:00",
+    "Dienstag": "08:00–12:00, 13:30–17:00",
+    "Mittwoch": "08:00–12:00, 13:30–17:00"
+   },
+   "bookingLinks": [
+    "https://www.orthoanalytic.ch/fr-fr/Contact/Centres-de-pr%C3%A9l%C3%A8vements/Detail?centerId=dc19ca2d-1df4-423d-84e6-bfea96f353ba"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi84M5PSXQ2_n8DY_4vFuZoMpL63k-f4VDJBIvcxj-xgefaLdTtFr891-qoX6l3gEyOs_itoQXlAAwd7zDjDlPwZ3DIt82rgxeg6fKiqMki_gUch5z1m_fNspuZBTvp7Ern71TQ",
+   "cid": "6062334181068598930",
+   "fid": "0x479ab717e1836103:0x5421bcd16c4d6e92",
+   "placeId": "ChIJA2GD4Re3mkcRkm5NbNG8IVQ"
+  },
+  {
+   "position": 9,
+   "title": "Labormedizin ist unsere Stärke",
+   "address": "Rautistrasse, 8047 Zürich, Schweiz",
+   "latitude": 47.38428,
+   "longitude": 8.4819049,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+41 44 404 20 80",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=CkIy_ArN5QmVRinRHfyINQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=298.69455&pitch=0&thumbfov=100",
+   "cid": "15917150551903929580",
+   "fid": "0x47900bd29f6f532f:0xdce5141822a584ec",
+   "placeId": "ChIJL1Nvn9ILkEcR7ISlIhgU5dw"
+  },
+  {
+   "position": 10,
+   "title": "Corona Testcenter Winterthur",
+   "address": "Theaterstrasse 6, 8400 Winterthur, Schweiz",
+   "latitude": 47.5020702,
+   "longitude": 8.727836,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "isUnclaimedListing": true,
+   "cid": "9625842681277045164",
+   "fid": "0x479a99a84178aa43:0x8595dceb314fd9ac",
+   "placeId": "ChIJQ6p4QaiZmkcRrNlPMevclYU"
+  },
+  {
+   "position": 11,
+   "title": "RIMED Zürich-Oerlikon",
+   "address": "Thurgauerstrasse 40, 8050 Zürich, Schweiz",
+   "latitude": 47.4148765,
+   "longitude": 8.5525848,
+   "rating": 3.8,
+   "ratingCount": 31,
+   "type": "Röntgenlabor",
+   "types": [
+    "Röntgenlabor",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Radiologe"
+   ],
+   "website": "https://www.unilabs-radiology.ch/de/standorte/zuerich-oerlikon",
+   "phoneNumber": "+41 44 311 28 90",
+   "openingHours": {
+    "Donnerstag": "07:30–18:00",
+    "Freitag": "07:30–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:00",
+    "Dienstag": "07:30–18:00",
+    "Mittwoch": "07:30–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgn6J0RgEFNPrz1OxZf_FKLN1RvkAukHzAe3jUepIDufn8kzlAtB8EC2398VaKt7ktfAiqdrbUZUpV3D070smrHe-PGO3EmQn3Jv11CCfiXx4UJkAJwVSBmlapIlWDqMIE6CZeP-IdL61w",
+   "cid": "14333564151871207815",
+   "fid": "0x47900a8083ab14b7:0xc6eb0ca7558e7987",
+   "placeId": "ChIJtxSrg4AKkEcRh3mOVacM68Y"
+  },
+  {
+   "position": 12,
+   "title": "Kempf & Pfaltz Histologische Diagnostik",
+   "address": "Affolternstrasse 56, 8050 Zürich, Schweiz",
+   "latitude": 47.410724599999995,
+   "longitude": 8.540242,
+   "rating": 3.4,
+   "ratingCount": 24,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Arzt"
+   ],
+   "website": "http://www.kempf-pfaltz.ch/",
+   "phoneNumber": "+41 44 233 33 77",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–17:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjSBHq5LJ7oIWysAUPat5DwC8uNtWKs9xCRJGURy9XAeN9TtBKS8QJQdj1gn3vTp8592MrLaraW7FTnP_QbFyXEd28fV_s5uhDF9fA7TmUmlp5Uvoko3y180tKMAds-",
+   "cid": "12730874743983925513",
+   "fid": "0x47900a718643fea3:0xb0ad2720eb276909",
+   "placeId": "ChIJo_5DhnEKkEcRCWkn6yAnrbA"
+  },
+  {
+   "position": 13,
+   "title": "AVEO Therapeutik AG",
+   "address": "Poststrasse 2, 8303 Bassersdorf, Schweiz",
+   "latitude": 47.442840399999994,
+   "longitude": 8.631440699999999,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+41 76 203 67 57",
+   "openingHours": {
+    "Donnerstag": "11:30–19:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "11:30–19:00",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=RYrRMvR4PBG1tP8KbDYOew&cb_client=search.gws-prod.grass&w=80&h=92&yaw=126.8479&pitch=0&thumbfov=100",
+   "cid": "17596602049826456516",
+   "fid": "0x479a9f2c235db8c3:0xf433b05561d103c4",
+   "placeId": "ChIJw7hdIyyfmkcRxAPRYVWwM_Q"
+  },
+  {
+   "position": 14,
+   "title": "Toxcontrol Diagnostik",
+   "address": "Opfikonerstrasse 24, 8303 Bassersdorf, Schweiz",
+   "latitude": 47.443538499999995,
+   "longitude": 8.6224884,
+   "rating": 5,
+   "ratingCount": 2,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.toxcontrol.ch/",
+   "phoneNumber": "+41 76 785 85 58",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj6sIe9NzTP3MFfpulllVUDeDbjZcc5JGne5CqXJDE9t49zLZe9o9vuhSZ-mLvfc_mzSs6MDgvi6JkNZwIraZqx16b5wS0-0eDJgMvupTL_6wkqMOYf6x9KetbjMO5OnnQF2sY6",
+   "cid": "15178432438236692698",
+   "fid": "0x479a9f6ffb31b793:0xd2a49fe2405d40da",
+   "placeId": "ChIJk7cx-2-fmkcR2kBdQOKfpNI"
+  },
+  {
+   "position": 15,
+   "title": "Swiss DNAlysis",
+   "address": "Adlerstrasse 1, 8600 Dübendorf, Schweiz",
+   "latitude": 47.397611999999995,
+   "longitude": 8.616562,
+   "rating": 3.7,
+   "ratingCount": 3,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.swissdnalysis.ch/",
+   "phoneNumber": "+41 43 343 55 33",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg8MikrtmBDMsx-Lv4tZA5k0qW7NwHFxOKrvXyT573ejRU-RlNftZDIuwTrtACHksuwCB6OFDDtgPo4DH5Y4qI6xQxH_6_fKefy9q9OS-C6iyYK-hM_zImdgbd1WhSoY98SpWvY",
+   "cid": "15557485418876478637",
+   "fid": "0x479aa18475ea77e7:0xd7e74a8fb673a4ad",
+   "placeId": "ChIJ53fqdYShmkcRraRzto9K59c"
+  },
+  {
+   "position": 16,
+   "title": "Myriad Genetics GmbH",
+   "address": "Leutschenbachstrasse 95, 8052 Zürich, Schweiz",
+   "latitude": 47.4180049,
+   "longitude": 8.5587568,
+   "rating": 3,
+   "ratingCount": 2,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=H8MCDRd8NjEGgIxEcGeSiQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=1.4386864&pitch=0&thumbfov=100",
+   "cid": "17312915536544660535",
+   "fid": "0x479aa07658360dad:0xf043d4f3e615fc37",
+   "placeId": "ChIJrQ02WHagmkcRN_wV5vPUQ_A"
+  }
+ ],
+ "credits": 3
+}

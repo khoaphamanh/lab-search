@@ -1,0 +1,39 @@
+{
+ "searchParameters": {
+  "cid": "3941623218344488108"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor einem Jahr",
+   "isoDate": "2025-11-02T08:27:38.171Z",
+   "snippet": "Hallo!",
+   "likes": 2,
+   "user": {
+    "name": "Adisa Gacic",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWG4YY5ZIC6hmoCVxrSnKSeEBYimgrwgaHtbCZlxsyClA0X2T0Y4g=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/107021514761151773050/reviews?hl=de",
+    "reviews": 30,
+    "photos": 40
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25SSk5WOWhOWHB0WTFkRlpsaGFaRlZvTlhreVNrRRAB!2m1!1s0x0:0x36b3756ef7daecac!3m1!1s2@1:CAIQACodChtycF9oOnRJNV9hNXptY1dFZlhaZFVoNXkySkE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25SSk5WOWhOWHB0WTFkRlpsaGFaRlZvTlhreVNrRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 5 Jahren",
+   "isoDate": "2021-12-18T12:28:33.642Z",
+   "likes": 0,
+   "user": {
+    "name": "Leonie Leu",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWnTPP_IYf7vqku1bowZJRpk4_1SfIVp3NCxGwexweQWPfakNOR=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/116533249696526288755/reviews?hl=de",
+    "reviews": 21,
+    "photos": 6
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNtaElhWmNREAE!2m1!1s0x0:0x36b3756ef7daecac!3m1!1s2@1:CIHM0ogKEICAgICmhIaZcQ%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNtaElhWmNREAE"
+  }
+ ],
+ "credits": 1
+}

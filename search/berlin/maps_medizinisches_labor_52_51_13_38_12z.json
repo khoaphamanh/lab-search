@@ -1,0 +1,579 @@
+{
+ "searchParameters": {
+  "q": "Medizinisches Labor",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.51,13.38,12z",
+  "engine": "google"
+ },
+ "ll": "@52.5097534,13.3799972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "MVZ Laboratoriumsmedizin Berlin – Privatdozent Dr. med. Olav A. Gressner | Dres. med. Wisplinghoff und Kollegen",
+   "address": "Ostseestraße 111, 10409 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.5461083,
+   "longitude": 13.4438441,
+   "rating": 4.7,
+   "ratingCount": 112,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.wisplinghoff.de/das-labor/standort-berlin-mpu",
+   "phoneNumber": "+49 30 400064863",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–15:00",
+    "Dienstag": "08:00–15:00",
+    "Mittwoch": "08:00–15:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi-bISpxgvWp0_eT0Ad0GaGdLOd_e2HclfzYhuMtA92msRDgqL6f_QWVk4mV8m43xTJLVbp28tuuCqzvSBaV7jK47gBy3EBf4pcP0xtB38Qk1y6QQaRZq-6BFUWmS9HpXAO9H7_GmQviEhk",
+   "cid": "5581977750000293278",
+   "fid": "0x47a84de68e09da0b:0x4d772b3064e6d59e",
+   "placeId": "ChIJC9oJjuZNqEcRntXmZDArd00"
+  },
+  {
+   "position": 2,
+   "title": "Mein Labor Berlin",
+   "address": "Sylter Str. 2, 13353 Berlin, Deutschland",
+   "latitude": 52.541562899999995,
+   "longitude": 13.338062599999999,
+   "rating": 5,
+   "ratingCount": 7,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://mein.laborberlin.com/",
+   "phoneNumber": "+49 30 405026800",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiUkUTAeCR-TuHoGMjtP-LbckkQ0Z08isRDHYZWsfeDJZ9FqpPsmDHyVuQx_0xAxhW-xptmZNEKVb2cIyTTybfMbvvqcCxJo8Ov5Li16h7CdZsQVooqXqutRVrA3d_5wmL5hG1Slo4D2OYE",
+   "cid": "11020217952090326870",
+   "fid": "0x47a851c76f6a26b9:0x98efadd6fdba0756",
+   "placeId": "ChIJuSZqb8dRqEcRVge6_dat75g"
+  },
+  {
+   "position": 3,
+   "title": "Hauptstadtlabor Berlin",
+   "address": "Flottenstraße 24, 13407 Berlin, Deutschland",
+   "latitude": 52.5783193,
+   "longitude": 13.3544702,
+   "rating": 4.4,
+   "ratingCount": 51,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+49 30 23323930",
+   "openingHours": {
+    "Donnerstag": "08:00–20:00",
+    "Freitag": "08:00–20:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–20:00",
+    "Dienstag": "08:00–20:00",
+    "Mittwoch": "08:00–20:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiaAJ0KMMfScNQGBwERS-zIldmLohBpuQ0D9sDdQfyjFPAA6YjknUJxONpiA_oBPyzeQQHHJx4_UhzXgeg8R_x9TXzwvc0y3Z3Ef2-Phmq0NIIY-hNAP5_AHXgfLqeSLZad8HyE",
+   "cid": "10924006537046800364",
+   "fid": "0x47a85204807ee6cb:0x9799de114cb837ec",
+   "placeId": "ChIJy-Z-gARSqEcR7De4TBHemZc"
+  },
+  {
+   "position": 4,
+   "title": "IFLb Laboratoriumsmedizin Berlin GmbH",
+   "address": "Wohlrabedamm 8, 13629 Bezirk Spandau, Deutschland",
+   "latitude": 52.5337661,
+   "longitude": 13.2741109,
+   "rating": 3.1,
+   "ratingCount": 93,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "http://www.iflb.de/",
+   "phoneNumber": "+49 30 3279030",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjL2nUGnbjcilaQoLcFQ59PrKfLxSlRiD-EnXZ6g3-fKdOxcD61CCvKTzcT65k2w8FcFwWQ-7a5sQ7NA3hv0zz4dH8BQ0fFCliVhoZWCCjOB5nnrCk3UMLqv5Wlq1GBBgY-ZEOQsDPUIwrf",
+   "cid": "10837995808295704275",
+   "fid": "0x47a850dbf8ec1d7f:0x96684bc3f6a356d3",
+   "placeId": "ChIJfx3s-NtQqEcR01aj9sNLaJY"
+  },
+  {
+   "position": 5,
+   "title": "Labor 28 MVZ GmbH",
+   "address": "Mecklenburgische Str. 28, 14197 Berlin-Bezirk Charlottenburg-Wilmersdorf, Deutschland",
+   "latitude": 52.4782346,
+   "longitude": 13.3082598,
+   "rating": 3.8,
+   "ratingCount": 179,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labor28.de/",
+   "phoneNumber": "+49 30 820930",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/labor/berlin/sonic-healthcare-medizinisches-versorgungszentrum-labor-28-gmbh?pid=practice-547317&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYZcKUu74gHcAy4UUtnD0cMzMv6e59rXg6iABVUh5NduphnxJdBMK40QDqDh0jcqszlaLVhw61ih_-tJB41gcyUWQ5xCSg%3D%3D",
+    "https://www.meindirektlabor.de/standorte/standort/labor-28/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgCn49zupuYe1uY4Fnp4mUM2G8eznXP4pqU5_JOjhC6HDr3hPGfmkF5e6G2NenfMGNJ0ALTa4wN_o8j1AXJcYagAoDkACRA8H4oWfoanGhJ3_EIKDmKPHUyc7NToRYeV9i_OX9MB1WAsHI",
+   "cid": "7299529838351940177",
+   "fid": "0x47a8509000ad7855:0x654d23b6a254fa51",
+   "placeId": "ChIJVXitAJBQqEcRUfpUorYjTWU"
+  },
+  {
+   "position": 6,
+   "title": "Bioscientia Labor Berlin",
+   "address": "Siemensdamm 50, 13629 Bezirk Spandau, Deutschland",
+   "latitude": 52.5351599,
+   "longitude": 13.273983099999999,
+   "rating": 3.6,
+   "ratingCount": 81,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "https://bioscientia.de/",
+   "phoneNumber": "+49 30 48526100",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "08:00–16:30",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj-h7FpnI9JEYnVmCBu9U6Ky1h_6GmCmUQXEf4EfcFMRGsbH-JtmIbJnYbdI9yHONcLFxBn4euKYUoRA7o4wQ35-ykiLfGnkGod3K-2rNc-4i02VmfpHF8lFJWZodbFTe2VSMg8qA",
+   "cid": "13809991234031048375",
+   "fid": "0x47a85242dba85ced:0xbfa6f1dbdfadd6b7",
+   "placeId": "ChIJ7Vyo20JSqEcRt9at39vxpr8"
+  },
+  {
+   "position": 7,
+   "title": "Mein Direktlabor - Labor Berlin-Tiergarten",
+   "address": "Lützowstraße 24-26, 10785 Berlin, Deutschland",
+   "latitude": 52.503355199999994,
+   "longitude": 13.365022999999999,
+   "rating": 4.5,
+   "ratingCount": 57,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.meindirektlabor.de/",
+   "phoneNumber": "+49 30 48526136",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiUL7jwzF7swykhOASD5GBP8ICdtW0nRnPB_JU7FZg0_fgNsYOBoGy8FXTsUg882RLTUyPouUDb-PPVNerrilej24Nzeq_2CqKxoorzcbPDhHmi1A8kTf5693vctNSboLWTroVQvQ",
+   "cid": "3654850033567268796",
+   "fid": "0x47a8514a9a6abd8b:0x32b8a2bdc619ffbc",
+   "placeId": "ChIJi71qmkpRqEcRvP8Zxr2iuDI"
+  },
+  {
+   "position": 8,
+   "title": "IMD Institut für Medizinische Diagnostik Berlin-Potsdam GbR",
+   "address": "Nicolaistraße 22, 12247 Berlin-Bezirk Steglitz-Zehlendorf, Deutschland",
+   "latitude": 52.4430725,
+   "longitude": 13.3341888,
+   "rating": 4.2,
+   "ratingCount": 203,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.imd-berlin.de/",
+   "phoneNumber": "+49 30 77001322",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/labor/berlin/imd-institut-fuer-medizinische-diagnostik-berlin-berlin/booking/motives?specialityId=3819&telehealth=false&placeId=practice-140547&pid=practice-140547&utm_source=imd-institut-fuer-medizinische-diagnostik-berlin-berlin-website-button&utm_medium=referral&utm_campaign=website-button&utm_content=custom"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjnFaNwnZd_nVWzY0dTl8j51P5v_XQ2SzXycGXGNpacu7t-0i7HkLnTW9VvZ03L972-ekkcbqZG7rsxCA5uX--dkM0UQ5qa2PcAJEoLjvM4E9JfQ22uaZL5p8ZxjjiyECJi18RiP08Xmy0",
+   "cid": "7616730798950081886",
+   "fid": "0x47a85a94df42fe15:0x69b4104e7532655e",
+   "placeId": "ChIJFf5C35RaqEcRXmUydU4QtGk"
+  },
+  {
+   "position": 9,
+   "title": "Labor Berlin - Charité Vivantes GmbH",
+   "address": "Sylter Str. 2, 13353 Berlin, Deutschland",
+   "latitude": 52.5417092,
+   "longitude": 13.339257799999999,
+   "rating": 4.1,
+   "ratingCount": 37,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "http://www.laborberlin.com/",
+   "phoneNumber": "+49 30 4050260",
+   "openingHours": {
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet",
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjCw-gJMJGwI4xtwjW5VU9YL5mCn21GbaS2-gRdPEXHqLZ9OugWyjhd2IeDTs2VBFhXJMu9bwpeUIEJZvLF7MnO2ZkSP4nJpWr63FAkTmY7uf7H7bV8r2ZoTrIBSQPPKmjS91q1",
+   "cid": "6840417022442367564",
+   "fid": "0x47a8517964f02981:0x5eee0b0a32366a4c",
+   "placeId": "ChIJgSnwZHlRqEcRTGo2MgoL7l4"
+  },
+  {
+   "position": 10,
+   "title": "Mein Direktlabor - Labor Berlin-Spandau",
+   "address": "Siemensdamm 50, 13629 Bezirk Spandau, Deutschland",
+   "latitude": 52.5346311,
+   "longitude": 13.275188799999999,
+   "rating": 5,
+   "ratingCount": 19,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.meindirektlabor.de/",
+   "phoneNumber": "+49 30 48526208",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–16:30",
+    "Dienstag": "08:00–12:00, 13:00–16:30",
+    "Mittwoch": "08:00–12:00, 13:00–16:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhISZXwHDXpd_UHPimSzUQaXeGy6W5obZ8n6jJ82YGsb9fA1CjVO7qq5RpWqr0xz31Jro12CH5RZkoOgyIvomjBe_KDoEpPFMkj2qDBlwzYFOMUSznEAc_gndthcWy2mXU_ofen_tXGneSp",
+   "cid": "1865938512204789637",
+   "fid": "0x47a857b0625e14f5:0x19e52530d0aff785",
+   "placeId": "ChIJ9RReYrBXqEcRhfev0DAl5Rk"
+  },
+  {
+   "position": 11,
+   "title": "Medlab Mitte – Labor des MVZ Ärztehaus Mitte",
+   "address": "In den Ministergärten 1, 10117 Berlin, Deutschland",
+   "latitude": 52.5122116,
+   "longitude": 13.380350799999999,
+   "rating": 3.7,
+   "ratingCount": 3,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+49 30 2123436350",
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=5jISCMOGH1T8aPtuxLEYkg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=170.52338&pitch=0&thumbfov=100",
+   "cid": "15576329654765289387",
+   "fid": "0x47a851cf4f6ff423:0xd82a3d4b48aaffab",
+   "placeId": "ChIJI_RvT89RqEcRq_-qSEs9Ktg"
+  },
+  {
+   "position": 12,
+   "title": "MDI Limbach Berlin GmbH",
+   "address": "Aroser Allee 68, 13407 Berlin-Bezirk Reinickendorf, Deutschland",
+   "latitude": 52.562925899999996,
+   "longitude": 13.354610399999999,
+   "rating": 4.2,
+   "ratingCount": 179,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.mdi-limbach-berlin.de/",
+   "phoneNumber": "+49 30 4433640",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–15:30",
+    "Dienstag": "08:00–15:30",
+    "Mittwoch": "08:00–15:30"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/labor/berlin/testzentrum-limbach-berlin?pid=practice-142896&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYbBY7HZ_aeV9U-rPBck1FcCEt6T8FtYFtSiswaKtfB0T8xmzNAylM_we3KyEOeetvKATGR1orItAoFi3l0-4D6u80WD7Q%3D%3D",
+    "https://www.mdi-limbach-berlin.de/metanavigation/kontakt/oeffnungszeiten/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WguZEwAeu9AFVzpNBDCKk3agPrNzjkC1aYEz8u5bLOIt9foAOSHM_RgRbb5T_c8o6lgss6OY1dF7zQ907h8kWUTdI0sYEvnXLFVGlffDAQwxaHaNMfKRssbPZf7G2EZVdd9CArX",
+   "cid": "16484255063400992226",
+   "fid": "0x416523989bed831d:0xe4c3d6a490f34de2",
+   "placeId": "ChIJHYPtm5gjZUER4k3zkKTWw-Q"
+  },
+  {
+   "position": 13,
+   "title": "SYNLAB MVZ Berlin",
+   "address": "Reichartstraße 2/Aufgang H, 10829 Berlin, Deutschland",
+   "latitude": 52.4721341,
+   "longitude": 13.365692099999999,
+   "rating": 3.5,
+   "ratingCount": 15,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.synlab.de/lab/berlin",
+   "phoneNumber": "+49 30 4611230",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:30",
+    "Dienstag": "08:00–17:30",
+    "Mittwoch": "08:00–17:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj8_1sHQcF7AX9JJhZVIDevuw_wiIHhw_2egdLiRGBqaJpd4qVbN_BN-3zaZg5ndazrtJ49aVTJsnK48HiXkycjfeGkwQl3j4oHj1xulSIdJwtXOvXUqBQASNYZmmvceXJeC197",
+   "cid": "5669506247336743723",
+   "fid": "0x47a84e959b6d3f19:0x4eae21e4c45d532b",
+   "placeId": "ChIJGT9tm5VOqEcRK1NdxOQhrk4"
+  },
+  {
+   "position": 14,
+   "title": "Meine Laborwerte",
+   "address": "Neue Bergstraße 6A, 13585 Bezirk Spandau, Deutschland",
+   "latitude": 52.550045999999995,
+   "longitude": 13.205110399999999,
+   "rating": 5,
+   "ratingCount": 2,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.meinelaborwerte.com/",
+   "phoneNumber": "+49 30 23592753",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "cid": "942268552847226263",
+   "fid": "0x47a857547273c503:0xd139c41a77af597",
+   "placeId": "ChIJA8VzclRXqEcRl_V6p0GcEw0"
+  },
+  {
+   "position": 15,
+   "title": "LADR Medizinisches Versorgungszentrum Berlin",
+   "address": "Alt-Moabit 91a, 10559 Berlin, Deutschland",
+   "latitude": 52.523599,
+   "longitude": 13.344045999999999,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.ladr.de/",
+   "phoneNumber": "+49 30 3011870",
+   "openingHours": {
+    "Donnerstag": "08:00–19:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "cid": "14448076102289855557",
+   "fid": "0x47a8510a3d2d1e1f:0xc881e0aa74cc1445",
+   "placeId": "ChIJHx4tPQpRqEcRRRTMdKrggcg"
+  },
+  {
+   "position": 16,
+   "title": "vivatura Blutabnahme und Bluttests Berlin",
+   "address": "Reichartstraße 2/Aufgang H, 10829 Berlin, Deutschland",
+   "latitude": 52.4721341,
+   "longitude": 13.365692099999999,
+   "rating": 1,
+   "ratingCount": 1,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.vivatura.care/bluttest/berlin",
+   "phoneNumber": "+49 521 73069944",
+   "openingHours": {
+    "Donnerstag": "08:00–17:30",
+    "Freitag": "08:00–17:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:30",
+    "Dienstag": "08:00–17:30",
+    "Mittwoch": "08:00–17:30"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=KpLXM5JxSL_KXuvkwkFXbA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=276.07388&pitch=0&thumbfov=100",
+   "cid": "10847459317876847569",
+   "fid": "0x47a85117b3c9b0e3:0x9689eac6fd8cf3d1",
+   "placeId": "ChIJ47DJsxdRqEcR0fOM_cbqiZY"
+  },
+  {
+   "position": 17,
+   "title": "Diagnos MVZ GmbH",
+   "address": "Uhlandstraße 20-25, 10623 Berlin-Bezirk Charlottenburg-Wilmersdorf, Deutschland",
+   "latitude": 52.5043459,
+   "longitude": 13.325341799999999,
+   "rating": 3,
+   "ratingCount": 2,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.diagnos-labor.de/",
+   "phoneNumber": "+49 30 889220800",
+   "openingHours": {
+    "Donnerstag": "08:00–19:00",
+    "Freitag": "08:00–18:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–19:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=nHioCHNC_m5zFBYUGPeBZA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=251.6324&pitch=0&thumbfov=100",
+   "cid": "10413310191583477677",
+   "fid": "0x47a850fc62e90501:0x908382727949bfad",
+   "placeId": "ChIJAQXpYvxQqEcRrb9JeXKCg5A"
+  },
+  {
+   "position": 18,
+   "title": "Mein Direktlabor - Labor Berlin-Marzahn",
+   "address": "Mehrower Allee 22, 12687 Berlin, Deutschland",
+   "latitude": 52.5554591,
+   "longitude": 13.561332199999999,
+   "rating": 5,
+   "ratingCount": 41,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.meindirektlabor.de/standorte/standort/bioscientia-berlin-marzahn/",
+   "phoneNumber": "+49 30 48526128",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–16:00",
+    "Dienstag": "08:00–12:00, 13:00–16:00",
+    "Mittwoch": "08:00–12:00, 13:00–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgCB0bTUrpErYW_EYdUSTyxYrBk2Om5zAMSNJ5RdkCGrV043nGfF4FMKRh0DzKeGrbi57b0WklwZp026CMcAv5nR7VKPGYCBn5JJEQKJ_D9tUzK6LusVYDL3Duio3Yf2dZrVNEycK8ZECXe",
+   "cid": "11331211799907098023",
+   "fid": "0x47a84ba5fb9fe5cf:0x9d408d18c02d5da7",
+   "placeId": "ChIJz-Wf-6VLqEcRp10twBiNQJ0"
+  },
+  {
+   "position": 19,
+   "title": "K-Medical",
+   "address": "Ohmstraße 1, 10179 Berlin, Deutschland",
+   "latitude": 52.5109688,
+   "longitude": 13.4177404,
+   "rating": 4.6,
+   "ratingCount": 11,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "openingHours": {
+    "Donnerstag": "07:00–18:00",
+    "Freitag": "07:00–17:00",
+    "Samstag": "09:00–15:00",
+    "Sonntag": "09:00–15:00",
+    "Montag": "07:00–17:00",
+    "Dienstag": "07:00–17:00",
+    "Mittwoch": "07:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.k-medical.de/testzentrum/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhqPcLjkCsbtdxSvVNMDMeOhwmEhOiaMCObuoDjlrZxE0Swh6a_WJGx0KPrVm9AFY0aqzn3fYfW7ZeM0k3IgYL2XGJKfgW6BMUUfvrd9PaNf78VSkr_qVyqXq_suBpX4_cNgwim",
+   "cid": "1781200092868347444",
+   "fid": "0x47a84fa3b888c585:0x18b8180c194f8634",
+   "placeId": "ChIJhcWIuKNPqEcRNIZPGQwYuBg"
+  },
+  {
+   "position": 20,
+   "title": "K-Medical",
+   "address": "Körnerstraße 16, 12169 Berlin, Deutschland",
+   "latitude": 52.4601313,
+   "longitude": 13.329362399999999,
+   "rating": 5,
+   "ratingCount": 9,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.randori-probemonat.de/Startseite",
+   "phoneNumber": "+49 30 54848246",
+   "openingHours": {
+    "Donnerstag": "16:00–20:00",
+    "Freitag": "16:00–20:00",
+    "Samstag": "09:00–15:00",
+    "Sonntag": "10:00–16:00",
+    "Montag": "16:00–20:00",
+    "Dienstag": "16:00–20:00",
+    "Mittwoch": "16:00–20:00"
+   },
+   "bookingLinks": [
+    "https://www.k-medical.de/testzentrum/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh6IDPsylBMnTt0LTJh6BXRdhmdZr9hzZ1nAVNKR8kop9uy-N5H6NffOhaT9tWRc4NItMd4qYLOXp6WNKtQwV9Qbmh5DyUdAPJ3JjXexRQy_yJqqpkK2oX17lTb1IUAS-cYNZ4tQzhJX4-F",
+   "cid": "13835057465384999947",
+   "fid": "0x47a84f5e124842bf:0xbfffff76a7639c0b",
+   "placeId": "ChIJv0JIEl5PqEcRC5xjp3b__78"
+  }
+ ],
+ "credits": 3
+}

@@ -1,0 +1,519 @@
+{
+ "searchParameters": {
+  "q": "Radiologie",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@46.909,7.5235,12z",
+  "engine": "google"
+ },
+ "ll": "@46.9475932,7.4122651,14.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "MRI BERN - Ihr Röntgeninstitut im Zentrum von Bern / Subspezialisierte Radiologie",
+   "address": "Schwanengasse 5/7, 3011 Bern, Schweiz",
+   "latitude": 46.946803499999994,
+   "longitude": 7.4392121,
+   "rating": 4.9,
+   "ratingCount": 152,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arztpraxis"
+   ],
+   "website": "http://www.mribern.ch/",
+   "phoneNumber": "+41 31 313 04 00",
+   "openingHours": {
+    "Donnerstag": "07:00–12:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj0rLfubghqFntPVGJrqbsJC60Ar6cE0OOBpnqA9hAmLzHIhYLKhUgttfVD0dBFZQ531u8KElLQ67nd1net4pGXtNACNgCLmos2YH3PrBEqhK_UDgiKeujMb6r8EuVzGU5qUOoZ",
+   "cid": "7198420633574748551",
+   "fid": "0x478e390296df9023:0x63e5ed6d6810b187",
+   "placeId": "ChIJI5DflgI5jkcRh7EQaG3t5WM"
+  },
+  {
+   "position": 2,
+   "title": "Röntgeninstitut und MR-Zentrum Brunnhof Bern",
+   "address": "Brunnhofweg 45, 3007 Bern, Schweiz",
+   "latitude": 46.943591399999995,
+   "longitude": 7.42746,
+   "rating": 4.6,
+   "ratingCount": 53,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.brunnhof.ch/",
+   "phoneNumber": "+41 31 382 04 56",
+   "openingHours": {
+    "Donnerstag": "07:00–18:00",
+    "Freitag": "07:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–18:00",
+    "Dienstag": "07:00–18:00",
+    "Mittwoch": "07:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhjnY3_rPqxj5bosONpbyKX_P66RetAI8pmcdn6i_Try-uDlGTDPaQYp8s2NdGRN4W44Zrw9vux-9JvYVgO1c6JDZG1ZHrxb-PGZiKzIPaFQdy1mERxafBpy7ui-AGH0Dk9uU85AA",
+   "cid": "15171006627778258822",
+   "fid": "0x478e39af8d7f4881:0xd28a3e2605d1e786",
+   "placeId": "ChIJgUh_ja85jkcRhufRBSY-itI"
+  },
+  {
+   "position": 3,
+   "title": "Radiologie Engeried",
+   "address": "Riedweg 15, 3012 Bern, Schweiz",
+   "latitude": 46.960077999999996,
+   "longitude": 7.437501999999999,
+   "rating": 4.5,
+   "ratingCount": 86,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.lindenhofgruppe.ch/",
+   "phoneNumber": "+41 31 300 88 11",
+   "openingHours": {
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet",
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhHJTcRYLwdyD8MwvlNl7UYngdq0t4jPxmpMlapJVlRWR3oR8Uv-9Cpv3ygbttJaBepC16tlujOaAuz5Yy8Bn205UmaVThKu_XR8nLwwYu1w7WzOni7Bf-pe4CSmfSAYfY4G5bzQA",
+   "cid": "11491000636092733303",
+   "fid": "0x478e39911c6965fd:0x9f783c3254185777",
+   "placeId": "ChIJ_WVpHJE5jkcRd1cYVDI8eJ8"
+  },
+  {
+   "position": 4,
+   "title": "Radiologie Ostermundigen",
+   "address": "Bernstrasse 21, 3072 Ostermundigen, Schweiz",
+   "latitude": 46.955754,
+   "longitude": 7.4807217999999995,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.swissmedical.net/de/aerztezentren/ostermundigen/unsere-zentren/radiologie?utm_source=google&utm_medium=organic&utm_campaign=googlemybusiness",
+   "phoneNumber": "+41 31 917 77 66",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhuTVurKz_deCrbQSXZRMuKTI_wYYhu5IKs2P7QRBDPdPXzKTamd-E03AyEGbQO4L4VorCXlIauQP85m5MShUSSAmxg9QdePHE7JkdYpLWhydw0PbeeeMlS2_CWNnDLUkapcQ9a",
+   "cid": "5357659309761737245",
+   "fid": "0x478e370071268597:0x4a5a3ac191e9b21d",
+   "placeId": "ChIJl4UmcQA3jkcRHbLpkcE6Wko"
+  },
+  {
+   "position": 5,
+   "title": "Radiologie Lindenhofspital",
+   "address": "Bremgartenstrasse 117, 3012 Bern, Schweiz",
+   "latitude": 46.958071,
+   "longitude": 7.42774,
+   "rating": 4.3,
+   "ratingCount": 6,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "phoneNumber": "+41 31 300 87 60",
+   "cid": "15121665948333508828",
+   "fid": "0x478e393181552c17:0xd1daf30fde8a08dc",
+   "placeId": "ChIJFyxVgTE5jkcR3AiK3g_z2tE"
+  },
+  {
+   "position": 6,
+   "title": "Röntgeninstitut Marktgasse AG",
+   "address": "Marktgasse 6/8, 3011 Bern, Schweiz",
+   "latitude": 46.948165499999995,
+   "longitude": 7.446915199999999,
+   "rating": 4.3,
+   "ratingCount": 42,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://rimed.ch/",
+   "phoneNumber": "+41 31 310 18 18",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjoVTuIIyKars0MoU8Mfh017enJ8LVq6uHhDTK7mZvCbnfHtRhfLWOavTrSnG75sIukHZ6_gjG4xSiSbeSL6_LYzsMlJZUzzHtXOSYfSdExY_2p7UeytMEMRL4n-9SOqVCq51bb",
+   "cid": "1415780525981091500",
+   "fid": "0x478e39c14c70524f:0x13a5dce32304c6ac",
+   "placeId": "ChIJT1JwTME5jkcRrMYEI-PcpRM"
+  },
+  {
+   "position": 7,
+   "title": "Institut für Radiologie der Klinik Permanence",
+   "address": "Mühledorfstrasse 2, 3018 Bern, Schweiz",
+   "latitude": 46.945918999999996,
+   "longitude": 7.392123799999999,
+   "rating": 4.2,
+   "ratingCount": 5,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt",
+    "Poliklinik"
+   ],
+   "website": "https://www.hirslanden.ch/de/klinik-permanence/centers/institut-fuer-radiologie-der-klinik-permanence.html",
+   "phoneNumber": "+41 31 990 00 80",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjysgOIx81BfZ1tqKpmdpLbl8Xt2uJByfHwWUL58vbgsZeqotpUnSP2EQleVYyEFazbxVxbHZ9Jou8kI8T46zWaSvwvJ6nM85pB59fegdg19j8JWHosLh6P2PvWpx7QA2oy87yBEA",
+   "cid": "13227966181631309506",
+   "fid": "0x478e3922d73abded:0xb7932d284d03b6c2",
+   "placeId": "ChIJ7b061yI5jkcRwrYDTSgtk7c"
+  },
+  {
+   "position": 8,
+   "title": "Röntgeninstitut Bern",
+   "address": "Schanzenstrasse 1, 3008 Bern, Schweiz",
+   "latitude": 46.947579499999996,
+   "longitude": 7.4371044,
+   "rating": 4.8,
+   "ratingCount": 26,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://www.roentgeninstitut-drkurz.ch/de",
+   "phoneNumber": "+41 31 380 10 40",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjWC1LPVG8FvdYI5-sqlFmYl3sH691P7vGu-Ct-aMFoZQ6H3kY9MvgOtb-MNK6hbJ25hxdYaqcg-Y4N585Dcqm0KoJonr3wDlAwghKFmS-FhGqVLuvYvDD_M-18tl6leY0RPNlUPg",
+   "cid": "5501487171265292889",
+   "fid": "0x478e3989b967ee17:0x4c59356f23a2ea59",
+   "placeId": "ChIJF-5nuYk5jkcRWeqiI281WUw"
+  },
+  {
+   "position": 9,
+   "title": "Institut für Radiologie - Klinik Beau-Site",
+   "address": "Hirslanden Klinik Beau-Site, Schänzlihalde 11, 3013 Bern, Schweiz",
+   "latitude": 46.9528343,
+   "longitude": 7.448167,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt",
+    "Poliklinik"
+   ],
+   "website": "https://www.hirslanden.ch/de/klinik-beau-site/centers/institut-fuer-radiologie-klinik-beau-site.html",
+   "phoneNumber": "+41 31 335 36 50",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgf5WlNfJdvehs_Uo2Kt0jkgnXQouQ3oYBsSLspeFhTp2hs3r-o8mM3JGCVYDeYcQsHcqkM2bqOiMmAGkXSmAZ_qZoUTrcAHkdtWpNfEPfuIXivSVkGaV4ER8o8BsbG5EqvJr7P",
+   "cid": "6304042016838835735",
+   "fid": "0x478e39ea09437271:0x577c74d066d0de17",
+   "placeId": "ChIJcXJDCeo5jkcRF97QZtB0fFc"
+  },
+  {
+   "position": 10,
+   "title": "Klinische Radiologie",
+   "address": "Länggassstrasse 128, 3012 Bern, Schweiz",
+   "latitude": 46.956640799999995,
+   "longitude": 7.424759099999999,
+   "type": "Akademischer Fachbereich",
+   "types": [
+    "Akademischer Fachbereich"
+   ],
+   "website": "https://www.radiologie.dkv.unibe.ch/",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiUsmBmADfuMkO6i6q0gNNgQFZz_39Do0iGGY68EFcepc2de7rUnwf0NSgrraudOmXVgOSB_Yr7i3ySBa6bgoAbeQ4CXdlIMsnDGhHF4ukNgIQ1O7faIis1c3uWRIe5dn4xM4vZGzdgtQ04",
+   "cid": "15901843452730320001",
+   "fid": "0x478e39d596abc249:0xdcaeb25e61dca481",
+   "placeId": "ChIJScKrltU5jkcRgaTcYV6yrtw"
+  },
+  {
+   "position": 11,
+   "title": "Universitätsinstitut für Diagnostische und Interventionelle & Pädiatrische Radiologie",
+   "address": "Rosenbühlgasse 27, 3010 Bern, Schweiz",
+   "latitude": 46.9482079,
+   "longitude": 7.424025299999999,
+   "rating": 4,
+   "ratingCount": 4,
+   "type": "Universitätsklinikum",
+   "types": [
+    "Universitätsklinikum"
+   ],
+   "website": "http://www.radiologie.insel.ch/",
+   "phoneNumber": "+41 31 632 15 15",
+   "openingHours": {
+    "Donnerstag": "07:00–17:00",
+    "Freitag": "07:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–17:00",
+    "Dienstag": "07:00–17:00",
+    "Mittwoch": "07:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhT2lfwvMsBfd8BCa7Q6QcCwYT01GDrrVAUwPIYMxZFZudI4gtpytEf6FwX0nIZ_RSZJpEgm0BlGXGambAUqUd0JfiMN7s-h2irhCAi64ttDUKrGN8Or10bN3wr6hvq-5JaR1JI6w",
+   "cid": "4415134061535968293",
+   "fid": "0x478e39a690eff499:0x3d45b5095d943c25",
+   "placeId": "ChIJmfTvkKY5jkcRJTyUXQm1RT0"
+  },
+  {
+   "position": 12,
+   "title": "Institut für Radiologie - Salem-Spital",
+   "address": "Schänzlistrasse 39, 3000 Bern 25, Schweiz",
+   "latitude": 46.952155999999995,
+   "longitude": 7.453791,
+   "rating": 4,
+   "ratingCount": 4,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt",
+    "Poliklinik"
+   ],
+   "website": "https://www.hirslanden.ch/de/salem-spital/centers/institut-fuer-radiologie.html",
+   "phoneNumber": "+41 31 337 68 40",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj8vS4VZjWASJs6b-UrzI688M_dZXyit3cIztQoe8QuVV0aKRn4e5iVVmhuJJ6l0-SXmLfw7MRjZRIwIAZifvthx7-rXt6pOyrs7WuNm6v-x3nB0r6Txen5e1E-EGJNW3RfovCs0PIvhKDP",
+   "cid": "17002364683355472872",
+   "fid": "0x478e39c2a0d90995:0xebf48898dd0cc3e8",
+   "placeId": "ChIJlQnZoMI5jkcR6MMM3ZiI9Os"
+  },
+  {
+   "position": 13,
+   "title": "Interventionelle Radiologie Bern",
+   "address": "Worbstrasse 324, 3073 Muri bei Bern, Schweiz",
+   "latitude": 46.9313929,
+   "longitude": 7.5172118999999995,
+   "rating": 4,
+   "ratingCount": 1,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "phoneNumber": "+41 31 530 09 09",
+   "openingHours": {
+    "Donnerstag": "07:45–12:00, 12:45–17:30",
+    "Freitag": "07:45–12:00, 12:45–17:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:45–12:00, 12:45–17:30",
+    "Dienstag": "07:45–12:00, 12:45–17:30",
+    "Mittwoch": "07:45–17:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhUBwKave4ZQGNAjEoMoMVgSVDch9ivVPadznwcePd45GjJ2qLdHxymZYcdluigz9ijYwu2Spc0yp_pcQUc9fQiR1dF7C1fRz0boQ_Z--NfdNW36mW7NqHLJ1Lm7BVQw-2NG28Rb6WvbWdK",
+   "cid": "15851189053449410244",
+   "fid": "0x478e370e30d2e139:0xdbfabc75fe6996c4",
+   "placeId": "ChIJOeHSMA43jkcRxJZp_nW8-ts"
+  },
+  {
+   "position": 14,
+   "title": "Dr. med. Hauser Markus",
+   "address": "Worbstrasse 324, 3073 Muri bei Bern, Schweiz",
+   "latitude": 46.931464999999996,
+   "longitude": 7.517249,
+   "rating": 3.9,
+   "ratingCount": 18,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt"
+   ],
+   "website": "https://yellow.local.ch/d/Rk7PzvpfITuPnxMLr1wI_w",
+   "phoneNumber": "+41 31 530 09 09",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhbiOeZVTXRBh09kvHmSIWXy3kXt0Q2YjDpBQU7Ka9g1W3rFGHjcS9WNKMgJlqLvBtUJ7Ch9yYP7nbCMB-4eDJCLDulKE2vnp_P3mnHmPqCUmUIDN15AR49-3TKiEKiQ7lPpyxVmA",
+   "cid": "3099324571624395495",
+   "fid": "0x478e37019de00d15:0x2b030346e74fd2e7",
+   "placeId": "ChIJFQ3gnQE3jkcR59JP50YDAys"
+  },
+  {
+   "position": 15,
+   "title": "Universitätsinstitut für Diagnostische und Interventionelle Neuroradiologie",
+   "address": "Rosenbühlgasse 25, 3010 Bern, Schweiz",
+   "latitude": 46.948397899999996,
+   "longitude": 7.4246902,
+   "rating": 4.4,
+   "ratingCount": 5,
+   "type": "Universitätsklinikum",
+   "types": [
+    "Universitätsklinikum",
+    "Krankenhaus"
+   ],
+   "website": "http://www.neurorad.insel.ch/de/",
+   "phoneNumber": "+41 31 632 13 77",
+   "openingHours": {
+    "Donnerstag": "07:00–21:00",
+    "Freitag": "07:00–21:00",
+    "Samstag": "08:00–18:00",
+    "Sonntag": "08:00–18:00",
+    "Montag": "07:00–21:00",
+    "Dienstag": "07:00–21:00",
+    "Mittwoch": "07:00–21:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhlJSe-Kq6HY4fjNXQW4TS--ptIeGRjyE7rvC5azYXBoFYxeMo6dbXHHRGKGPqs_wp_5w-jxw5R2dl1k6lpH-JQX4Pz2nm2kwQwE8uxMXW5Knb0L-0Gxp3SZ3_1VdTueRUqKEBbXQ",
+   "cid": "702420936007193263",
+   "fid": "0x478e39a45d8eb6b9:0x9bf801ea58192af",
+   "placeId": "ChIJubaOXaQ5jkcRr5KBpR6Avwk"
+  },
+  {
+   "position": 16,
+   "title": "NukMedRad KLG",
+   "address": "Schänzlistrasse 39, 3013 Bern, Schweiz",
+   "latitude": 46.9520434,
+   "longitude": 7.4540605,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://nuklearmedizin-bern.ch/",
+   "phoneNumber": "+41 31 335 73 20",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhRAthqTiGLJpTjpUu4gJkyD3YMWp7MHz4zrszgb23Rc4iZfEsm7cVpBocEO_zcP982f0eyD4b3vLNgFNtun88NJnO5lzNVA9ncBQw_FV1mEbQ3LO6K7t-mvuyMTQEZQ-1KZNbr9Q",
+   "cid": "8780788761820959444",
+   "fid": "0x495a8c355f76a499:0x79dba0db341492d4",
+   "placeId": "ChIJmaR2XzWMWkkR1JIUNNug23k"
+  },
+  {
+   "position": 17,
+   "title": "Institut für Radiologie",
+   "address": "Sempachstrasse 22, 3014 Bern, Schweiz",
+   "latitude": 46.9638083,
+   "longitude": 7.4642143,
+   "phoneNumber": "+41 31 332 16 20",
+   "isUnclaimedListing": true,
+   "cid": "14144015689562956520",
+   "fid": "0x478e39fc7f9b0edf:0xc449a354d9f3a2e8",
+   "placeId": "ChIJ3w6bf_w5jkcR6KLz2VSjScQ"
+  },
+  {
+   "position": 18,
+   "title": "Ärztezentrum Ostermundigen",
+   "address": "Bernstrasse 21, 3072 Ostermundigen, Schweiz",
+   "latitude": 46.9557571,
+   "longitude": 7.4807258999999995,
+   "rating": 3.7,
+   "ratingCount": 69,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Gastroenterologe",
+    "Ärztehaus",
+    "Gerichtsmediziner",
+    "Neurochirurg",
+    "Physiotherapeut",
+    "Öffentliches Gesundheitszentrum"
+   ],
+   "website": "https://www.swissmedical.net/de/aerztezentren/ostermundigen?utm_source=google&utm_medium=organic&utm_campaign=googlemybusiness",
+   "phoneNumber": "+41 31 917 77 77",
+   "openingHours": {
+    "Donnerstag": "08:00–14:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.onedoc.ch/de/medizinische-praxis/ostermundigen/ebduz/arztezentrum-ostermundigen?rwg_token=ALcMQYaId1zIxrPJTyzvh3nmEUhjZHkwY3a-tVYPa3UmxwB-J3rx2MDgfsMhSS_4Sr3TnJMcenZcMNh0VT2P-xWzaoC15IJ3_A%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjPdw7_kB82SpxaFcfmpV5fTu3oCJyUaFdMW5cGRWLVA9CTC8JU66L1jn5C3213KBVY-SrlQrLnOO3SpVxOEx5Iq5cKGZmUw460CsaJ0Z1Ch5mX7AFLbyjmFS1EaonhY1EJ3sxez2TWSvX2",
+   "cid": "10138913576047825454",
+   "fid": "0x478e37ad571c500f:0x8cb4a82ddcb7522e",
+   "placeId": "ChIJD1AcV603jkcRLlK33C2otIw"
+  },
+  {
+   "position": 19,
+   "title": "Radiologycheck.com",
+   "address": "Berner Technologiepark, Morgenstrasse 129, 3018 Bern, Schweiz",
+   "latitude": 46.934686,
+   "longitude": 7.3896821,
+   "rating": 5,
+   "ratingCount": 55,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Röntgenlabor"
+   ],
+   "website": "http://www.radiologycheck.com/",
+   "phoneNumber": "+41 79 528 18 75",
+   "openingHours": {
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "08:00–17:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00"
+   },
+   "bookingLinks": [
+    "https://book.timify.com/?accountId=650a0ac27c7bd2a8ceef09b1&hideCloseButton=true"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Widz3hl-lZDyKAZLffVnQJsOjmmt7NdhuPu8CvUqEEzkyK5ugyaYdIGlwjiLBTmsWT3jq7uBzz6Ms-Zi1gQ9auQ9C3gH0lv3hMWRs74VXgjHzqR82IAU1HPuwbL1Xbg_lAPkMC9",
+   "cid": "5811576939355078211",
+   "fid": "0x2a957d28ca4091:0x50a6de6f6f1c7e43",
+   "placeId": "ChIJkUDKKH2VKgARQ34cb2_eplA"
+  },
+  {
+   "position": 20,
+   "title": "Universitätsklinik für Nuklearmedizin, Inselspital Bern",
+   "address": "Rosenbühlgasse 25, 3010 Bern, Schweiz",
+   "latitude": 46.948397899999996,
+   "longitude": 7.4246902,
+   "rating": 5,
+   "ratingCount": 4,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Universitätsklinikum"
+   ],
+   "website": "http://www.nukmed.insel.ch/",
+   "phoneNumber": "+41 31 632 24 54",
+   "openingHours": {
+    "Donnerstag": "07:30–17:00",
+    "Freitag": "07:30–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–17:00",
+    "Dienstag": "07:30–17:00",
+    "Mittwoch": "07:30–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg4qu26o0W4-MuV4EQh6a1NZGdv2CfDFMk4Zl2DhJKPJwj7GUKbMH1XkbbnS5ox9BuiqMDoL8jSe9u9MQF2pmv0T7BIR9ueQMupRWW3lJC1a6XYpI_9_e22vgt9ppMPq8mjahAJST86nKLs",
+   "cid": "5739744519772086044",
+   "fid": "0x478e39a42f72b97b:0x4fa7ab3af2829f1c",
+   "placeId": "ChIJe7lyL6Q5jkcRHJ-C8jqrp08"
+  }
+ ],
+ "credits": 3
+}

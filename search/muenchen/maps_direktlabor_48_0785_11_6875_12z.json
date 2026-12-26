@@ -1,0 +1,91 @@
+{
+ "searchParameters": {
+  "q": "Direktlabor",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@48.0785,11.6875,12z",
+  "engine": "google"
+ },
+ "ll": "@48.1374769,11.574867,14.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Mein Direktlabor - Labor München",
+   "address": "Paul-Wassermann-Straße 1, 81829 München, Deutschland",
+   "latitude": 48.137355799999995,
+   "longitude": 11.6855268,
+   "rating": 4.9,
+   "ratingCount": 146,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.meindirektlabor.de/",
+   "phoneNumber": "+49 89 630238980",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjy-YQQs_sRRVKprlRNJgIALClPLh0e96q2qephtjEvzCOix19znhd0EMA4dUKf1EIHyAalEMSL84yUm1UmHGSRkTKG8MJGehY27bumVExYINDlbUQXmvYRoIZ3Y4YK4sXtnv0Q",
+   "cid": "11472769224249536946",
+   "fid": "0x479ddfda9c2c821f:0x9f3776d2f96d71b2",
+   "placeId": "ChIJH4IsnNrfnUcRsnFt-dJ2N58"
+  },
+  {
+   "position": 2,
+   "title": "Labor Staber München",
+   "address": "Paul-Wassermann-Straße 1, 81829 München, Deutschland",
+   "latitude": 48.1375001,
+   "longitude": 11.685813399999999,
+   "rating": 4,
+   "ratingCount": 87,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labor-staber.de/",
+   "phoneNumber": "+49 89 6302380",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgse3eoIxlfF7X93Lmv5VIGlJHQECTjGWsxdaBNETRY9JeoZmCm3laSvu9YInDNF5kSBLwPzcFoaizM6QtqNvjcifu8W2xTPpVaZ00JwOxZ8znCP-FrmTXzSFgV8StRq5YiE-AvecbAF38",
+   "cid": "10144239471424832172",
+   "fid": "0x479ddfd5a07dda33:0x8cc7940d82c602ac",
+   "placeId": "ChIJM9p9oNXfnUcRrALGgg2Ux4w"
+  },
+  {
+   "position": 3,
+   "title": "SYNLAB MVZ Labor München Zentrum",
+   "address": "Schwanthalerstraße 115, 80339 München, Deutschland",
+   "latitude": 48.1376128,
+   "longitude": 11.546321299999999,
+   "rating": 3,
+   "ratingCount": 66,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.synlab.de/lab/muenchen-lmz",
+   "phoneNumber": "+49 89 543080",
+   "openingHours": {
+    "Donnerstag": "08:00–19:00",
+    "Freitag": "08:00–19:00",
+    "Samstag": "08:00–14:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjzPLLP9C6EnXPiFV1m93KcVYXwbVhGvA68UFrownxJhpfshrxTtTqVIMGMufWK-AjBGrDhWyP03-Fpg5k2Zl8XxpOvgk0UnpxyXZu-DOc43tzrVcR_hxP9rQK_ifsItRWt9tESZQ",
+   "cid": "15334612132185913781",
+   "fid": "0x479e75f8d5c40b31:0xd4cf7c7ceb5639b5",
+   "placeId": "ChIJMQvE1fh1nkcRtTlW63x8z9Q"
+  }
+ ],
+ "credits": 3
+}

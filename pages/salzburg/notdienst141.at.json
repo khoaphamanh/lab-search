@@ -1,0 +1,9 @@
+{
+ "site": "notdienst141.at",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://www.notdienst141.at/en/: HTTP Error 307: Temporary Redirect",
+  "https://www.notdienst141.at/: HTTP Error 307: Temporary Redirect"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "searchParameters": {
+  "cid": "4490421944235644913"
+ },
+ "reviews": [
+  {
+   "rating": 4,
+   "date": "vor 2 Monaten",
+   "isoDate": "2026-10-11T10:12:38.475Z",
+   "snippet": "Der Arzt hat sich Zeit genommen und alles erklärt.",
+   "likes": 1,
+   "user": {
+    "name": "Sebl7",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJGeJsnlE_hX1bU2svfNVG0WLVQTuFO_PxLKdLXWk5KpTW8WA=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/115801771913361575025/reviews?hl=de",
+    "reviews": 100,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tKc2VYcFBabUp0WkdGUE5VbE9kMkl6TUhCMlozYxAB!2m1!1s0x0:0x3e512ef78dc8d7f1!3m1!1s2@1:CAIQACodChtycF9oOkJseXpPZmJtZGFPNUlOd2IzMHB2Z3c%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKc2VYcFBabUp0WkdGUE5VbE9kMkl6TUhCMlozYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor einer Woche",
+   "isoDate": "2026-12-16T16:49:11.872Z",
+   "likes": 0,
+   "user": {
+    "name": "Cornelia Benoit",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUEwzWrcW5S9Gwoj3FVDyIgNTD8T-Aw2WPeEEd08qSG9GFL7BYwGA=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/104497757876607862617/reviews?hl=de",
+    "reviews": 101,
+    "photos": 39
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tkNFkxRkxVV2wwY0RNNFFqVm9iM2xwVTIxR1VXYxAB!2m1!1s0x0:0x3e512ef78dc8d7f1!3m1!1s2@1:CAIQACodChtycF9oOkd4Y1FLUWl0cDM4QjVob3lpU21GUWc%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkNFkxRkxVV2wwY0RNNFFqVm9iM2xwVTIxR1VXYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 3 Jahren",
+   "isoDate": "2023-06-01T10:44:31.295Z",
+   "likes": 0,
+   "user": {
+    "name": "El Noel",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocL0io6kL4niuxdHoNdZOD2Ks8ykf0v3_gyCc75ZFWVf5oYTeA=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/111087296749898348214/reviews?hl=de",
+    "reviews": 19,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUR4dU16dElnEAE!2m1!1s0x0:0x3e512ef78dc8d7f1!3m1!1s2@1:CIHM0ogKEICAgIDxuMztIg%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUR4dU16dElnEAE"
+  }
+ ],
+ "credits": 1
+}

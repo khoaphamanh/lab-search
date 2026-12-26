@@ -102,7 +102,7 @@ def reviews(folder, city, open_sites):
     saved.mkdir(exist_ok=True)
     for cid, name in places.items():
         for review in ask("reviews", {"cid": cid}, saved).get("reviews", []):
-            if review.get("snippet"):  # some customers give only stars. Their names are not saved.
+            if review.get("snippet"):  # some customers give only stars. Names stay in search/.
                 yield {
                     "url": review["link"],
                     "title": name,

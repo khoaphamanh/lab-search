@@ -1,0 +1,108 @@
+{
+ "searchParameters": {
+  "q": "DEXA Körperfettmessung",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.51,13.38,12z",
+  "engine": "google"
+ },
+ "ll": "@52.5097534,13.3799972,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Radiologie-Eins",
+   "address": "Clayallee 225A, 14195 Berlin, Deutschland",
+   "latitude": 52.449766999999994,
+   "longitude": 13.268928599999999,
+   "rating": 4.2,
+   "ratingCount": 9,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Diagnose-Center",
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Arztpraxis"
+   ],
+   "website": "https://www.radiologie-eins.de/",
+   "phoneNumber": "+49 30 81003733",
+   "openingHours": {
+    "Donnerstag": "07:30–18:30",
+    "Freitag": "07:30–18:30",
+    "Samstag": "09:00–12:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:30",
+    "Dienstag": "07:30–18:30",
+    "Mittwoch": "07:30–18:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wim08jE6A0mzyDrzz0siKLEazaEZgRPzI3jiuUEZ3gRBOMMV88QNTzDDfaTBt6hrhmqgQB_X2j5Qma_h25En3ea7uzs59LQ9sn3iuvN8774EFioVysWo9esbOhEFZ1Mp2wpFFJGlT1s0grZ",
+   "cid": "4988627651172431898",
+   "fid": "0x47a85a3d8ee2e69d:0x453b2a6af8d2f81a",
+   "placeId": "ChIJnebijj1aqEcRGvjS-GoqO0U"
+  },
+  {
+   "position": 2,
+   "title": "EVOPE Sports Performance Center",
+   "address": "Storkower Str. 105, 10407 Berlin-Bezirk Pankow, Deutschland",
+   "latitude": 52.5365165,
+   "longitude": 13.4510837,
+   "rating": 4.9,
+   "ratingCount": 220,
+   "type": "Fitnessstudio",
+   "types": [
+    "Fitnessstudio",
+    "Personal Trainer"
+   ],
+   "website": "https://evope.com/",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "08:00–13:00",
+    "Sonntag": "08:00–13:00",
+    "Montag": "06:00–21:00",
+    "Dienstag": "06:00–21:00",
+    "Mittwoch": "06:00–21:00"
+   },
+   "bookingLinks": [
+    "https://evope.com/#preise"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgEJAfMj3azsIU--FOOUoO9VWdimSCmSRHBFcb_buNI9EbR-h2qznZ3NVqTadDZGx-OZHSSTNLBIi5WyAjE_q61a9Y_JJsv-gSJtHIkndBzh1wFMAnWfhMFApcQ7Q2ofa0tf55CyfyltbzG",
+   "cid": "3520634073500078199",
+   "fid": "0x47a84ef16299692b:0x30dbce09671bd077",
+   "placeId": "ChIJK2mZYvFOqEcRd9AbZwnO2zA"
+  },
+  {
+   "position": 3,
+   "title": "Charité – Universitätsmedizin Berlin",
+   "address": "Charitépl. 1, 10117 Berlin, Deutschland",
+   "latitude": 52.5264618,
+   "longitude": 13.3766245,
+   "rating": 3.3,
+   "ratingCount": 957,
+   "type": "Universitätsklinikum",
+   "types": [
+    "Universitätsklinikum",
+    "Krankenhaus"
+   ],
+   "website": "https://www.charite.de/",
+   "phoneNumber": "+49 30 45050",
+   "description": "Stadtweites Universitätsklinikum an 4 Standorten mit über 100 Kliniken & Instituten.",
+   "openingHours": {
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet",
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgUox-BtPiU-hS1YLLUEoR3_AaNUUBGMWp4OL2vq18BnvYnwdlNDeQ5owgSO-BKI4WQGiDfVF7Vxyt_opoxC5dUw7R9FaTjn9BiUftxHKbGZ9PfeU9qTONx3iqLWYq0SsE9exAdow",
+   "cid": "4718671923841375846",
+   "fid": "0x47a851954837dcf5:0x417c171d382c9e66",
+   "placeId": "ChIJ9dw3SJVRqEcRZp4sOB0XfEE"
+  }
+ ],
+ "credits": 3
+}

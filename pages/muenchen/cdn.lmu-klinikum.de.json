@@ -1,0 +1,8 @@
+{
+ "site": "cdn.lmu-klinikum.de",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://cdn.lmu-klinikum.de/: HTTP Error 403: Forbidden"
+ ]
+}

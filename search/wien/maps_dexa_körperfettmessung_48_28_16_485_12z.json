@@ -1,0 +1,141 @@
+{
+ "searchParameters": {
+  "q": "DEXA Körperfettmessung",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@48.28,16.485,12z",
+  "engine": "google"
+ },
+ "ll": "@48.2282196,16.370478,14.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Diagnosezentrum med22",
+   "address": "Stadlauer Str. 62, 1220 Wien, Österreich",
+   "latitude": 48.230841899999994,
+   "longitude": 16.457714799999998,
+   "rating": 4.6,
+   "ratingCount": 267,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.dzmed22.at/",
+   "phoneNumber": "+43 1 2022434",
+   "openingHours": {
+    "Donnerstag": "07:30–19:00",
+    "Freitag": "07:30–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–19:00",
+    "Dienstag": "07:30–19:00",
+    "Mittwoch": "07:30–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhgzvRG7gwLPYgx2izlsJkgTzTu57qC1dAuv9GAurncxnLgM516efBLrgf-CEemkEyR0qekAHM2KJ0pTgTiew0BWluBYBQHeeqUGV0VlPLNKMTM1npbOKSpxBR6aKosTEqUJj4IlBZKz_A",
+   "cid": "13749165521896135214",
+   "fid": "0x410905a8ac2ac347:0xbeced9322aaada2e",
+   "placeId": "ChIJR8MqrKgFCUERLtqqKjLZzr4"
+  },
+  {
+   "position": 2,
+   "title": "Radiologie Währing - Prof. Pokieser",
+   "address": "Währinger Str. 138, 1180 Wien, Österreich",
+   "latitude": 48.227207,
+   "longitude": 16.3398999,
+   "rating": 4.5,
+   "ratingCount": 94,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologiewaehring.at/",
+   "phoneNumber": "+43 1 4706862",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.radiologiewaehring.at/termin-vereinbaren/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi4BSWPdxJXzyT6H-bE_UoC8jiXnemGNoDcfHg06iT5no05oApcfNk3sRAfbZdG2z8j6bFtefobOSMf59to6wdksWzLmAj-BHKebZ4hQ8y1JiTh3OHmU9Is7AKuC8jB1ZWIFvV_Jw",
+   "cid": "16332122132526537310",
+   "fid": "0x476d07d0d1b14995:0xe2a75a8c598a1a5e",
+   "placeId": "ChIJlUmx0dAHbUcRXhqKWYxap-I"
+  },
+  {
+   "position": 3,
+   "title": "BODYdesigner",
+   "address": "Karl-Bednarik-Gasse 4, 1220 Wien, Österreich",
+   "latitude": 48.2452326,
+   "longitude": 16.4834569,
+   "rating": 5,
+   "ratingCount": 47,
+   "type": "Vertriebsdienst",
+   "types": [
+    "Vertriebsdienst",
+    "Fachhandel für Sport- und Fitnessgeräte"
+   ],
+   "website": "http://bodydesigner.at/",
+   "phoneNumber": "+43 664 3981417",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgz3FUwLzQphn_BJMF7QBWPm6NnRy9AjugMe9FitzbaRvmdJjUYLD-zEIYw00p0bz68_ZDCV5es4C0hH4YYwAwh35w29qWHCII4HNe4aKimwzLq2vKFJMf2AJd_Ab5e-C1kCTzAjmzhZilW",
+   "cid": "10634126557436820055",
+   "fid": "0x476d019aec4afab9:0x939401c31091ba57",
+   "placeId": "ChIJufpK7JoBbUcRV7qREMMBlJM"
+  },
+  {
+   "position": 4,
+   "title": "MOOCI",
+   "address": "Jordangasse 7/3, 1010 Wien, Österreich",
+   "latitude": 48.2112214,
+   "longitude": 16.3707115,
+   "rating": 5,
+   "ratingCount": 37,
+   "type": "Gesundheitsberater",
+   "types": [
+    "Gesundheitsberater"
+   ],
+   "website": "https://www.mooci.org/",
+   "phoneNumber": "+43 1 3940096",
+   "openingHours": {
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiwIyynKQsnSNzw3OM2dZQmY5N1KCBB_sjAoSfyXV3deWbGazhjR0iO5vp4Zv3vSML47XgqLVbuqbt52gsfbZinXFqJT3OrX1N3rHeIMLMEnSK0-dJvFZKFoRjAvznyyufB4-Pp",
+   "cid": "12303194793142794567",
+   "fid": "0x476d07c247ad800f:0xaabdba7aafb63947",
+   "placeId": "ChIJD4CtR8IHbUcRRzm2r3q6vao"
+  },
+  {
+   "position": 5,
+   "title": "BIA Messung Wien",
+   "address": "Aspernbrückengasse 4/11 Stock 2, 1020 Wien, Österreich",
+   "latitude": 48.212789699999995,
+   "longitude": 16.382892599999998,
+   "rating": 5,
+   "ratingCount": 5,
+   "type": "Ernährungsberater",
+   "types": [
+    "Ernährungsberater"
+   ],
+   "website": "https://bia-messung.wien/",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjNslqUROJd6BKbmV3Z0RHXQGzRNALbgmjTd4SXcIHu_c6xzjv4LQmZF70BIjYxs1FMDynLlaEW9rcx0jnUDnst0J5_z5471ZHnnsVrogcSC3bHNVV-2_osjNB_kczpcI-5oqSl",
+   "cid": "15961141076746287066",
+   "fid": "0x476d076f8c055555:0xdd815d3e595bb7da",
+   "placeId": "ChIJVVUFjG8HbUcR2rdbWT5dgd0"
+  }
+ ],
+ "credits": 3
+}

@@ -1,0 +1,172 @@
+{
+ "searchParameters": {
+  "q": "Knochendichtemessung DXA",
+  "gl": "at",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@47.8,13.045,12z",
+  "engine": "google"
+ },
+ "ll": "@47.7997459,13.0449969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Doringer Röntgeninstitut",
+   "address": "Innsbrucker Bundesstraße 83a, 5020 Salzburg, Österreich",
+   "latitude": 47.798882899999995,
+   "longitude": 13.0095184,
+   "rating": 4.5,
+   "ratingCount": 16,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgC4HYYi6Q0713tPE-jJZbmUU1fwj5STMTuc8kLmy33cSSzO5s0kw4_vP2lW2N6LUvgBI8tdLiqKKHcyCqGhgiPwzmh3BRWim_u0bXnQSWnPg5nHCkeewYsRwn1dJ4UKLGQ-HDyKT1qF-X9",
+   "cid": "677814604541536063",
+   "fid": "0x47769f001ddc5d87:0x96814caa745273f",
+   "placeId": "ChIJh13cHQCfdkcRPydFp8oUaAk"
+  },
+  {
+   "position": 2,
+   "title": "RADIOOZ Radiologische Gemeinschaftspraxis Graber | Deißler",
+   "address": "Riedelstraße 5, 83435 Bad Reichenhall, Deutschland",
+   "latitude": 47.728851,
+   "longitude": 12.8723932,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.radiooz.de/",
+   "phoneNumber": "+49 8654 2772",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj4QZG-NYpTh8STVDtaTAvMbooUTgltTbCjNP5driTGFmmylsqTyz5OZCufODPTL2faMLuyUmmF1b8FzmHPE_xwMKIG8eYJLY7vePT3fMyqLBYEJsIzWhiNr7pHh5U0XySuASGaDDsNbpU",
+   "cid": "4654552887604011935",
+   "fid": "0x47768dfd88dd293f:0x40984b30bde7e39f",
+   "placeId": "ChIJPyndiP2NdkcRn-PnvTBLmEA"
+  },
+  {
+   "position": 3,
+   "title": "RADIOOZ Radiologische Gemeinschaftspraxis Graber | Deißler",
+   "address": "Gesundsheitszentrum (ehem. Kreisklinik, Vinzentiusstraße 56, 83395 Freilassing, Deutschland",
+   "latitude": 47.8482901,
+   "longitude": 12.9804835,
+   "rating": 4.2,
+   "ratingCount": 54,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.radiooz.de/",
+   "phoneNumber": "+49 8654 773244",
+   "openingHours": {
+    "Donnerstag": "08:00–16:30",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:30",
+    "Dienstag": "08:00–16:30",
+    "Mittwoch": "08:00–16:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WitBhChbM6Cj74tsk3bNhuzDYOdaoZVXwkvb4fZG_1R33U-w7jfhTM_CSulqVu3eV9DOcn5dK6MmTOKBzzRpbZMZp0wryxNI414A7rqiY8jg6MQsdG8zakbRI6n_i8tUBGEQr5lpoSUR1lj",
+   "cid": "15294471849810585881",
+   "fid": "0x4776851198411e47:0xd440e11d232be919",
+   "placeId": "ChIJRx5BmBGFdkcRGekrIx3hQNQ"
+  },
+  {
+   "position": 4,
+   "title": "Praxis für Nuklearmedizin und Kernspintomographie - Dr.med. Ingrid Binder",
+   "address": "Münchener Str. 6, 83395 Freilassing, Deutschland",
+   "latitude": 47.8415617,
+   "longitude": 12.981630599999999,
+   "rating": 4.3,
+   "ratingCount": 33,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.mrt-freilassing.de/",
+   "phoneNumber": "+49 8654 774033",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–16:00",
+    "Dienstag": "07:00–16:00",
+    "Mittwoch": "07:00–16:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjbY1jZhajcaDxuCjPJQDjo9ud99i3CxmdEEyEODUYME3nfUwacnd7L8QE2Qet4plb1Bvq8P5-nnAm2FLJ53EAg90E34Gt17TeGp8sHl0nztE6xF9H1l_SwFX9cbC1wm5UbsA",
+   "cid": "2647158780911801214",
+   "fid": "0x410860c0cbbaa3d7:0x24bc98e2d04dd37e",
+   "placeId": "ChIJ16O6y8BgCEERftNN0OKYvCQ"
+  },
+  {
+   "position": 5,
+   "title": "Radiologisches Zentrum Alte Saline",
+   "address": "Alte Saline 1, 83435 Bad Reichenhall, Deutschland",
+   "latitude": 47.72146,
+   "longitude": 12.877091,
+   "rating": 4,
+   "ratingCount": 55,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.radiag.de/",
+   "phoneNumber": "+49 8651 965180",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–13:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjge-4qsrLdeJDUxnaA4l5f3vhZqWqLFuzd-GQRbJOwadZmG0xiIDJaGUZ9Ty73F-J4nSjfN2Lk_igqMeqD9E-JvxtPjfaLDvQgv15aBFbOzuhn2jPVLjc1vxbQfPrsA41a1WtMUQ",
+   "cid": "7679238573355180701",
+   "fid": "0x47768c6798ffba63:0x6a9222cbce50229d",
+   "placeId": "ChIJY7r_mGeMdkcRnSJQzssikmo"
+  },
+  {
+   "position": 6,
+   "title": "Dr.med. Ingrid Bin Fachärztin für Radiologie Nuklearmedizin",
+   "address": "Münchener Str. 6, 83395 Freilassing, Deutschland",
+   "latitude": 47.8415572,
+   "longitude": 12.981621599999999,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "phoneNumber": "+49 8654 774033",
+   "openingHours": {
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00"
+   },
+   "isUnclaimedListing": true,
+   "cid": "10588520410304358693",
+   "fid": "0x4776856b536fdf9d:0x92f1fb36792a2925",
+   "placeId": "ChIJnd9vU2uFdkcRJSkqeTb78ZI"
+  }
+ ],
+ "credits": 3
+}

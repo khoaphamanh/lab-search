@@ -1,0 +1,9 @@
+{
+ "site": "app.healthadvisor.ch",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://app.healthadvisor.ch/bookings/82749aac1519404e880ba74e6d3c7a30: blocked by robots.txt",
+  "https://app.healthadvisor.ch/: blocked by robots.txt"
+ ]
+}

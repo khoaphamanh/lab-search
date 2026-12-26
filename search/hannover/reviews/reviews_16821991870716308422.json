@@ -1,0 +1,23 @@
+{
+ "searchParameters": {
+  "cid": "16821991870716308422"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 9 Jahren",
+   "isoDate": "2017-07-20T16:13:36.944Z",
+   "likes": 0,
+   "user": {
+    "name": "Ban Kai",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJA8hpZxehtH53xP0vR675OBSgIuaztdOu2Y2FOwqe4Dzmr0w=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/100111133219757370174/reviews?hl=de",
+    "reviews": 106,
+    "photos": 54
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUN3dEliUi1nRRAB!2m1!1s0x0:0xe973b87acc8debc6!3m1!1s2@1:CIHM0ogKEICAgICwtIbR-gE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUN3dEliUi1nRRAB"
+  }
+ ],
+ "credits": 1
+}

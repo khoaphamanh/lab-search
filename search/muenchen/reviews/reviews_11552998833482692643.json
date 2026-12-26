@@ -1,0 +1,24 @@
+{
+ "searchParameters": {
+  "cid": "11552998833482692643"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 11 Jahren",
+   "isoDate": "2015-07-10T09:07:10.641Z",
+   "snippet": "Sehe interessante Methode! Ein Versuch ist es sicher wert.",
+   "likes": 0,
+   "user": {
+    "name": "Gerhard Betz",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjU__pL9vSwYMRF9wdAmE_Ky0zlqk9vS6I4b-UqDC_78QPQtYYxF=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/110710888443376404704/reviews?hl=de",
+    "reviews": 16,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURnbEtLUjRnRRAB!2m1!1s0x0:0xa0547f3a883cf823!3m1!1s2@1:CIHM0ogKEICAgIDglKKR4gE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURnbEtLUjRnRRAB"
+  }
+ ],
+ "credits": 1
+}

@@ -1,0 +1,566 @@
+{
+ "searchParameters": {
+  "q": "Sportmedizin",
+  "gl": "ch",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@46.989,7.5235,12z",
+  "engine": "google"
+ },
+ "ll": "@46.9887453,7.5234969,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Swiss Sportclinic",
+   "address": "Sempachstrasse 22, 3014 Bern, Schweiz",
+   "latitude": 46.963808,
+   "longitude": 7.464213999999999,
+   "rating": 4.4,
+   "ratingCount": 25,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Arzt",
+    "Orthopäde",
+    "Physiotherapeut"
+   ],
+   "website": "http://www.swiss-sportclinic.ch/",
+   "phoneNumber": "+41 31 332 66 77",
+   "openingHours": {
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–19:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjApAmLUxYX-BOBdwbFcxWzmcBHHc97oYjqcpg2suK_2CeKlFhS5GBeV69Cb0_ueD2oQbjYrIXLWGpJ_I3lSUfXOhrBm5fx3UiaOtGgeuc8IjH5YKViqR7-Ud9F7WnBLUXx7ILM",
+   "cid": "15015994222461894426",
+   "fid": "0x478e39fb80759bcd:0xd063872feb28bf1a",
+   "placeId": "ChIJzZt1gPs5jkcRGr8o6y-HY9A"
+  },
+  {
+   "position": 2,
+   "title": "Sportklinik Bern",
+   "address": "Bümplizstrasse 83, 3018 Bern, Schweiz",
+   "latitude": 46.944538099999995,
+   "longitude": 7.392347399999999,
+   "rating": 4.5,
+   "ratingCount": 8,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik",
+    "Orthopädische Klinik"
+   ],
+   "website": "http://www.sportklinikbern.ch/",
+   "phoneNumber": "+41 31 990 47 21",
+   "openingHours": {
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00"
+   },
+   "cid": "9799066292689005558",
+   "fid": "0x478e391eeaf56467:0x87fd46e0223b6bf6",
+   "placeId": "ChIJZ2T16h45jkcR9ms7IuBG_Yc"
+  },
+  {
+   "position": 3,
+   "title": "Sportmedizinisches Zentrum Bern",
+   "address": "Bümplizstrasse 101, 3018 Bern, Schweiz",
+   "latitude": 46.942941,
+   "longitude": 7.391086,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Alternativmediziner",
+    "Orthopäde"
+   ],
+   "website": "http://www.smzb.ch/",
+   "phoneNumber": "+41 31 990 03 03",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 14:00–17:30",
+    "Freitag": "08:00–12:00, 14:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 14:00–17:30",
+    "Dienstag": "08:00–12:00, 14:00–17:30",
+    "Mittwoch": "08:00–12:00, 14:00–17:30"
+   },
+   "bookingLinks": [
+    "https://www.local.ch/d/8PE1_FsXyzWvvVqy8PUf1Q#open-booking"
+   ],
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=3SaZYBjPQ0bUoQqBBPczRQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=14.902221&pitch=0&thumbfov=100",
+   "cid": "16945261773040986221",
+   "fid": "0x478e392120c634b5:0xeb29a9cd801d286d",
+   "placeId": "ChIJtTTGICE5jkcRbSgdgM2pKes"
+  },
+  {
+   "position": 4,
+   "title": "SportsClinicNumber1 AG",
+   "address": "Papiermühlestrasse 73, 3014 Bern, Schweiz",
+   "latitude": 46.962558,
+   "longitude": 7.463766,
+   "rating": 4.8,
+   "ratingCount": 27,
+   "type": "Allgemeinmediziner",
+   "types": [
+    "Allgemeinmediziner",
+    "Kardiologe",
+    "Handchirurg",
+    "Orthopäde",
+    "Physiotherapeut",
+    "Rheumatologe",
+    "Sportmediziner"
+   ],
+   "website": "http://www.sportsclinicnumber1.ch/",
+   "phoneNumber": "+41 31 356 11 11",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–17:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:00",
+    "Dienstag": "08:00–12:00, 13:00–17:00",
+    "Mittwoch": "08:00–12:00, 13:00–17:00"
+   },
+   "bookingLinks": [
+    "https://www.local.ch/de/d/UkbBvsIOr3pMBcuERUtaWg#open-booking"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgEUg3Apphx2uhUWnR0aFIU4YGFwWl9GbRaFrEPT1NHrITYrWlc67-pen-7wqx4w0wQL9ZWL3srBssFyo2O-w9LFbugNjd1NmRuOivb9n3wAANhxDPivEpcjU5onOULgz2-Pgh3tXZ2SBk",
+   "cid": "3904305913619307557",
+   "fid": "0x478e39fc9fea3413:0x362ee18ae3bc5c25",
+   "placeId": "ChIJEzTqn_w5jkcRJVy844rhLjY"
+  },
+  {
+   "position": 5,
+   "title": "Die kleine Sportpraxis AG",
+   "address": "Lüfternweg 2, 3052 Zollikofen, Schweiz",
+   "latitude": 46.992909,
+   "longitude": 7.454275,
+   "rating": 4.7,
+   "ratingCount": 11,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Arztpraxis",
+    "Sportmediziner"
+   ],
+   "website": "https://www.diekleinesportpraxis.ch/",
+   "phoneNumber": "+41 31 911 23 30",
+   "openingHours": {
+    "Donnerstag": "08:00–17:30",
+    "Freitag": "08:00–17:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:30",
+    "Dienstag": "08:00–17:30",
+    "Mittwoch": "08:00–17:30"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi6FwHvCPKAeSE0TVhzCX0YuIz3RS_0dFmDbFAJCq9ld-iMPPlyEjpMTmGWPD8puE3Z8EXr2hV7nlGssMr74HNnDuMiXF0jVcNsbIAPBAzE-v41S_2hS6HgZlCcspfnhGnbxQA",
+   "cid": "4266159637670709186",
+   "fid": "0x478e3a6a9e040001:0x3b3471965e78c7c2",
+   "placeId": "ChIJAQAEnmo6jkcRwsd4XpZxNDs"
+  },
+  {
+   "position": 6,
+   "title": "Sportmedizinisches Zentrum Ittigen bei Bern",
+   "address": "Talgut-Zentrum 27, 3063 Ittigen, Schweiz",
+   "latitude": 46.974346,
+   "longitude": 7.480303999999999,
+   "rating": 4.2,
+   "ratingCount": 5,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Ernährungsberater",
+    "Physiotherapeut"
+   ],
+   "website": "http://www.smzbi.ch/",
+   "phoneNumber": "+41 31 537 40 44",
+   "openingHours": {
+    "Donnerstag": "07:30–12:00, 13:30–17:30",
+    "Freitag": "07:30–12:00, 13:30–17:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–12:00, 13:30–17:30",
+    "Dienstag": "07:30–12:00, 13:30–17:30",
+    "Mittwoch": "07:30–12:00"
+   },
+   "bookingLinks": [
+    "https://www.local.ch/d/SWj5nknsAlexBHY2Vws8hw#open-booking"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgDYfXPZOL9daBKpQjHQWyg53EfNi-FKI6lqETEp9HBM16mSisOxvGcd1F3uHJi_Jw8uUMOSQJ28aGXCK9FVmfT831wPg8toa2exrclU1AEPS4RTO-OGBHhnmYx0xobhpz5hz2PlQ",
+   "cid": "10128131121083912246",
+   "fid": "0x478e30ac24aec78d:0x8c8e5997eec91036",
+   "placeId": "ChIJjceuJKwwjkcRNhDJ7pdZjow"
+  },
+  {
+   "position": 7,
+   "title": "Zentrum für Präventive Kardiologie & Sportmedizin",
+   "address": "Freiburgstrasse 40, 3010 Bern, Schweiz",
+   "latitude": 46.9464397,
+   "longitude": 7.4211104,
+   "type": "Universitätsklinikum",
+   "types": [
+    "Universitätsklinikum"
+   ],
+   "website": "https://rehasportmedizin.insel.ch/",
+   "phoneNumber": "+41 31 632 89 70",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:00–17:00",
+    "Freitag": "08:00–12:00, 13:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:00",
+    "Dienstag": "08:00–12:00, 13:00–17:00",
+    "Mittwoch": "08:00–12:00, 13:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgh6W2ue91cQxNLeo18Zbd11n56VyeZb7lF2smmmoYHwJY4di8W2Pmc0WRoNlszJpif0gPsQ-agDHGsZM_1VGSxP-KvQfdgfVxoz79lQmcFs9vNSGBEYTazjKEa8Eq_FxGhfnqaMQ",
+   "cid": "4430847121372322961",
+   "fid": "0x478e39a45d8eb6b9:0x3d7d87fb33759c91",
+   "placeId": "ChIJubaOXaQ5jkcRkZx1M_uHfT0"
+  },
+  {
+   "position": 8,
+   "title": "Medical Center Wankdorf",
+   "address": "Papiermühlestrasse 79, 3014 Bern, Schweiz",
+   "latitude": 46.963429999999995,
+   "longitude": 7.466263799999999,
+   "rating": 4.6,
+   "ratingCount": 18,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik",
+    "Hausarzt",
+    "Orthopäde",
+    "Zentrum für Schmerztherapie",
+    "Physiotherapiezentrum"
+   ],
+   "website": "https://www.medicalcenterwankdorf.ch/",
+   "phoneNumber": "+41 31 525 98 00",
+   "openingHours": {
+    "Donnerstag": "07:30–20:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–20:00",
+    "Dienstag": "07:30–20:00",
+    "Mittwoch": "07:30–20:00"
+   },
+   "bookingLinks": [
+    "https://www.onedoc.ch/de/medizinisches-zentrum/bern/ebbir/medical-center-wankdorf-arztliche-sprechstunden?rwg_token=ALcMQYanGxBCZTTxBzyUKV6-i9bCOzPc1ZJ93XNcxxtihFi5AiFrNBlj_XdMA_PP0s8yQlcEUgEw8WnLdTp77js2Wc0yLkssfA%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjaL6MH3mvgSNKIZ40OOshDVPIAq9ndB6jmD3yAI1NwZh3iYZ-ubpLyolCID-o5L5h5lmDbF6_X8EnteMrdLmwsrwldtVNXckowA0UOl_UXSJhpZ3l5cUgHTsKfs3qdMpyysDFm_MHKdHH3",
+   "cid": "3533412716398774314",
+   "fid": "0x478e39ba6d30bbd7:0x310934250dcc082a",
+   "placeId": "ChIJ17swbbo5jkcRKgjMDSU0CTE"
+  },
+  {
+   "position": 9,
+   "title": "Dr. med. Martin Schär",
+   "address": "Mettlengässli 2, 3074 Muri bei Bern, Schweiz",
+   "latitude": 46.931672,
+   "longitude": 7.48408,
+   "rating": 5,
+   "ratingCount": 5,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Arzt"
+   ],
+   "website": "https://yellow.local.ch/d/45aXoF10XJOt_OaI0Bo-pQ",
+   "phoneNumber": "+41 31 951 17 50",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiAvJq3wizMY3V87W9GObFcDgFyvlGm3yXYuIMYgwPFSsKsxGg_EGXHvHpPlDHWldp1J5Fc7vaTSzURDHnQSYov1jtKXiOTWDYuf1b32s2u_TlEkjgM3UtPBp1Y-eP0t70OMzc5",
+   "cid": "3060837078797048033",
+   "fid": "0x478e37754607abbf:0x2a7a471b2d0ad8e1",
+   "placeId": "ChIJv6sHRnU3jkcR4dgKLRtHeio"
+  },
+  {
+   "position": 10,
+   "title": "Medbase Bern Zentrum",
+   "address": "Schwanengasse 10, 3011 Bern, Schweiz",
+   "latitude": 46.9465672,
+   "longitude": 7.438790099999999,
+   "rating": 3.2,
+   "ratingCount": 115,
+   "type": "Ärztehaus",
+   "types": [
+    "Ärztehaus"
+   ],
+   "website": "http://www.medbase.ch/bern-zentrum",
+   "phoneNumber": "+41 31 326 55 55",
+   "openingHours": {
+    "Donnerstag": "07:30–15:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–18:00",
+    "Dienstag": "07:30–18:00",
+    "Mittwoch": "07:30–18:00"
+   },
+   "bookingLinks": [
+    "https://www.onedoc.ch/de/medizinisches-zentrum/bern/erwo/medbase-bern-zentrum?rwg_token=ALcMQYYtrjrBPQZ38otG8fG9y8UuS6FGRq1pKv6R-7XXoBgsSnqlBUiRDT2Wl1U6sd-zRD3eFcX2zdviqffFDArNTnfhH67kgg%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjrqPYhT2mKkX6ELaB8mPbURQWC3zOkxwcux2nIlYPLP3OCMy2BKkR7ybnb2TvA319TzbcoPdG9B8TIAXidgz5-PkkwS6z7Zqd53CAkh1fShZuEz0HEt7_81gUAESj7FPQi88KGIw",
+   "cid": "2269753363067943061",
+   "fid": "0x478e39b8e1f1e1d3:0x1f7fc8a87569b895",
+   "placeId": "ChIJ0-Hx4bg5jkcRlbhpdajIfx8"
+  },
+  {
+   "position": 11,
+   "title": "Dr. med. Joss Stefan",
+   "address": "Bundesgasse 16, 3011 Bern, Schweiz",
+   "latitude": 46.946756,
+   "longitude": 7.441666,
+   "rating": 5,
+   "ratingCount": 3,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Gesundheitsberater",
+    "Orthopäde"
+   ],
+   "phoneNumber": "+41 31 311 70 00",
+   "openingHours": {
+    "Donnerstag": "08:00–11:30",
+    "Freitag": "08:00–11:30, 14:00–16:30",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–11:30, 14:00–16:30",
+    "Dienstag": "08:00–11:30, 14:00–16:30",
+    "Mittwoch": "08:00–11:30, 14:00–16:30"
+   },
+   "bookingLinks": [
+    "https://www.local.ch/d/p45dRsWLtdoIdKIGYcHhVA#open-booking"
+   ],
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=9ARkfpmDSc5uhNkzr8KN1w&cb_client=search.gws-prod.grass&w=80&h=92&yaw=356.64606&pitch=0&thumbfov=100",
+   "cid": "9599243847037834606",
+   "fid": "0x478e39800c394465:0x85375d6b7f0b556e",
+   "placeId": "ChIJZUQ5DIA5jkcRblULf2tdN4U"
+  },
+  {
+   "position": 12,
+   "title": "Schweizerische Gesellschaft für Sportmedizin SGSM",
+   "address": "Rabbentalstrasse 83, 3013 Bern, Schweiz",
+   "latitude": 46.9520346,
+   "longitude": 7.4473004,
+   "type": "Vereinigung / Organisation",
+   "types": [
+    "Vereinigung / Organisation"
+   ],
+   "phoneNumber": "+41 31 333 02 54",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=-oe3W1tRF21uy2D4HZE3Dw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=217.2606&pitch=0&thumbfov=100",
+   "cid": "18417725032138171651",
+   "fid": "0x478e39c1c3364c57:0xff98e755df6a6503",
+   "placeId": "ChIJV0w2w8E5jkcRA2Vq31XnmP8"
+  },
+  {
+   "position": 13,
+   "title": "Ärztehaus Lee",
+   "address": "Solothurnstrasse 43, 3322 Bern, Schweiz",
+   "latitude": 47.025776099999995,
+   "longitude": 7.501243499999999,
+   "rating": 4,
+   "ratingCount": 3,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik"
+   ],
+   "website": "https://www.medicosearch.ch/arztehaus-lee-solothurnstrasse-43-3322-urtenen-schonbuhl/surgery/35703009",
+   "phoneNumber": "+41 31 850 19 91",
+   "openingHours": {
+    "Donnerstag": "08:00–11:45, 14:00–18:00",
+    "Freitag": "08:00–11:45, 14:00–17:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–11:45, 14:00–18:00",
+    "Dienstag": "08:00–11:45, 14:00–18:00",
+    "Mittwoch": "08:00–11:45, 14:00–18:00"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=nR5uRYZ5Fs7-kDLMqH3X-w&cb_client=search.gws-prod.grass&w=80&h=92&yaw=257.49597&pitch=0&thumbfov=100",
+   "cid": "4773124174346390129",
+   "fid": "0x478e306ce402da21:0x423d8b25c0bf0a71",
+   "placeId": "ChIJIdoC5GwwjkcRcQq_wCWLPUI"
+  },
+  {
+   "position": 14,
+   "title": "Medizinisches Zentrum Monbijou MZM Bern",
+   "address": "Monbijoustrasse 10, 3011 Bern, Schweiz",
+   "latitude": 46.945118799999996,
+   "longitude": 7.4365836,
+   "rating": 3.8,
+   "ratingCount": 6,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis"
+   ],
+   "website": "https://mzmbern.ch/",
+   "phoneNumber": "+41 31 381 65 11",
+   "openingHours": {
+    "Donnerstag": "08:00–12:00, 13:30–17:00",
+    "Freitag": "08:00–12:00, 13:30–16:00",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:30–17:00",
+    "Dienstag": "08:00–12:00, 13:30–17:00",
+    "Mittwoch": "08:00–12:00, 13:30–17:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=g9CtCiNMkKk4yOPGXDOw-A&cb_client=search.gws-prod.grass&w=80&h=92&yaw=238.6114&pitch=0&thumbfov=100",
+   "cid": "6215434381318595712",
+   "fid": "0x478e39c51b4dfdd5:0x5641a8a3973ea480",
+   "placeId": "ChIJ1f1NG8U5jkcRgKQ-l6OoQVY"
+  },
+  {
+   "position": 15,
+   "title": "Gesellschaft für Pädiatrische Sportmedizin",
+   "address": "Waldeggstrasse 30, 3097 Köniz, Schweiz",
+   "latitude": 46.933811899999995,
+   "longitude": 7.4195937999999995,
+   "website": "https://www.kindersportmedizin.org/userprofil/1832",
+   "phoneNumber": "+41 78 870 87 76",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=4De-vNzSuG8WdV7ijjwJ9g&cb_client=search.gws-prod.grass&w=80&h=92&yaw=343.43744&pitch=0&thumbfov=100",
+   "cid": "1315004712105005439",
+   "fid": "0x478e3854be400001:0x123fd5d186fbd17f",
+   "placeId": "ChIJAQBAvlQ4jkcRf9H7htHVPxI"
+  },
+  {
+   "position": 16,
+   "title": "Orthopädie und Sportverletzungen - Klinik Permanence",
+   "address": "Klinik Permanence, Bümplizstrasse 83, 3018 Bern, Schweiz",
+   "latitude": 46.944584899999995,
+   "longitude": 7.3922856999999995,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Arzt",
+    "Sportmedizinische Klinik"
+   ],
+   "website": "https://www.hirslanden.ch/de/klinik-permanence/centers/orthopaedie-und-sportverletzungen.html",
+   "phoneNumber": "+41 31 990 41 11",
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh74LlScmfTowk-iRwyLC2AecWgh61k9_m1LuNUy7RjNMS7G-_kx1d8-vU_tJb4M8yUSC2qS58r-oe2gOyk_rXIT0kXofOK0hd6CXXHKMFJmesjzOo6JRf-CH8janWjP_rXNPj3sw",
+   "cid": "16957744119421203574",
+   "fid": "0x478e3922f1feeca9:0xeb56026e3e11f476",
+   "placeId": "ChIJqez-8SI5jkcRdvQRPm4CVus"
+  },
+  {
+   "position": 17,
+   "title": "Haus des Sports",
+   "address": "Talgut-Zentrum 27, 3063 Ittigen, Schweiz",
+   "latitude": 46.9744409,
+   "longitude": 7.480268199999999,
+   "rating": 4.4,
+   "ratingCount": 190,
+   "type": "Stiftung",
+   "types": [
+    "Stiftung"
+   ],
+   "website": "http://www.hausdessports.ch/",
+   "phoneNumber": "+41 31 552 37 00",
+   "openingHours": {
+    "Donnerstag": "07:00–20:00",
+    "Freitag": "07:00–20:00",
+    "Samstag": "07:00–20:00",
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–20:00",
+    "Dienstag": "07:00–20:00",
+    "Mittwoch": "07:00–20:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgF_mlMQ2hwcE_DWzaCdijGkxpgDZ9RtwpFDTG0moDwgDwDWoB1Jio0efV-Q5fMBTs8kYw2w9DQclsZu7f2VdcKgi_tQbngJoOKII7OsmmI4lVRXHMK0v_wLRy4e1jNxMUK7RnK",
+   "cid": "5848219587160686085",
+   "fid": "0x478e30ac24aec78d:0x51290cbab531be05",
+   "placeId": "ChIJjceuJKwwjkcRBb4xtboMKVE"
+  },
+  {
+   "position": 18,
+   "title": "Kniechirurgie Bern, Dr. med. Thomas-Oliver Schneider",
+   "address": "Bümplizstrasse 83, 3018 Bern, Schweiz",
+   "latitude": 46.9445712,
+   "longitude": 7.392264399999999,
+   "rating": 4.9,
+   "ratingCount": 10,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.kniechirurgie-bern.ch/",
+   "phoneNumber": "+41 31 990 47 34",
+   "openingHours": {
+    "Donnerstag": "08:00–20:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "09:30–20:00",
+    "Montag": "08:00–20:00",
+    "Dienstag": "08:00–20:00",
+    "Mittwoch": "08:00–20:00"
+   },
+   "bookingLinks": [
+    "https://www.kniechirurgie-bern.ch/kontakt"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi7W4E0S5reVjdnPkNsiuzCTQ1ryZVgN8SkqMCXide04oR4YuBAh4WzqTvH7tLNEyrrXeBN_lUt0gfK0eQPFC_TWuzNgx8ScZcrZgWvjGpeSHN2HboV0aY7QcSepUJU6byN1a1zn54LFUw",
+   "cid": "3673217343826723065",
+   "fid": "0x478e3922effe1c35:0x32f9e3b6719880f9",
+   "placeId": "ChIJNRz-7yI5jkcR-YCYcbbj-TI"
+  },
+  {
+   "position": 19,
+   "title": "Dr. med. Diethelm Vogel",
+   "address": "Sportmedizinisches Zentrum Bern, Bümplizstrasse 101, 3018 Bern, Schweiz",
+   "latitude": 46.9429403,
+   "longitude": 7.391095399999999,
+   "rating": 4,
+   "ratingCount": 6,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.smzb.ch/de-ch/page/Ueber-uns/Dr-med-Diethelm-Vogel-60310",
+   "phoneNumber": "+41 31 525 98 00",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=3SaZYBjPQ0bUoQqBBPczRQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=16.27459&pitch=0&thumbfov=100",
+   "cid": "12583344130869775148",
+   "fid": "0x478e39224a7b3003:0xaea104d14efd4b2c",
+   "placeId": "ChIJAzB7SiI5jkcRLEv9TtEEoa4"
+  },
+  {
+   "position": 20,
+   "title": "BuchsiMed",
+   "address": "Oberdorfstrasse 25, 3053 Münchenbuchsee, Schweiz",
+   "latitude": 47.020447499999996,
+   "longitude": 7.44712,
+   "rating": 5,
+   "ratingCount": 2,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis",
+    "Allgemeinmediziner",
+    "Sportmediziner"
+   ],
+   "website": "https://www.buchsimed.ch/",
+   "phoneNumber": "+41 31 869 43 43",
+   "openingHours": {
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen",
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 13:00–17:00",
+    "Dienstag": "08:00–12:00, 13:00–17:00",
+    "Mittwoch": "08:00–12:00, 13:00–17:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjwTFAb8NwdL_P-9V2b7J5uH0nhVLCwskaK2vbkhcW-l57XcwQzO76diNPpQho2AuBy-LnKGnaivGdxNLiOIelL12vm9lKHFRcR7uVFKhbzxxknlTcVkU2hrGYa-E_oFcUfRKlA8VJGzMHl",
+   "cid": "8503202855669669686",
+   "fid": "0x478e3b5040737e03:0x760171f201471f36",
+   "placeId": "ChIJA35zQFA7jkcRNh9HAfJxAXY"
+  }
+ ],
+ "credits": 3
+}

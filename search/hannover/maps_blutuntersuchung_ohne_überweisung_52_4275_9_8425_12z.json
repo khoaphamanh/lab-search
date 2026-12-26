@@ -1,0 +1,15 @@
+{
+ "searchParameters": {
+  "q": "Blutuntersuchung ohne Überweisung",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@52.4275,9.8425,12z",
+  "engine": "google"
+ },
+ "ll": "@52.4275,9.8425,12z",
+ "places": [],
+ "credits": 3
+}
