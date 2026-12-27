@@ -15,7 +15,6 @@ python verify_regex.py test    compares with Opus. Each city is judged with poin
 import json
 import math
 import re
-import sys
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from datetime import date
@@ -28,7 +27,7 @@ from regex_filter import BLOOD, SCAN, pieces, words
 from third_party import answers
 from verify import REGEX, feature_list, has_text, mistakes, sources, write_tables
 
-from search import ROOT, host
+from search import ROOT, command_line, host, known_city
 
 RULES = DATA / "regex_rules.json"
 PROCESSES = 6
@@ -464,17 +463,25 @@ def show(results, cities):
 def main():
     catalog = json.loads((DATA / "catalog.json").read_text("utf-8"))
     cities = {city["id"]: city for city in catalog["cities"]}
+    parser = command_line(__doc__)
+    parser.add_argument("folder", help='where the texts of the websites are saved: pages. Or "learn" or "test"')
+    parser.add_argument(
+        "city", nargs="?", type=known_city, help="id of the city in data/catalog.json, for example wien"
+    )
+    arguments = parser.parse_args()
+    if not arguments.city and arguments.folder not in ("learn", "test"):
+        parser.error("the city is missing")
     with ProcessPoolExecutor(PROCESSES) as pool:
-        if sys.argv[1] in ("learn", "test"):
+        if arguments.folder in ("learn", "test"):
             looked, decisions, results = compare(cities, pool)
             show(results, cities)
-            if sys.argv[1] == "learn":
+            if arguments.folder == "learn":
                 rules = job_train(rows_of(looked, decisions))
                 about = {"learned_from": sorted({region for region, _ in results}), "compared": summary(results)}
                 RULES.write_text(json.dumps(about | rules, ensure_ascii=False, indent=1) + "\n", "utf-8")
                 print("saved in", RULES.relative_to(ROOT))
             return
-        crawled, city = Path(sys.argv[1]), cities[sys.argv[2]]
+        crawled, city = Path(arguments.folder), arguments.city
         # A decision of the AI is better: it stays
         by_ai = {site for region, site in opus_decisions() if region == city["id"]}
         todo = [job for job in jobs(crawled, city, None) if job[0]["site"] not in by_ai]

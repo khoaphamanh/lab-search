@@ -1,7 +1,7 @@
 """The part of the web app that adds a city: it asks for a Serper key and starts pipeline/run.py in the background.
 
 Only for the person at this computer: other devices in the Wi-Fi must not spend credits or change the key, so every
-request has to come from this computer. The key is written into .env and never sent back to the browser.
+request has to come from this computer. The key is written into .env.local and never sent back to the browser.
 """
 
 import json
@@ -20,6 +20,7 @@ sys.path.append(str(ROOT / "pipeline"))  # its scripts import each other by thei
 
 from run import STEPS, cities, has_claude, look_up  # noqa: E402
 
+import search  # noqa: E402
 from search import MAX_CREDITS, credits_left, saved_key  # noqa: E402
 
 LOCAL = ("127.0.0.1", "::1", "localhost")
@@ -61,19 +62,13 @@ def setup():
 @api.post("/api/setup/key")
 def save_key():
     key = str(request.get_json().get("key", "")).strip()
-    if not key.isalnum():
-        return error("keyWrong")
     try:
         left = credits_left(key)
     except OSError:
         return error("offline", 502)
     if left is None:
         return error("keyWrong")
-    file = ROOT / ".env"
-    lines = file.read_text("utf-8").splitlines() if file.exists() else []
-    lines = [line for line in lines if not line.startswith("SERPER_API_KEY=")]
-    file.touch(mode=0o600)
-    file.write_text("\n".join([*lines, f"SERPER_API_KEY={key}"]) + "\n", "utf-8")
+    search.save_key(key)
     return jsonify({"credits": left})
 
 
@@ -123,7 +118,13 @@ def start():
         job["log"].clear()
     command = [sys.executable, "-u", str(ROOT / "pipeline/run.py"), city["label"]["de"], f"--{wanted['method']}"]
     process = subprocess.Popen(
-        command, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8"
+        command,
+        cwd=ROOT,
+        stdin=subprocess.DEVNULL,  # nobody can answer a question here
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        text=True,
+        encoding="utf-8",
     )
     threading.Thread(target=follow, args=[process], daemon=True).start()
     return jsonify(status()), 202

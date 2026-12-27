@@ -1,7 +1,9 @@
 """Test the steps that work without a decision of the reviewer: python test_pipeline.py"""
 
+import argparse
 import io
 import json
+import os
 import tempfile
 from pathlib import Path
 from unittest.mock import patch
@@ -283,6 +285,42 @@ def test_ai_is_better():
     assert (by_regex["reviewer"], by_ai["reviewer"]) == (verify.REGEX, verify.MODEL_NAME)
     with patch.object(verify_regex, "read_table", return_value=[by_regex, by_ai | {"site": "praxis.de"}]):
         assert list(verify_regex.opus_decisions()) == [("berlin", "praxis.de")]
+
+
+def test_key():
+    with (
+        tempfile.TemporaryDirectory() as name,
+        patch.object(search, "ROOT", Path(name)),
+        patch.object(search, "KEY_FILE", Path(name) / ".env.local"),
+        patch.dict(os.environ),
+        patch("sys.stdin.isatty", return_value=True),
+        patch("getpass.getpass", return_value=" abc1 "),
+        patch.object(search, "credits_left", return_value=None) as credits_left,
+    ):
+        os.environ.pop(search.KEY_NAME, None)
+        template = Path(name) / ".env"
+        template.write_text(f"{search.KEY_NAME}=\n", "utf-8")
+        assert search.saved_key() is None  # the empty template is no key
+        try:
+            search.api_key()
+        except SystemExit:
+            assert not search.KEY_FILE.exists()  # a wrong key is not saved
+        else:
+            raise AssertionError
+        credits_left.return_value = 2500
+        assert search.api_key() == search.saved_key() == "abc1"
+        assert template.read_text("utf-8") == f"{search.KEY_NAME}=\n"  # it is in git, so it never gets a key
+        assert search.KEY_FILE.stat().st_mode & 0o077 == 0
+
+
+def test_known_city():
+    assert search.known_city("wien")["id"] == search.known_city("Vienna")["id"] == "wien"
+    try:
+        search.known_city("atlantis")
+    except argparse.ArgumentTypeError as error:
+        assert "run.py atlantis" in str(error)
+    else:
+        raise AssertionError
 
 
 def test_new_city():

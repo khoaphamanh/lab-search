@@ -1,15 +1,17 @@
 """Find candidates for a city with Serper (Google Maps and Google Search): python search.py berlin
 
-Needs SERPER_API_KEY in the environment or in .env. Only the person who collects the data needs a key, not the
-users of the app. The queries are in data/queries.json. Every answer is saved in search/<city>/, so a second run costs
-nothing.
+Needs a key from Serper and asks for it if there is none. It is saved in .env.local, which git ignores. Only the person
+who collects the data needs a key, not the users of the app. The queries are in data/queries.json. Every answer is saved
+in search/<city>/, so a second run costs nothing.
 A hit is only a candidate. Whether it offers the service is decided by the reviewer, who reads its website.
 A website found for another city can have a branch here: its pages in pages/ are searched for an address in this city.
 So run it again after the crawler has read the other cities.
 Writes data/candidates.csv, one line per website and region.
 """
 
+import argparse
 import csv
+import getpass
 import json
 import os
 import re
@@ -20,6 +22,9 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+KEY_NAME = "SERPER_API_KEY"
+KEY_FILE = ROOT / ".env.local"  # git ignores it. .env is in git and stays empty, but a key in it works too
+SIGN_UP = "https://serper.dev/signup"
 MAX_CREDITS = 160  # per city, stop before a typo gets expensive
 # What is sent to Serper. {city} and {referral} are filled in for each city, a referral has another name in Austria.
 # "maps" finds places, for DEXA also everybody who may have the device. "search" finds pages that name the service.
@@ -36,19 +41,44 @@ def is_third_party(site):
 
 
 def saved_key():
-    """The key from the environment or from .env, or None."""
-    env = ROOT / ".env"
-    lines = env.read_text("utf-8").splitlines() if env.exists() else []
-    saved = [line.partition("=")[2].strip() for line in lines if line.startswith("SERPER_API_KEY=")]
-    return os.environ.get("SERPER_API_KEY") or (saved[0] if saved else None)
+    """The key from the environment, from .env.local or from .env, or None."""
+    keys = [os.environ.get(KEY_NAME, "")]
+    for file in (KEY_FILE, ROOT / ".env"):
+        lines = file.read_text("utf-8").splitlines() if file.exists() else []
+        keys += [line.partition("=")[2].strip(" \"'") for line in lines if line.startswith(f"{KEY_NAME}=")]
+    return next((key for key in keys if key), None)
+
+
+def save_key(key):
+    lines = KEY_FILE.read_text("utf-8").splitlines() if KEY_FILE.exists() else []
+    lines = [line for line in lines if not line.startswith(f"{KEY_NAME}=")]
+    KEY_FILE.touch(mode=0o600)
+    KEY_FILE.write_text("\n".join([*lines, f"{KEY_NAME}={key}"]) + "\n", "utf-8")
 
 
 def api_key():
-    return saved_key() or sys.exit("SERPER_API_KEY is missing: put it into .env, a free key is on https://serper.dev")
+    """The saved key. If there is none, the person at the terminal is asked for it."""
+    if key := saved_key():
+        return key
+    print(f"This step needs a Serper key, and none is saved. No key yet? Create a free account: {SIGN_UP}", flush=True)
+    if not sys.stdin.isatty():
+        sys.exit(f"Write the key into the file {KEY_FILE.name}: {KEY_NAME}=...")
+    key = getpass.getpass("Serper key (it stays invisible while you paste it): ").strip()
+    try:
+        known = credits_left(key) is not None
+    except OSError:
+        sys.exit("Serper does not answer, so the key was not saved. Please try again later")
+    if not known:
+        sys.exit("Serper does not know this key, so it was not saved")
+    save_key(key)
+    print(f"Key saved in {KEY_FILE.name}")
+    return key
 
 
 def credits_left(key):
     """How many credits this key still has, or None if Serper does not know it. This question is free."""
+    if not (key.isascii() and key.isalnum()):
+        return None
     headers = {"X-API-KEY": key, "User-Agent": "lab-search/0.1"}
     try:
         with urllib.request.urlopen(
@@ -59,6 +89,19 @@ def credits_left(key):
         if error.code in (401, 403):
             return None
         raise
+
+
+def known_city(name):
+    """For the command line: the entry of a city in catalog.json."""
+    for city in json.loads((ROOT / "data/catalog.json").read_text("utf-8"))["cities"]:
+        if name.lower() in (city["id"], *city["aliases"]):
+            return city
+    raise argparse.ArgumentTypeError(f"{name} is not in data/catalog.json, add it with: uv run pipeline/run.py {name}")
+
+
+def command_line(about):
+    """The start of every command line here. "about" is the text at the top of the script, --help shows it."""
+    return argparse.ArgumentParser(description=about, formatter_class=argparse.RawDescriptionHelpFormatter)
 
 
 def ask(kind, body, folder):
@@ -123,8 +166,9 @@ def branches(city, known):
 
 
 def main():
-    cities = json.loads((ROOT / "data/catalog.json").read_text("utf-8"))["cities"]
-    city = next(c for c in cities if c["id"] == sys.argv[1])
+    parser = command_line(__doc__)
+    parser.add_argument("city", type=known_city, help="a city in data/catalog.json, for example wien")
+    city = parser.parse_args().city
     folder = ROOT / "search" / city["id"]
     folder.mkdir(parents=True, exist_ok=True)
     sites, no_website = {}, {}

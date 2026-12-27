@@ -12,7 +12,6 @@ import re
 import shutil
 import ssl
 import subprocess
-import sys
 import tempfile
 import time
 import urllib.error
@@ -29,7 +28,7 @@ from threading import Semaphore
 import certifi
 import truststore
 
-from search import host, is_third_party
+from search import command_line, host, is_third_party, known_city
 
 # Certificates are always checked. The system store adds a certificate that a website forgot to send, as browsers do.
 # The list of Mozilla (certifi) is newer than the store of an old system.
@@ -378,11 +377,16 @@ def crawl(site, start_urls, city, other_cities):
 
 
 def main():
-    region, again = sys.argv[2], sys.argv[3:]
-    out = Path(sys.argv[1]) / region
+    parser = command_line(__doc__)
+    parser.add_argument("folder", type=Path, help="where the texts of the websites are saved: pages")
+    parser.add_argument("city", type=known_city, help="a city in data/catalog.json, for example wien")
+    parser.add_argument("site", nargs="*", help="download only these websites, also if they are already saved")
+    arguments = parser.parse_args()
+    city, again = arguments.city, arguments.site
+    region = city["id"]
+    out = arguments.folder / region
     out.mkdir(parents=True, exist_ok=True)
     cities = json.loads((DATA / "catalog.json").read_text("utf-8"))["cities"]
-    city = next(city for city in cities if city["id"] == region)
     other_cities = [name for other in cities if other["id"] != region for name in other["aliases"]]
     with (DATA / "candidates.csv").open(encoding="utf-8") as file:
         sites = {row["site"]: row["urls"].split(" | ") for row in csv.DictReader(file) if row["region"] == region}

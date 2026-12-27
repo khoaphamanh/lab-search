@@ -22,7 +22,6 @@ import csv
 import hashlib
 import json
 import subprocess
-import sys
 import tempfile
 import time
 import unicodedata
@@ -36,7 +35,7 @@ from urllib.parse import urlparse
 from build_data import COUNTRIES, DATA, LANGUAGES, clean, has_quote, page_of, read_table
 from regex_filter import excerpt
 
-from search import ROOT
+from search import ROOT, command_line, known_city
 
 MODEL, MODEL_NAME = "claude-opus-5-6", "Claude Opus 5.6"
 REGEX = "regular expressions"  # the reviewer in review.csv if verify_regex.py decided
@@ -379,13 +378,22 @@ def write_tables(crawled, cities):
 def main():
     catalog = json.loads((DATA / "catalog.json").read_text("utf-8"))
     cities = {city["id"]: city for city in catalog["cities"]}
-    if sys.argv[1] == "tables":
+    parser = command_line(__doc__)
+    parser.add_argument("folder", help='where the texts of the websites are saved: pages. Or "tables", without a city')
+    parser.add_argument(
+        "city", nargs="?", type=known_city, help="id of the city in data/catalog.json, for example wien"
+    )
+    parser.add_argument("site", nargs="*", help='read only these websites again, or "all"')
+    parser.add_argument("--full", action="store_true", help="leave out the filter and the skim, read all texts")
+    arguments = parser.parse_intermixed_args()
+    if arguments.folder == "tables":
         write_tables(ROOT / "pages", cities)
         return
-    full = "--full" in sys.argv
-    region, *wanted = (argument for argument in sys.argv[2:] if argument != "--full")
-    crawled = Path(sys.argv[1])
-    folder, city, features = crawled / region, cities[region], feature_list(catalog)
+    if not arguments.city:
+        parser.error("the city is missing")
+    crawled, city = Path(arguments.folder), arguments.city
+    region, wanted, full = city["id"], arguments.site, arguments.full
+    folder, features = crawled / region, feature_list(catalog)
     out = ROOT / "answers" / region
     out.mkdir(parents=True, exist_ok=True)
     # What verify_regex.py decided counts as open: the AI is better

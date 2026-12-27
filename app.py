@@ -77,4 +77,7 @@ if __name__ == "__main__":
         opener = threading.Timer(1, webbrowser.open, [f"http://{host}:{port}"])  # one second later: the server is up
         opener.daemon = True  # if the port is taken, the app stops and no page opens
         opener.start()
-    app.run(host=host, port=port)
+    if CAN_ADD_CITIES and not add_city.saved_key():
+        print("No Serper key is saved. The app works without it, only adding a city needs one.")
+        print(f"Click the + next to the city to enter it. No key yet? Create a free account: {add_city.search.SIGN_UP}")
+    app.run(host=host, port=port, load_dotenv=False)  # .env is only for the pipeline, see search.py

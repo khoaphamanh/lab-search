@@ -8,7 +8,6 @@ The reviewer uses a profile if it names the exact service, and a review if the c
 
 import csv
 import json
-import sys
 import time
 import urllib.parse
 import urllib.robotparser
@@ -16,7 +15,7 @@ from pathlib import Path
 
 from crawl import AGENT, Page, fetch, open_url
 
-from search import ROOT, ask, host, is_third_party, search_box
+from search import ROOT, ask, command_line, host, is_third_party, known_city, search_box
 
 PORTALS = ("doctolib.de", "jameda.de", "onedoc.ch", "docfinder.at")
 WAIT_SECONDS = 1.2  # all profiles are on the same few websites
@@ -112,8 +111,12 @@ def reviews(folder, city, open_sites):
 
 
 def main():
-    out, region = Path(sys.argv[1]) / sys.argv[2] / "_third_party.json", sys.argv[2]
-    city = next(c for c in json.loads((ROOT / "data/catalog.json").read_text("utf-8"))["cities"] if c["id"] == region)
+    parser = command_line(__doc__)
+    parser.add_argument("folder", type=Path, help="where the texts of the websites are saved: pages")
+    parser.add_argument("city", type=known_city, help="a city in data/catalog.json, for example wien")
+    arguments = parser.parse_args()
+    city, region = arguments.city, arguments.city["id"]
+    out = arguments.folder / region / "_third_party.json"
     with (ROOT / "data/providers_base.csv").open(encoding="utf-8") as file:
         open_sites = {row["site"] for row in csv.DictReader(file) if row["status"] == "unconfirmed"}
     folder = ROOT / "search" / region

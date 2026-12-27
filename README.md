@@ -67,6 +67,7 @@ lab-search/
 ├── pages/<city>/           the saved texts, one file per website, plus profiles and reviews
 ├── answers/<city>/         the answers of the AI from verify.py, one file per website
 ├── docs/screenshots/       pictures for this README
+├── .env                    empty template for the Serper key, the real key is saved in .env.local
 ├── pyproject.toml, uv.lock, .python-version     environment for uv
 └── Dockerfile, .dockerignore                    environment for Docker
 ```
@@ -232,34 +233,85 @@ On the phone, the map is at the top and the filters and the list are below it. T
 
 The app already has its data. Run the pipeline only to add a city or to collect the data again.
 
+### Before the first run
+
+1. **Serper key (required).** A free account on [serper.dev](https://serper.dev/signup) has enough credits for several cities. You do not have to prepare a file: if no key is saved, the pipeline asks for it in the terminal, and the app asks for it in the window for adding a city. Both save it in `.env.local`, which git ignores. The file `.env` is only an empty template, do not write your key into it, because it is in git.
+2. **Claude Code (optional).** If it is installed and logged in, Claude Opus checks the websites. Otherwise regular expressions do it, see [Without Claude Code](#without-claude-code).
+
 ### One command for everything
 
 ```bash
 uv run pipeline/run.py wien
 ```
 
-It runs these five steps one after another. Each of them also works on its own:
+| Option | Meaning |
+|---|---|
+| `--opus` | Claude Opus checks the websites. This is the default if Claude Code is ready. |
+| `--regex` | Regular expressions check the websites, also if Claude Code is ready. |
+
+If a run stops, start the same command again. It skips everything that is already saved. For fresh data, delete the folders of the city in `search/` and `pages/` first.
+
+### The single steps
+
+`run.py` runs these five steps one after another. You can also start each one alone, for a city that is already in `data/catalog.json`. `pages` is the folder with the saved texts. Parts in `[ ]` are optional, and `--help` after a command explains it in the terminal.
+
+**1. Find websites.** Sends the queries to Serper and saves the answers in `search/<city>/`. This costs about 150 credits per city, a second run is free.
 
 ```bash
-uv run pipeline/search.py wien             # about 150 Serper credits per city, a second run is free
-uv run pipeline/crawl.py pages wien        # save the pages of each website
-uv run pipeline/third_party.py pages wien  # booking profiles (free) and Google reviews (1 credit per place)
-uv run pipeline/verify.py pages wien       # let the AI read and decide, only websites without a decision
-uv run pipeline/build_data.py pages        # check everything and write data/providers.json, all cities
+uv run pipeline/search.py wien
 ```
 
-- **Serper key (required):** a free account on [serper.dev](https://serper.dev/signup) has enough credits for several cities. Write the key into the file `.env` in the folder `lab-search`, as `SERPER_API_KEY=...`. Git ignores this file.
-- **Claude Code (optional):** if it is installed and logged in, Claude Opus decides. Otherwise regular expressions decide, see [Without Claude Code](#without-claude-code). `--opus` or `--regex` at the end of the command chooses one of them.
-- **If a run stops:** start the same command again. It skips everything that is already saved. For fresh data, delete the folders of the city in `search/` and `pages/` first.
-- **Branches of chains:** a chain can have a branch in a city that was added earlier. Run the older city again to find it.
-- **Read one website again:** `uv run pipeline/verify.py pages wien dzmed22.at`. The new answer replaces the old one.
+**2. Save their pages.** Downloads the relevant pages of each website that is not saved yet.
+
+```bash
+uv run pipeline/crawl.py pages wien [website ...]
+```
+
+- `website ...`: download only these websites, also if they are already saved, for example `dzmed22.at`.
+
+**3. Save booking profiles and reviews.** Profiles are free, Google reviews cost 1 credit per place.
+
+```bash
+uv run pipeline/third_party.py pages wien
+```
+
+**4. Decide which providers fit.** Claude Opus reads every website that has no decision yet.
+
+```bash
+uv run pipeline/verify.py pages wien [website ... | all] [--full]
+```
+
+- `website ...`: read only these websites again. The new answer replaces the old one.
+- `all`: read all websites of the city again.
+- `--full`: skip the filter and the skim, so Opus reads all texts. Use it for a website that was sorted out by mistake.
+
+Without Claude Code, use `uv run pipeline/verify_regex.py pages wien`. It has no options.
+
+**5. Write the data of the app.** Checks every quote again and writes `data/providers.json` for all cities.
+
+```bash
+uv run pipeline/build_data.py pages
+```
 
 ### Add another city
 
-Any city in Germany, Austria or Switzerland works. There are two ways:
+Any city in Germany, Austria or Switzerland works. There are two ways.
 
-- **In the terminal:** use the name of the new city, for example `uv run pipeline/run.py hamburg`. The script finds its position on OpenStreetMap and adds it to `data/catalog.json`.
-- **In the app:** click the **+** next to the city. The window asks for the Serper key if there is none yet, then for the city, and then whether Claude Opus or regular expressions check the websites. Without Claude Code, only regular expressions can be chosen. This works only on the computer that runs the app, and not with Docker.
+**In the terminal:** start `run.py` with the name of the new city, in German or English:
+
+```bash
+uv run pipeline/run.py köln            # Claude Opus if it is ready, otherwise regular expressions
+uv run pipeline/run.py köln --regex    # always regular expressions
+```
+
+1. The script asks for the Serper key if none is saved.
+2. It finds the position of the city on OpenStreetMap and adds the city to `data/catalog.json`.
+3. It runs the five steps. This takes some minutes, with Opus also more than an hour.
+4. Reload the app in the browser. The new city is in the list.
+
+A chain that is already in the data can also have a branch in the new city, `search.py` looks for that by itself. The other way round, run an older city again to find branches of chains that came with the new city.
+
+**In the app:** click the **+** next to the city. The window asks for the Serper key if none is saved, then for the city, and then whether Claude Opus or regular expressions check the websites. Without Claude Code, only regular expressions can be chosen. This works only on the computer that runs the app, and not with Docker.
 
 <p align="center">
   <img src="docs/screenshots/add-city.jpg" width="640" alt="The window for adding a city: Serper key, name of the city, and the choice between Claude Opus and regular expressions">

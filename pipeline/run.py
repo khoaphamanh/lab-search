@@ -1,11 +1,11 @@
-"""Run the whole pipeline for one city, also for a new one: python run.py hamburg [--opus | --regex]
+"""Run the whole pipeline for one city, also for a new one: python run.py koeln [--opus | --regex]
 
 The same as search.py, crawl.py, third_party.py, verify.py (or verify_regex.py) and build_data.py one after another.
 A city that is not in data/catalog.json yet is looked up on OpenStreetMap and added. If a run was stopped, start it
 again: everything that is already saved is skipped.
 
-Needs a key from Serper. Claude Code decides about the websites if it is installed and logged in, otherwise the regular
-expressions of verify_regex.py do. "--opus" and "--regex" choose one of them.
+Needs a key from Serper and asks for it if there is none. Claude Code decides about the websites if it is installed and
+logged in, otherwise the regular expressions of verify_regex.py do. "--opus" and "--regex" choose one of them.
 """
 
 import json
@@ -19,7 +19,7 @@ import urllib.request
 from build_data import DATA, LANGUAGES
 from verify import slug
 
-from search import MAX_CREDITS, ROOT, api_key, credits_left
+from search import KEY_FILE, KEY_NAME, MAX_CREDITS, ROOT, api_key, command_line, credits_left
 
 CATALOG = DATA / "catalog.json"
 COUNTRIES = ("de", "at", "ch")
@@ -103,20 +103,22 @@ def commands(region, use_opus):
 
 
 def main():
-    words = [word for word in sys.argv[1:] if not word.startswith("--")]
-    options = {word for word in sys.argv[1:] if word.startswith("--")}
-    if not words or options - {"--opus", "--regex"} or len(options) > 1:
-        sys.exit("Usage: run.py city [--opus | --regex]")
-    claude = has_claude()
-    if "--opus" in options and not claude:
+    parser = command_line(__doc__)
+    parser.add_argument("city", nargs="+", help="name of a city in Germany, Austria or Switzerland")
+    choice = parser.add_mutually_exclusive_group()
+    choice.add_argument("--opus", action="store_true", help="Claude Opus decides, needs Claude Code")
+    choice.add_argument("--regex", action="store_true", help="regular expressions decide, free but less accurate")
+    arguments = parser.parse_args()
+    name, claude = " ".join(arguments.city), has_claude()
+    if arguments.opus and not claude:
         sys.exit("Claude Code is not installed or not logged in: start it with --regex, or run 'claude' and log in")
-    use_opus = claude and "--regex" not in options
-    if not claude and not options:
+    use_opus = claude and not arguments.regex
+    if not claude and not arguments.regex:
         print("Claude Code was not found, so the regular expressions decide. They make more mistakes, see README.md")
-    city = look_up(" ".join(words)) or sys.exit(f"No city found in {', '.join(COUNTRIES).upper()}: {' '.join(words)}")
+    city = look_up(name) or sys.exit(f"No city found in {', '.join(COUNTRIES).upper()}: {name}")
     left = credits_left(api_key())
     if left is None:
-        sys.exit("Serper does not accept the key SERPER_API_KEY in .env")
+        sys.exit(f"Serper does not know the saved key. Write another one into {KEY_FILE.name}: {KEY_NAME}=...")
     if left < MAX_CREDITS and not (ROOT / "search" / city["id"]).exists():
         sys.exit(f"A new city needs about {MAX_CREDITS} Serper credits, only {left} are left")
     if city["id"] not in {known["id"] for known in cities()}:

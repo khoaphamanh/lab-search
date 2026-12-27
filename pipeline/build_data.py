@@ -9,14 +9,13 @@ Usage: python build_data.py pages
 import csv
 import json
 import re
-import sys
 import time
 import unicodedata
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
-from search import host, is_third_party
+from search import command_line, host, is_third_party
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 LANGUAGES = ("de", "en", "vi")
@@ -210,7 +209,9 @@ def read_table(name):
 
 
 def main():
-    crawled = Path(sys.argv[1])
+    parser = command_line(__doc__)
+    parser.add_argument("folder", type=Path, help="where the texts of the websites are saved: pages")
+    crawled = parser.parse_args().folder
     cache_file = DATA / "geocache.json"
     cache = json.loads(cache_file.read_text("utf-8")) if cache_file.exists() else {}
     catalog = json.loads((DATA / "catalog.json").read_text("utf-8"))
