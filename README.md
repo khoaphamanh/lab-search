@@ -52,7 +52,7 @@ lab-search/
 │   ├── catalog.json        cities, categories and services, the filters are built from it
 │   ├── queries.json        the search queries that are sent to Serper
 │   ├── skim.md, prompt.md  the two prompts for the AI that checks the websites
-│   └── *.csv, ...          the tables behind it, see "Data verification"
+│   └── *.csv, ...          the tables behind it, see "Check the data"
 ├── pipeline/               collects the data, not needed to run the app
 │   ├── run.py              runs steps 1 to 5 for one city, also for a new one
 │   ├── search.py           1. finds websites with Serper
@@ -103,8 +103,8 @@ The goal is to find practices and labs in Germany, Austria and Switzerland (DACH
 
 The hardest part is the data: there is no central list of such providers. So the work has two main steps:
 
-1. **Collect the data:** find the websites of possible providers and save their texts. See [Search engine](#search-engine).
-2. **Check the data:** read these texts and decide whether a provider really offers the service. See [Data verification](#data-verification).
+1. **[Collect the data](#collect-the-data):** find the websites of possible providers and save their texts.
+2. **[Check the data](#check-the-data):** read these texts and decide whether a provider really offers the service.
 
 This is the way from the name of a city to the map. The tools are in blue:
 
@@ -112,7 +112,7 @@ This is the way from the name of a city to the map. The tools are in blue:
   <img src="docs/pipeline.svg" alt="Pipeline: Serper finds websites for a city. The texts of websites and booking portals and the Google reviews from Serper are saved. Regular expressions filter them and Claude Opus 5.6 decides: yes, unconfirmed or no. Yes and unconfirmed get coordinates from OpenStreetMap and go into the map app, built with Flask, Leaflet and OpenStreetMap.">
 </p>
 
-### Search engine
+### Collect the data
 
 I use [Serper](https://serper.dev/signup) to find possible providers. It is an API that returns the results of Google Search, Google Maps and Google reviews as data.
 
@@ -136,7 +136,7 @@ Rules for these sources:
 - **A review only counts if it describes exactly this service.** "I paid for my blood test myself, without a referral" counts, "friendly staff" does not.
 - **Magazines, directories and shops are no proof**, because they do not do the test themselves.
 
-### Data verification
+### Check the data
 
 The data is quite small and consists of normal text, and every website words its offer differently. Fixed rules or keywords would misunderstand many sentences, so an AI (Claude Opus 5.6) reads the saved texts. It does two things.
 
@@ -275,8 +275,8 @@ The command above runs these five steps. You can also start one of them alone:
 uv run pipeline/search.py wien             # 1. find websites, about 150 Serper credits, a second run is free
 uv run pipeline/crawl.py pages wien        # 2. save their pages
 uv run pipeline/third_party.py pages wien  # 3. save booking profiles (free) and Google reviews (1 credit per place)
-uv run pipeline/verify.py pages wien       # 4. let Claude Opus decide, without Claude Code
-: verify_regex.py
+uv run pipeline/verify.py pages wien       # 4. decide which providers fit, with Claude Opus
+uv run pipeline/verify_regex.py pages wien #    or this instead, if you do not have Claude Code
 uv run pipeline/build_data.py pages        # 5. check all quotes and write data/providers.json
 ```
 
