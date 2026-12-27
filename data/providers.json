@@ -6301,9 +6301,13 @@
     {
      "category": "blood",
      "type": "blood_test_self_pay",
-     "status": "confirmed",
-     "status_reason": null,
-     "self_pay": "yes",
+     "status": "unconfirmed",
+     "status_reason": {
+      "de": "Es ist offen, ob man die Blutwerte selbst auswählen und privat bezahlen kann.",
+      "en": "It is open whether people can choose the blood values themselves and pay for them privately.",
+      "vi": "Chưa rõ có thể tự chọn các chỉ số máu và tự trả tiền hay không."
+     },
+     "self_pay": "unclear",
      "referral_needed": "no",
      "referral_quote": "Mehrwertsteuer ab 01.01.2027 für Blutentnahmen ohne Überweisungsschein",
      "medical_reason_needed": null,
@@ -6328,7 +6332,6 @@
       "quote": "Mehrwertsteuer ab 01.01.2027 für Blutentnahmen ohne Überweisungsschein",
       "url": "https://www.imd-potsdam.de/labor",
       "words": [
-       "Mehrwertsteuer",
        "Blutentnahmen ohne Überweisungsschein"
       ],
       "source": "website"
@@ -6336,12 +6339,12 @@
     }
    ],
    "hint": {
-    "de": "Blutentnahme nur mit Termin. Vorher nach den möglichen Tests und dem Preis fragen, ab 01.01.2027 kommt ohne Überweisung die Mehrwertsteuer dazu.",
-    "en": "Blood is taken by appointment only. Ask first which tests are possible and what they cost; from 1 January 2027, VAT is added for tests without a referral.",
-    "vi": "Chỉ lấy máu khi có hẹn trước. Nên hỏi trước về các xét nghiệm có thể làm và giá; từ 01.01.2027, xét nghiệm không có giấy chuyển sẽ tính thêm thuế VAT."
+    "de": "Blutentnahme nur mit Termin. Vorher nach den möglichen Tests und dem Preis fragen, ab 01.01.2027 mit Mehrwertsteuer.",
+    "en": "Blood is only taken by appointment. Ask first about the available tests and the price, which includes VAT from 1 January 2027.",
+    "vi": "Chỉ lấy máu khi có hẹn trước. Nên hỏi trước về các xét nghiệm và giá, từ ngày 01.01.2027 có thêm thuế VAT."
    },
    "source_url": "https://www.imd-potsdam.de/labor",
-   "checked_on": "2026-12-26"
+   "checked_on": "2026-12-27"
   },
   {
    "id": "inkardio-praxis-fuer-kardiologie-innere-medizin",

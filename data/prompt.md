@@ -13,14 +13,20 @@ You get the saved texts of the provider's website, and sometimes profiles on boo
 - **unconfirmed**: the texts show that the service probably exists, nothing speaks against it, but one point is open that a phone call could answer.
 - **no**: the texts rule it out, or nothing in them points to this service. A practice that only takes blood or only has a DEXA device is a "no", not "unconfirmed".
 
+Decide in this order, for each service on its own:
+
+1. If a point of the "no" list applies, or no sentence offers this service: **no**.
+2. Go through the points of the "yes" list one by one. A point is fulfilled only if a sentence says it about this very service. It stays open if you have to conclude it from a hint, from a sentence about something else or from a general sentence about the provider.
+3. All points fulfilled: **yes**. At least one point open: **unconfirmed**, also if it is very likely true.
+
 It must be a real place in {city} or its surroundings where the scan or the blood draw is done. Articles, directories, manufacturers, web shops and providers in other regions are a "no".
 
 ## dexa
 
 yes, if all of this is true:
 - The text names DEXA or DXA, and body fat, muscle or body composition as something that this scan measures.
-- People can pay for it themselves: it names self-payers, a private service or a price. That the scan is meant for athletes is not enough.
-- The address of the scan is known. A medical practice does its scans at its own address. A training studio often sends its customers somewhere else, so there the texts must say where the scan is done.
+- People can pay for it themselves: it names self-payers, a private service or a price for this scan, or says that the health insurance does not pay for it. Consultation hours for self-payers in general, or that the scan is meant for athletes, are not enough.
+- The address of the scan is known. A medical practice, a radiology centre or a hospital does its scans at its own address. All others, such as training studios, often send their customers somewhere else: there a sentence must say where the scan is done, and the address on the contact page is not enough.
 
 unconfirmed, for example:
 - It offers a measurement of body fat, but does not say how it is measured.
@@ -38,8 +44,8 @@ no, for example:
 ## blood
 
 yes, if all of this is true:
-- People can order the test themselves, without a referral or a decision of a doctor.
-- They can pay for it themselves.
+- People can order the test themselves, without a referral or a decision of a doctor: a sentence says so, or they can choose and book the test directly.
+- They can pay for it themselves: it names self-payers, a private service or a price for the test.
 - It is sold on its own, as single values or as a blood test package.
 - The address of the blood draw is known.
 
