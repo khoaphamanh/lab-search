@@ -6,7 +6,7 @@ const COUNTRY = { DE: { de: "Deutschland", en: "Germany", vi: "Đức" }, AT: { 
 const SIGN_UP = "https://serper.dev/signup";
 const EVERY = 2000;  // milliseconds between two questions about the progress
 
-let setup, city, method, message, timer, finished;
+let setup, city, method, message, timer, finished, askDelete;
 const text = (key) => t("newCity")[key];
 const dialog = () => $("newCity");
 
@@ -35,6 +35,21 @@ function field(id, label, action, submit, props = {}) {
   return form;
 }
 
+async function deleteKey() {
+  const answer = await fetch("/api/setup/key", { method: "DELETE" }).then(answerOf).catch(() => ({ error: "offline" }));
+  message = { key: answer.error };
+  askDelete = false;
+  if (!answer.error) Object.assign(setup, { saved: false, key: false, credits: null });
+  draw();
+}
+/** Delete the saved key, after one more question. */
+function deletePart() {
+  const ask = (yes) => () => { askDelete = yes; message = {}; draw(); $(yes ? "keepKey" : "deleteKey").focus(); };
+  if (!askDelete) return Object.assign(button(text("keyDelete"), ask(true), "small"), { id: "deleteKey" });
+  return el("div", { className: "row ask", role: "group", ariaLabel: text("keyAsk") }, el("span", { textContent: text("keyAsk") }),
+    Object.assign(button(text("cancel"), ask(false), "small"), { id: "keepKey" }), button(text("delete"), deleteKey, "small danger"));
+}
+
 function keyPart() {
   const enough = setup.key && setup.credits >= setup.needed;
   return [
@@ -42,15 +57,16 @@ function keyPart() {
     setup.key
       ? el("p", { className: enough ? "good" : "bad", textContent: enough ? text("keyOk")(setup.credits) : text("few")(setup.needed) })
       : el("p", { className: "fine", textContent: text("keyWhy") }),
+    setup.saved && deletePart(),
     ...(enough ? [] : [
       field("serperKey", text("keyInput"), text("save"), async (key) => {
         const answer = await send("/api/setup/key", { key }).catch(() => ({ error: "offline" }));
         message = { key: answer.error };
-        if (!answer.error) Object.assign(setup, { key: true, credits: answer.credits });
+        if (!answer.error) Object.assign(setup, { saved: true, key: true, credits: answer.credits });
       }, { type: "password" }),
-      message.key && problem(message.key),
       el("p", { className: "fine" }, link(SIGN_UP, text("keyGet")), el("br"), text("keyPlace")),
     ]),
+    message.key && problem(message.key),
   ];
 }
 
@@ -151,6 +167,7 @@ async function open() {
   if (setup.job.state === "done" && shown?.job.state !== "running") setup.job.state = "none";  // already seen
   message = {};
   city = null;
+  askDelete = false;
   method = setup.claude ? "opus" : "regex";
   draw();
   if (setup.job.state === "running") watch();

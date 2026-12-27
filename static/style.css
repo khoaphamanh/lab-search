@@ -202,6 +202,11 @@ dialog button:disabled { opacity: .5; cursor: default; }
 dialog .row + .fine { margin-top: 6px; }
 dialog .good { margin-top: 6px; color: var(--ok); font-weight: 600; }
 dialog .bad { margin-top: 6px; color: var(--blood-text); }
+dialog .small { min-height: 32px; margin-top: 8px; padding: 4px 12px; font-size: 14px; }
+dialog .danger { border-color: var(--blood); background: var(--blood); color: #fff; font-weight: 600; }
+dialog .ask { flex-wrap: wrap; align-items: center; }
+dialog .ask span { flex: 1 1 180px; }
+dialog .ask .small { margin-top: 0; }
 .choice { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; align-items: baseline; margin-top: 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; cursor: pointer; }
 .choice:has(:checked) { border-color: var(--dexa); background: var(--dexa-soft); }
 .choice:has(:disabled) { opacity: .6; cursor: default; }

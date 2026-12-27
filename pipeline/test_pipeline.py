@@ -310,6 +310,13 @@ def test_key():
         search.save_key("abc2")
         assert search.KEY_FILE.read_text("utf-8") == f"{search.KEY_NAME}=abc2\n"  # replaced, not added
         assert search.KEY_FILE.stat().st_mode & 0o077 == 0
+        search.KEY_FILE.write_text(f"OTHER=1\n{search.KEY_NAME}=abc2\n", "utf-8")
+        search.delete_key()
+        assert search.saved_key() is None and search.KEY_FILE.read_text("utf-8") == "OTHER=1\n"  # the rest stays
+        search.KEY_FILE.write_text(f"{search.KEY_NAME}=abc2\n", "utf-8")
+        search.delete_key()
+        search.delete_key()  # nothing to delete is no error
+        assert not search.KEY_FILE.exists()
 
 
 def test_known_city():

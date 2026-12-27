@@ -47,12 +47,25 @@ def saved_key():
     return os.environ.get(KEY_NAME) or next((key for key in saved if key), None)
 
 
-def save_key(key):
+def other_lines():
+    """What .env has besides the key."""
     lines = KEY_FILE.read_text("utf-8").splitlines() if KEY_FILE.exists() else []
-    lines = [line for line in lines if not line.startswith(f"{KEY_NAME}=")]
+    return [line for line in lines if not line.startswith(f"{KEY_NAME}=")]
+
+
+def save_key(key):
+    lines = other_lines()
     KEY_FILE.touch()
     KEY_FILE.chmod(0o600)  # only for this user
     KEY_FILE.write_text("\n".join([*lines, f"{KEY_NAME}={key}"]) + "\n", "utf-8")
+
+
+def delete_key():
+    """Remove the key from .env, and the file too if nothing else is in it."""
+    if lines := other_lines():
+        KEY_FILE.write_text("\n".join(lines) + "\n", "utf-8")
+    else:
+        KEY_FILE.unlink(missing_ok=True)
 
 
 def api_key():

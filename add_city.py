@@ -54,7 +54,8 @@ def setup():
     rules = json.loads((ROOT / "data/regex_rules.json").read_text("utf-8"))
     return jsonify(
         {
-            **{"key": credits_now is not None, "credits": credits_now, "needed": MAX_CREDITS},
+            # "saved" is also true for a key that Serper does not know any more
+            **{"saved": bool(key), "key": credits_now is not None, "credits": credits_now, "needed": MAX_CREDITS},
             **{"claude": has_claude(), "compared": rules["compared"], "job": status()},
         }
     )
@@ -71,6 +72,17 @@ def save_key():
         return error("keyWrong")
     search.save_key(key)
     return jsonify({"credits": left})
+
+
+@api.delete("/api/setup/key")
+def delete_key():
+    with lock:
+        if job["state"] == "running":  # its next steps still need the key
+            return error("busy", 409)
+        search.delete_key()
+    if saved_key():  # from the environment variable, this program cannot remove it there
+        return error("keyOutside", 409)
+    return jsonify({})
 
 
 @api.get("/api/setup/city")
