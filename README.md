@@ -106,6 +106,40 @@ The hardest part is the data: there is no central list of such providers. So the
 1. **Collect the data:** find the websites of possible providers and save their texts. See [Search engine](#search-engine).
 2. **Check the data:** read these texts and decide whether a provider really offers the service. See [Data verification](#data-verification).
 
+This is the way from the name of a city to the map. The tools of each step are in *italics*:
+
+```mermaid
+flowchart TD
+    city(["Name of a city"]) --> collect --> check --> app(["<b>App with the map</b><br/><i>Flask, Leaflet, OpenStreetMap</i>"])
+
+    subgraph collect ["Collect the data"]
+        direction LR
+        search["<b>1. Find websites</b><br/>Google Search and<br/>Google Maps<br/><i>Serper</i>"]
+        crawl["<b>2. Save their pages</b><br/>up to 20 relevant pages<br/>per website<br/><i>Python, Chrome</i>"]
+        third["<b>3. Save other sources</b><br/>booking profiles and<br/>Google reviews<br/><i>Python, Serper</i>"]
+        search --> crawl --> third
+    end
+
+    subgraph check ["Check the data"]
+        direction LR
+        verify["<b>4. Read and decide</b><br/>Is the service<br/>really offered?<br/><i>Regular expressions,<br/>Claude Opus 5.6</i>"]
+        yes["<b>Yes</b><br/>shown"]
+        open["<b>Unconfirmed</b><br/>hidden at first"]
+        no["<b>No</b><br/>not in the app"]
+        build["<b>5. Write the app data</b><br/>check all quotes again,<br/>add coordinates<br/><i>Python, OpenStreetMap</i>"]
+        verify --> yes --> build
+        verify --> open --> build
+        verify --> no
+    end
+
+    classDef green fill:#d3f0dc,stroke:#2e8b57,color:#12361f
+    classDef yellow fill:#fdeec4,stroke:#c08a00,color:#453200
+    classDef red fill:#f8d7d7,stroke:#b94a48,color:#4a1514
+    class yes green
+    class open yellow
+    class no red
+```
+
 ### Search engine
 
 I use [Serper](https://serper.dev/signup) to find possible providers. It is an API that returns the results of Google Search, Google Maps and Google reviews as data.
@@ -269,7 +303,8 @@ The command above runs these five steps. You can also start one of them alone:
 uv run pipeline/search.py wien             # 1. find websites, about 150 Serper credits, a second run is free
 uv run pipeline/crawl.py pages wien        # 2. save their pages
 uv run pipeline/third_party.py pages wien  # 3. save booking profiles (free) and Google reviews (1 credit per place)
-uv run pipeline/verify.py pages wien       # 4. let Claude Opus decide, without Claude Code: verify_regex.py
+uv run pipeline/verify.py pages wien       # 4. let Claude Opus decide, without Claude Code
+: verify_regex.py
 uv run pipeline/build_data.py pages        # 5. check all quotes and write data/providers.json
 ```
 
