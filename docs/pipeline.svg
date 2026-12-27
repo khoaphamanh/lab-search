@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 390" role="img" aria-labelledby="title">
+  <title id="title">Pipeline of Lab Search, from the name of a city to the map app</title>
+  <style>
+    text { font: 600 18px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1e293b; text-anchor: middle }
+    .page { fill: #ffffff; stroke: #e2e8f0 }
+    .collect { fill: #e8f1fd }
+    .check { fill: #f1ecfc }
+    .group { font-size: 23px; font-weight: 700; fill: #334155 }
+    .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5 }
+    .title { font-size: 20px; font-weight: 700 }
+    .block { fill: #f8fafc; stroke: #dbe2ea; stroke-width: 1.5 }
+    .label { font-size: 19px; font-weight: 500; fill: #334155 }
+    .tool { fill: #4338ca }
+    .tool-name { font-weight: 700; fill: #ffffff }
+    .end { fill: #1e293b }
+    .end-text { font-size: 20px; font-weight: 700; fill: #ffffff }
+    .yes { fill: #d1f2de; stroke: #2e8b57; stroke-width: 1.5 }
+    .yes-text { fill: #14532d }
+    .open { fill: #fdeec4; stroke: #c08a00; stroke-width: 1.5 }
+    .open-text { fill: #5c4300 }
+    .no { fill: #fadcdc; stroke: #b94a48; stroke-width: 1.5 }
+    .no-text { fill: #7f1d1d }
+    .arrow { fill: none; stroke: #64748b; stroke-width: 2.2 }
+    .head { fill: #64748b }
+  </style>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path class="head" d="M0 0L10 5L0 10z"/>
+    </marker>
+  </defs>
+  <rect class="page" x="1" y="1" width="1458" height="388" rx="24"/>
+
+  <!-- Collect the data -->
+  <rect class="collect" x="124" y="24" width="446" height="342" rx="20"/>
+  <text class="group" x="347" y="62">Collect the data</text>
+  <rect class="card" x="142" y="161" width="172" height="108" rx="14"/>
+  <text class="title" x="228" y="195">Find websites</text>
+  <rect class="tool" x="172" y="215" width="112" height="36" rx="18"/>
+  <text class="tool-name" x="228" y="239.5">Serper</text>
+  <rect class="card" x="352" y="84" width="200" height="262" rx="14"/>
+  <text class="title" x="452" y="118">Save the texts</text>
+  <rect class="block" x="366" y="138" width="172" height="46" rx="10"/>
+  <text class="label" x="452" y="167">Websites</text>
+  <rect class="block" x="366" y="194" width="172" height="46" rx="10"/>
+  <text class="label" x="452" y="223">Booking portals</text>
+  <rect class="block" x="366" y="250" width="172" height="82" rx="10"/>
+  <text class="label" x="452" y="277">Google reviews</text>
+  <rect class="tool" x="396" y="288" width="112" height="36" rx="18"/>
+  <text class="tool-name" x="452" y="312.5">Serper</text>
+
+  <!-- Check the data -->
+  <rect class="check" x="602" y="24" width="632" height="342" rx="20"/>
+  <text class="group" x="918" y="62">Check the data</text>
+  <rect class="card" x="620" y="84" width="206" height="262" rx="14"/>
+  <text class="title" x="723" y="118">Read and decide</text>
+  <rect class="block" x="634" y="138" width="178" height="84" rx="10"/>
+  <text class="label" x="723" y="164">Filter</text>
+  <rect class="tool" x="667" y="176" width="112" height="36" rx="18"/>
+  <text class="tool-name" x="723" y="200.5">Regex</text>
+  <rect class="block" x="634" y="248" width="178" height="84" rx="10"/>
+  <text class="label" x="723" y="274">Decide</text>
+  <rect class="tool" x="640" y="286" width="166" height="36" rx="18"/>
+  <text class="tool-name" x="723" y="310.5">Claude Opus 5.6</text>
+  <path class="arrow" d="M723 222V244" marker-end="url(#head)"/>
+  <rect class="yes" x="882" y="116" width="134" height="44" rx="22"/>
+  <text class="yes-text" x="949" y="144.5">Yes</text>
+  <rect class="open" x="882" y="194" width="134" height="44" rx="22"/>
+  <text class="open-text" x="949" y="222.5">Unconfirmed</text>
+  <rect class="no" x="882" y="272" width="134" height="44" rx="22"/>
+  <text class="no-text" x="949" y="300.5">No</text>
+  <rect class="card" x="1046" y="161" width="174" height="108" rx="14"/>
+  <text class="title" x="1133" y="195">Add coordinates</text>
+  <rect class="tool" x="1057" y="215" width="152" height="36" rx="18"/>
+  <text class="tool-name" x="1133" y="239.5">OpenStreetMap</text>
+
+  <!-- Input and output -->
+  <rect class="end" x="16" y="189" width="76" height="52" rx="26"/>
+  <text class="end-text" x="54" y="221.5">City</text>
+  <rect class="end" x="1266" y="84" width="178" height="262" rx="14"/>
+  <text class="end-text" x="1355" y="118">Map app</text>
+  <rect class="tool" x="1280" y="156" width="150" height="36" rx="18"/>
+  <text class="tool-name" x="1355" y="180.5">Flask</text>
+  <rect class="tool" x="1280" y="206" width="150" height="36" rx="18"/>
+  <text class="tool-name" x="1355" y="230.5">Leaflet</text>
+  <rect class="tool" x="1280" y="256" width="150" height="36" rx="18"/>
+  <text class="tool-name" x="1355" y="280.5">OpenStreetMap</text>
+
+  <!-- Arrows -->
+  <path class="arrow" d="M92 215H138" marker-end="url(#head)"/>
+  <path class="arrow" d="M314 215H348" marker-end="url(#head)"/>
+  <path class="arrow" d="M552 215H616" marker-end="url(#head)"/>
+  <path class="arrow" d="M826 215C858 215 846 138 878 138" marker-end="url(#head)"/>
+  <path class="arrow" d="M826 215H878" marker-end="url(#head)"/>
+  <path class="arrow" d="M826 215C858 215 846 294 878 294" marker-end="url(#head)"/>
+  <path class="arrow" d="M1016 138C1038 138 1020 200 1042 200" marker-end="url(#head)"/>
+  <path class="arrow" d="M1016 216H1042" marker-end="url(#head)"/>
+  <path class="arrow" d="M1220 215H1262" marker-end="url(#head)"/>
+</svg>

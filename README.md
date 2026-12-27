@@ -66,7 +66,7 @@ lab-search/
 ├── search/<city>/          the unchanged answers from Serper, one file per request
 ├── pages/<city>/           the saved texts, one file per website, plus profiles and reviews
 ├── answers/<city>/         the answers of the AI from verify.py, one file per website
-├── docs/screenshots/       pictures for this README
+├── docs/                   pictures for this README
 ├── pyproject.toml, uv.lock, .python-version     environment for uv
 └── Dockerfile, .dockerignore                    environment for Docker
 ```
@@ -106,39 +106,11 @@ The hardest part is the data: there is no central list of such providers. So the
 1. **Collect the data:** find the websites of possible providers and save their texts. See [Search engine](#search-engine).
 2. **Check the data:** read these texts and decide whether a provider really offers the service. See [Data verification](#data-verification).
 
-This is the way from the name of a city to the map. The tools of each step are in *italics*:
+This is the way from the name of a city to the map. The tools are in blue:
 
-```mermaid
-flowchart TD
-    city(["Name of a city"]) --> collect --> check --> app(["<b>App with the map</b><br/><i>Flask, Leaflet, OpenStreetMap</i>"])
-
-    subgraph collect ["Collect the data"]
-        direction LR
-        search["<b>1. Find websites</b><br/>Google Search and<br/>Google Maps<br/><i>Serper</i>"]
-        crawl["<b>2. Save their pages</b><br/>up to 20 relevant pages<br/>per website<br/><i>Python, Chrome</i>"]
-        third["<b>3. Save other sources</b><br/>booking profiles and<br/>Google reviews<br/><i>Python, Serper</i>"]
-        search --> crawl --> third
-    end
-
-    subgraph check ["Check the data"]
-        direction LR
-        verify["<b>4. Read and decide</b><br/>Is the service<br/>really offered?<br/><i>Regular expressions,<br/>Claude Opus 5.6</i>"]
-        yes["<b>Yes</b><br/>shown"]
-        open["<b>Unconfirmed</b><br/>hidden at first"]
-        no["<b>No</b><br/>not in the app"]
-        build["<b>5. Write the app data</b><br/>check all quotes again,<br/>add coordinates<br/><i>Python, OpenStreetMap</i>"]
-        verify --> yes --> build
-        verify --> open --> build
-        verify --> no
-    end
-
-    classDef green fill:#d3f0dc,stroke:#2e8b57,color:#12361f
-    classDef yellow fill:#fdeec4,stroke:#c08a00,color:#453200
-    classDef red fill:#f8d7d7,stroke:#b94a48,color:#4a1514
-    class yes green
-    class open yellow
-    class no red
-```
+<p align="center">
+  <img src="docs/pipeline.svg" alt="Pipeline: Serper finds websites for a city. The texts of websites and booking portals and the Google reviews from Serper are saved. Regular expressions filter them and Claude Opus 5.6 decides: yes, unconfirmed or no. Yes and unconfirmed get coordinates from OpenStreetMap and go into the map app, built with Flask, Leaflet and OpenStreetMap.">
+</p>
 
 ### Search engine
 
