@@ -3,11 +3,13 @@
 import json
 import tempfile
 from pathlib import Path
+from unittest.mock import patch
 
 import unreadable
 import verify
 from build_data import clean, has_quote, page_of, proof
 from crawl import SERVICE_LINK, Page, group, has_word, is_useless, names_city, own_links, page_key, rank
+from skim import MAX_EXCERPT, excerpt
 
 import search
 from search import is_third_party
@@ -120,6 +122,57 @@ def test_copied_by_hand():
         saved = json.loads((pages / "wien/_third_party.json").read_text("utf-8"))["pages"]
         assert [(page["url"], page["text"], page["date"]) for page in saved] == [(post, "DEXA", "2026-05-31")]
         assert not (pages / "bern/_third_party.json").exists()
+
+
+def test_excerpt():
+    def short(*texts):
+        return excerpt([{"url": f"https://praxis.de/{n}", "title": "", "text": text} for n, text in enumerate(texts)])
+
+    assert short("Hautarzt\nLaser\nPrivatpreise 90 €") == ("", True)  # neither service is named
+    for text in ("K\u00f6rper\u00adfett messen", "DXA-Scan", "Blutabnahme", "Blood tests", "Prise de sang"):
+        assert short(text)[0], text
+    first = "Team\nAnfahrt\nBluttest\nab 49 €\nParken\nKontakt"
+    text, complete = short(first, "Hautarzt", "Blutabnahme\nOhne Überweisung\nBluttest")
+    assert complete
+    # The sentences next to a keyword, no page without one, and nothing twice: the better sentence stays
+    third = "=== https://praxis.de/2\nBlutabnahme\nOhne Überweisung\nBluttest"
+    assert text == f"=== https://praxis.de/0\n… Anfahrt\n… ab 49 €\n\n{third}", text
+    many = "\n".join(f"Laborwert {n} {'x' * 100}\nText {n}" for n in range(500))
+    text, complete = short(many, "Bluttest für Selbstzahler")
+    assert not complete and "Selbstzahler" in text and len(text) < 1.5 * MAX_EXCERPT  # the best sentence is not cut off
+
+
+def test_steps():
+    """Only a "maybe" is read completely."""
+    city, candidate = {"id": "wien", "label": {"en": "Vienna"}}, {"site": "labor.at", "names": "", "addresses": ""}
+    steps = []
+    for blood in ("no", "maybe"):
+        skimmed = {"dexa": {"status": "no", "reason": "No scan"}, "blood": {"status": blood, "reason": "Test"}}
+        whole = {"read": "pages", "cost_usd": 0.5}
+        with (
+            patch.object(verify, "ask", return_value=(skimmed, 0.03)),
+            patch.object(verify, "verify", return_value=whole),
+        ):
+            saved = verify.decide(candidate, city, {}, Path(), "Bluttest", True)
+        steps.append((saved["read"], saved["cost_usd"]))
+        if blood == "no":
+            line = verify.review_line(saved)
+            assert (line["dexa"], line["blood"], line["read"]) == ("no", "no", "excerpt")
+    assert steps == [("excerpt", 0.03), ("pages", 0.53)], steps
+
+
+def test_limit():
+    """The 5-hour limit is a pause, everything else is an error."""
+    limit, other = RuntimeError("You've hit your 5-hour limit · resets 10:40am"), RuntimeError("Not logged in")
+    with patch.object(verify, "ask_once", side_effect=[limit, ("answer", 0.1), other]), patch("time.sleep") as sleep:
+        assert verify.ask("", "", {}) == ("answer", 0.1)
+        assert sleep.call_count == 1
+        try:
+            verify.ask("", "", {})
+        except RuntimeError as error:
+            assert error is other
+        else:
+            raise AssertionError("no error")
 
 
 def answer_of_the_ai():

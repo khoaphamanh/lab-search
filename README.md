@@ -128,7 +128,7 @@ Rules for these sources:
 
 ### Data verification
 
-The data is quite small and consists of normal text, and every website words its offer differently. Fixed rules or keywords would misunderstand many sentences, so an AI (Claude Opus 5.6, called "the reviewer" below) reads the saved texts. It does two things.
+The data is quite small and consists of normal text, and every website words its offer differently. Fixed rules or keywords would misunderstand many sentences, so an AI (Claude Opus 5.6, called "the reviewer" below) reads the saved texts. Keywords only sort out websites that name neither service, see [How it runs](#how-it-runs). The AI does two things.
 
 #### 1. Decide: yes, no or unconfirmed
 
@@ -154,12 +154,32 @@ For each provider, the AI also looks for:
 
 #### How it runs
 
-`verify.py` does this for each website, without a person in between:
+The price of the AI depends on the number of letters it reads, and most websites are a "no". So `verify.py` works in three steps, and each website goes only as far as it needs to. One command does all three, without a person in between:
 
-1. It sends the instructions in [`data/prompt.md`](data/prompt.md) and the saved texts to Claude Opus 5.6. The AI has no tools and no internet, so it can only use these texts.
-2. The AI answers in a fixed form: the decision, the reason, addresses, price, single services, and a quote with its link for each claim.
-3. The script checks the form and searches every quote word for word on the saved page. If something is wrong, the AI gets the list of mistakes and one more try. An answer that is still wrong is not used.
-4. The answer is saved in `answers/<city>/<website>.json`. The script writes the tables below from these files, so nobody edits them by hand.
+| Step | Who | What is read | Result |
+|---|---|---|---|
+| 1. Keywords | script (`skim.py`) | all saved texts | No word such as "DEXA", "Körperfett" or "Bluttest" on any page: **no**. All others go to step 2. |
+| 2. Skim | AI | only the sentences with a keyword and the sentences next to them, up to 12,000 letters | **No** if both services are clearly ruled out, for example "Blutabnahme nur mit Überweisung" (blood is only taken with a referral). If in doubt, the website goes to step 3. |
+| 3. Read | AI | all saved texts | **Yes, unconfirmed or no**, with all details |
+
+- **Only step 3 can say "yes" or "unconfirmed".** Keywords cannot tell whether a sentence is an offer, so they decide nothing else.
+- **The instructions** for the AI are in [`data/skim.md`](data/skim.md) (step 2) and [`data/prompt.md`](data/prompt.md) (step 3). The AI has no tools and no internet, so it can only use these texts.
+
+In step 3, the script also checks the AI:
+
+1. The AI answers in a fixed form: the decision, the reason, addresses, price, single services, and a quote with its link for each claim.
+2. The script checks the form and searches every quote word for word on the saved page. If something is wrong, the AI gets the list of mistakes and one more try. An answer that is still wrong is not used.
+
+Every decision is saved in `answers/<city>/<website>.json`, also a "no" from step 1 or 2. The script writes the tables below from these files, so nobody edits them by hand. If a run for a whole city stops, the same command goes on with the websites that are left. If the 5-hour limit of a Claude subscription is reached, the script waits and goes on by itself.
+
+**How well does it work?**
+
+- **Step 1** was tested with all 1,252 entries that have enough text. It sorts out 452 of them, and none of the 104 that were "yes" or "unconfirmed".
+- **Step 2** was tested with 80 entries that pass step 1. All 40 with a "yes" or "unconfirmed" stayed, and 32 of 40 with a "no" were sorted out.
+- **Price:** to read all 1,252 entries completely would cost about $450 at API prices, with the three steps about $120. Both numbers are estimates.
+- **Limit:** a provider can still be lost if its website describes the offer with other words or only in a picture. `verify.py` with `--full` leaves out steps 1 and 2 for a website: `uv run pipeline/verify.py pages wien --full dzmed22.at`.
+
+The decisions in the app are older than steps 1 and 2: those websites were read completely.
 
 The script calls [Claude Code](https://claude.com/claude-code), so it needs a login there, but no API key.
 
@@ -167,7 +187,7 @@ The script calls [Claude Code](https://claude.com/claude-code), so it needs a lo
 
 | File in `data/` | Content |
 |---|---|
-| `review.csv` | the decision for every website that was found, also "no", with the reason |
+| `review.csv` | the decision for every website that was found, also "no", with the reason. For new decisions, the column `read` shows the step: `keywords`, `excerpt` or `pages` |
 | `providers_base.csv` | the providers in the app: address, status, referral, price and the quote that proves it |
 | `features.csv` | the single services, each with its quote |
 | `providers.json` | the finished data for the app. `build_data.py` writes it from these tables and checks every quote once more |

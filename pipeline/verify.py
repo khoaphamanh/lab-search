@@ -1,13 +1,20 @@
-"""Let the AI read the saved texts and decide: python verify.py pages berlin [site ... | all]
+"""Let the AI read the saved texts and decide: python verify.py pages berlin [--full] [site ... | all]
 
 Without a site: every website of the city that has no decision in data/review.csv yet. With sites or "all": these are
 read again, and the new decision replaces the old one.
 
+Three steps, so that the AI does not have to read everything. Each website goes only as far as it needs to:
+1. Keywords (skim.py): a website that never names a body scan or a blood test is a "no", without the AI.
+2. Skim: the AI reads only the sentences around the keywords and answers "maybe" or "no".
+3. Read: only for a "maybe", the AI reads all texts and decides "yes", "unconfirmed" or "no".
+"--full" leaves out steps 1 and 2, for a website that they sorted out by mistake.
+
 Each answer is saved in answers/<city>/<site>.json. The tables of the providers, their services and the translations
 are written from these files, so nobody has to edit them. "python verify.py tables" writes them without the AI.
 
-The instructions for the AI are in data/prompt.md. Every quote in its answer is searched on the saved page. If one is
-missing, the AI gets one more try with a list of the mistakes. An answer that is still wrong is not used.
+The instructions for the AI are in data/skim.md (step 2) and data/prompt.md (step 3). Every quote from step 3 is
+searched on the saved page. If one is missing, the AI gets one more try with a list of the mistakes. An answer that is
+still wrong is not used. If the 5-hour limit of a Claude subscription is reached, the script waits and then goes on.
 Needs Claude Code (the command "claude") with a login. The users of the app need neither.
 """
 
@@ -17,13 +24,16 @@ import json
 import subprocess
 import sys
 import tempfile
+import time
 import unicodedata
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
 
 from build_data import COUNTRIES, DATA, LANGUAGES, clean, has_quote, page_of, read_table
+from skim import excerpt
 from unreadable import reason
 
 from search import ROOT
@@ -32,7 +42,10 @@ MODEL, MODEL_NAME = "claude-opus-5-6", "Claude Opus 5.6"
 EFFORT = "medium"
 THREADS = 4
 TIMEOUT = 900
-PRICE = 0.5  # dollars per website at API prices, the average of the first 105
+LIMIT = "5-hour limit"  # in the message of Claude Code when the subscription has to pause
+PAUSE = 600  # seconds until the next try after that
+PRICE = 0.5  # dollars to read a whole website at API prices, the average of the first 105
+SKIM_PRICE = 0.04  # dollars to read an excerpt
 MAX_LETTERS = 400_000  # per website. More than any provider has so far, only portals and magazines are longer
 STATUS = {"yes": "confirmed", "unconfirmed": "unconfirmed"}  # words in providers_base.csv
 REVIEW_WORD = {"yes": "yes", "unconfirmed": "unsure", "no": "no"}  # words in review.csv
@@ -53,6 +66,8 @@ def array(items):
 TEXT = {"type": "string"}
 TRANSLATED = record(**dict.fromkeys(LANGUAGES, TEXT))
 DECISION = record(status=choice("yes", "unconfirmed", "no"), reason=TEXT)
+SKIMMED = record(status=choice("maybe", "no"), reason=TEXT)
+SKIM_FORM = record(dexa=SKIMMED, blood=SKIMMED)
 
 
 def schema(feature_ids):
@@ -120,11 +135,17 @@ def has_text(folder, candidate):
     return len(pages) > len(own["pages"]) or not reason(own)
 
 
-def material(candidate, pages, contact):
-    """The text for the AI, and the pages that did not fit. The crawler saves the most useful pages first."""
+def about(candidate):
+    """What the search already knows about the provider."""
     parts = [f"Website: {candidate['site']}"]
     if candidate["names"]:
         parts.append(f"Places on Google Maps: {candidate['names']}\nTheir addresses: {candidate['addresses']}")
+    return parts
+
+
+def material(candidate, pages, contact):
+    """The text for the AI, and the pages that did not fit. The crawler saves the most useful pages first."""
+    parts = about(candidate)
     length, left_out = 0, []
     notes = [(page, "\nAddress only, do not quote this page.") for page in contact] + [(page, "") for page in pages]
     for page, note in notes:
@@ -138,6 +159,18 @@ def material(candidate, pages, contact):
 
 
 def ask(system, text, form):
+    """One question to the AI. It waits while the 5-hour limit is reached. Any other problem is an error."""
+    while True:
+        try:
+            return ask_once(system, text, form)
+        except RuntimeError as error:
+            if LIMIT not in str(error):
+                raise
+            print(f"waiting, next try in {PAUSE // 60} minutes: {error}", flush=True)
+            time.sleep(PAUSE)
+
+
+def ask_once(system, text, form):
     """One question to the AI: no tools, no settings of this computer, so everybody gets the same conditions."""
     command = ["claude", "-p", "--model", MODEL, "--effort", EFFORT, "--tools", "", "--safe-mode"]
     command += ["--no-session-persistence", "--output-format", "json", "--json-schema", json.dumps(form)]
@@ -199,6 +232,30 @@ def mistakes(answer, pages, features, country):
                 yield f"{category}: address incomplete, the postcode has {digits} digits: {place}"
 
 
+def sorted_out(candidate, city, read, decisions, **details):
+    """The saved answer for a website that is a "no" before anybody has read it completely."""
+    return {
+        **{"site": candidate["site"], "region": city["id"], "read": read, **details},
+        **{"checked_on": date.today().isoformat(), "mistakes": []},
+        "answer": {"provider": candidate["site"], **decisions, "offers": []},
+    }
+
+
+def decide(candidate, city, features, folder, text, complete):
+    """Steps 2 and 3. `text` is the excerpt, or None if the whole website is read at once."""
+    if text is None:
+        return verify(candidate, city, features, folder)
+    system = (DATA / "skim.md").read_text("utf-8").replace("{city}", city["label"]["en"])
+    note = [] if complete else ["There were more sentences with keywords, but they did not fit."]
+    skimmed, cost = ask(system, "\n\n".join([*about(candidate), *note, text]), SKIM_FORM)
+    if all(decision["status"] == "no" for decision in skimmed.values()):
+        prompt = hashlib.sha256(system.encode()).hexdigest()[:12]
+        details = {"model": MODEL, "effort": EFFORT, "prompt": prompt, "cost_usd": round(cost, 4)}
+        return sorted_out(candidate, city, "excerpt", skimmed, **details)
+    saved = verify(candidate, city, features, folder)
+    return saved | {"cost_usd": round(saved["cost_usd"] + cost, 4)}
+
+
 def verify(candidate, city, features, folder):
     """Ask, check the answer, ask once more if something is wrong."""
     pages, contact = sources(folder, candidate)
@@ -216,7 +273,7 @@ def verify(candidate, city, features, folder):
         answer, more = ask(system, again, form)
         wrong, cost, tries = list(mistakes(answer, known, features, city["country"])), cost + more, 2
     return {
-        **{"site": candidate["site"], "region": city["id"], "model": MODEL, "effort": EFFORT},
+        **{"site": candidate["site"], "region": city["id"], "read": "pages", "model": MODEL, "effort": EFFORT},
         "prompt": hashlib.sha256(system.encode()).hexdigest()[:12],  # shows which answers belong to an older prompt
         **{"checked_on": date.today().isoformat(), "tries": tries, "cost_usd": round(cost, 4)},
         **{"pages_left_out": left_out, "mistakes": wrong, "answer": answer},
@@ -267,12 +324,13 @@ def provider_lines(saved, city, website, used):
 
 
 def review_line(saved):
-    answer = saved["answer"]
+    answer, read = saved["answer"], saved.get("read", "pages")  # older answers do not name it: always all pages
     why = "; ".join(dict.fromkeys(answer[category]["reason"] for category in ("dexa", "blood")))
     return {
         **{"site": saved["site"], "region": saved["region"]},
         **{category: REVIEW_WORD[answer[category]["status"]] for category in ("dexa", "blood")},
-        **{"read": "pages", "reason": why, "reviewer": MODEL_NAME, "checked_on": saved["checked_on"]},
+        **{"read": read, "reason": why, "reviewer": "keywords" if read == "keywords" else MODEL_NAME},
+        "checked_on": saved["checked_on"],
     }
 
 
@@ -296,6 +354,8 @@ def write_tables(crawled, cities):
             if saved["mistakes"]:
                 continue
             review[region, saved["site"]] = review_line(saved)
+            if not saved["answer"]["offers"]:
+                continue
             saved["answer"]["provider"] = names.setdefault(saved["site"], saved["answer"]["provider"])
             pages = json.loads((crawled / region / file.name).read_text("utf-8"))["pages"]
             # The address that the crawler reached: some websites do not work without "www."
@@ -316,22 +376,44 @@ def main():
     if sys.argv[1] == "tables":
         write_tables(ROOT / "pages", cities)
         return
-    crawled, region, wanted = Path(sys.argv[1]), sys.argv[2], sys.argv[3:]
+    full = "--full" in sys.argv
+    region, *wanted = (argument for argument in sys.argv[2:] if argument != "--full")
+    crawled = Path(sys.argv[1])
     folder, city, features = crawled / region, cities[region], feature_list(catalog)
+    out = ROOT / "answers" / region
+    out.mkdir(parents=True, exist_ok=True)
     decided = {row["site"] for row in read_table("review.csv") if row["region"] == region}
+    # Answers of a run that was stopped are not in the table yet
+    decided |= {file.stem for file in out.glob("*.json") if not json.loads(file.read_text("utf-8"))["mistakes"]}
     todo = []
     for candidate in read_table("candidates.csv"):
         site = candidate["site"]
         chosen = wanted == ["all"] or site in wanted if wanted else site not in decided
         if candidate["region"] == region and chosen and has_text(folder, candidate):
             todo.append(candidate)
-    out = ROOT / "answers" / region
-    out.mkdir(parents=True, exist_ok=True)
-    print(
-        f"{len(todo)} websites to read, about ${len(todo) * PRICE:.0f} at API prices, or part of a Claude subscription"
-    )
+
+    def save(saved):
+        (out / f"{saved['site']}.json").write_text(json.dumps(saved, ensure_ascii=False, indent=1), "utf-8")
+
+    texts = {}  # {site: (excerpt, is it complete?)} of the websites for the AI
+    for candidate in todo:
+        text, complete = (None, True) if full else excerpt(sources(folder, candidate)[0])
+        if text == "":
+            nothing = {"status": "no", "reason": "No page names a body scan or a blood test"}
+            save(sorted_out(candidate, city, "keywords", {"dexa": nothing, "blood": nothing}))
+        else:
+            texts[candidate["site"]] = text, complete
+    print(f"{len(todo)} websites, {len(todo) - len(texts)} of them a no without the AI, {len(texts)} for the AI")
+    price = PRICE if full else SKIM_PRICE
+    print(f"About ${len(texts) * price:.2f} at API prices, or part of a Claude subscription", end="")
+    print("" if full else f", plus about ${PRICE:.2f} for each website that is read completely", flush=True)
+    steps, cost = Counter(), 0
     with ThreadPoolExecutor(THREADS) as pool:
-        jobs = {pool.submit(verify, candidate, city, features, folder): candidate["site"] for candidate in todo}
+        jobs = {
+            pool.submit(decide, candidate, city, features, folder, *texts[candidate["site"]]): candidate["site"]
+            for candidate in todo
+            if candidate["site"] in texts
+        }
         for job in as_completed(jobs):
             site = jobs[job]
             try:
@@ -339,13 +421,16 @@ def main():
             except Exception as error:
                 print(f"look: {site}: not decided, run it again: {error}", flush=True)
                 continue
-            (out / f"{site}.json").write_text(json.dumps(saved, ensure_ascii=False, indent=1), "utf-8")
+            save(saved)
+            steps[saved["read"]] += 1
+            cost += saved["cost_usd"]
             line = review_line(saved)
-            print(f"{site}: DEXA {line['dexa']}, blood {line['blood']}", flush=True)
-            if saved["pages_left_out"]:
+            print(f"{site}: DEXA {line['dexa']}, blood {line['blood']} ({line['read']})", flush=True)
+            if saved.get("pages_left_out"):
                 print(f"look: {site}: {len(saved['pages_left_out'])} pages did not fit", flush=True)
             if saved["mistakes"]:
                 print(f"look: {site}: not used because of: {' / '.join(saved['mistakes'])}", flush=True)
+    print(f"{steps['excerpt']} a no after the excerpt, {steps['pages']} read completely, ${cost:.2f} at API prices")
     write_tables(crawled, cities)
 
 
