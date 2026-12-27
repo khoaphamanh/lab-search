@@ -52,7 +52,7 @@ lab-search/
 │   ├── catalog.json        cities, categories and services, the filters are built from it
 │   ├── queries.json        the search queries that are sent to Serper
 │   ├── skim.md, prompt.md  the two prompts for the AI that checks the websites
-│   └── *.csv, ...          the tables behind it, see "Run the pipeline"
+│   └── *.csv, ...          the tables behind it, see "Data verification"
 ├── pipeline/               collects the data, not needed to run the app
 │   ├── run.py              runs steps 1 to 5 for one city, also for a new one
 │   ├── search.py           1. finds websites with Serper
@@ -167,14 +167,24 @@ After step 3, the script searches every quote word for word on the saved page.
 
 #### Where the results are saved
 
-`verify.py` saves each answer in `answers/<city>/<website>.json` and writes the first three tables from these files. Nobody edits them by hand.
+`verify.py` saves each answer in `answers/<city>/<website>.json` and writes four tables from these files. Nobody edits them by hand.
+
+| File in `data/` | Written by | Content |
+|---|---|---|
+| `review.csv` | `verify.py` | the decision for every website that was found, also "no", with the reason |
+| `providers_base.csv` | `verify.py` | the providers in the app: address, status, referral, price and the quote that proves it |
+| `features.csv` | `verify.py` | the single services, each with its quote |
+| `translations.csv` | `verify.py` | prices, hints and reasons in English and Vietnamese, the other tables are in German |
+| `providers.json` | `build_data.py` | the finished data for the app, made from these tables. Every quote is checked once more. |
+
+These files help with the work:
 
 | File in `data/` | Content |
 |---|---|
-| `review.csv` | the decision for every website that was found, also "no", with the reason |
-| `providers_base.csv` | the providers in the app: address, status, referral, price and the quote that proves it |
-| `features.csv` | the single services, each with its quote |
-| `providers.json` | the finished data for the app. `build_data.py` writes it from these tables and checks every quote once more |
+| `candidates.csv` | the websites that `search.py` found, with the query that found them |
+| `third_parties.txt` | portals, magazines and shops that are not providers |
+| `geocache.json` | coordinates that `build_data.py` has already looked up |
+| `regex_rules.json` | the points for `verify_regex.py`, see [Without Claude Code](#without-claude-code) |
 
 ## Features
 
@@ -231,7 +241,7 @@ On the phone, the map is at the top and the filters and the list are below it. T
 
 ## Run the pipeline
 
-The app already has its data. Run the pipeline only to add a city or to collect the data again.
+The app already has its data. You only need the pipeline to add a city or to check websites again.
 
 ### Before the first run
 
@@ -240,58 +250,41 @@ The app already has its data. Run the pipeline only to add a city or to collect 
 
 ### One command for everything
 
+This command collects and checks all data of one city, here Vienna:
+
 ```bash
 uv run pipeline/run.py wien
 ```
 
-| Option | Meaning |
-|---|---|
-| `--opus` | Claude Opus checks the websites. This is the default if Claude Code is ready. |
-| `--regex` | Regular expressions check the websites, also if Claude Code is ready. |
+The ending of the command decides who checks the websites:
 
-If a run stops, start the same command again. It skips everything that is already saved. For fresh data, delete the folders of the city in `search/` and `pages/` first.
+| Ending | Who checks the websites |
+|---|---|
+| nothing | Claude Opus. If Claude Code is not installed or not logged in, regular expressions do it. |
+| `--opus` | Always Claude Opus. Without Claude Code, the command stops with a message. |
+| `--regex` | Always regular expressions. This is free and fast, but less accurate. |
+
+If the command stops before it is finished, start it again. It goes on where it stopped.
 
 ### The single steps
 
-`run.py` runs these five steps one after another. You can also start each one alone, for a city that is already in `data/catalog.json`. `pages` is the folder with the saved texts. Parts in `[ ]` are optional, and `--help` after a command explains it in the terminal.
-
-**1. Find websites.** Sends the queries to Serper and saves the answers in `search/<city>/`. This costs about 150 credits per city, a second run is free.
+The command above runs these five steps. You can also start one of them alone:
 
 ```bash
-uv run pipeline/search.py wien
+uv run pipeline/search.py wien             # 1. find websites, about 150 Serper credits, a second run is free
+uv run pipeline/crawl.py pages wien        # 2. save their pages
+uv run pipeline/third_party.py pages wien  # 3. save booking profiles (free) and Google reviews (1 credit per place)
+uv run pipeline/verify.py pages wien       # 4. let Claude Opus decide, without Claude Code: verify_regex.py
+uv run pipeline/build_data.py pages        # 5. check all quotes and write data/providers.json
 ```
 
-**2. Save their pages.** Downloads the relevant pages of each website that is not saved yet.
+Steps 2 and 4 skip websites that are already done. These optional endings change that:
 
-```bash
-uv run pipeline/crawl.py pages wien [website ...]
-```
-
-- `website ...`: download only these websites, also if they are already saved, for example `dzmed22.at`.
-
-**3. Save booking profiles and reviews.** Profiles are free, Google reviews cost 1 credit per place.
-
-```bash
-uv run pipeline/third_party.py pages wien
-```
-
-**4. Decide which providers fit.** Claude Opus reads every website that has no decision yet.
-
-```bash
-uv run pipeline/verify.py pages wien [website ... | all] [--full]
-```
-
-- `website ...`: read only these websites again. The new answer replaces the old one.
-- `all`: read all websites of the city again.
-- `--full`: skip the filter and the skim, so Opus reads all texts. Use it for a website that was sorted out by mistake.
-
-Without Claude Code, use `uv run pipeline/verify_regex.py pages wien`. It has no options.
-
-**5. Write the data of the app.** Checks every quote again and writes `data/providers.json` for all cities.
-
-```bash
-uv run pipeline/build_data.py pages
-```
+| Ending | For step | Effect |
+|---|---|---|
+| `dzmed22.at` | 2 and 4 | does only this website, again |
+| `all` | 4 | reads all websites of the city again |
+| `--full` | 4 | Opus reads all texts, without the filter and the skim |
 
 ### Add another city
 
@@ -300,8 +293,7 @@ Any city in Germany, Austria or Switzerland works. There are two ways.
 **In the terminal:** start `run.py` with the name of the new city, in German or English:
 
 ```bash
-uv run pipeline/run.py köln            # Claude Opus if it is ready, otherwise regular expressions
-uv run pipeline/run.py köln --regex    # always regular expressions
+uv run pipeline/run.py köln
 ```
 
 1. The script asks for the Serper key if none is saved.
@@ -331,29 +323,3 @@ A chain that is already in the data can also have a branch in the new city, `sea
 | only Hamburg | 31 | 16 | 10 | 21 | 6 |
 
 So the regular expressions find **61%** of the providers that Opus shows, and Opus does not show **51%** of their results. For DEXA they are much worse than for blood tests. They count words and do not understand a sentence, so they also show magazines that only write about these tests. Use them for a first overview, and Opus for reliable data. The app marks each result of the regular expressions.
-
-```bash
-uv run pipeline/verify_regex.py test    # compare with Opus again
-uv run pipeline/verify_regex.py learn   # calculate the points again, for example after Opus has checked a new city
-```
-
-### Other data files
-
-The most important tables are explained under [Data verification](#where-the-results-are-saved). The other files:
-
-| File in `data/` | Content |
-|---|---|
-| `candidates.csv` | websites from the search, with the query that found them |
-| `translations.csv` | prices, hints and reasons in English and Vietnamese, the base table is in German |
-| `regex_rules.json` | the points for `verify_regex.py` |
-| `third_parties.txt` | portals, magazines and shops that are not providers |
-| `geocache.json` | saved coordinates |
-
-## Check the code
-
-```bash
-uv run pipeline/test_pipeline.py   # reading pages, quotes, sources, answers of the AI
-uv run ruff check .                # errors and style
-uv run ruff format .               # formatting
-uv run ty check                    # types
-```
