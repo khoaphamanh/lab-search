@@ -67,7 +67,6 @@ lab-search/
 ├── pages/<city>/           the saved texts, one file per website, plus profiles and reviews
 ├── answers/<city>/         the answers of the AI from verify.py, one file per website
 ├── docs/screenshots/       pictures for this README
-├── .env                    empty template for the Serper key, the real key is saved in .env.local
 ├── pyproject.toml, uv.lock, .python-version     environment for uv
 └── Dockerfile, .dockerignore                    environment for Docker
 ```
@@ -241,30 +240,26 @@ On the phone, the map is at the top and the filters and the list are below it. T
 
 ## Run the pipeline
 
-The app already has its data. You only need the pipeline to add a city or to check websites again.
+The app already has its data. You only need the pipeline to add a city.
 
 ### Before the first run
 
-1. **Serper key (required).** A free account on [serper.dev](https://serper.dev/signup) has enough credits for several cities. You do not have to prepare a file: if no key is saved, the pipeline asks for it in the terminal, and the app asks for it in the window for adding a city. Both save it in `.env.local`, which git ignores. The file `.env` is only an empty template, do not write your key into it, because it is in git.
+1. **Serper key (required).** A free account on [serper.dev](https://serper.dev/signup) has enough credits for several cities. On the first run, the terminal asks for the key and creates the file `.env` with it. The app does the same in the window for adding a city. Git ignores this file.
 2. **Claude Code (optional).** If it is installed and logged in, Claude Opus checks the websites. Otherwise regular expressions do it, see [Without Claude Code](#without-claude-code).
 
 ### One command for everything
 
-This command collects and checks all data of one city, here Vienna:
-
-```bash
-uv run pipeline/run.py wien
+```text
+uv run pipeline/run.py <city> [--opus | --regex]
 ```
 
-The ending of the command decides who checks the websites:
-
-| Ending | Who checks the websites |
+| Argument | Description |
 |---|---|
-| nothing | Claude Opus. If Claude Code is not installed or not logged in, regular expressions do it. |
-| `--opus` | Always Claude Opus. Without Claude Code, the command stops with a message. |
-| `--regex` | Always regular expressions. This is free and fast, but less accurate. |
+| `<city>` | Name of a city in Germany, Austria or Switzerland, for example `wien`. |
+| `--opus` | Checks the websites with Claude Opus. Exits with an error if Claude Code is not available. |
+| `--regex` | Checks the websites with regular expressions. Free and faster, but less accurate. |
 
-If the command stops before it is finished, start it again. It goes on where it stopped.
+**Default:** Claude Opus if Claude Code is installed and logged in, otherwise regular expressions. An interrupted run continues where it stopped when you start the same command again.
 
 ### The single steps
 
@@ -277,14 +272,6 @@ uv run pipeline/third_party.py pages wien  # 3. save booking profiles (free) and
 uv run pipeline/verify.py pages wien       # 4. let Claude Opus decide, without Claude Code: verify_regex.py
 uv run pipeline/build_data.py pages        # 5. check all quotes and write data/providers.json
 ```
-
-Steps 2 and 4 skip websites that are already done. These optional endings change that:
-
-| Ending | For step | Effect |
-|---|---|---|
-| `dzmed22.at` | 2 and 4 | does only this website, again |
-| `all` | 4 | reads all websites of the city again |
-| `--full` | 4 | Opus reads all texts, without the filter and the skim |
 
 ### Add another city
 
@@ -301,8 +288,6 @@ uv run pipeline/run.py köln
 3. It runs the five steps. This takes some minutes, with Opus also more than an hour.
 4. Reload the app in the browser. The new city is in the list.
 
-A chain that is already in the data can also have a branch in the new city, `search.py` looks for that by itself. The other way round, run an older city again to find branches of chains that came with the new city.
-
 **In the app:** click the **+** next to the city. The window asks for the Serper key if none is saved, then for the city, and then whether Claude Opus or regular expressions check the websites. Without Claude Code, only regular expressions can be chosen. This works only on the computer that runs the app, and not with Docker.
 
 <p align="center">
@@ -311,7 +296,7 @@ A chain that is already in the data can also have a branch in the new city, `sea
 
 ### Without Claude Code
 
-`verify_regex.py` replaces step 4. It looks for phrases that Opus often used as a proof, such as "ohne Überweisung" (without a referral) next to "Blutabnahme" (blood draw). Each phrase gives points, and enough points mean that the provider is shown. The points are calculated from the decisions of Opus in `data/review.csv`.
+If Claude Opus is not used, regular expressions decide which providers are shown (`verify_regex.py`). They look for typical phrases, such as "ohne Überweisung" (without a referral) next to "Blutabnahme" (blood draw), and give points for them. The points were learned from the decisions of Opus.
 
 **How much does it differ from Opus?** For this test, each city was judged with points from the other seven cities only, as if it was new. The numbers count websites that are shown in the app, confirmed or unconfirmed:
 

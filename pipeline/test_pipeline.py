@@ -291,16 +291,14 @@ def test_key():
     with (
         tempfile.TemporaryDirectory() as name,
         patch.object(search, "ROOT", Path(name)),
-        patch.object(search, "KEY_FILE", Path(name) / ".env.local"),
+        patch.object(search, "KEY_FILE", Path(name) / ".env"),
         patch.dict(os.environ),
         patch("sys.stdin.isatty", return_value=True),
         patch("getpass.getpass", return_value=" abc1 "),
         patch.object(search, "credits_left", return_value=None) as credits_left,
     ):
         os.environ.pop(search.KEY_NAME, None)
-        template = Path(name) / ".env"
-        template.write_text(f"{search.KEY_NAME}=\n", "utf-8")
-        assert search.saved_key() is None  # the empty template is no key
+        assert search.saved_key() is None
         try:
             search.api_key()
         except SystemExit:
@@ -309,7 +307,8 @@ def test_key():
             raise AssertionError
         credits_left.return_value = 2500
         assert search.api_key() == search.saved_key() == "abc1"
-        assert template.read_text("utf-8") == f"{search.KEY_NAME}=\n"  # it is in git, so it never gets a key
+        search.save_key("abc2")
+        assert search.KEY_FILE.read_text("utf-8") == f"{search.KEY_NAME}=abc2\n"  # replaced, not added
         assert search.KEY_FILE.stat().st_mode & 0o077 == 0
 
 

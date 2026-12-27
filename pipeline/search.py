@@ -1,6 +1,6 @@
 """Find candidates for a city with Serper (Google Maps and Google Search): python search.py berlin
 
-Needs a key from Serper and asks for it if there is none. It is saved in .env.local, which git ignores. Only the person
+Needs a key from Serper and asks for it if there is none. It is saved in .env, which git ignores. Only the person
 who collects the data needs a key, not the users of the app. The queries are in data/queries.json. Every answer is saved
 in search/<city>/, so a second run costs nothing.
 A hit is only a candidate. Whether it offers the service is decided by the reviewer, who reads its website.
@@ -23,7 +23,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 KEY_NAME = "SERPER_API_KEY"
-KEY_FILE = ROOT / ".env.local"  # git ignores it. .env is in git and stays empty, but a key in it works too
+KEY_FILE = ROOT / ".env"  # save_key() creates it, git ignores it
 SIGN_UP = "https://serper.dev/signup"
 MAX_CREDITS = 160  # per city, stop before a typo gets expensive
 # What is sent to Serper. {city} and {referral} are filled in for each city, a referral has another name in Austria.
@@ -41,18 +41,17 @@ def is_third_party(site):
 
 
 def saved_key():
-    """The key from the environment, from .env.local or from .env, or None."""
-    keys = [os.environ.get(KEY_NAME, "")]
-    for file in (KEY_FILE, ROOT / ".env"):
-        lines = file.read_text("utf-8").splitlines() if file.exists() else []
-        keys += [line.partition("=")[2].strip(" \"'") for line in lines if line.startswith(f"{KEY_NAME}=")]
-    return next((key for key in keys if key), None)
+    """The key from the environment or from .env, or None."""
+    lines = KEY_FILE.read_text("utf-8").splitlines() if KEY_FILE.exists() else []
+    saved = [line.partition("=")[2].strip(" \"'") for line in lines if line.startswith(f"{KEY_NAME}=")]
+    return os.environ.get(KEY_NAME) or next((key for key in saved if key), None)
 
 
 def save_key(key):
     lines = KEY_FILE.read_text("utf-8").splitlines() if KEY_FILE.exists() else []
     lines = [line for line in lines if not line.startswith(f"{KEY_NAME}=")]
-    KEY_FILE.touch(mode=0o600)
+    KEY_FILE.touch()
+    KEY_FILE.chmod(0o600)  # only for this user
     KEY_FILE.write_text("\n".join([*lines, f"{KEY_NAME}={key}"]) + "\n", "utf-8")
 
 

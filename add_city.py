@@ -1,7 +1,7 @@
 """The part of the web app that adds a city: it asks for a Serper key and starts pipeline/run.py in the background.
 
 Only for the person at this computer: other devices in the Wi-Fi must not spend credits or change the key, so every
-request has to come from this computer. The key is written into .env.local and never sent back to the browser.
+request has to come from this computer. The key is written into .env and never sent back to the browser.
 """
 
 import json
