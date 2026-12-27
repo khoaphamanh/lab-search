@@ -9,7 +9,7 @@ import unreadable
 import verify
 from build_data import clean, has_quote, page_of, proof
 from crawl import SERVICE_LINK, Page, group, has_word, is_useless, names_city, own_links, page_key, rank
-from skim import MAX_EXCERPT, excerpt
+from regex_filter import MAX_EXCERPT, excerpt
 
 import search
 from search import is_third_party

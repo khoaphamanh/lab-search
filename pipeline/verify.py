@@ -4,7 +4,7 @@ Without a site: every website of the city that has no decision in data/review.cs
 read again, and the new decision replaces the old one.
 
 Three steps, so that the AI does not have to read everything. Each website goes only as far as it needs to:
-1. Keywords (skim.py): a website that never names a body scan or a blood test is a "no", without the AI.
+1. Filter (regex_filter.py): regular expressions sort out a website that never names a body scan or a blood test.
 2. Skim: the AI reads only the sentences around the keywords and answers "maybe" or "no".
 3. Read: only for a "maybe", the AI reads all texts and decides "yes", "unconfirmed" or "no".
 "--full" leaves out steps 1 and 2, for a website that they sorted out by mistake.
@@ -33,7 +33,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 from build_data import COUNTRIES, DATA, LANGUAGES, clean, has_quote, page_of, read_table
-from skim import excerpt
+from regex_filter import excerpt
 from unreadable import reason
 
 from search import ROOT

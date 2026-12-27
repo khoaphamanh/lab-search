@@ -1,7 +1,8 @@
-"""Shorten a website before the AI reads it, because the price depends on the number of letters.
+"""Step 1 of verify.py: sort out websites with regular expressions, without the AI.
 
 excerpt() keeps the sentences that name one of the two services, with the sentences next to them. If it is empty, the
-website is a sure "no". The words decide nothing else: whether a sentence is an offer is a question for the AI.
+website is a sure "no". The words decide nothing else: whether a sentence is an offer is a question for the AI. It reads
+the excerpt in step 2, which is cheaper than the whole website.
 """
 
 import re

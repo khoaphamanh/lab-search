@@ -49,13 +49,14 @@ lab-search/
 │   ├── providers.json      the finished data, the app reads only this file and catalog.json
 │   ├── catalog.json        cities, categories and services, the filters are built from it
 │   ├── queries.json        the search queries that are sent to Serper
-│   ├── prompt.md           the instructions for the AI that checks the websites
+│   ├── skim.md, prompt.md  the two prompts for the AI that checks the websites
 │   └── *.csv, ...          the tables behind it, see "Collect the data again"
 ├── pipeline/               collects the data, not needed to run the app
 │   ├── search.py           1. finds websites with Serper
 │   ├── crawl.py            2. saves the text of these websites
 │   ├── third_party.py      3. saves booking portal profiles and Google reviews
 │   ├── verify.py           4. lets the AI read the texts and decide, checks its quotes
+│   ├── regex_filter.py     sorts out websites for verify.py with regular expressions
 │   ├── build_data.py       5. checks all quotes again, adds coordinates, writes providers.json
 │   ├── unreadable.py       lists websites that could not be read, imports text copied by hand
 │   └── test_pipeline.py    tests
@@ -128,7 +129,7 @@ Rules for these sources:
 
 ### Data verification
 
-The data is quite small and consists of normal text, and every website words its offer differently. Fixed rules or keywords would misunderstand many sentences, so an AI (Claude Opus 5.6, called "the reviewer" below) reads the saved texts. Keywords only sort out websites that name neither service, see [How it runs](#how-it-runs). The AI does two things.
+The data is quite small and consists of normal text, and every website words its offer differently. Fixed rules or keywords would misunderstand many sentences, so an AI (Claude Opus 5.6) reads the saved texts. It does two things.
 
 #### 1. Collect the details
 
@@ -142,43 +143,31 @@ If the website says nothing about a referral or a price, the app says so.
 
 #### 2. Decide: yes, no or unconfirmed
 
-- **Yes:** everything needed is written in the source. The app shows it as confirmed.
-- **Unconfirmed:** nothing speaks against it, but one point is open. A phone call could answer it. The app hides these providers until you switch them on, and says why they are unconfirmed.
-- **No:** the source rules it out. The app does not show it.
-
 | | DEXA body composition scan | Blood test for self-payers |
 |---|---|---|
-| **Yes**, if all of this is true | <ul><li>It names DEXA (or DXA) and body fat, muscle or body composition.</li><li>You can pay for it yourself.</li><li>The address of the scan is known.</li></ul> | <ul><li>You can order the test yourself, without a referral or a doctor's decision.</li><li>You can pay for it yourself.</li><li>It is sold on its own.</li><li>The address of the blood draw is known.</li></ul> |
-| **Unconfirmed**, for example | <ul><li>It does not say how body fat is measured.</li><li>It says nothing about self-payers.</li><li>The scan is only sold as an extra to another examination.</li><li>It is not clear where the device is.</li></ul> | <ul><li>It is not clear whether you must see a doctor first.</li><li>Only a doctor gets the result.</li><li>It is fully booked, with no new dates.</li></ul> |
-| **No**, for example | <ul><li>Only bone density is measured.</li><li>Another method is used, such as BIA, InBody or MRI.</li><li>It is only done when medically needed.</li></ul> | <ul><li>A referral is required.</li><li>The test is only part of a check-up.</li><li>It is only for patients of the health insurance.</li><li>There is only a test kit by post.</li></ul> |
+| **Yes** (shown in the app), if all of this is true | <ul><li>It names DEXA (or DXA) and body fat, muscle or body composition.</li><li>You can pay for it yourself.</li><li>The address of the scan is known.</li></ul> | <ul><li>You can order the test yourself, without a referral or a doctor's decision.</li><li>You can pay for it yourself.</li><li>It is sold on its own.</li><li>The address of the blood draw is known.</li></ul> |
+| **Unconfirmed** (hidden until you switch it on): one point is open that a phone call could answer, for example | <ul><li>It does not say how body fat is measured.</li><li>It says nothing about self-payers.</li><li>The scan is only sold as an extra to another examination.</li><li>It is not clear where the device is.</li></ul> | <ul><li>It is not clear whether you must see a doctor first.</li><li>Only a doctor gets the result.</li><li>It is fully booked, with no new dates.</li></ul> |
+| **No** (not in the app), for example | <ul><li>Only bone density is measured.</li><li>Another method is used, such as BIA, InBody or MRI.</li><li>It is only done when medically needed.</li></ul> | <ul><li>A referral is required.</li><li>The test is only part of a check-up.</li><li>It is only for patients of the health insurance.</li><li>There is only a test kit by post.</li></ul> |
 
 #### How it runs
 
-The price of the AI depends on the number of letters it reads, and most websites are a "no". So `verify.py` works in three steps, and each website goes only as far as it needs to. One command does all three, without a person in between:
+Most websites are a "no", and it would be expensive if the AI read all of them completely. So `verify.py` works in three steps and stops as soon as a website is clearly a "no":
 
-| Step | Who | What is read | Result |
+| Step | Done by | What is read | Result |
 |---|---|---|---|
-| 1. Keywords | script (`skim.py`) | all saved texts | No word such as "DEXA", "Körperfett" or "Bluttest" on any page: **no**. All others go to step 2. |
-| 2. Skim | AI | only the sentences with a keyword and the sentences next to them, up to 12,000 letters | **No** if both services are clearly ruled out, for example "Blutabnahme nur mit Überweisung" (blood is only taken with a referral). If in doubt, the website goes to step 3. |
-| 3. Read | AI | all saved texts | **Yes, unconfirmed or no**, with all details |
+| 1. Filter | regular expressions in [`regex_filter.py`](pipeline/regex_filter.py), no AI | all saved texts | **No** if no page has a word such as "DEXA", "Körperfett" or "Bluttest". All others go to step 2. |
+| 2. Skim | AI with the prompt [`skim.md`](data/skim.md) | only the sentences around these words | **No** if both services are clearly ruled out, for example "Blutabnahme nur mit Überweisung" (blood is only taken with a referral). All others go to step 3. |
+| 3. Read | AI with the prompt [`prompt.md`](data/prompt.md) | all saved texts | **Yes, unconfirmed or no**, with the details and a quote for each claim. |
 
-- **Only step 3 can say "yes" or "unconfirmed".** Keywords cannot tell whether a sentence is an offer, so they decide nothing else.
-- **The instructions** for the AI are in [`data/skim.md`](data/skim.md) (step 2) and [`data/prompt.md`](data/prompt.md) (step 3). The AI has no tools and no internet, so it can only use these texts.
-
-In step 3, the script also checks the AI:
-
-1. The AI answers in a fixed form: the decision, the reason, addresses, price, single services, and a quote with its link for each claim.
-2. The script checks the form and searches every quote word for word on the saved page. If something is wrong, the AI gets the list of mistakes and one more try. An answer that is still wrong is not used.
-
-Every decision is saved in `answers/<city>/<website>.json`, also a "no" from step 1 or 2. The script writes the tables below from these files, so nobody edits them by hand. If a run for a whole city stops, the same command goes on with the websites that are left. If the 5-hour limit of a Claude subscription is reached, the script waits and goes on by itself.
-
-The script calls [Claude Code](https://claude.com/claude-code), so it needs a login there, but no API key.
+After step 3, the script searches every quote word for word on the saved page. If one is missing, the AI gets one more try. An answer that is still wrong is not used.
 
 #### Where the results are saved
 
+`verify.py` saves each answer in `answers/<city>/<website>.json` and writes the first three tables from these files. Nobody edits them by hand.
+
 | File in `data/` | Content |
 |---|---|
-| `review.csv` | the decision for every website that was found, also "no", with the reason. For new decisions, the column `read` shows the step: `keywords`, `excerpt` or `pages` |
+| `review.csv` | the decision for every website that was found, also "no", with the reason |
 | `providers_base.csv` | the providers in the app: address, status, referral, price and the quote that proves it |
 | `features.csv` | the single services, each with its quote |
 | `providers.json` | the finished data for the app. `build_data.py` writes it from these tables and checks every quote once more |
