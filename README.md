@@ -130,7 +130,17 @@ Rules for these sources:
 
 The data is quite small and consists of normal text, and every website words its offer differently. Fixed rules or keywords would misunderstand many sentences, so an AI (Claude Opus 5.6, called "the reviewer" below) reads the saved texts. Keywords only sort out websites that name neither service, see [How it runs](#how-it-runs). The AI does two things.
 
-#### 1. Decide: yes, no or unconfirmed
+#### 1. Collect the details
+
+The AI looks for the facts that matter to a customer:
+
+- Do you need a referral or a medical reason?
+- Can you pay for it yourself, and what does it cost?
+- What is included, for example visceral fat, thyroid or iron?
+
+If the website says nothing about a referral or a price, the app says so.
+
+#### 2. Decide: yes, no or unconfirmed
 
 - **Yes:** everything needed is written in the source. The app shows it as confirmed.
 - **Unconfirmed:** nothing speaks against it, but one point is open. A phone call could answer it. The app hides these providers until you switch them on, and says why they are unconfirmed.
@@ -141,16 +151,6 @@ The data is quite small and consists of normal text, and every website words its
 | **Yes**, if all of this is true | <ul><li>It names DEXA (or DXA) and body fat, muscle or body composition.</li><li>You can pay for it yourself.</li><li>The address of the scan is known.</li></ul> | <ul><li>You can order the test yourself, without a referral or a doctor's decision.</li><li>You can pay for it yourself.</li><li>It is sold on its own.</li><li>The address of the blood draw is known.</li></ul> |
 | **Unconfirmed**, for example | <ul><li>It does not say how body fat is measured.</li><li>It says nothing about self-payers.</li><li>The scan is only sold as an extra to another examination.</li><li>It is not clear where the device is.</li></ul> | <ul><li>It is not clear whether you must see a doctor first.</li><li>Only a doctor gets the result.</li><li>It is fully booked, with no new dates.</li></ul> |
 | **No**, for example | <ul><li>Only bone density is measured.</li><li>Another method is used, such as BIA, InBody or MRI.</li><li>It is only done when medically needed.</li></ul> | <ul><li>A referral is required.</li><li>The test is only part of a check-up.</li><li>It is only for patients of the health insurance.</li><li>There is only a test kit by post.</li></ul> |
-
-#### 2. Collect the details
-
-For each provider, the AI also looks for:
-
-- **Referral needed?** Yes, no or not mentioned. "Yes" and "no" need a sentence about this very test.
-- **Can you pay for it yourself?** Yes or unclear.
-- **Medical reason needed?** Only for DEXA, because it uses X-rays.
-- **Price**, if it is public.
-- **Single services**, for example visceral fat, thyroid, iron, results online or no appointment needed.
 
 #### How it runs
 
@@ -171,15 +171,6 @@ In step 3, the script also checks the AI:
 2. The script checks the form and searches every quote word for word on the saved page. If something is wrong, the AI gets the list of mistakes and one more try. An answer that is still wrong is not used.
 
 Every decision is saved in `answers/<city>/<website>.json`, also a "no" from step 1 or 2. The script writes the tables below from these files, so nobody edits them by hand. If a run for a whole city stops, the same command goes on with the websites that are left. If the 5-hour limit of a Claude subscription is reached, the script waits and goes on by itself.
-
-**How well does it work?**
-
-- **Step 1** was tested with all 1,252 entries that have enough text. It sorts out 452 of them, and none of the 104 that were "yes" or "unconfirmed".
-- **Step 2** was tested with 80 entries that pass step 1. All 40 with a "yes" or "unconfirmed" stayed, and 32 of 40 with a "no" were sorted out.
-- **Price:** to read all 1,252 entries completely would cost about $450 at API prices, with the three steps about $120. Both numbers are estimates.
-- **Limit:** a provider can still be lost if its website describes the offer with other words or only in a picture. `verify.py` with `--full` leaves out steps 1 and 2 for a website: `uv run pipeline/verify.py pages wien --full dzmed22.at`.
-
-The decisions in the app are older than steps 1 and 2: those websites were read completely.
 
 The script calls [Claude Code](https://claude.com/claude-code), so it needs a login there, but no API key.
 
