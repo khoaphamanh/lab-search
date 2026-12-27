@@ -1,13 +1,6 @@
 {
  "site": "credimed.ch",
- "pages": [
-  {
-   "url": "http://www.credimed.ch/",
-   "title": "",
-   "text": "CREDIMED AG | PRAXISBEDARF\nIHRE ADRESSE FÜR\nÜBER 4'000\nMEDIZINPRODUKTE,\nPRAXISBEDARF UND\n-AUSRÜSTUNG\nAlles aus einer Hand\nVon Reagenzien bis hin zum Praxismobiliar. Ihr Anbieter für alles.",
-   "source": "copied by hand"
-  }
- ],
+ "pages": [],
  "contact": [],
  "errors": [
   "http://www.credimed.ch/: HTTP Error 403: Forbidden"

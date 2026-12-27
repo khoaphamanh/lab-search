@@ -1,13 +1,6 @@
 {
  "site": "hannomed.de",
- "pages": [
-  {
-   "url": "http://www.hannomed.de/",
-   "title": "",
-   "text": "LaborService HannoMed GmbH\nHerzlichen Willkommen auf der Internetseite der LaborService HannoMed GmbH\nFahrdienst, Praxisbedarf, Medizinischer Fahrdienst, Produktkatalog, Medizinischer Probentransport",
-   "source": "copied by hand"
-  }
- ],
+ "pages": [],
  "contact": [],
  "errors": []
 }

@@ -16,7 +16,7 @@ arztpraxis-herber.de,berlin,no,no,title,No word for DXA and no self-pay blood te
 arztpraxis-pirschheide.de,berlin,no,unsure,pages,"Nothing in the texts mentions a DEXA scan or any body composition measurement.; The practice lists self-pay lab tests on request with prices and a blood draw, but the draw is listed together with a consultation and it is not stated that people can get only the blood test.",Claude Opus 5.6,2026-12-26
 atos-labor.de,berlin,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 avimedical.com,berlin,no,yes,pages,"The texts name no DEXA or body composition scan, only a bone density measurement as part of osteoporosis care.; Blood test packages with public prices can be chosen and booked online by self-payers, with the blood taken in the avi practices, including 12 open ones in Berlin.",Claude Opus 5.6,2026-12-26
-aware.app,berlin,no,yes,pages,"The texts only describe blood tests and never mention DEXA or a body composition scan.; People book priced blood test packages online themselves, and the blood is taken at listed Aware Labs in Berlin.",Claude Opus 5.6,2026-12-26
+aware.app,berlin,unknown,unknown,not readable,The crawler cannot read this website,script,2026-12-27
 az-biopharm.de,berlin,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 badania-medyczne.pl,berlin,no,no,passages,"No provider in Berlin: article, magazine or comparison",Claude Opus 5.6,2026-12-24
 baustelle.sportmedizin-ruedesheimer-platz.de,berlin,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
@@ -112,7 +112,7 @@ ladr.de,berlin,no,no,passages,Direct lab only in other cities,Claude Opus 5.6,20
 link.springer.com,berlin,unknown,unknown,not readable,"Document server or blocked, not a provider in Berlin",Claude Opus 5.6,2026-12-24
 lmi-medical.de,berlin,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 longevity-cities.com,berlin,no,no,passages,"No provider in Berlin: article, magazine or comparison",Claude Opus 5.6,2026-12-24
-lyvy.de,berlin,no,no,pages,Men's health programme by a doctor that starts online; no blood test to order and no address on the page,Claude Opus 5.6,2026-12-24
+lyvy.de,berlin,unknown,unknown,not readable,The crawler cannot read this website,script,2026-12-27
 mdi-limbach-berlin.de,berlin,no,yes,pages,"This is a medical laboratory and nothing in the texts mentions a DEXA scan or a body composition measurement.; The laboratory sells blood test packages and single values to self-payers without a referral, with public prices and the blood draw on site at Aroser Allee in Berlin.",Claude Opus 5.6,2026-12-26
 med-white.com,berlin,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 med360grad.de,berlin,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
@@ -130,7 +130,6 @@ meoclinic.de,berlin,no,no,passages,DXA for bone density only,Claude Opus 5.6,202
 mooci.org,berlin,no,no,passages,"No provider in Berlin: article, magazine or comparison",Claude Opus 5.6,2026-12-24
 mpu.wisplinghoff.de,berlin,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 mrprerowerplatz-berlin.de,berlin,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
-mrt-apparategemeinschaft-helle-mitte.de,berlin,no,no,pages,MRI only,Claude Opus 5.6,2026-12-24
 mrt-xray.de,berlin,no,no,passages,No provider in Berlin: sells X-ray devices,Claude Opus 5.6,2026-12-24
 mrtpraxisberlin.de,berlin,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 mvz-berlin-rudow.de,berlin,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
@@ -262,7 +261,7 @@ zmk.charite.de,berlin,no,no,passages,"Body composition with DXA only in studies,
 adamloiacono.com,wien,no,no,passages,"Not a provider in the region: article, study, comparison or offer in another place",Claude Opus 5.6,2026-12-24
 allianz.at,wien,unknown,unknown,not readable,"No readable page, most likely not a provider in the region",Claude Opus 5.6,2026-12-24
 arthros.at,wien,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
-aware.app,wien,no,yes,pages,"The texts only describe blood tests and never mention a DEXA scan or body composition measurement.; People book and pay for blood test packages online themselves, and a Vienna lab with address and opening hours is listed.",Claude Opus 5.6,2026-12-26
+aware.app,wien,unknown,unknown,not readable,The crawler cannot read this website,script,2026-12-27
 bader-mr.at,wien,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 beccamcconville.com,wien,no,no,passages,"Not a provider in the region: article, study, comparison or offer in another place",Claude Opus 5.6,2026-12-24
 bia-messung.wien,wien,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
@@ -352,7 +351,7 @@ mooci.org,wien,no,no,passages,"Not a provider in the region: article, study, com
 mrtbreitensee.at,wien,no,no,passages,DXA for bone density only,Claude Opus 5.6,2026-12-24
 mrtliesingprivat.at,wien,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 mrtopen.at,wien,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
-mslab.at,wien,no,no,pages,Sells blood analysers to doctors,Claude Opus 5.6,2026-12-24
+mslab.at,wien,unknown,unknown,not readable,The crawler cannot read this website,script,2026-12-27
 mwv-open.de,wien,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 mz-wien.at,wien,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 neurodiagnostik.at,wien,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
@@ -385,7 +384,7 @@ radiologisch.at,wien,no,no,passages,DXA for bone density only,Claude Opus 5.6,20
 radiology-center.com,wien,no,no,passages,DXA for bone density only,Claude Opus 5.6,2026-12-24
 refubium.fu-berlin.de,wien,unknown,unknown,not readable,"No readable page, most likely not a provider in the region",Claude Opus 5.6,2026-12-24
 repositorium.meduniwien.ac.at,wien,no,no,passages,"Not a provider in the region: article, study, comparison or offer in another place",Claude Opus 5.6,2026-12-24
-roe-praterstern.at,wien,no,no,pages,Moved to imaging.at: DXA for bone density only,Claude Opus 5.6,2026-12-24
+roe-praterstern.at,wien,unknown,unknown,not readable,The crawler cannot read this website,script,2026-12-27
 roentgen-moedling.at,wien,no,no,pages,"Only the bone density at the lumbar spine, hip and femoral neck is measured; body fat, muscle or body composition is never mentioned.; The radiology practice offers no blood tests; patients must bring their own recent blood results for contrast agent examinations.",Claude Opus 5.6,2026-12-26
 roentgen-wien-nord.at,wien,no,no,pages,"The DEXA device is only described for bone density at the hip and spine for osteoporosis, with no mention of body fat, muscle or body composition.; This is a radiology institute and nothing in the texts offers a blood test; reviews only mention that patients must bring blood results for an MRI.",Claude Opus 5.6,2026-12-26
 roentgenottakring.at,wien,no,no,passages,DXA for bone density only,Claude Opus 5.6,2026-12-24
@@ -457,7 +456,7 @@ businessofwell.com,zuerich,no,no,passages,"Not a provider in the region: article
 calameo.com,zuerich,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 chirurgie-paech.ch,zuerich,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 christophreich.ch,zuerich,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
-credimed.ch,zuerich,no,no,pages,"Shop for medical supplies, not a provider",Claude Opus 5.6,2026-12-24
+credimed.ch,zuerich,unknown,unknown,not readable,The crawler cannot read this website,script,2026-12-27
 crossfitkreis9.ch,zuerich,no,no,passages,Gym; body composition with InBody,Claude Opus 5.6,2026-12-24
 cryodukt.ch,zuerich,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 ddcoaching.ch,zuerich,no,no,passages,Coaching packages that include a DXA scan by somebody else,Claude Opus 5.6,2026-12-24
@@ -747,7 +746,6 @@ smzb.ch,bern,no,no,title,No word for DXA and no self-pay blood test found,Claude
 smzbi.ch,bern,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 sonar.ch,bern,unknown,unknown,not readable,"No readable page, most likely not a provider in the region",Claude Opus 5.6,2026-12-24
 spitalbuelach.ch,bern,no,no,passages,DXA for bone density only,Claude Opus 5.6,2026-12-24
-sportklinikbern.ch,bern,no,no,pages,"Sports injuries, ultrasound and infusions; no DXA and no blood test for self-payers",Claude Opus 5.6,2026-12-24
 sportmedizin-berneroberland.ch,bern,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 sportsclinicnumber1.ch,bern,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 ssoar.info,bern,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
@@ -780,7 +778,7 @@ apotheke-muenchen-schwabing.de,muenchen,no,no,title,No word for DXA and no self-
 aristra.de,muenchen,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 atos-kliniken.com,muenchen,no,no,passages,DXA for bone density only,Claude Opus 5.6,2026-12-24
 avimedical.com,muenchen,no,yes,pages,"The texts only mention a bone density measurement for osteoporosis and never a DEXA scan of body fat, muscle or body composition.; Self-payers can book blood test packages online at public prices, with the blood taken at the avi practices in Munich as the first appointment and no referral needed.",Claude Opus 5.6,2026-12-26
-aware.app,muenchen,no,yes,pages,"The texts only describe blood tests and never mention a DEXA scan or a body composition measurement.; Customers book blood test packages online themselves at public prices, and the blood is taken at two named addresses in Munich.",Claude Opus 5.6,2026-12-26
+aware.app,muenchen,unknown,unknown,not readable,The crawler cannot read this website,script,2026-12-27
 becker-care.de,muenchen,no,yes,pages,"The website only offers laboratory tests and never mentions a DEXA scan or body composition measurement.; People choose single blood values or packages online, pay for them themselves and have the blood taken at Becker Care locations in Munich.",Claude Opus 5.6,2026-12-26
 bio-revolution.eu,muenchen,no,no,passages,"Not a provider in the region: article, study, comparison or offer in another place",Claude Opus 5.6,2026-12-24
 biohacking-praxis.de,muenchen,no,no,passages,"Not a provider in the region: article, study, comparison or offer in another place",Claude Opus 5.6,2026-12-24
@@ -841,7 +839,6 @@ koeblergerhard.de,muenchen,no,no,title,No word for DXA and no self-pay blood tes
 krebs-kompass.de,muenchen,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 lab4more.de,muenchen,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 labor-becker.de,muenchen,no,yes,pages,"Same labs as becker-care.de, listed once",Claude Opus 5.6,2026-12-24
-labor-dr-boehm.de,muenchen,no,no,pages,Laboratory for food and drinking water,Claude Opus 5.6,2026-12-24
 labor-limbach-muenchen.de,muenchen,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 labor-muenchen-zentrum.de,muenchen,no,unsure,pages,"The provider is a medical laboratory and nothing in the texts mentions a DEXA scan.; The lab draws blood on site, offers individual health services and mentions privately requested tests, but it also asks patients to bring a doctor's referral, so it is open whether a test can be ordered without a doctor.",Claude Opus 5.6,2026-12-26
 labor-muenster.de,muenchen,no,no,passages,"Not a provider in the region: article, study, comparison or offer in another place",Claude Opus 5.6,2026-12-24
@@ -870,9 +867,9 @@ mw-ortho.de,muenchen,no,no,title,No word for DXA and no self-pay blood test foun
 neu.maier-kl.de,muenchen,no,yes,pages,"The texts mention no DEXA device and no body composition measurement.; The practice sells a separate lab check with the tests people want as a self-pay service, with its own prices and appointments, at its address in Munich.",Claude Opus 5.6,2026-12-26
 nuklearmedizin.mri.tum.de,muenchen,no,no,passages,DXA for bone density only,Claude Opus 5.6,2026-12-24
 nutritionandhealthmunich.de,muenchen,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
-orgalabor.de,muenchen,no,no,pages,"Laboratory for doctors, only contact data on the website",Claude Opus 5.6,2026-12-24
+orgalabor.de,muenchen,unknown,unknown,not readable,The crawler cannot read this website,script,2026-12-27
 ortho-health.com,muenchen,no,no,passages,"Provider in the region, but people pay for another examination there; no blood test on own request and no body composition with DXA",Claude Opus 5.6,2026-12-24
-ortho-ludwig8.de,muenchen,no,no,pages,Orthopaedics and sports medicine; no DXA and no blood test,Claude Opus 5.6,2026-12-24
+ortho-ludwig8.de,muenchen,unknown,unknown,not readable,The crawler cannot read this website,script,2026-12-27
 ortho-salzstrasse.de,muenchen,no,no,passages,DXA for bone density only,Claude Opus 5.6,2026-12-24
 ortho-sports.de,muenchen,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 orthomuenchen.com,muenchen,no,no,passages,DXA for bone density only,Claude Opus 5.6,2026-12-24
@@ -909,7 +906,7 @@ radiologie-dachau.de,muenchen,no,no,passages,"Provider in the region, but people
 radiologie-elisenhof.de,muenchen,no,no,passages,DXA for bone density only,Claude Opus 5.6,2026-12-24
 radiologie-grosshadern-muenchen.de,muenchen,no,no,passages,DXA for bone density only,Claude Opus 5.6,2026-12-24
 radiologie-josephinum.de,muenchen,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
-radiologie-luboldt.de,muenchen,no,no,pages,"Radiology with MRI, no DXA on the website",Claude Opus 5.6,2026-12-24
+radiologie-luboldt.de,muenchen,unknown,unknown,not readable,The crawler cannot read this website,script,2026-12-27
 radiologie-muenchen-haar.de,muenchen,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 radiologie-muenchen-ost.de,muenchen,no,no,passages,DXA for bone density only,Claude Opus 5.6,2026-12-24
 radiologie-muenchen-suedwest.de,muenchen,no,no,passages,"Provider in the region, but people pay for another examination there; no blood test on own request and no body composition with DXA",Claude Opus 5.6,2026-12-24
@@ -961,7 +958,7 @@ amedes-genetics.de,hannover,no,no,title,No word for DXA and no self-pay blood te
 anivahealth.com,hannover,no,yes,pages,"The texts only describe blood and genetic tests and never mention a DEXA scan or a body composition measurement.; People book and pay for the blood test themselves (199 € per year) without a prescription or doctor's visit, and the blood is drawn at Günther-Wagner-Allee 5 in Hanover.",Claude Opus 5.6,2026-12-26
 aristra.de,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 aula-online.de,hannover,unknown,unknown,not readable,No readable page (website broken); call: Arbeitsgemeinschaft unabhängiger Laborärzte e. V.,Claude Opus 5.6,2026-12-24
-aware.app,hannover,no,yes,pages,"The texts only describe blood tests and never mention a DEXA scan or body composition measurement.; Blood test packages with public prices can be booked online by anyone, with the blood taken at the Aware Lab at Ernst-August-Platz 10 in Hanover.",Claude Opus 5.6,2026-12-26
+aware.app,hannover,unknown,unknown,not readable,The crawler cannot read this website,script,2026-12-27
 bergenimagingcenter.com,hannover,no,no,passages,"Not a provider in the region: article, study, comparison or offer in another place",Claude Opus 5.6,2026-12-24
 beyond-imaging.com,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 bgt-ev.de,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
@@ -975,7 +972,7 @@ cdn.drg.de,hannover,unknown,unknown,not readable,"No readable page, most likely 
 completepilates-yoga.de,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 coolini.de,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 crohn-colitis-centrum.de,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
-cytop.de,hannover,no,no,pages,"Cytology laboratory (urine, sputum), no blood test",Claude Opus 5.6,2026-12-24
+cytop.de,hannover,unknown,unknown,not readable,The crawler cannot read this website,script,2026-12-27
 d-nb.info,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 ddg.info,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 de.scribd.com,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
@@ -1006,7 +1003,7 @@ gesundeshannover.de,hannover,no,no,title,No word for DXA and no self-pay blood t
 gesundheitsreform2025.de,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 gesustar.de,hannover,no,no,passages,DXA for bone density only,Claude Opus 5.6,2026-12-24
 hahn-porada.de,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
-hannomed.de,hannover,no,no,pages,Courier service and supplies for doctors,Claude Opus 5.6,2026-12-24
+hannomed.de,hannover,unknown,unknown,not readable,The crawler cannot read this website,script,2026-12-27
 hannover-radiologie.de,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 hannover.de,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 hashimoto-deutschland.de,hannover,no,no,passages,"Not a provider in the region: article, study, comparison or offer in another place",Claude Opus 5.6,2026-12-24
@@ -1027,7 +1024,7 @@ labor-augsburg-mvz.de,hannover,no,no,passages,Lab for doctors; the direct lab is
 labor-becker.de,hannover,no,no,passages,"Not a provider in the region: article, study, comparison or offer in another place",Claude Opus 5.6,2026-12-24
 labor-limbach-hannover.de,hannover,no,yes,pages,"Redirects to labor-limbach-lehrte.de, listed once",Claude Opus 5.6,2026-12-24
 labor-limbach-lehrte.de,hannover,no,yes,pages,"The provider is a medical laboratory and nothing in the texts mentions a DEXA scan.; The website offers lab tests for self-payers without a referral, with the blood drawn on site; the Hanover site (Am Tüv 6) is left out of the locations because its postcode is not in the texts.",Claude Opus 5.6,2026-12-26
-labor-mdf.de,hannover,no,no,pages,Laboratory with one cancer test; no offer for self-payers on the website,Claude Opus 5.6,2026-12-24
+labor-mdf.de,hannover,unknown,unknown,not readable,The crawler cannot read this website,script,2026-12-27
 labor.umg.eu,hannover,no,no,passages,"Not a provider in the region: article, study, comparison or offer in another place",Claude Opus 5.6,2026-12-24
 laborjournal.de,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 ladr.de,hannover,no,no,passages,Direct lab only in other cities,Claude Opus 5.6,2026-12-24
@@ -1106,7 +1103,6 @@ toportho.de,hannover,no,no,passages,DXA for bone density only,Claude Opus 5.6,20
 ulsp.eu,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 uplopen.com,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 wagnerstibbe-hannover.de,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
-wagnerstibbe.de,hannover,no,no,pages,"Laboratory for doctors; consultations for fertility, genetics and blood clotting only",Claude Opus 5.6,2026-12-24
 weight-doctors.de,hannover,no,no,passages,"Not a provider in the region: article, study, comparison or offer in another place",Claude Opus 5.6,2026-12-24
 wido.de,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
 www1.wdr.de,hannover,no,no,title,No word for DXA and no self-pay blood test found,Claude Opus 5.6,2026-12-24
@@ -1333,3 +1329,7 @@ rheuma-schweiz.ch,zuerich,no,no,passages,"Names an address here, but no offer; s
 talents.studysmarter.de,zuerich,no,no,passages,"Names an address here, but no offer; same website as in hannover: No word for DXA and no self-pay blood test found",Claude Opus 5.6,2026-12-26
 update-fitness.ch,zuerich,no,no,passages,"Names an address here, but no offer; same website as in bern: Not a provider in the region: article, study, comparison or offer in another place",Claude Opus 5.6,2026-12-26
 vitalcheck.ch,zuerich,no,yes,pages,"The texts only describe blood tests and STI samples; no DEXA scan or body composition measurement is mentioned.; Blood test packages and single tests can be booked online without a referral, are paid by the customer, and the blood is drawn at listed addresses in and around Zurich.",Claude Opus 5.6,2026-12-26
+mrt-apparategemeinschaft-helle-mitte.de,berlin,no,no,keywords,No page names a body scan or a blood test,keywords,2026-12-27
+sportklinikbern.ch,bern,no,no,keywords,No page names a body scan or a blood test,keywords,2026-12-27
+labor-dr-boehm.de,muenchen,no,no,keywords,No page names a body scan or a blood test,keywords,2026-12-27
+wagnerstibbe.de,hannover,no,no,keywords,No page names a body scan or a blood test,keywords,2026-12-27

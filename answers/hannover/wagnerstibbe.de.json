@@ -1,0 +1,19 @@
+{
+ "site": "wagnerstibbe.de",
+ "region": "hannover",
+ "read": "keywords",
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "wagnerstibbe.de",
+  "dexa": {
+   "status": "no",
+   "reason": "No page names a body scan or a blood test"
+  },
+  "blood": {
+   "status": "no",
+   "reason": "No page names a body scan or a blood test"
+  },
+  "offers": []
+ }
+}

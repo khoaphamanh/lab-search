@@ -103,7 +103,7 @@ def proof(quote, url, words, pages):
     site = host(url)
     source = "review" if site == "google.com" else "profile" if is_third_party(site) else "website"
     entry = {"quote": clean(quote), "url": url, "words": words.split(" | ") if words else [], "source": source}
-    return entry | {key: value for key, value in pages.get(url, {}).items() if key == "date"}  # reviews and posts
+    return entry | {key: value for key, value in pages.get(url, {}).items() if key == "date"}  # only reviews
 
 
 def features_of(row, table, pages):

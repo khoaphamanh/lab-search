@@ -34,7 +34,6 @@ from urllib.parse import urlparse
 
 from build_data import COUNTRIES, DATA, LANGUAGES, clean, has_quote, page_of, read_table
 from regex_filter import excerpt
-from unreadable import reason
 
 from search import ROOT
 
@@ -46,6 +45,7 @@ LIMIT = "5-hour limit"  # in the message of Claude Code when the subscription ha
 PAUSE = 600  # seconds until the next try after that
 PRICE = 0.5  # dollars to read a whole website at API prices, the average of the first 105
 SKIM_PRICE = 0.04  # dollars to read an excerpt
+FEW_LETTERS = 600  # less text than this on the whole website: the crawler could not read it
 MAX_LETTERS = 400_000  # per website. More than any provider has so far, only portals and magazines are longer
 STATUS = {"yes": "confirmed", "unconfirmed": "unconfirmed"}  # words in providers_base.csv
 REVIEW_WORD = {"yes": "yes", "unconfirmed": "unsure", "no": "no"}  # words in review.csv
@@ -129,10 +129,10 @@ def sources(folder, candidate):
 
 
 def has_text(folder, candidate):
-    """A website that could not be read is left out, unless a profile or a review says something about the provider."""
+    """A website that the crawler could not read is skipped, unless a profile or a review is about the provider."""
     pages, _ = sources(folder, candidate)
-    own = json.loads((folder / f"{candidate['site']}.json").read_text("utf-8"))
-    return len(pages) > len(own["pages"]) or not reason(own)
+    own = json.loads((folder / f"{candidate['site']}.json").read_text("utf-8"))["pages"]
+    return len(pages) > len(own) or sum(len(page["text"]) for page in own) >= FEW_LETTERS
 
 
 def about(candidate):

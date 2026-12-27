@@ -5,7 +5,6 @@ import tempfile
 from pathlib import Path
 from unittest.mock import patch
 
-import unreadable
 import verify
 from build_data import clean, has_quote, page_of, proof
 from crawl import SERVICE_LINK, Page, group, has_word, is_useless, names_city, own_links, page_key, rank
@@ -103,25 +102,22 @@ def test_sources():
     }
 
 
-def test_copied_by_hand():
-    """Texts go to the website in every city, posts on Instagram to the other sources of one city."""
-    with tempfile.TemporaryDirectory() as folder:
-        pages, unreadable.MANUAL = Path(folder) / "pages", Path(folder) / "manual.txt"
-        for region in ("wien", "bern"):
-            (pages / region).mkdir(parents=True)
-            (pages / region / "praxis.at.json").write_text('{"pages": []}', "utf-8")
-        post = "https://instagram.com/p/1"
-        unreadable.MANUAL.write_text(
-            f"# Name\nURL: https://praxis.at/a\nBluttest\nURL: https://praxis.at/b\nURL: {post} wien 2026-05-31\nDEXA\n"
-        )
-        unreadable.import_texts(pages)
-        unreadable.import_texts(pages)  # a second run replaces the text
-        for region in ("wien", "bern"):
-            saved = json.loads((pages / region / "praxis.at.json").read_text("utf-8"))["pages"]
-            assert [(page["url"], page["text"]) for page in saved] == [("https://praxis.at/a", "Bluttest")]
-        saved = json.loads((pages / "wien/_third_party.json").read_text("utf-8"))["pages"]
-        assert [(page["url"], page["text"], page["date"]) for page in saved] == [(post, "DEXA", "2026-05-31")]
-        assert not (pages / "bern/_third_party.json").exists()
+def test_unreadable():
+    """A website with almost no text is skipped, unless a review is about it."""
+    candidate = {"site": "praxis.at", "names": "Praxis Wien", "addresses": ""}
+    with tempfile.TemporaryDirectory() as name:
+        folder = Path(name)
+
+        def save(file, *texts):
+            pages = [{"url": "https://praxis.at/", "title": "Praxis Wien", "text": text} for text in texts]
+            (folder / file).write_text(json.dumps({"pages": pages, "contact": []}), "utf-8")
+
+        for texts, readable in (([], False), (["Menu"], False), (["x" * 300, "y" * 300], True)):
+            save("praxis.at.json", *texts)
+            assert verify.has_text(folder, candidate) == readable, texts
+        save("praxis.at.json")
+        save("_third_party.json", "Bluttest selbst bezahlt")
+        assert verify.has_text(folder, candidate)
 
 
 def test_excerpt():
