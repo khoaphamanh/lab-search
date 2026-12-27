@@ -29,7 +29,7 @@ docker run --rm -p 8000:8000 lab-search
 
 If port 8000 is taken, use `PORT=8001 uv run app.py` or `-p 8001:8000`.
 
-**Versions:** both ways use Python 3.13.18 (`.python-version`, `Dockerfile`) and the exact library versions in `uv.lock`, such as Flask 3.1.3. I use uv 0.14.0.
+**Versions:** both ways use Python 3.13.18 (`.python-version`, `Dockerfile`) and the exact library versions in `uv.lock`.
 
 ## Structure
 
@@ -185,12 +185,6 @@ After step 3, the script searches every quote word for word on the saved page.
   <img src="docs/screenshots/dexa-details.jpg" width="640" alt="Details of a DEXA provider in Vienna, with the words DEXA and Körperfett marked in the quote">
 </p>
 
-**Understand a provider by its tags.** The coloured tags at the top show the category and where the offer is confirmed. Under "Services found", each line is a single service, such as "Blood sugar" or "No appointment needed". Click it to see the sentence that proves it.
-
-<p align="center">
-  <img src="docs/screenshots/tags.jpg" width="640" alt="Details of a blood lab in Vienna, with the tags at the top and the list of services, one of them opened with its quote">
-</p>
-
 **Use it on the phone.** The app is a website, so there is nothing to install on the phone. The app runs on your computer and the phone opens it over the Wi-Fi:
 
 1. Connect the phone and the computer to the same Wi-Fi.
@@ -208,28 +202,26 @@ With Docker, the normal `docker run` command is enough. Use the IP address from 
 
 On the phone, the map is at the top and the filters and the list are below it. Tap a marker or a list entry to see the details, tap "Call" to call the provider, and "Back to the list" to return. To see this view without a phone, make the browser window on the computer narrow.
 
-**Choose language and colours.** The app is available in English, German and Vietnamese, in light or dark mode. A marker with two colours stands for DEXA providers and blood labs close together.
-
 <p align="center">
   <img src="docs/screenshots/phone.jpg" width="560" alt="The app on a phone: list in light mode, details in dark mode">
 </p>
 
+**Choose language and colours.** The app is available in English, German and Vietnamese, in light or dark mode. A marker with two colours stands for DEXA providers and blood labs close together.
+
 ## Results
 
-Checked on 26 December 2026. **83 providers with 172 addresses**, of which 53 providers with 132 addresses are confirmed. The table shows providers / addresses. A chain counts as one provider.
+**83 providers with 172 addresses**, of which 53 providers with 132 addresses are confirmed. The table shows providers / addresses. A chain counts as one provider.
 
 | Region | DEXA confirmed | DEXA unconfirmed | Blood confirmed | Blood unconfirmed |
 |---|---|---|---|---|
 | Berlin with Potsdam | 1 / 1 | 4 / 4 | 15 / 39 | 5 / 5 |
 | Munich | 0 | 0 | 10 / 20 | 2 / 2 |
-| Hanover with Hameln | 1 / 1 | 0 | 3 / 3 | 2 / 3 |
+| Hanover and surroundings | 1 / 1 | 0 | 3 / 3 | 2 / 3 |
 | Vienna with Baden and Tulln | 5 / 5 | 2 / 2 | 9 / 34 | 3 / 3 |
 | Salzburg with Koppl | 0 | 1 / 1 | 1 / 1 | 3 / 4 |
 | Zurich and surroundings | 2 / 2 | 8 / 8 | 13 / 24 | 4 / 5 |
 | Bern | 0 | 1 / 1 | 2 / 2 | 2 / 2 |
 | **total** | **9 / 9** | **15 / 16** | **44 / 123** | **19 / 24** |
-
-The provider numbers cannot be added up, because some providers are in several cities or columns.
 
 ## What I would do with more time
 
