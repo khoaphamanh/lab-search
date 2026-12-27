@@ -275,8 +275,7 @@ The command above runs these five steps. You can also start one of them alone:
 uv run pipeline/search.py wien             # 1. find websites, about 150 Serper credits, a second run is free
 uv run pipeline/crawl.py pages wien        # 2. save their pages
 uv run pipeline/third_party.py pages wien  # 3. save booking profiles (free) and Google reviews (1 credit per place)
-uv run pipeline/verify.py pages wien       # 4. decide which providers fit, with Claude Opus
-uv run pipeline/verify_regex.py pages wien #    or this instead, if you do not have Claude Code
+uv run pipeline/verify.py pages wien       # 4. decide which providers fit, with the options --opus and --regex from above
 uv run pipeline/build_data.py pages        # 5. check all quotes and write data/providers.json
 ```
 

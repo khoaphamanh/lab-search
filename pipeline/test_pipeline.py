@@ -322,6 +322,25 @@ def test_known_city():
         raise AssertionError
 
 
+def test_choice():
+    """--opus and --regex choose who decides, otherwise it depends on Claude Code."""
+
+    def by_opus(claude, *options):
+        parser = argparse.ArgumentParser()
+        verify.add_choice(parser)
+        with patch.object(verify, "has_claude", return_value=claude):
+            return verify.use_opus(parser.parse_args(options))
+
+    assert by_opus(True) and by_opus(True, "--opus")
+    assert not by_opus(False) and not by_opus(True, "--regex") and not by_opus(False, "--regex")
+    try:
+        by_opus(False, "--opus")
+    except SystemExit as error:
+        assert "--regex" in str(error)
+    else:
+        raise AssertionError
+
+
 def test_new_city():
     hit = {
         **{"lat": "50.938", "lon": "6.96", "name": "Cologne", "address": {"country_code": "de"}},

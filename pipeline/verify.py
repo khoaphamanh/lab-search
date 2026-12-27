@@ -1,7 +1,10 @@
-"""Let the AI read the saved texts and decide: python verify.py pages berlin [--full] [site ... | all]
+"""Let the AI read the saved texts and decide: python verify.py pages berlin [--opus | --regex]
 
-Without a site: every website of the city that has no decision in data/review.csv yet. With sites or "all": these are
-read again, and the new decision replaces the old one.
+"--opus" and "--regex" choose who decides: Claude Opus or the regular expressions of verify_regex.py. Without them it is
+Claude Opus if Claude Code (the command "claude") is installed and logged in, otherwise the regular expressions.
+
+Claude Opus reads every website of the city that it has not decided about yet. With sites or "all" at the end, it reads
+these again, and the new decision replaces the old one.
 
 Three steps, so that the AI does not have to read everything. Each website goes only as far as it needs to:
 1. Filter (regex_filter.py): regular expressions sort out a website that never names a body scan or a blood test.
@@ -15,13 +18,14 @@ are written from these files, so nobody has to edit them. "python verify.py tabl
 The instructions for the AI are in data/skim.md (step 2) and data/prompt.md (step 3). Every quote from step 3 is
 searched on the saved page. If one is missing, the AI gets one more try with a list of the mistakes. An answer that is
 still wrong is not used. If the 5-hour limit of a Claude subscription is reached, the script waits and then goes on.
-Needs Claude Code (the command "claude") with a login. The users of the app need neither.
 """
 
 import csv
 import hashlib
 import json
+import shutil
 import subprocess
+import sys
 import tempfile
 import time
 import unicodedata
@@ -375,6 +379,46 @@ def write_tables(crawled, cities):
     print(len(tables["providers_base"]), "addresses written to the tables, now run build_data.py")
 
 
+def has_claude():
+    """Is Claude Code installed and logged in?"""
+    if not shutil.which("claude"):
+        return False
+    done = subprocess.run(["claude", "auth", "status"], capture_output=True, text=True, timeout=30, check=False)
+    try:
+        return bool(json.loads(done.stdout).get("loggedIn"))
+    except ValueError:
+        return done.returncode == 0
+
+
+def add_choice(parser):
+    """The options --opus and --regex, the same for run.py and verify.py."""
+    choice = parser.add_mutually_exclusive_group()
+    choice.add_argument("--opus", action="store_true", help="Claude Opus decides, needs Claude Code")
+    choice.add_argument("--regex", action="store_true", help="regular expressions decide, free but less accurate")
+
+
+def use_opus(arguments):
+    """Who decides? What the user chose, otherwise Claude Opus if Claude Code is ready."""
+    if arguments.regex:
+        return False
+    if has_claude():
+        return True
+    if arguments.opus:
+        sys.exit("Claude Code is not installed or not logged in: start it with --regex, or run 'claude' and log in")
+    print("Claude Code was not found, so the regular expressions decide. They make more mistakes, see README.md")
+    return False
+
+
+def start_regex(arguments):
+    """Let verify_regex.py decide. It cannot read single websites again and has no filter to leave out."""
+    if arguments.site or arguments.full:
+        sys.exit("Only Claude Opus can read single websites again or use --full")
+    script = Path(__file__).with_name("verify_regex.py")
+    command = [sys.executable, "-u", str(script), arguments.folder, arguments.city["id"]]
+    sys.stdout.flush()
+    sys.exit(subprocess.run(command, check=False).returncode)
+
+
 def main():
     catalog = json.loads((DATA / "catalog.json").read_text("utf-8"))
     cities = {city["id"]: city for city in catalog["cities"]}
@@ -385,12 +429,15 @@ def main():
     )
     parser.add_argument("site", nargs="*", help='read only these websites again, or "all"')
     parser.add_argument("--full", action="store_true", help="leave out the filter and the skim, read all texts")
+    add_choice(parser)
     arguments = parser.parse_intermixed_args()
     if arguments.folder == "tables":
         write_tables(ROOT / "pages", cities)
         return
     if not arguments.city:
         parser.error("the city is missing")
+    if not use_opus(arguments):
+        start_regex(arguments)
     crawled, city = Path(arguments.folder), arguments.city
     region, wanted, full = city["id"], arguments.site, arguments.full
     folder, features = crawled / region, feature_list(catalog)

@@ -18,7 +18,8 @@ from flask import Blueprint, abort, jsonify, request
 ROOT = Path(__file__).parent
 sys.path.append(str(ROOT / "pipeline"))  # its scripts import each other by their short names
 
-from run import STEPS, cities, has_claude, look_up  # noqa: E402
+from run import STEPS, cities, look_up  # noqa: E402
+from verify import has_claude  # noqa: E402
 
 import search  # noqa: E402
 from search import MAX_CREDITS, credits_left, saved_key  # noqa: E402
