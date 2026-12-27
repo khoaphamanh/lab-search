@@ -1,0 +1,78 @@
+{
+ "searchParameters": {
+  "q": "Direktlabor",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@53.615,9.8915,12z",
+  "engine": "google"
+ },
+ "ll": "@53.6147561,9.8914973,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Mein Direktlabor - Labor Stephansplatz",
+   "address": "Stephanspl. 3, 20354 Hamburg, Deutschland",
+   "latitude": 53.5578544,
+   "longitude": 9.9884813,
+   "rating": 4.8,
+   "ratingCount": 180,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.meindirektlabor.de/standorte/standort/labor-stephansplatz/",
+   "phoneNumber": "+49 40 76696700",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–16:30",
+    "Dienstag": "08:30–16:30",
+    "Mittwoch": "08:30–16:30",
+    "Donnerstag": "08:30–16:30",
+    "Freitag": "08:30–12:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.meindirektlabor.de/termine/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjbSFIczjk8S0b8pdYt7RE6l0kLe6JBIvbQorl_ugn6bL1_vYScXC7ridtgsidmgpgGP-hK1XDyk7Kgk-t33yPDgMu-9eFe5dxsp0z7cCx587wl1MlzMyxLaP7iqBphmlX9s-lTrQ",
+   "cid": "10653965330278304641",
+   "fid": "0x47b18f181bab647f:0x93da7d055090cb81",
+   "placeId": "ChIJf2SrGxiPsUcRgcuQUAV92pM"
+  },
+  {
+   "position": 2,
+   "title": "Mein Direktlabor - Labor Hamburg-Nord",
+   "address": "Essener Str. 110, 22419 Hamburg-Nord, Deutschland",
+   "latitude": 53.675592599999995,
+   "longitude": 10.0008197,
+   "rating": 5,
+   "ratingCount": 676,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.meindirektlabor.de/standorte/standort/mein-direktlabor-hamburg-nord/",
+   "phoneNumber": "+49 40 53805888",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen",
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.meindirektlabor.de/termine/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjEvtIP_1G38zmfJtOgWKR-EhSa31bDdbK88Y3EIYN2JeGQrWdLK7H4LE47iNSU33Tb4WTCmtsSOa2AZjDGrioEzfd6yXgryWJhHfirYzqpVjGT_YYpMKzlGE427-bimN8p98p0",
+   "cid": "14702839114262036567",
+   "fid": "0x47b1897766620d93:0xcc0afa46834ec057",
+   "placeId": "ChIJkw1iZneJsUcRV8BOg0b6Csw"
+  }
+ ],
+ "credits": 3
+}

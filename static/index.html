@@ -33,7 +33,10 @@
     </header>
 
     <section id="filters" data-t-label="filter">
-      <label class="city"><span data-t="city"></span><select id="city"></select></label>
+      <div class="city">
+        <label for="city" data-t="city"></label><select id="city"></select>
+        <button type="button" id="addCity" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+      </div>
       <div class="tabs" id="categories" role="group" data-t-label="category"></div>
       <div id="features"></div>
       <label class="switch"><span data-t="showUnconfirmed"></span> <span class="swatch" id="stripes" aria-hidden="true"></span><input type="checkbox" id="unconfirmed" aria-describedby="aboutUnconfirmed"></label>
@@ -49,6 +52,7 @@
   </aside>
   <div id="resize" role="separator" aria-orientation="vertical" tabindex="0" data-t-label="resize"></div>
   <main id="map" data-t-label="map"></main>
+  <dialog id="newCity" aria-labelledby="newCityTitle"></dialog>
 
   <script src="/static/vendor/leaflet.js"></script>
   <script src="/static/vendor/leaflet.markercluster.js"></script>

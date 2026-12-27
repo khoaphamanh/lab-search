@@ -1,0 +1,642 @@
+{
+ "searchParameters": {
+  "q": "Knochendichtemessung DXA",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@53.55,10.001,12z",
+  "engine": "google"
+ },
+ "ll": "@53.5497559,10.0009973,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Osteoporosezentrum Hamburg Dr. Isolde Frieling",
+   "address": "Neuer Wall 32, 20354 Hamburg, Deutschland",
+   "latitude": 53.5518776,
+   "longitude": 9.990594699999999,
+   "rating": 4.6,
+   "ratingCount": 9,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://www.osteoporosezentrum-hamburg.de/",
+   "phoneNumber": "+49 40 36099800",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:30",
+    "Dienstag": "08:00–12:00, 14:30–16:30",
+    "Mittwoch": "08:00–12:30",
+    "Donnerstag": "08:00–12:00, 13:00–16:00",
+    "Freitag": "08:00–12:30",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhW3UXhM2gsb7LuRVXZxT9Nc9axFoCPpo-_Y7bXNVYVWJIcR5r-suzPzDKsYWClnXKnm2K_Q6GPNtmpV7az-QQULR4xj0ENhjbThs7pgCm-z9qROQZot-GvIqyCCHX7iDJNq24",
+   "cid": "6458288688725162714",
+   "fid": "0x47b18f1bc1aa11dd:0x59a073584c62fada",
+   "placeId": "ChIJ3RGqwRuPsUcR2vpiTFhzoFk"
+  },
+  {
+   "position": 2,
+   "title": "MVZ Rheumatologie und Autoimmunmedizin Hamburg GmbH",
+   "address": "Mönckebergstraße 27, 20095 Hamburg, Deutschland",
+   "latitude": 53.550399299999995,
+   "longitude": 9.994963799999999,
+   "rating": 4.3,
+   "ratingCount": 179,
+   "type": "Rheumatologe",
+   "types": [
+    "Rheumatologe",
+    "Arzt",
+    "Hausarzt",
+    "Ärztehaus",
+    "Arztpraxis"
+   ],
+   "website": "https://rheuma-hh.de/",
+   "phoneNumber": "+49 40 33319610",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–15:00",
+    "Dienstag": "08:00–15:00",
+    "Mittwoch": "08:00–15:00",
+    "Donnerstag": "08:00–12:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJQbOPzR-PsUcR2_YExX02QJU/mid/%2Fg%2F12ltrd56p?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d75853.92324058553!2d10.001!3d53.55!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhegJapu--s4c_z0JOJrFHAvYD8xHPRZzHXk1ToWHLMJxgictqza5Ot_7Bds7OiaG1Cbl7qf5ZWJZwzR_HGXb_5CwvHM5nIR_Sq3B6bSeJVcDPCcKtDA_NRkv7oXU6dAlvcWzuwYOKxWoak",
+   "cid": "10754655823964993243",
+   "fid": "0x47b18f1fcd8fb341:0x9540367dc504f6db",
+   "placeId": "ChIJQbOPzR-PsUcR2_YExX02QJU"
+  },
+  {
+   "position": 3,
+   "title": "Radiologische Allianz, Mörkenstraße",
+   "address": "Mörkenstraße 47, 22767 Altona, Deutschland",
+   "latitude": 53.5494541,
+   "longitude": 9.943827599999999,
+   "rating": 4.3,
+   "ratingCount": 161,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "http://www.radiologische-allianz.de/praxen/moerkenstrasse-47/",
+   "phoneNumber": "+49 40 325552100",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–19:00",
+    "Donnerstag": "08:00–19:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJ__CZ8HyPsUcRvFpoyK7ltGg/mid/%2Fg%2F1tyyw553?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d75853.92324058553!2d10.001!3d53.55!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiwmNM9_bwZwpPXbUVZhCWvYpSbLW3M4hL7HpJa5doxvgccb4UhCG2FnNcVfrqsInbjkiNDZTLJ-8RyjUEqqMumHvJbvfgCv8Z_bwTvxxowRh3-BdEp7hUHAsB273l3r5W4LvAIdKoDn-rZ",
+   "cid": "7544907814601775804",
+   "fid": "0x47b18f7cf099f0ff:0x68b4e5aec8685abc",
+   "placeId": "ChIJ__CZ8HyPsUcRvFpoyK7ltGg"
+  },
+  {
+   "position": 4,
+   "title": "Orthopaedicum Hamburg",
+   "address": "Mönckebergstraße 18, 20095 Hamburg, Deutschland",
+   "latitude": 53.5508125,
+   "longitude": 9.9964061,
+   "rating": 4.6,
+   "ratingCount": 153,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Akupunkteur",
+    "Chiropraktiker",
+    "Sportmediziner"
+   ],
+   "website": "http://www.orthopaedicum-hamburg.de/",
+   "phoneNumber": "+49 40 327605",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00, 15:00–17:00",
+    "Dienstag": "08:00–13:00, 15:00–17:00",
+    "Mittwoch": "08:00–13:00, 15:00–17:00",
+    "Donnerstag": "07:00–18:00",
+    "Freitag": "08:00–15:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJaSajgTWjY0ERZa0SkyV2xqU/mid/%2Fg%2F11b5pj9mwd?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d75853.92324058553!2d10.001!3d53.55!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wijs7YuAlJW0HCJlkSyg2B94B91ptcdB89cXar4CkDNl1XpoK8JoNgkJJ7woU0TVBbGR1ZFf7XA4uTUtgiUqkQbn0YoBSAkXid90Wb7yZDqQ3mzSkMtbLelmM_omw9Z8icbtqyl",
+   "cid": "11945364965400161637",
+   "fid": "0x4163a33581a32669:0xa5c676259312ad65",
+   "placeId": "ChIJaSajgTWjY0ERZa0SkyV2xqU"
+  },
+  {
+   "position": 5,
+   "title": "Facharztzentrum an der Kampnagelfabrik - Praxis für Orthopädie in Winterhude",
+   "address": "Jarrestraße 2-6, 22303 Hamburg-Nord, Deutschland",
+   "latitude": 53.5835054,
+   "longitude": 10.0197828,
+   "rating": 4.3,
+   "ratingCount": 345,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://www.facharztzentrum-kampnagel.de/praxen/orthopaedie",
+   "phoneNumber": "+49 40 181215400",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00, 14:00–16:30",
+    "Dienstag": "08:00–13:00, 14:00–16:30",
+    "Mittwoch": "08:00–13:00, 14:00–16:30",
+    "Donnerstag": "08:00–13:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.facharztzentrum-kampnagel.de/praxen/orthopaedie/termine-sprechstunden"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhGBapF8xgGQB2jwPZGosFuIFjqag_vrXcp7vxoQfBTJ5a9crd5KlxV9L7Zg1BZkxpZ6CNDlAkqyTO0G9HVyThvDeqx6sTMHnMVBdjBW3xs800FqXPZgf7BOmKZ-LBL3nH_jWXc",
+   "cid": "3790801314828901320",
+   "fid": "0x47b1892ea853c80f:0x349ba1b61875dbc8",
+   "placeId": "ChIJD8hTqC6JsUcRyNt1GLahmzQ"
+  },
+  {
+   "position": 6,
+   "title": "Orthopädie Zentrum Eppendorf",
+   "address": "Eppendorfer Landstraße 42, 20249 Hamburg-Nord, Deutschland",
+   "latitude": 53.587399999999995,
+   "longitude": 9.98535,
+   "rating": 4.7,
+   "ratingCount": 85,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Allgemeinmediziner",
+    "Poliklinik",
+    "Sportmedizinische Klinik"
+   ],
+   "website": "https://www.orthopaedie-eppendorf.de/",
+   "phoneNumber": "+49 40 54803040",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen",
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJJwlolMmIsUcRU4noC2cRCk4/mid/%2Fg%2F1hc18h5p_?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d75853.92324058553!2d10.001!3d53.55!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg7yYd39uHyuUukCQq8a3mI0dMehMtig_cbmkflqachZ-X5r-NIyXL4y7_zUFAVmJX12_HIwdu3U-sQr5FJ6c8N0i8VX0jxF8c-rM5n4MCZow8FAFvVvRyac1LE1Dk10FWmbIOSReAw9ue2",
+   "cid": "5623326219004578131",
+   "fid": "0x47b188c994680927:0x4e0a11670be88953",
+   "placeId": "ChIJJwlolMmIsUcRU4noC2cRCk4"
+  },
+  {
+   "position": 7,
+   "title": "MVZ Rheumatologie und Autoimmunmedizin Hamburg GmbH",
+   "address": "Sülldorfer Kirchenweg 2a, 22587 Altona, Deutschland",
+   "latitude": 53.5641604,
+   "longitude": 9.8129375,
+   "rating": 4.5,
+   "ratingCount": 46,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Ärztehaus",
+    "Arztpraxis",
+    "Rheumatologe"
+   ],
+   "website": "https://www.rheuma-hh.de/standorte/blankenese/",
+   "phoneNumber": "+49 40 825058",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–15:00",
+    "Dienstag": "08:00–15:00",
+    "Mittwoch": "08:00–15:00",
+    "Donnerstag": "08:00–12:00, 14:00–15:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJayfddY-DsUcRJY2RZbI0N9E/mid/%2Fg%2F11b6dg2sg6?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d75853.92324058553!2d10.001!3d53.55!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjNr2vWemlYgq2HyBneCCTBZe-vF_cFlnABtJq1EwV3kdMu82YiILcxOUqbio2D6M7phTU0lQcCOA2HOswn3cpbSL7bDQxeiG0cTU17fahE9diEVS_7rpPqSay8-jS_M9FFSYr1zyDJnlj8",
+   "cid": "15075576218458885413",
+   "fid": "0x47b1838f75dd276b:0xd13734b265918d25",
+   "placeId": "ChIJayfddY-DsUcRJY2RZbI0N9E"
+  },
+  {
+   "position": 8,
+   "title": "Sporthopaedic Hamburg Privatpraxis Orthopädie",
+   "address": "Vogt-Wells-Straße 12, 22529 Eimsbüttel, Deutschland",
+   "latitude": 53.5998607,
+   "longitude": 9.9616145,
+   "rating": 4.9,
+   "ratingCount": 57,
+   "type": "Orthopädische Klinik",
+   "types": [
+    "Orthopädische Klinik",
+    "Sportmedizinische Klinik",
+    "Sportmediziner"
+   ],
+   "website": "http://sporthopaedic-hamburg.de/",
+   "phoneNumber": "+49 40 696327210",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00",
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJG08wiRuJsUcR0Oho20x6HdE/mid/%2Fg%2F11gmyz56pc?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d75853.92324058553!2d10.001!3d53.55!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjI52HUZBpIXrW170Yc7aNutowe1EP0SZs7RvnsNLT81lqU6cI9YKg2E2wxLI1NswnV-Hg8lRI_zL9sSxkbWHDhJgwtZfgkB42prSZ--eXxRk2QgzASUw2ilwH_SxuvzOuGy3M",
+   "cid": "15068334398768736464",
+   "fid": "0x47b1891b89304f1b:0xd11d7a4cdb68e8d0",
+   "placeId": "ChIJG08wiRuJsUcR0Oho20x6HdE"
+  },
+  {
+   "position": 9,
+   "title": "Orthopädie Zentrum Altona",
+   "address": "Paul-Nevermann-Platz 5, 22765 Altona, Deutschland",
+   "latitude": 53.551349599999995,
+   "longitude": 9.935444799999999,
+   "rating": 3.2,
+   "ratingCount": 267,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.oz-altona.de/",
+   "phoneNumber": "+49 40 39808720",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00, 14:00–18:00",
+    "Dienstag": "08:00–13:00, 14:00–18:00",
+    "Mittwoch": "08:00–13:00, 14:00–18:00",
+    "Donnerstag": "08:00–13:00, 14:00–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJCfjdhkqjY0ERI3zzn7CAdQM/mid/%2Fg%2F11b6ggql15?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d75853.92324058553!2d10.001!3d53.55!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhvRNix8G0vJYWS1TaAa3USG_6DoALsHsJumY3cJp4DZ_G2uaOQzJIKQoSQ0ekP-DtYqi9rYDk-XznBpYJ5V4XvFCT0FKK0XI7MiL1W1bxL8DR9z_AfqRWBzrwlKIjuvX3r6Vk",
+   "cid": "249246850475064355",
+   "fid": "0x4163a34a86ddf809:0x37580b09ff37c23",
+   "placeId": "ChIJCfjdhkqjY0ERI3zzn7CAdQM"
+  },
+  {
+   "position": 10,
+   "title": "Orthopädische Praxis Rahlstedt",
+   "address": "Helmut Steidl Pl. 1, 22143 Wandsbek, Deutschland",
+   "latitude": 53.6051594,
+   "longitude": 10.1552648,
+   "rating": 4.1,
+   "ratingCount": 162,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.orthopaedie-rahlstedt.de/",
+   "phoneNumber": "+49 40 6777070",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–19:00",
+    "Donnerstag": "08:00–19:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhPhf1ZB5W31nbO4wqs_RvI0ENvdCgfhPJQZl-Xm2Y17Vm_SE25Kt8YHEjQ_nd1ijbeNRUa6ks1LM6IGb9hpvddnIQGQnSxv-3IIk32o0PlllaMa-WfqyzngAI_lok05wziwzLcdQ",
+   "cid": "15972662142567805862",
+   "fid": "0x47b18b04b0e69437:0xddaa4b97851573a6",
+   "placeId": "ChIJN5TmsASLsUcRpnMVhZdLqt0"
+  },
+  {
+   "position": 11,
+   "title": "Institut für Diagnostische und Interventionelle Radiologie",
+   "address": "Alfredstraße 9, 22087 Hamburg-Nord, Deutschland",
+   "latitude": 53.5599832,
+   "longitude": 10.0325802,
+   "rating": 1,
+   "ratingCount": 2,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.marienkrankenhaus.org/kliniken-experten/kliniken/diagnostische-und-interventionelle-radiologie/",
+   "phoneNumber": "+49 40 25461705",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–17:00",
+    "Dienstag": "09:00–17:00",
+    "Mittwoch": "09:00–17:00",
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "09:00–15:30",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=dCRY923NMv7anlxQo2A9Ag&cb_client=search.gws-prod.grass&w=80&h=92&yaw=159.6983&pitch=0&thumbfov=100",
+   "cid": "8093408268560087098",
+   "fid": "0x47b18ec0c2ae9031:0x70518ff085bbb83a",
+   "placeId": "ChIJMZCuwsCOsUcROri7hfCPUXA"
+  },
+  {
+   "position": 12,
+   "title": "Centrum für Orthopädie und Schmerztherapie Blankenese | Dr. med. Christoph J. Bäumer",
+   "address": "Dockenhudener Str. 27, 22587 Altona, Deutschland",
+   "latitude": 53.562648499999995,
+   "longitude": 9.816056,
+   "rating": 4.1,
+   "ratingCount": 42,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Akupunkteur",
+    "Allergologe",
+    "Osteopath",
+    "Zentrum für Schmerztherapie",
+    "Sportmediziner"
+   ],
+   "website": "https://www.orthopaedie-blankenese.com/",
+   "phoneNumber": "+49 40 8669310",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 14:00–16:00",
+    "Dienstag": "08:00–12:00, 14:00–17:00",
+    "Mittwoch": "08:00–12:00",
+    "Donnerstag": "08:00–12:00, 14:00–16:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/praxis/hamburg/centrum-fuer-orthopaedie-und-schmerztherapie-blankenese?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgfmLAxxjF0cXtoGlOESWUpVB8mYs7O7UoyMg6a46etAVOZlmXNoB8uyTjAEhDUNLCEJlvX8HhS-97lu0ko8yBP36slhRFLaqWKXG81UP8gG0X6Hq4yuUp5GBHh-7INncorgE8",
+   "cid": "17103216145847086662",
+   "fid": "0x47b18388ad0bc0f5:0xed5ad477c9f0ee46",
+   "placeId": "ChIJ9cALrYiDsUcRRu7wyXfUWu0"
+  },
+  {
+   "position": 13,
+   "title": "Radiologie - Albers-Schönberg-Institut für Strahlendiagnostik",
+   "address": "Asklepios Klinik St. Georg, Lohmühlenstr. 5, Haus C, Lohmühlenstraße 5, 20099 Hamburg, Deutschland",
+   "latitude": 53.5585033,
+   "longitude": 10.0186905,
+   "rating": 4.5,
+   "ratingCount": 2,
+   "type": "Krankenhausabteilung",
+   "types": [
+    "Krankenhausabteilung"
+   ],
+   "website": "https://www.asklepios.com/hamburg/sankt-georg/experten/radiologie/",
+   "phoneNumber": "+49 40 1818850",
+   "openingHours": {
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet",
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgqHPxiyOguRLytI3Um32zXmzWJ4fQMVB7JFtQa650gUIV_tU9DvyDfvaA02WD1z0uikoR2M9lmDC7ck6XZzh5NlKGZjxiTPs7x-VLrVfIIIZQJVsSr5buw8XBnRy_ApRjaFA1u",
+   "cid": "9521785568077466362",
+   "fid": "0x47b18ec2d0af9b21:0x84242d868cb2cafa",
+   "placeId": "ChIJIZuv0MKOsUcR-sqyjIYtJIQ"
+  },
+  {
+   "position": 14,
+   "title": "ORTHODOK. Prof. Dr. med. Peter Behrens.",
+   "address": "2.Stock, Tonndorfer Hauptstraße 71, 22045 Wandsbek, Deutschland",
+   "latitude": 53.586849,
+   "longitude": 10.126339999999999,
+   "rating": 2.7,
+   "ratingCount": 80,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://www.orthobehr.de/",
+   "phoneNumber": "+49 40 66857310",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–12:00, 15:00–17:00",
+    "Dienstag": "08:30–12:00, 15:00–17:00",
+    "Mittwoch": "Geschlossen",
+    "Donnerstag": "08:30–12:00, 15:00–17:00",
+    "Freitag": "08:30–12:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://de.doctena.de/"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh-pDyGhPP0Jw-imiKmXmmgmeDish97_09isFLZRM1vRdFYvQqlT_YuMKUJxKcHAshC9eCfrCFSk1_M7qv0pKdWpyJ8XNqxzSzbIQF0zf52m5PgnQDtC4VNAogqz44kh-yoxcfS",
+   "cid": "11458594215631685807",
+   "fid": "0x47b18b9934f8c569:0x9f051aba981288af",
+   "placeId": "ChIJacX4NJmLsUcRr4gSmLoaBZ8"
+  },
+  {
+   "position": 15,
+   "title": "Dr. H.-H. Bräuer & P. Dethloff",
+   "address": "Wandsbeker Chaussee 1, 22089 Wandsbek, Deutschland",
+   "latitude": 53.5645354,
+   "longitude": 10.034446299999999,
+   "rating": 3.9,
+   "ratingCount": 117,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Akupunkteur",
+    "Osteopath",
+    "Rheumatologe"
+   ],
+   "website": "http://www.knochendocs-hamburg.de/",
+   "phoneNumber": "+49 40 6550881",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:00, 15:00–18:00",
+    "Dienstag": "08:00–12:00",
+    "Mittwoch": "08:00–12:00",
+    "Donnerstag": "08:00–12:00, 15:00–18:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJL5rrO0ujY0ERgBGc3LcGTAA/mid/%2Fg%2F1vxw79yv?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DKnochendichtemessung%2BDXA%26pb%3D!4m9!1m3!1d75853.92324058553!2d10.001!3d53.55!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhOjQjEcm6cs4_6U8UyTa8_Q3QcU8ttCLAhHiNnfSRc1bMDE3TFU97f-RlXPB6Gt1XGyTlkgDxaI5DaEvWYZ90lTQp1S_P4BG7Z-A7vgYlDOEpqwRwRQzWXE-6GrqoP4pJ8j_pvBg",
+   "cid": "21399484980007296",
+   "fid": "0x4163a34b3beb9a2f:0x4c06b7dc9c1180",
+   "placeId": "ChIJL5rrO0ujY0ERgBGc3LcGTAA"
+  },
+  {
+   "position": 16,
+   "title": "Prof. Dr. Christoph M. Bamberger | Facharzt für Innere Medizin",
+   "address": "Falkenried 88, 20251 Eimsbüttel, Deutschland",
+   "latitude": 53.5860457,
+   "longitude": 9.9715204,
+   "rating": 4.7,
+   "ratingCount": 3,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Diagnose-Center",
+    "Internist"
+   ],
+   "website": "https://conradia-checkup.de/expert/prof-dr-christoph-bamberger/",
+   "phoneNumber": "+49 40 468636111",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–17:00",
+    "Dienstag": "08:30–17:00",
+    "Mittwoch": "08:30–17:00",
+    "Donnerstag": "08:30–17:00",
+    "Freitag": "08:30–16:00",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgg1wqC6P06wnTR7nNCUYdMJahGTaEFgwCWbOzak-Pl-0_ZJlj_W1esvzHYi9RtgXBqQLHF4MuzuxghKHgWcW3g5ZM1McacEm4NNANSNXJX7gdrEQGNA-57THgOgpeT7IRl-cFO",
+   "cid": "2715779749248887894",
+   "fid": "0x47b188b23644cb1f:0x25b0634b0a2dec56",
+   "placeId": "ChIJH8tENrKIsUcRVuwtCktjsCU"
+  },
+  {
+   "position": 17,
+   "title": "Dr. med. Zimmermann Axel",
+   "address": "Julius-Brecht-Straße 6, 22609 Altona, Deutschland",
+   "latitude": 53.5702619,
+   "longitude": 9.8626317,
+   "rating": 3.5,
+   "ratingCount": 97,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Orthopäde"
+   ],
+   "website": "http://www.doctolib.de/orthopadie/hamburg/zimmermann-axel?utm_campaign=google-maps&utm_content=hamburg&utm_medium=organic&utm_source=google&utm_term=orthopadie",
+   "phoneNumber": "+49 40 801001",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:30, 14:00–17:00",
+    "Dienstag": "08:00–12:30, 14:00–17:00",
+    "Mittwoch": "08:00–12:00",
+    "Donnerstag": "08:00–12:30, 14:00–17:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/teilfachgebiet-orthopaedie/hamburg/zimmermann-axel?pid=practice-753484&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYvnGZffLjJMx0Mvzzqttqq54cLDV5P2pLomNjV1VrWKcPZZEFGfcSji7FkpwPrtWdVeKEmHjlHlvgkRtU63Bo8TzkDKg%3D%3D",
+    "http://www.doctolib.de/orthopadie/hamburg/zimmermann-axel?utm_campaign=google-maps&utm_content=hamburg&utm_medium=organic&utm_source=google&utm_term=orthopadie"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiHk49p2I9epHC0p3unuQAGf-JyOXT5uGB0jyIZfvw92Q7ZG3KyFBUuEScfWxcEsUPHuKBxBNB_hVj5e5afLgMCNPCfv_gXewF47__tpJ5XwiS4IIBiavYS6vAuOzyirc6MgzC_uA",
+   "cid": "2175619037318380442",
+   "fid": "0x47b1843f6801e13d:0x1e3159fccdf07b9a",
+   "placeId": "ChIJPeEBaD-EsUcRmnvwzfxZMR4"
+  },
+  {
+   "position": 18,
+   "title": "Ortho-Group Eidelstedt",
+   "address": "Eidelstedter Pl. 1, 22523 Eimsbüttel, Deutschland",
+   "latitude": 53.6077766,
+   "longitude": 9.9046983,
+   "rating": 3.6,
+   "ratingCount": 148,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis",
+    "Orthopäde",
+    "Rheumatologe"
+   ],
+   "website": "https://www.ortho-group.de/",
+   "phoneNumber": "+49 40 57198719",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–15:00",
+    "Dienstag": "08:00–15:00",
+    "Mittwoch": "08:00–16:00",
+    "Donnerstag": "08:00–15:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/gemeinschaftspraxis/hamburg/orthogroup-hamburg?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjSy8U6DM1b566vhwkruxePsdiC4Pwbex2a4G3SxFC3AHJ6vKQC8XnzRrlSW2GpLEEfqQDmLk3j7dT5YSAD_ZBEgmnBvolJaovQ0PGgRHN6ugLD-UHoe4MdKzs9zRSwKUb0MyAZLy0qhpA5",
+   "cid": "11232853968216279826",
+   "fid": "0x47b18660ecd78ea7:0x9be31d2b7d5e4b12",
+   "placeId": "ChIJp47X7GCGsUcREktefSsd45s"
+  },
+  {
+   "position": 19,
+   "title": "Herr Prof. Dr. med. Jasper Neidel",
+   "address": "Paul-Nevermann-Platz 5, 22765 Altona, Deutschland",
+   "latitude": 53.551249899999995,
+   "longitude": 9.935819799999999,
+   "rating": 1.9,
+   "ratingCount": 32,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://www.oz-altona.de/unser-zentrum/team/vita-jasper-neidel/",
+   "phoneNumber": "+49 40 39808720",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7F049z7or1QPuDWfLM9mzA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=186.17926&pitch=0&thumbfov=100",
+   "cid": "12185890535095506116",
+   "fid": "0x47b18587effbff6b:0xa91cfae0c82994c4",
+   "placeId": "ChIJa__774eFsUcRxJQpyOD6HKk"
+  },
+  {
+   "position": 20,
+   "title": "Orthopädie Schlossstraße",
+   "address": "Schloßstraße 14, 22041 Wandsbek, Deutschland",
+   "latitude": 53.5711836,
+   "longitude": 10.0678962,
+   "rating": 3.8,
+   "ratingCount": 163,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "https://orthopaedie-schlossstrasse.de/",
+   "phoneNumber": "+49 40 6894710",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–12:45, 14:00–16:45",
+    "Dienstag": "07:30–12:45, 14:00–16:45",
+    "Mittwoch": "07:30–13:15",
+    "Donnerstag": "07:30–12:45, 14:00–16:45",
+    "Freitag": "07:30–13:15",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/gemeinschaftspraxis/hamburg/orthopaedie-schlossstrasse?pid=practice-286252&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYY6hII3sLNysM72pqmz9Y47xKvh_C15bUQz2GXMdgtDXIKUesFaQkKeyd4MZqYl-kBZTwYGBXHqsHvKXbCctFU6wDPkfQ%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj-tNyLkOvHfML8nXzQPEPBRJj8bUGOYIcURmkv4WrVXzLwQgFQK6GE3aHjBAo0y53nJbM-p--6cl0hfpVrWhWRnebu16-hEbRaUvTHDShMCP1BYssah_yeSGWpyWmZuwAWV49n-XZuvdHZ",
+   "cid": "169523213848951500",
+   "fid": "0x47b18dd087283b2f:0x25a4476fea63acc",
+   "placeId": "ChIJLzsoh9CNsUcRzDqm_nZEWgI"
+  }
+ ],
+ "credits": 3
+}

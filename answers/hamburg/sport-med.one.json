@@ -1,0 +1,25 @@
+{
+ "site": "sport-med.one",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.4088,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Dr. med. Julia Schmidt – Privatpraxis Orthopädie & Sportmedizin (Sportmed One)",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts never mention DEXA/DXA or a body fat or muscle measurement; only osteoporosis diagnostics are listed."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Lab, hormone and micronutrient analyses are only mentioned as part of a doctor's consultation or therapy, and no blood test is offered on its own for people to order themselves."
+  },
+  "offers": []
+ }
+}

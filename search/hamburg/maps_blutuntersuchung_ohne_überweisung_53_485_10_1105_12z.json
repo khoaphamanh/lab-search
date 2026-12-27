@@ -1,0 +1,48 @@
+{
+ "searchParameters": {
+  "q": "Blutuntersuchung ohne Überweisung",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@53.485,10.1105,12z",
+  "engine": "google"
+ },
+ "ll": "@53.5509029,9.9931903,18.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Labor Dr. Fenner und Kollegen",
+   "address": "Bergstraße 14, 20095 Hamburg, Deutschland",
+   "latitude": 53.5509029,
+   "longitude": 9.9957652,
+   "rating": 4.7,
+   "ratingCount": 73,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Diagnose-Center"
+   ],
+   "website": "https://www.fennerlabor.de/",
+   "phoneNumber": "+49 40 309550",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–16:00",
+    "Dienstag": "08:30–16:00",
+    "Mittwoch": "08:30–16:00",
+    "Donnerstag": "08:30–16:00",
+    "Freitag": "08:30–16:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/hamburg/labor-dr-fenner-und-kollegen-medizinisches-versorgungszentrum-fuer-labormedizin-und-humangenetik-gmbh?pid=practice-64019&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYaCj5oBt7n6Qito0vxMJ9h-egtizz4rtvJ-WcaQ69eYtHB_1YkDexc8WgpDuGVO2KIFndgX71IE-HKGV0xm2wdOgkg4Zw%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjeUOoc-4-UgDKQRulSYqJ7GlMxNTyj6blN1Mk4wknHnrk_btgaesJFtFxrE1aE5PSXv4ke8JenkwRdT-X_wY7LKTTw-NPsVQ1AY6XROtPQzZanCFxSIBDij25XwFY5hvYUxOw6ag",
+   "cid": "12829141283309970675",
+   "fid": "0x47b18f1c4b8a06ff:0xb20a440684fd64f3",
+   "placeId": "ChIJ_waKSxyPsUcR82T9hAZECrI"
+  }
+ ],
+ "credits": 3
+}

@@ -1,0 +1,125 @@
+{
+ "site": "alternative-medizin-hamburg.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.0815,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "HP Lab | Selbstzahler Labor Hamburg",
+  "dexa": {
+   "status": "no",
+   "reason": "Nothing in the texts mentions a DEXA scan or any body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The lab lets self-payers directly order blood tests without seeing a doctor, sells them as separate profiles and takes blood by appointment at its Jungfernstieg 44 location."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Unser Selbstzahler Labor in der Hamburger Innenstadt bietet Ihnen die Direktbeauftragung einer Blutuntersuchung ohne Termin beim Arzt oder Heilpraktiker.",
+    "url": "https://www.alternative-medizin-hamburg.de/",
+    "words": [
+     "Selbstzahler Labor",
+     "Direktbeauftragung einer Blutuntersuchung",
+     "ohne Termin beim Arzt"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Unser Selbstzahler Labor in der Hamburger Innenstadt bietet Ihnen die Direktbeauftragung einer Blutuntersuchung ohne Termin beim Arzt oder Heilpraktiker.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Termine für die Blutabnahme gibt es nur online. Vorher nach dem Preis fragen.",
+     "en": "Appointments for the blood draw can only be booked online. Ask about the price first.",
+     "vi": "Lịch hẹn lấy máu chỉ có thể đặt trực tuyến. Nên hỏi giá trước."
+    },
+    "locations": [
+     {
+      "name": "HP Lab | Selbstzahler Labor Hamburg",
+      "street": "Jungfernstieg 44",
+      "postcode": "20354",
+      "city": "Hamburg",
+      "phone": "+49 (0) 40 35 71 80 23"
+     }
+    ],
+    "features": [
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüsen Diagnostik",
+      "url": "https://www.alternative-medizin-hamburg.de/",
+      "words": [
+       "Schilddrüsen"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "B-Vitamine-Mangel Test",
+      "url": "https://www.alternative-medizin-hamburg.de/",
+      "words": [
+       "B-Vitamine-Mangel"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Eisenmagel Diagnostik",
+      "url": "https://www.alternative-medizin-hamburg.de/",
+      "words": [
+       "Eisenmagel"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Wechseljahre Test",
+      "url": "https://www.alternative-medizin-hamburg.de/",
+      "words": [
+       "Wechseljahre Test"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Allergietest: Hausstaubmilben, Schimmelpilze, Pollen",
+      "url": "https://www.alternative-medizin-hamburg.de/",
+      "words": [
+       "Allergietest"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Glutenintoleranz & Weizensensitivität",
+      "url": "https://www.alternative-medizin-hamburg.de/",
+      "words": [
+       "Glutenintoleranz"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Im Anschluss* erhalten Sie Ihre Ergebnisse in digitaler Form verschlüsselt direkt per E-Mail.",
+      "url": "https://www.alternative-medizin-hamburg.de/",
+      "words": [
+       "Ergebnisse in digitaler Form",
+       "per E-Mail"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "site": "somana.com",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0463,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "somana.com",
+  "dexa": {
+   "status": "no",
+   "reason": "This is a physiotherapy studio in Berlin that only mentions DXA in a general guide article on sarcopenia diagnosis, and its only named location is outside the Hamburg region."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "The Berlin physiotherapy studio offers no blood tests; lab values appear only in a guide article, and self-pay refers to physiotherapy."
+  },
+  "offers": []
+ }
+}

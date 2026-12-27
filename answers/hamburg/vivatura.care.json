@@ -1,0 +1,189 @@
+{
+ "site": "vivatura.care",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.5282,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "vivatura",
+  "dexa": {
+   "status": "no",
+   "reason": "Nothing in the texts mentions a DEXA scan or any body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Customers choose single values or packages online at public prices, book an appointment themselves and have venous blood taken at Osterbekstraße 90c in Hamburg."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Professionelle venöse Blutentnahme durch medizinisches Fachpersonal an unseren Abnahmestationen. Wähle Deinen Standort und buche online einen Termin.",
+    "url": "https://www.vivatura.care/bluttest/hamburg",
+    "words": [
+     "venöse Blutentnahme",
+     "an unseren Abnahmestationen",
+     "buche online einen Termin"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Einzelne Laborwerte und viele Pakete ab 20,50 €, inklusive Basispreis von 17,50 € für die Blutabnahme.",
+     "en": "Single values and many packages from €20.50, including the base price of €17.50 for the blood draw.",
+     "vi": "Chỉ số lẻ và nhiều gói xét nghiệm từ 20,50 €, đã gồm phí cơ bản 17,50 € cho việc lấy máu."
+    },
+    "price_from": 20.5,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Nur mit Online-Termin, Ausweis mitbringen. Vorher prüfen, ob der Test nüchtern gemacht werden muss.",
+     "en": "Only with an online appointment, and an ID is needed. Check beforehand whether the test requires fasting.",
+     "vi": "Chỉ nhận khách đã đặt lịch trực tuyến, cần mang theo giấy tờ tùy thân có ảnh. Nên kiểm tra trước xem xét nghiệm có cần nhịn ăn không."
+    },
+    "locations": [
+     {
+      "name": "vivatura Hamburg",
+      "street": "Osterbekstraße 90c",
+      "postcode": "22083",
+      "city": "Hamburg",
+      "phone": "+49 521 73069944"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Großes Blutbild",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar/hamburg?category=gesundheitschecks",
+      "words": [
+       "Großes Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "HbA1c",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar/hamburg?category=gesundheitschecks",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Cholesterin",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar/hamburg?category=gesundheitschecks",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leber Basic",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar/hamburg?category=gesundheitschecks",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Niere",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar/hamburg?category=gesundheitschecks",
+      "words": [
+       "Niere"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüse",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar/hamburg?category=gesundheitschecks",
+      "words": [
+       "Schilddrüse"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamine und Nährstoffe Basis",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar/hamburg?category=gesundheitschecks",
+      "words": [
+       "Vitamine und Nährstoffe"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Ferritin (Eisen-Depot)",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar/hamburg?category=gesundheitschecks",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Testosteronstatus",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar/hamburg?category=gesundheitschecks",
+      "words": [
+       "Testosteronstatus"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Herz und Stoffwechsel Basis",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar/hamburg?category=gesundheitschecks",
+      "words": [
+       "Herz und Stoffwechsel"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Sport Performance & Regeneration",
+      "url": "https://www.vivatura.care/bluttest/hamburg",
+      "words": [
+       "Sport Performance"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "HIV",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar/hamburg?category=gesundheitschecks",
+      "words": [
+       "HIV"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "PSA",
+      "url": "https://www.vivatura.care/bluttest/konfigurierbar/hamburg?category=gesundheitschecks",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "ab 20,50 €",
+      "url": "https://www.vivatura.care/bluttest/hamburg",
+      "words": [
+       "20,50 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Die meisten Ergebnisse stehen innerhalb weniger Werktage in Deinem persönlichen vivatura-Konto zur Verfügung.",
+      "url": "https://www.vivatura.care/bluttest/hamburg",
+      "words": [
+       "Ergebnisse",
+       "in Deinem persönlichen vivatura-Konto"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

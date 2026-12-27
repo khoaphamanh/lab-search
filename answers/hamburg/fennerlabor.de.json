@@ -1,0 +1,77 @@
+{
+ "site": "fennerlabor.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.4604,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Labor Dr. Fenner und Kollegen",
+  "dexa": {
+   "status": "no",
+   "reason": "This is a medical laboratory and no text mentions a DEXA scan or a body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Self-payers choose single values from the lab's test directory, send their list by email and have the blood taken at the lab in Bergstraße 14."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Selbstzahler: … Senden Sie uns Ihre Analysewünsche spätestens 2 Werktage vor Ihrem Besuch per E-Mail an: zentrale@fennerlabor.de.",
+    "url": "https://www.fennerlabor.de/fuer-patienten/",
+    "words": [
+     "Selbstzahler",
+     "Ihre Analysewünsche",
+     "vor Ihrem Besuch"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Die Liste der gewünschten Werte spätestens 2 Werktage vor dem Besuch per E-Mail an zentrale@fennerlabor.de senden. Preise vorher bei abrechnung@fennerlabor.de erfragen.",
+     "en": "Send the list of wanted values by email to zentrale@fennerlabor.de at least 2 working days before the visit. Ask for prices beforehand at abrechnung@fennerlabor.de.",
+     "vi": "Cần gửi danh sách các chỉ số muốn xét nghiệm qua email đến zentrale@fennerlabor.de ít nhất 2 ngày làm việc trước khi đến. Nên hỏi giá trước qua abrechnung@fennerlabor.de."
+    },
+    "locations": [
+     {
+      "name": "Labor Dr. Fenner und Kollegen",
+      "street": "Bergstraße 14",
+      "postcode": "20095",
+      "city": "Hamburg",
+      "phone": "+49 40 309 55 0"
+     }
+    ],
+    "features": [
+     {
+      "id": "result_online",
+      "quote": "Der Abruf Ihrer Befunde ist über einen QR-Code oder online: https://portal.fennerlabor.de/befundabfrage",
+      "url": "https://www.fennerlabor.de/fuer-patienten/",
+      "words": [
+       "Abruf Ihrer Befunde",
+       "online"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

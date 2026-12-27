@@ -29,6 +29,7 @@ import unicodedata
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date
+from functools import cache
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -38,6 +39,7 @@ from regex_filter import excerpt
 from search import ROOT
 
 MODEL, MODEL_NAME = "claude-opus-5-6", "Claude Opus 5.6"
+REGEX = "regular expressions"  # the reviewer in review.csv if verify_regex.py decided
 EFFORT = "medium"
 THREADS = 4
 TIMEOUT = 900
@@ -114,17 +116,21 @@ def letters(name):
     return "".join(letter for letter in name.lower() if letter.isalnum())
 
 
+@cache
+def third_party_pages(file):
+    """(title in letters, page) of all booking profiles and Google reviews of a city."""
+    return [(letters(page["title"]), page) for page in json.loads(file.read_text("utf-8"))["pages"]]
+
+
 def sources(folder, candidate):
     """(pages that can be quoted, pages with addresses) of a website, its booking profiles and its Google reviews."""
     site = json.loads((folder / f"{candidate['site']}.json").read_text("utf-8"))
     pages = list(site["pages"])
-    others = folder / "_third_party.json"
     # The name on Google Maps, or the website without its ending: medisyn.ch belongs to "MEDISYN Stadelhofen"
     names = [letters(name) for name in [*candidate["names"].split(" | "), candidate["site"].rpartition(".")[0]] if name]
+    others = folder / "_third_party.json"
     if others.exists():
-        for page in json.loads(others.read_text("utf-8"))["pages"]:
-            if any(name in letters(page["title"]) for name in names):
-                pages.append(page)
+        pages += [page for title, page in third_party_pages(others) if any(name in title for name in names)]
     return pages, site["contact"]
 
 
@@ -329,7 +335,7 @@ def review_line(saved):
     return {
         **{"site": saved["site"], "region": saved["region"]},
         **{category: REVIEW_WORD[answer[category]["status"]] for category in ("dexa", "blood")},
-        **{"read": read, "reason": why, "reviewer": "keywords" if read == "keywords" else MODEL_NAME},
+        **{"read": read, "reason": why, "reviewer": {"keywords": "keywords", "regex": REGEX}.get(read, MODEL_NAME)},
         "checked_on": saved["checked_on"],
     }
 
@@ -382,9 +388,11 @@ def main():
     folder, city, features = crawled / region, cities[region], feature_list(catalog)
     out = ROOT / "answers" / region
     out.mkdir(parents=True, exist_ok=True)
-    decided = {row["site"] for row in read_table("review.csv") if row["region"] == region}
+    # What verify_regex.py decided counts as open: the AI is better
+    decided = {row["site"] for row in read_table("review.csv") if row["region"] == region and row["reviewer"] != REGEX}
     # Answers of a run that was stopped are not in the table yet
-    decided |= {file.stem for file in out.glob("*.json") if not json.loads(file.read_text("utf-8"))["mistakes"]}
+    answers = {file.stem: json.loads(file.read_text("utf-8")) for file in out.glob("*.json")}
+    decided |= {site for site, saved in answers.items() if not saved["mistakes"] and saved.get("read") != "regex"}
     todo = []
     for candidate in read_table("candidates.csv"):
         site = candidate["site"]

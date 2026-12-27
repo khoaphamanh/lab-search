@@ -1,0 +1,23 @@
+{
+ "site": "fitbook.de",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0605,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "fitbook.de",
+  "dexa": {
+   "status": "no",
+   "reason": "FITBOOK is an online health and fitness magazine that only reports on body fat studies and does not examine people."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "FITBOOK is an online magazine that only informs about self-paid blood tests at doctors and does not take blood itself."
+  },
+  "offers": []
+ }
+}

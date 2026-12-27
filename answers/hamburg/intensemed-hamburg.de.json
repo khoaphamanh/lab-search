@@ -1,0 +1,104 @@
+{
+ "site": "intensemed-hamburg.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.4382,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Intensemed Daniel Harbs",
+  "dexa": {
+   "status": "no",
+   "reason": "Body composition is measured with BIA on a seca device, not with DEXA."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "Self-payers can book micronutrient blood tests with public prices, but the price includes a doctor's consultation and it is not stated whether the blood test alone can be ordered."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Die Laborkosten variieren je nach Paket zwischen 100,- und 350,-, die ärztliche Beratung, Blutentnahme und Befundbesprechung kostet je nach Beratungsumfang pro Termin zwischen 60,- und 120,-.",
+    "url": "https://intensemed-hamburg.de/leistungsspektrum/mineralien-und-vitamine/",
+    "words": [
+     "Laborkosten",
+     "Paket",
+     "Blutentnahme"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Vitamine und Mineralien: Labor 100 bis 350 € je nach Paket, dazu 60 bis 120 € pro Termin für Beratung, Blutentnahme und Besprechung.",
+     "en": "Vitamins and minerals: lab €100 to €350 depending on the package, plus €60 to €120 per appointment for advice, blood draw and discussion of the results.",
+     "vi": "Vitamin và khoáng chất: phí xét nghiệm 100 đến 350 € tùy gói, cộng thêm 60 đến 120 € mỗi buổi hẹn cho tư vấn, lấy máu và giải thích kết quả."
+    },
+    "price_from": 160,
+    "status_reason": {
+     "de": "Es ist offen, ob nur der Bluttest ohne vorheriges Arztgespräch möglich ist.",
+     "en": "It is not clear whether the blood test alone is possible without seeing the doctor first.",
+     "vi": "Chưa rõ có thể chỉ làm xét nghiệm máu mà không cần gặp bác sĩ trước hay không."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob der Bluttest ohne Beratung möglich ist und was er insgesamt kostet. Bei der Online-Buchung „Neupatient“ wählen.",
+     "en": "Ask first whether the blood test is possible without a consultation and what the total price is. Choose “Neupatient” (new patient) when booking online.",
+     "vi": "Nên hỏi trước có thể xét nghiệm máu mà không cần tư vấn không và tổng chi phí là bao nhiêu. Khi đặt hẹn trực tuyến, chọn “Neupatient” (bệnh nhân mới)."
+    },
+    "locations": [
+     {
+      "name": "Intensemed Daniel Harbs",
+      "street": "Böttgerstraße 13",
+      "postcode": "20148",
+      "city": "Hamburg",
+      "phone": "040 45069890"
+     }
+    ],
+    "features": [
+     {
+      "id": "vitamins_minerals",
+      "quote": "Mittels einer speziallabormedizinischen Blutuntersuchung wird eine Ist-Analyse des Mikronährstoffstatus erstellt und Empfehlungen gegeben wie man den Mangel ausgleichen kann.",
+      "url": "https://intensemed-hamburg.de/leistungsspektrum/mineralien-und-vitamine/",
+      "words": [
+       "Blutuntersuchung",
+       "Mikronährstoffstatus"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Die Hormonpräparate werden für Sie nach der Blutanalyse in unserem Speziallabor individuell durch eine zertifizierte Apotheke hergestellt.",
+      "url": "https://intensemed-hamburg.de/leistungsspektrum/hormonprofil/",
+      "words": [
+       "Hormonpräparate",
+       "Blutanalyse"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Die Laborkosten variieren je nach Paket zwischen 100,- und 350,-, die ärztliche Beratung, Blutentnahme und Befundbesprechung kostet je nach Beratungsumfang pro Termin zwischen 60,- und 120,-.",
+      "url": "https://intensemed-hamburg.de/leistungsspektrum/mineralien-und-vitamine/",
+      "words": [
+       "Laborkosten",
+       "zwischen 100,- und 350,-"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Die Laborkosten variieren je nach Paket zwischen 100,- und 350,-, die ärztliche Beratung, Blutentnahme und Befundbesprechung kostet je nach Beratungsumfang pro Termin zwischen 60,- und 120,-.",
+      "url": "https://intensemed-hamburg.de/leistungsspektrum/mineralien-und-vitamine/",
+      "words": [
+       "ärztliche Beratung",
+       "Befundbesprechung"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

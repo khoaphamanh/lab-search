@@ -1,0 +1,93 @@
+{
+ "site": "ruecken-zentrum.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 1.82,
+ "pages_left_out": [
+  "https://ruecken-zentrum.de/krankheitsbild/wirbelkoerperfraktur-bei-osteoporose/",
+  "https://ruecken-zentrum.de/hamburg-rueckenzentrum-am-michel/osteoporose/osteoporose-testergebnis-kein-risiko/",
+  "https://ruecken-zentrum.de/hamburg-rueckenzentrum-am-michel/osteoporose/osteoporose-testergebnis-risiko-vorhanden/",
+  "https://ruecken-zentrum.de/hamburg-rueckenzentrum-am-michel/osteoporose/osteoporose-ergebnis-geringes-risiko/",
+  "https://ruecken-zentrum.de/hamburg-rueckenzentrum-am-michel/osteoporose/osteoporose-ergebnis-potenzielles-risiko/",
+  "https://ruecken-zentrum.de/hamburg-rueckenzentrum-am-michel/osteoporose/osteoporose-ergebnis-risiko-vorhanden/",
+  "https://ruecken-zentrum.de/blog/2021/09/28/alle/osteoporose-knochendichte-verbessern-durch-training/",
+  "https://ruecken-zentrum.de/willkommen-im-rueckenzentrum-am-markgrafenpark/tagesklinik-am-markgrafenpark/"
+ ],
+ "mistakes": [],
+ "answer": {
+  "provider": "Rückenzentrum Am Michel",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The practice sells a DXA bone density scan to self-payers and says fat and muscle mass can be assessed from it, but it measures the spine and hips by default and does not clearly offer a whole-body composition scan."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "The priced basic lab is only described as a part of the osteoporosis diagnostics, not as a blood test that people can order on its own."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Knochendichtemessung (DXA) … die Körperzusammensetzung in Bezug auf Fett- und Muskelmasse und -verteilung erkannt und beurteilt werden.",
+    "url": "https://ruecken-zentrum.de/hamburg-rueckenzentrum-am-michel/osteoporose/knochendichtemessung-dxa/",
+    "words": [
+     "DXA",
+     "Körperzusammensetzung",
+     "Fett- und Muskelmasse"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "77,47 € für die Knochendichtemessung (DXA) mit schriftlichem Befund. Ein Preis für die Messung von Fett und Muskeln ist nicht genannt.",
+     "en": "€77.47 for the bone density scan (DXA) with a written report. No price is given for measuring fat and muscle.",
+     "vi": "77,47 € cho đo mật độ xương (DXA) kèm kết quả bằng văn bản. Không ghi giá cho việc đo mỡ và cơ."
+    },
+    "price_from": 77.47,
+    "status_reason": {
+     "de": "Es ist offen, ob es einen Ganzkörper-Scan für Fett und Muskeln gibt, denn normalerweise werden nur Lendenwirbelsäule und Hüfte gemessen.",
+     "en": "It is open whether there is a whole-body scan for fat and muscle, because normally only the lower spine and hips are measured.",
+     "vi": "Chưa rõ có quét toàn thân để đo mỡ và cơ hay không, vì thông thường chỉ đo cột sống thắt lưng và hông."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob ein Ganzkörper-Scan mit Werten für Fett und Muskeln möglich ist und was er kostet.",
+     "en": "Ask first whether a whole-body scan with values for fat and muscle is possible and what it costs.",
+     "vi": "Nên hỏi trước xem có thể quét toàn thân với chỉ số mỡ và cơ không và giá bao nhiêu."
+    },
+    "locations": [
+     {
+      "name": "Rückenzentrum Am Michel",
+      "street": "Ludwig-Erhard-Straße 18",
+      "postcode": "20459",
+      "city": "Hamburg",
+      "phone": "+49 40 4136230"
+     }
+    ],
+    "features": [
+     {
+      "id": "bone_density",
+      "quote": "Knochendichtemessung (DXA) mit schriftlichem Befundbericht: 77,47 €",
+      "url": "https://ruecken-zentrum.de/hamburg-rueckenzentrum-am-michel/osteoporose/",
+      "words": [
+       "Knochendichtemessung (DXA)"
+      ]
+     },
+     {
+      "id": "result_explained",
+      "quote": "Ärztliche Befundbesprechung: 99,21 €",
+      "url": "https://ruecken-zentrum.de/hamburg-rueckenzentrum-am-michel/osteoporose/",
+      "words": [
+       "Ärztliche Befundbesprechung"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "searchParameters": {
+  "q": "Blutlabor Selbstzahler",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@53.485,10.1105,12z",
+  "engine": "google"
+ },
+ "ll": "@53.4847558,10.1104973,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Labor Dr. Fenner und Kollegen",
+   "address": "Bergstraße 14, 20095 Hamburg, Deutschland",
+   "latitude": 53.5509029,
+   "longitude": 9.9957652,
+   "rating": 4.7,
+   "ratingCount": 73,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Diagnose-Center"
+   ],
+   "website": "https://www.fennerlabor.de/",
+   "phoneNumber": "+49 40 309550",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–16:00",
+    "Dienstag": "08:30–16:00",
+    "Mittwoch": "08:30–16:00",
+    "Donnerstag": "08:30–16:00",
+    "Freitag": "08:30–16:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/hamburg/labor-dr-fenner-und-kollegen-medizinisches-versorgungszentrum-fuer-labormedizin-und-humangenetik-gmbh?pid=practice-64019&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYw3ZFkogojdXzZmzmSJLIyJBOsOZOXNRkVrJyQYGlXfkGTxFRmooublr-Jp5kH6DxWPs08RqzCUsjyNK99HdxQLaDOPg%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhZoc6tuwz1-xfnr21Tn97Yft3WoA7UZWgOV2hK-bQUyRUMCVh0acoUr6rBnFg7QhY-ADLnvAPximoW7nwLcshMDPPebl1mlypjEjEoh0-9jhjYZR4EKnn7YpBULbNJBaoavi8",
+   "cid": "12829141283309970675",
+   "fid": "0x47b18f1c4b8a06ff:0xb20a440684fd64f3",
+   "placeId": "ChIJ_waKSxyPsUcR82T9hAZECrI"
+  },
+  {
+   "position": 2,
+   "title": "Heilpraktiker Labor Hamburg l Blutuntersuchung",
+   "address": "Jungfernstieg 44, 20354 Hamburg, Deutschland",
+   "latitude": 53.5547391,
+   "longitude": 9.9896125,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.heilpraktikerlabor-hamburg.de/",
+   "phoneNumber": "+49 40 35718023",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–12:30",
+    "Dienstag": "08:30–12:30",
+    "Mittwoch": "08:30–12:30",
+    "Donnerstag": "08:30–12:30",
+    "Freitag": "08:30–12:30",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whmb4dKwwHxKCyzwqoMnP5cnXUpPXq172Qle26xf2qQsrlQ6LMvUEQNejYjWEsv2nnO_Uc3A2NtP0QqbnN6yL8BDSuVQ9N_IztTsEfSaD1ytkFPGFPGYjk33u2eS0Yjzsbt1hZ4-kfZLGlB",
+   "cid": "12329234002604531122",
+   "fid": "0x47b18fd5f4410a05:0xab1a3d0095e91db2",
+   "placeId": "ChIJBQpB9NWPsUcRsh3plQA9Gqs"
+  },
+  {
+   "position": 3,
+   "title": "Labor Dr. von Froreich GmbH",
+   "address": "Großmoorbogen 25, 21079 Harburg, Deutschland",
+   "latitude": 53.4539222,
+   "longitude": 10.0056279,
+   "rating": 3.5,
+   "ratingCount": 46,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.labor-froreich.de/",
+   "phoneNumber": "+49 40 766960",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00",
+    "Donnerstag": "07:00–12:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj9spjZv5vJtU7NaLhIUO9lVRi7SgKxG_zIIvj6c8lFahBhXxTkkYqPvUVDo3n15aYqZrqBmq7x7WifW0YJ5XyVlC0I2afjXTfgb66kEAzXv-gB4DUO6sihTzLFAKehwUoVoMPUig",
+   "cid": "13000667549606573316",
+   "fid": "0x47b1919b7f600589:0xb46ba641813f7504",
+   "placeId": "ChIJiQVgf5uRsUcRBHU_gUGma7Q"
+  },
+  {
+   "position": 4,
+   "title": "MEDIPLEX Kompetenz-Partner Labor Dr. Fenner & Kollegen",
+   "address": "Bergstraße 14, 20095 Hamburg, Deutschland",
+   "latitude": 53.5509029,
+   "longitude": 9.9957652,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.mediplex.de/de/home/praxen/laboratoriumsmedizin-und-mikrobiologie",
+   "phoneNumber": "+49 40 468989328",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–16:00",
+    "Dienstag": "08:30–16:00",
+    "Mittwoch": "08:30–16:00",
+    "Donnerstag": "08:30–16:00",
+    "Freitag": "08:30–16:00",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiWq25R8rLym7EnVvEIJUZ1mbzEKKAECy_T0BiQ_oaPeKOdv2dnZFKkuG7X_r4xylLAfFM_wMOeN6GxIcKjfMxcqYOehrNJ3ZigjhC16uN5516qITmWUn2EuNwMq4XiepiZrQnD",
+   "cid": "13829710344486499015",
+   "fid": "0x47b18f1c4b872357:0xbfed00490da9b2c7",
+   "placeId": "ChIJVyOHSxyPsUcRx7KpDUkA7b8"
+  }
+ ],
+ "credits": 3
+}

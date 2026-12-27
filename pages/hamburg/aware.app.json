@@ -1,0 +1,8 @@
+{
+ "site": "aware.app",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://www.aware.app/: HTTP Error 429: Too Many Requests"
+ ]
+}

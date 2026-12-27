@@ -1,0 +1,9 @@
+{
+ "site": "jalag.de",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://jalag.de/kontakt/: HTTP Error 403: Forbidden",
+  "https://jalag.de/: HTTP Error 403: Forbidden"
+ ]
+}

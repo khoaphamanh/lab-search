@@ -1,0 +1,75 @@
+{
+ "site": "oz-altona.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.204,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Orthopädie Zentrum Altona",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The practice lists a body fat measurement and a DXA device for bone density, but does not say that body fat is measured by DXA or that people can pay for it themselves."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Blood tests are only mentioned as part of the doctor's diagnosis of a disease, not as a test people can order themselves."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Körperfettmessung",
+    "url": "https://www.oz-altona.de/schwerpunkte/diagnostik/",
+    "words": [
+     "Körperfettmessung"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob das Körperfett mit dem DXA-Gerät gemessen wird und ob man die Messung selbst bezahlen kann.",
+     "en": "It is open whether body fat is measured with the DXA device and whether people can pay for the scan themselves.",
+     "vi": "Chưa rõ mỡ cơ thể có được đo bằng máy DXA hay không và có thể tự trả tiền cho lần đo này hay không."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob das Körperfett mit DXA gemessen wird und was es für Selbstzahler kostet.",
+     "en": "Ask first whether body fat is measured by DXA and what it costs for self-payers.",
+     "vi": "Nên hỏi trước xem mỡ cơ thể có được đo bằng DXA không và giá cho người tự trả tiền là bao nhiêu."
+    },
+    "locations": [
+     {
+      "name": "Orthopädie Zentrum Altona",
+      "street": "Paul-Nevermann-Platz 5",
+      "postcode": "22765",
+      "city": "Hamburg",
+      "phone": "+49 40 39 80 87 20"
+     }
+    ],
+    "features": [
+     {
+      "id": "bone_density",
+      "quote": "Knochendichtemessung (DXA)",
+      "url": "https://www.oz-altona.de/schwerpunkte/diagnostik/",
+      "words": [
+       "Knochendichtemessung",
+       "DXA"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

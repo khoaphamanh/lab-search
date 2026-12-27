@@ -1,0 +1,77 @@
+{
+ "site": "kolle-orthopaedie.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.9733,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Praxis für Orthopädie Am Michel Dr. Kim Niklas Kolle",
+  "dexa": {
+   "status": "no",
+   "reason": "DXA is only offered for bone density at the lumbar spine and hip; body composition is measured with BIA."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "The private practice lists a micronutrient analysis and vitamin D test and accepts self-payers, but does not say whether it can be ordered on its own without seeing the doctor first."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Mikronährstoffanalyse und Vitamin-D-Test: wann eine Laboruntersuchung fachlich begründet ist, was die Studien zeigen und was die Kasse zahlt.",
+    "url": "https://kolle-orthopaedie.de/leistungen/",
+    "words": [
+     "Mikronährstoffanalyse",
+     "Vitamin-D-Test",
+     "Laboruntersuchung"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob der Bluttest einzeln und ohne vorheriges Arztgespräch möglich ist.",
+     "en": "It is open whether the blood test is possible on its own, without seeing the doctor first.",
+     "vi": "Chưa rõ có thể chỉ làm xét nghiệm máu mà không cần gặp bác sĩ trước hay không."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob nur der Bluttest möglich ist und was er kostet. Ein Ersttermin beim Arzt kostet extra.",
+     "en": "Ask first whether only the blood test is possible and what it costs. A first appointment with the doctor costs extra.",
+     "vi": "Nên hỏi trước có thể chỉ làm xét nghiệm máu không và giá bao nhiêu. Buổi khám đầu tiên với bác sĩ tính phí riêng."
+    },
+    "locations": [
+     {
+      "name": "Praxis für Orthopädie Am Michel Dr. Kim Niklas Kolle",
+      "street": "Ludwig-Erhard-Straße 18",
+      "postcode": "20459",
+      "city": "Hamburg",
+      "phone": "+49 40 4136230"
+     }
+    ],
+    "features": [
+     {
+      "id": "vitamins_minerals",
+      "quote": "Mikronährstoffanalyse und Vitamin-D-Test: wann eine Laboruntersuchung fachlich begründet ist, was die Studien zeigen und was die Kasse zahlt.",
+      "url": "https://kolle-orthopaedie.de/leistungen/",
+      "words": [
+       "Mikronährstoffanalyse",
+       "Vitamin-D-Test"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

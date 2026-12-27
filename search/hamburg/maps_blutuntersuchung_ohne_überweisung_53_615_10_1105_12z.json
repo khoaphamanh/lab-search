@@ -1,0 +1,226 @@
+{
+ "searchParameters": {
+  "q": "Blutuntersuchung ohne Überweisung",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@53.615,10.1105,12z",
+  "engine": "google"
+ },
+ "ll": "@53.6147561,10.1104973,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Mein Direktlabor - Labor Stephansplatz",
+   "address": "Stephanspl. 3, 20354 Hamburg, Deutschland",
+   "latitude": 53.5578544,
+   "longitude": 9.9884813,
+   "rating": 4.8,
+   "ratingCount": 180,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.meindirektlabor.de/standorte/standort/labor-stephansplatz/",
+   "phoneNumber": "+49 40 76696700",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–16:30",
+    "Dienstag": "08:30–16:30",
+    "Mittwoch": "08:30–16:30",
+    "Donnerstag": "08:30–16:30",
+    "Freitag": "08:30–12:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.meindirektlabor.de/termine/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjbSFIczjk8S0b8pdYt7RE6l0kLe6JBIvbQorl_ugn6bL1_vYScXC7ridtgsidmgpgGP-hK1XDyk7Kgk-t33yPDgMu-9eFe5dxsp0z7cCx587wl1MlzMyxLaP7iqBphmlX9s-lTrQ",
+   "cid": "10653965330278304641",
+   "fid": "0x47b18f181bab647f:0x93da7d055090cb81",
+   "placeId": "ChIJf2SrGxiPsUcRgcuQUAV92pM"
+  },
+  {
+   "position": 2,
+   "title": "Mein Direktlabor - Labor Hamburg-Nord",
+   "address": "Essener Str. 110, 22419 Hamburg-Nord, Deutschland",
+   "latitude": 53.675592599999995,
+   "longitude": 10.0008197,
+   "rating": 5,
+   "ratingCount": 676,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.meindirektlabor.de/standorte/standort/mein-direktlabor-hamburg-nord/",
+   "phoneNumber": "+49 40 53805888",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen",
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.meindirektlabor.de/termine/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjEvtIP_1G38zmfJtOgWKR-EhSa31bDdbK88Y3EIYN2JeGQrWdLK7H4LE47iNSU33Tb4WTCmtsSOa2AZjDGrioEzfd6yXgryWJhHfirYzqpVjGT_YYpMKzlGE427-bimN8p98p0",
+   "cid": "14702839114262036567",
+   "fid": "0x47b1897766620d93:0xcc0afa46834ec057",
+   "placeId": "ChIJkw1iZneJsUcRV8BOg0b6Csw"
+  },
+  {
+   "position": 3,
+   "title": "Labor Dr. Fenner und Kollegen",
+   "address": "Bergstraße 14, 20095 Hamburg, Deutschland",
+   "latitude": 53.5509029,
+   "longitude": 9.9957652,
+   "rating": 4.7,
+   "ratingCount": 73,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Diagnose-Center"
+   ],
+   "website": "https://www.fennerlabor.de/",
+   "phoneNumber": "+49 40 309550",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–16:00",
+    "Dienstag": "08:30–16:00",
+    "Mittwoch": "08:30–16:00",
+    "Donnerstag": "08:30–16:00",
+    "Freitag": "08:30–16:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/hamburg/labor-dr-fenner-und-kollegen-medizinisches-versorgungszentrum-fuer-labormedizin-und-humangenetik-gmbh?pid=practice-64019&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYboN3KuEeiVuyqvpmScMTBh8u-qj0SnPfl1IVsrgfMij8--s7SIDrF_j-ZD433ehcLPhZYi4VQp1rcg1w6_yVpQQZsllA%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhZoc6tuwz1-xfnr21Tn97Yft3WoA7UZWgOV2hK-bQUyRUMCVh0acoUr6rBnFg7QhY-ADLnvAPximoW7nwLcshMDPPebl1mlypjEjEoh0-9jhjYZR4EKnn7YpBULbNJBaoavi8",
+   "cid": "12829141283309970675",
+   "fid": "0x47b18f1c4b8a06ff:0xb20a440684fd64f3",
+   "placeId": "ChIJ_waKSxyPsUcR82T9hAZECrI"
+  },
+  {
+   "position": 4,
+   "title": "Labor Dr. Heidrich & Kollegen MVZ GmbH",
+   "address": "Klinikweg 23, 22081 Hamburg-Nord, Deutschland",
+   "latitude": 53.573586299999995,
+   "longitude": 10.036094799999999,
+   "rating": 4.2,
+   "ratingCount": 120,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "http://www.labor-heidrich.de/",
+   "phoneNumber": "+49 40 97079990",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00",
+    "Donnerstag": "08:00–12:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjiegq02mfvB4AYht76NWl-2ecYv5TB51LEVunS5diSYvqjJqZDCqggm4amd6ZiEYAY1BwWHTsoUMDcFD67o4A8uyPHve5APLU31yK18gifYc3OJeGy0zzc3cYYLYLQh_9jYCo4",
+   "cid": "3016563775721176785",
+   "fid": "0x47b1894a55cb7df1:0x29dcfcc5862bfed1",
+   "placeId": "ChIJ8X3LVUqJsUcR0f4rhsX83Ck"
+  },
+  {
+   "position": 5,
+   "title": "MVZ Medizinisches Labor Nord MLN GmbH",
+   "address": "Essener Str. 108, 22419 Hamburg-Nord, Deutschland",
+   "latitude": 53.6752277,
+   "longitude": 9.9998237,
+   "rating": 4.4,
+   "ratingCount": 49,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.mln.de/",
+   "phoneNumber": "+49 40 538050",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–19:00",
+    "Dienstag": "07:30–19:00",
+    "Mittwoch": "07:30–19:00",
+    "Donnerstag": "07:30–12:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.meindirektlabor.de/termine/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgSwNl_43NZFFuv-InzZOCqJPDKJ8xd9_EpswlUdMhj28OvzFV2IL2Mtw91q1u1IOKLwuRbWYWQ7UMxzHo0g425fiZBViju_yEs2mxgOyxTaBLhuI7O2baM-sQShRj5_rb3quv4Ew",
+   "cid": "6009226316960654713",
+   "fid": "0x47b1884a0c923653:0x53650f7f3d5e6579",
+   "placeId": "ChIJUzaSDEqIsUcReWVePX8PZVM"
+  },
+  {
+   "position": 6,
+   "title": "SYNLAB MVZ Hamburg",
+   "address": "Osterbekstraße 90C, 22083 Hamburg-Nord, Deutschland",
+   "latitude": 53.5829263,
+   "longitude": 10.029233,
+   "rating": 4.6,
+   "ratingCount": 14,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.synlab.de/lab/hamburg",
+   "phoneNumber": "+49 40 6506040",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00",
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgF1q5wb-QVYx_vUYm0n1a7rvGfDv1eJZg_unxapXabBug8HmROrVxYLO7zpKEOt6mzoKvlj-zivxxOP0EnvLg4cWnw5uWgKwGCnA2HLYJweyQGBcb5iPYn2lHpr6WPFXDPkGOBzxj-US_f",
+   "cid": "1147211936281512553",
+   "fid": "0x47b18c3efccda7c1:0xfebb72d8825ca69",
+   "placeId": "ChIJwafN_D6MsUcRacoliC236w8"
+  },
+  {
+   "position": 7,
+   "title": "aescuLabor Hamburg GmbH",
+   "address": "Haferweg 36, 22769 Eimsbüttel, Deutschland",
+   "latitude": 53.5720933,
+   "longitude": 9.937646299999999,
+   "rating": 1.9,
+   "ratingCount": 38,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "https://www.aesculabor-hamburg.de/",
+   "phoneNumber": "+49 800 3344116",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00",
+    "Donnerstag": "07:00–19:00",
+    "Freitag": "07:00–19:00",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhK2NIMvTHBrxo42Au1AFWMaH-BfNDAJq0p7vovzXxuQg7lStdl0JL62hTXeo-sGkmkxZb415-lb_z11kCKS_WLR-qLxfn0Jkr0sf2S2G_0DIjwX5UPril3r1rHX4L4SxbjqOsNVw",
+   "cid": "6154010139675670693",
+   "fid": "0x47b185f0e8e28777:0x55676f9ddf8538a5",
+   "placeId": "ChIJd4fi6PCFsUcRpTiF351vZ1U"
+  }
+ ],
+ "credits": 3
+}

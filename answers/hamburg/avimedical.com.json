@@ -1,0 +1,239 @@
+{
+ "site": "avimedical.com",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.7274,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "avi medical",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts never mention a DEXA body composition scan, only bone density measurement as part of osteoporosis diagnosis."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Blood test packages with public self-payer prices can be chosen and booked online directly, with the blood drawn at the avi practices, including seven open ones in Hamburg."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Eine Untersuchung und Befundbesprechung mit Ihrer Ärztin oder Ihrem Arzt, die Blutabnahme in Ihrer avi Praxis, 50 Biomarker und die Begleitung im Care Plan – alles im Paketpreis von 133 €.",
+    "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
+    "words": [
+     "Blutabnahme in Ihrer avi Praxis",
+     "50 Biomarker",
+     "Paketpreis von 133 €"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Pakete von 123 € bis 323 €, Basis-Check 133 €. Laborwerte, Blutabnahme und Arztgespräch sind enthalten. Für Privatversicherte 136 € bis 366 €.",
+     "en": "Packages from €123 to €323, basic check €133. Lab values, blood draw and a talk with a doctor are included. For privately insured people €136 to €366.",
+     "vi": "Các gói từ 123 € đến 323 €, gói kiểm tra cơ bản 133 €. Đã gồm xét nghiệm, lấy máu và buổi tư vấn với bác sĩ. Người có bảo hiểm tư nhân trả từ 136 € đến 366 €."
+    },
+    "price_from": 123,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Es gibt zwei Termine: zuerst die Blutabnahme, dann das Arztgespräch. Für manche Pakete ist es nötig, nüchtern zu kommen.",
+     "en": "There are two appointments: first the blood draw, then the talk with a doctor. Some packages require fasting beforehand.",
+     "vi": "Có hai buổi hẹn: đầu tiên là lấy máu, sau đó là tư vấn với bác sĩ. Một số gói cần nhịn ăn trước khi lấy máu."
+    },
+    "locations": [
+     {
+      "name": "avi medical Hamburg Altona",
+      "street": "Neue Große Bergstraße 9",
+      "postcode": "22767",
+      "city": "Hamburg",
+      "phone": "+49 40 537987380"
+     },
+     {
+      "name": "avi medical Hamburg Barmbek",
+      "street": "Fuhlsbüttlerstraße 145",
+      "postcode": "22305",
+      "city": "Hamburg",
+      "phone": "+49 40 53798752 0"
+     },
+     {
+      "name": "avi medical Hamburg Berliner Tor",
+      "street": "Alfredstraße 11",
+      "postcode": "20535",
+      "city": "Hamburg",
+      "phone": "+49 40 646839930"
+     },
+     {
+      "name": "avi medical Hamburg Im Eppendorfer Weg",
+      "street": "Eppendorfer Weg 180",
+      "postcode": "20253",
+      "city": "Hamburg",
+      "phone": "+49 40 18100014 0"
+     },
+     {
+      "name": "avi medical Hamburg Mundsburg",
+      "street": "Humboldtstraße 57",
+      "postcode": "22083",
+      "city": "Hamburg",
+      "phone": "+49 40 604293760"
+     },
+     {
+      "name": "avi medical Hamburg Wandsbek",
+      "street": "Holstenhofweg 2",
+      "postcode": "22041",
+      "city": "Hamburg",
+      "phone": ""
+     },
+     {
+      "name": "avi medical Hamburg Winterhuder Marktplatz",
+      "street": "Ulmenstraße 29",
+      "postcode": "22299",
+      "city": "Hamburg",
+      "phone": ""
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "HbA1c (Langzeitblutzucker) (GOÄ 3561)",
+      "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "LDL-Cholesterin (GOÄ 3564H1)",
+      "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
+      "words": [
+       "LDL-Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Untersuchung, Blutbild, Blutzucker, Blutfette, Leber, Niere, Schilddrüse, Eisen und Entzündung.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Kreatinin (inkl. GFR) (GOÄ 3585H1)",
+      "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
+      "words": [
+       "Kreatinin"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Thyreoidea-stimulierendes Hormon (TSH)",
+      "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
+      "words": [
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamin D, Vitamin B12, Zink, Omega-3-Index und weitere Nährstoffe, die oft knapp werden.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/mikronaehrstoffe-ernaehrung/",
+      "words": [
+       "Vitamin D",
+       "Vitamin B12",
+       "Zink"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Zeigt, wie gut Ihre Eisenspeicher gefüllt sind.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/avi-basis-check/",
+      "words": [
+       "Eisenspeicher"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Untersuchung und die Hormone, die Zyklus, Kinderwunsch und Wechseljahre prägen, u. a. Estradiol, Progesteron, FSH und LH.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/hormon-begleitung-frau/",
+      "words": [
+       "Hormone",
+       "Estradiol",
+       "Progesteron"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Blutfette, Lipoprotein (a), Apo B, Homocystein, Entzündungswert, Blutzucker und Niere.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/herz-gefaesse/",
+      "words": [
+       "Lipoprotein (a)",
+       "Apo B",
+       "Homocystein"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Für ambitionierten Sport, zur Trainingssteuerung und bei Übertraining.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/",
+      "words": [
+       "Sport",
+       "Trainingssteuerung"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Bei Blähungen, Durchfall oder Verdacht auf Zöliakie oder eine Unverträglichkeit.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/",
+      "words": [
+       "Zöliakie"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Die Pakete kosten zwischen 123 € und 323 €, für Privatversicherte zwischen 136 € und 366 €, weil die Laborwerte dort mit dem Satz 1,15 abgerechnet werden.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/",
+      "words": [
+       "zwischen 123 € und 323 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Ihren Befund sehen Sie in der avi App, sobald das Labor alle Werte geliefert hat.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/",
+      "words": [
+       "Befund",
+       "avi App"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Laborwerte, Blutabnahme und ein ärztlicher Termin, in dem Ihre Ärztin oder Ihr Arzt die Ergebnisse mit Ihnen bespricht.",
+      "url": "https://www.avimedical.com/labs/avi-labortests/",
+      "words": [
+       "ärztlicher Termin",
+       "Ergebnisse mit Ihnen bespricht"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

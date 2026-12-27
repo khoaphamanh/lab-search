@@ -15,6 +15,11 @@ json_format = DefaultJSONProvider(app)
 json_format.ensure_ascii = False
 json_format.sort_keys = False
 app.json = json_format
+CAN_ADD_CITIES = (BASE / "pipeline").exists()  # not in Docker: the image has only the finished data
+if CAN_ADD_CITIES:
+    import add_city
+
+    app.register_blueprint(add_city.api)
 
 
 def load(name):
@@ -29,7 +34,11 @@ def index():
 @app.get("/api/catalog")
 def catalog():
     """Cities, categories and features with their labels: the app builds its filters from this."""
-    return jsonify(load("catalog.json"))
+    data, finished = load("catalog.json"), load("providers.json")["cities"]
+    data["cities"] = [city for city in data["cities"] if city["id"] in finished]
+    # Only the person at this computer can add a city, see add_city.py
+    data["can_add_cities"] = CAN_ADD_CITIES and request.remote_addr in add_city.LOCAL
+    return jsonify(data)
 
 
 @app.get("/api/providers")

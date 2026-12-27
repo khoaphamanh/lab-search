@@ -1,0 +1,79 @@
+{
+ "site": "xn--nahrungsmittelunvertrglichkeitstest-hamburg-lvd.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 2,
+ "cost_usd": 0.1511,
+ "pages_left_out": [],
+ "mistakes": [
+  "blood: no address"
+ ],
+ "answer": {
+  "provider": "Praxis Gadow",
+  "dexa": {
+   "status": "no",
+   "reason": "Nothing in the texts mentions a DEXA scan or a body composition measurement."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "Tests for self-payers with an appointment only for the blood draw are offered in Hamburg, but the texts give no street address or postcode for the blood draw."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Modernste Unverträglichkeitstestung für Selbstzahler und Privatpatienten in Hamburg … nur Termin zur Blutabnahme im Direktlabor",
+    "url": "https://www.xn--nahrungsmittelunvertrglichkeitstest-hamburg-lvd.de/",
+    "words": [
+     "Selbstzahler",
+     "nur Termin zur Blutabnahme",
+     "Direktlabor"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Die genaue Adresse der Blutabnahme in Hamburg steht nicht in den Texten.",
+     "en": "The texts do not give the exact address of the blood draw in Hamburg.",
+     "vi": "Các văn bản không ghi địa chỉ chính xác của nơi lấy máu ở Hamburg."
+    },
+    "hint": {
+     "de": "Vorher unter 040 / 35 71 84 50 nach Adresse und Preis fragen. Es gibt auch Termine nur zur Blutabnahme, ohne Termin beim Heilpraktiker.",
+     "en": "Call 040 / 35 71 84 50 first to ask for the address and the price. There are also appointments only for the blood draw, without seeing the naturopath.",
+     "vi": "Nên gọi trước số 040 / 35 71 84 50 để hỏi địa chỉ và giá. Cũng có lịch hẹn chỉ để lấy máu, không cần gặp chuyên viên trị liệu tự nhiên (Heilpraktiker)."
+    },
+    "locations": [],
+    "features": [
+     {
+      "id": "allergy",
+      "quote": "Nahrungsmittelunverträglichkeit Test - IgE-vermittelte Nahrungsmittelallergien (Soforttyp)",
+      "url": "https://www.xn--nahrungsmittelunvertrglichkeitstest-hamburg-lvd.de/",
+      "words": [
+       "Nahrungsmittelallergien"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Nahrungsmittelunverträglichkeit Test - Glutenunverträglichkeit und Glutensensitivität",
+      "url": "https://www.xn--nahrungsmittelunvertrglichkeitstest-hamburg-lvd.de/",
+      "words": [
+       "Glutenunverträglichkeit",
+       "Glutensensitivität"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

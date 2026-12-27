@@ -1,0 +1,124 @@
+{
+ "site": "praeventions-spezialist.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.5447,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Privatpraxis Dr. med. Kai Grimme (Präventions Spezialist)",
+  "dexa": {
+   "status": "no",
+   "reason": "Body composition is measured only with bioimpedance (seca mBCA 555), and no DEXA scan is mentioned."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "The private practice draws blood and offers extensive lab tests to self-payers, but no sentence says that people can get only the blood test without seeing the doctor first."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Individuelle Mikronährstoffanalyse: Mithilfe umfangreicher Blut- und Labortests analysieren wir den aktuellen Status von Vitaminen, Mineralstoffen und Spurenelementen, Entzündungsmarkern, speziellen Amino- und Fettsäuren, sowie speziellen Substanzen zur Bestimmung des oxidativen Stresses, um Defizite aufzudecken.",
+    "url": "https://praeventions-spezialist.de/leistungsspektrum/",
+    "words": [
+     "Blut- und Labortests",
+     "Vitaminen, Mineralstoffen und Spurenelementen"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob nur ein Bluttest ohne vorheriges Arztgespräch möglich ist.",
+     "en": "It is open whether only a blood test is possible without seeing the doctor first.",
+     "vi": "Chưa rõ có thể chỉ làm xét nghiệm máu mà không cần gặp bác sĩ trước hay không."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob nur ein Bluttest möglich ist und was er kostet. Das Labor schickt eine eigene Rechnung.",
+     "en": "Ask first whether only a blood test is possible and what it costs. The lab sends a separate bill.",
+     "vi": "Nên hỏi trước có thể chỉ làm xét nghiệm máu không và giá bao nhiêu. Phòng xét nghiệm gửi hóa đơn riêng."
+    },
+    "locations": [
+     {
+      "name": "Privatpraxis Dr. med. Kai Grimme",
+      "street": "Raamstieg 9",
+      "postcode": "22397",
+      "city": "Hamburg",
+      "phone": "040 / 36 85 20 36"
+     }
+    ],
+    "features": [
+     {
+      "id": "vitamins_minerals",
+      "quote": "Individuelle Mikronährstoffanalyse: Mithilfe umfangreicher Blut- und Labortests analysieren wir den aktuellen Status von Vitaminen, Mineralstoffen und Spurenelementen, Entzündungsmarkern, speziellen Amino- und Fettsäuren, sowie speziellen Substanzen zur Bestimmung des oxidativen Stresses, um Defizite aufzudecken.",
+      "url": "https://praeventions-spezialist.de/leistungsspektrum/",
+      "words": [
+       "Vitaminen, Mineralstoffen und Spurenelementen"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Blutzuckerwerte, Insulin-Resistenz-Index (HOMA-Index): nach 3 Monaten",
+      "url": "https://praeventions-spezialist.de/blutentnahme/",
+      "words": [
+       "Blutzuckerwerte"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Blutfettwerte (Triglyceride, Cholesterin, LDL, HDL, etc.): nach 6 Wochen",
+      "url": "https://praeventions-spezialist.de/blutentnahme/",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüsenwerte nach Änderung der Medikation: nach 4-6 Wochen",
+      "url": "https://praeventions-spezialist.de/blutentnahme/",
+      "words": [
+       "Schilddrüsenwerte"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Eisenwerte nach Substitution mit Tabletten: 2 Wochen nach der letzten Einnahme",
+      "url": "https://praeventions-spezialist.de/blutentnahme/",
+      "words": [
+       "Eisenwerte"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "Zusätzlich zur reinen PSA-Bestimmung (Gesamt-PSA) wird der PSA-Quotient und der prozentuale Anteil des freien PSA bestimmt.",
+      "url": "https://praeventions-spezialist.de/prostatavorsorge/",
+      "words": [
+       "PSA-Bestimmung"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Das Ergebnis liegt meist innerhalb weniger Tage vor und wird zeitnah mit Ihnen besprochen.",
+      "url": "https://praeventions-spezialist.de/prostatavorsorge/",
+      "words": [
+       "Ergebnis",
+       "mit Ihnen besprochen"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

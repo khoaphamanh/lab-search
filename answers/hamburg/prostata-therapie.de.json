@@ -1,0 +1,23 @@
+{
+ "site": "prostata-therapie.de",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.048,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "prostata-therapie.de",
+  "dexa": {
+   "status": "no",
+   "reason": "No sentence mentions a DEXA scan or any measurement of body fat, muscle or body composition; the site is about prostate treatment in Heidelberg."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "This is a prostate clinic in Heidelberg, not Hamburg, and blood or PSA tests appear only in patient stories as part of diagnosis and treatment, mostly done by other doctors."
+  },
+  "offers": []
+ }
+}

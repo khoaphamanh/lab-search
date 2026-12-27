@@ -1,0 +1,23 @@
+{
+ "site": "vr-med.net",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.063,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "vr-med.net",
+  "dexa": {
+   "status": "no",
+   "reason": "The site is an information magazine (The Longevity Reality Radar) that compares DEXA prices of other providers and does not examine people itself."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "The site only explains blood tests and lists prices of other laboratories; it is an editorial guide, not a place that takes blood."
+  },
+  "offers": []
+ }
+}

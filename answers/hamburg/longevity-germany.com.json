@@ -1,0 +1,23 @@
+{
+ "site": "longevity-germany.com",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0624,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "longevity-germany.com",
+  "dexa": {
+   "status": "no",
+   "reason": "The site is a longevity magazine and directory that explains DEXA and lists other clinics, not a place where people are examined."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "The site only publishes guides and typical prices for self-paid blood tests at other practices and does not take blood itself."
+  },
+  "offers": []
+ }
+}

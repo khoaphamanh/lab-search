@@ -1,0 +1,9 @@
+{
+ "site": "klein-putz.net",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://www.klein-putz.net/forum/viewforum.php?f=123: HTTP Error 403: Forbidden",
+  "https://www.klein-putz.net/: HTTP Error 403: Forbidden"
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "site": "derheilpraktiker.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 2,
+ "cost_usd": 1.1025,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Kai Stefan Haschke | Heilpraktiker",
+  "dexa": {
+   "status": "no",
+   "reason": "The practice only explains DEXA in an article and measures body composition with BIA (seca mBCA) instead."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "A metabolic analysis with 45 lab values can be chosen and is privately paid, but it is not stated whether it can be booked without the paid first consultation."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "In der Stoff­wech­sel­ana­ly­se mit 45 Labor­wer­ten und einer 23-sei­ti­gen Aus­wer­tung ist die BIA-Mes­sung ent­hal­ten.",
+    "url": "https://derheilpraktiker.de/bio-impedanz-analyse-bia-hamburg/",
+    "words": [
+     "Stoffwechselanalyse",
+     "45 Laborwerten"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob der Bluttest allein gebucht werden kann, ohne das Erstgespräch beim Heilpraktiker.",
+     "en": "It is open whether the blood test can be booked on its own, without the first consultation with the naturopath.",
+     "vi": "Chưa rõ có thể đặt riêng xét nghiệm máu mà không cần buổi tư vấn đầu tiên với chuyên viên trị liệu tự nhiên hay không."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob nur der Bluttest möglich ist und was er kostet. Das Erstgespräch kostet 160 Euro für 60 Minuten.",
+     "en": "Ask first whether only the blood test is possible and what it costs. The first consultation costs 160 euros for 60 minutes.",
+     "vi": "Nên hỏi trước xem có thể chỉ làm xét nghiệm máu không và giá bao nhiêu. Buổi tư vấn đầu tiên giá 160 euro cho 60 phút."
+    },
+    "locations": [
+     {
+      "name": "Kai Stefan Haschke | Heilpraktiker",
+      "street": "Holzdamm 22",
+      "postcode": "20099",
+      "city": "Hamburg",
+      "phone": "040 20933810"
+     }
+    ],
+    "features": [
+     {
+      "id": "allergy",
+      "quote": "moder­ne Labor­dia­gnos­tik, wie der Vital- & Stoff­wech­sel­ana­ly­se, All­er­gie­tests und Hor­mon­be­stim­mun­gen",
+      "url": "https://derheilpraktiker.de/diagnostik/",
+      "words": [
+       "Allergietests"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "moder­ne Labor­dia­gnos­tik, wie der Vital- & Stoff­wech­sel­ana­ly­se, All­er­gie­tests und Hor­mon­be­stim­mun­gen",
+      "url": "https://derheilpraktiker.de/diagnostik/",
+      "words": [
+       "Hormonbestimmungen"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

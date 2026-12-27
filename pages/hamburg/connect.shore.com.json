@@ -1,0 +1,14 @@
+{
+ "site": "connect.shore.com",
+ "pages": [
+  {
+   "url": "https://connect.shore.com/bookings/mein-direktlabor-labor-stephansplatz/services",
+   "title": "Book an appointment with Mein Direktlabor - Labor Stephansplatz",
+   "text": "Mein Direktlabor - Labor Stephansplatz\nFacebook\nInstagram\nWebsite\nStephansplatz 3, 20354 Hamburg\nBokmål\nCatalà\nDansk\nDeutsch\nEnglish\nEspañol\nFrançais\nItaliano\nNederlands\nSvenska\nРусский\nDeutsch\nBitte bedenken Sie, dass Sie für einige Labor-Parameter nüchtern sein müssen!\nLeistung wählen\nÄrztliche Beratung (ab 10,72) und Labortest (verbindliche Buchung)\nInfo: Dienstags und in Ausnahmefällen findet die Beratung im...Mehr\n15 Min.\nBluttest und/oder Urintest\n15 Min.\nPowered by"
+  }
+ ],
+ "contact": [],
+ "errors": [
+  "https://connect.shore.com/: HTTP Error 404: Not Found"
+ ]
+}

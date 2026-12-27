@@ -1,0 +1,123 @@
+{
+ "searchParameters": {
+  "hl": "de",
+  "type": "reviews",
+  "num": 10,
+  "page": 1,
+  "cid": "4663674593476623982",
+  "engine": "google"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 5 Jahren",
+   "isoDate": "2021-08-22T08:42:10.233Z",
+   "snippet": "Super schnell, habe ich nicht erwartet ! Kurz Daten auf dem Handy eintippen und Stäbchen rein. Ergebnis kommt per Mail 👌🏻 Nettes Team 👍🏻",
+   "likes": 0,
+   "user": {
+    "name": "AW",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUs3OIbeu1ZDIjvZ9s7_CpAIoUDvCGB0vi8ny54ezBll2jwC8w=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/109008120352248475409/reviews?hl=de",
+    "reviews": 18,
+    "photos": 15
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURhcnFlWi1BRRAB!2m1!1s0x0:0x40b8b35564303e6e!3m1!1s2@1:CIHM0ogKEICAgIDarqeZ-AE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURhcnFlWi1BRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 5 Jahren",
+   "isoDate": "2021-06-22T23:20:19.834Z",
+   "snippet": "Alles sehr gut organisiert. Die Mitarbeiter sind sehr freundlich und aufmerksam. Es läuft alles pünktlich und ohne lange Wartezeiten ab.",
+   "likes": 0,
+   "user": {
+    "name": "Evelyn Gisela Hunsicker",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWJ2EctEpfTFiN2t8FDMNoOLiKIle5a5eov5CoV4EBNs_FN4_ZyHg=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/113886806247495812956/reviews?hl=de",
+    "reviews": 81,
+    "photos": 14
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNxejVyRlNBEAE!2m1!1s0x0:0x40b8b35564303e6e!3m1!1s2@1:CIHM0ogKEICAgICqz5rFSA%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNxejVyRlNBEAE"
+  },
+  {
+   "rating": 1,
+   "date": "vor 4 Jahren",
+   "isoDate": "2022-03-05T07:57:58.747Z",
+   "snippet": "Geöffnet wird angezeigt, aber niemand ist da.",
+   "likes": 1,
+   "user": {
+    "name": "Fi Ha",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXnEJV3BhzTTAwMSBFB2ySRWTxoDf6kuAX3rN-QQ5SiSydxZ011=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/111611644176097339336/reviews?hl=de",
+    "reviews": 48,
+    "photos": 6
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNXdzRpbFRnEAE!2m1!1s0x0:0x40b8b35564303e6e!3m1!1s2@1:CIHM0ogKEICAgICWw4ilTg%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNXdzRpbFRnEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 5 Jahren",
+   "isoDate": "2021-07-28T19:39:59.168Z",
+   "snippet": "Sehr freundlich",
+   "likes": 0,
+   "user": {
+    "name": "Jose-leandro Jendalero",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXqBj413yP_upmNha8l96eZXKg_ztQHfyDiTPFwZP2kVvptD-AV=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/103604805806679552589/reviews?hl=de",
+    "reviews": 19,
+    "photos": 2
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNhNnFPLWNnEAE!2m1!1s0x0:0x40b8b35564303e6e!3m1!1s2@1:CIHM0ogKEICAgICa6qO-cg%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNhNnFPLWNnEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 5 Jahren",
+   "isoDate": "2021-07-30T13:39:13.581Z",
+   "likes": 0,
+   "user": {
+    "name": "Sylvia Schulz",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXiFocfgA_VIFqCUGwjPUhfWo_vHXa4oeG0diK2vYsSu1zcnZYC=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/100590197523271285042/reviews?hl=de",
+    "reviews": 7,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNhNXRxc1l3EAE!2m1!1s0x0:0x40b8b35564303e6e!3m1!1s2@1:CIHM0ogKEICAgICa5tqsYw%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNhNXRxc1l3EAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 5 Jahren",
+   "isoDate": "2021-06-22T18:18:09.309Z",
+   "likes": 0,
+   "user": {
+    "name": "Roland Grumbach",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKhyVu2WEecMIEV0iUx2wpYmY0PGwBGKivPFyJ6ie4ePcnUTg=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/109890444138874999039/reviews?hl=de",
+    "reviews": 8,
+    "photos": 2
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNxajc3OEhREAE!2m1!1s0x0:0x40b8b35564303e6e!3m1!1s2@1:CIHM0ogKEICAgICqj778HQ%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNxajc3OEhREAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 5 Jahren",
+   "isoDate": "2021-04-28T11:46:00.307Z",
+   "likes": 0,
+   "user": {
+    "name": "Andy econic",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKOO3cc3ZCkBC5p9uVvEag_2RwUSWa7Y3I229blQxbGWWyD_g=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/110201451105597770291/reviews?hl=de",
+    "reviews": 0,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURLcU1INERBEAE!2m1!1s0x0:0x40b8b35564303e6e!3m1!1s2@1:CIHM0ogKEICAgIDKqMH4DA%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSURLcU1INERBEAE"
+  }
+ ],
+ "nextPageToken": "",
+ "credits": 1
+}

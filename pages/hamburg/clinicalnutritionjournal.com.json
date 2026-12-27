@@ -1,0 +1,9 @@
+{
+ "site": "clinicalnutritionjournal.com",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://www.clinicalnutritionjournal.com/article/S0261-5614(25)00036-6/fulltext: HTTP Error 403: Forbidden",
+  "https://www.clinicalnutritionjournal.com/: HTTP Error 403: Forbidden"
+ ]
+}

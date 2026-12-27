@@ -1,0 +1,25 @@
+{
+ "site": "albertinen.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.7192,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Albertinen Krankenhaus",
+  "dexa": {
+   "status": "no",
+   "reason": "The hospital uses DXA only to measure bone density for osteoporosis; body fat, muscle or whole-body scans are never mentioned."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "No blood test that people can order themselves is offered; lab diagnostics are only an add-on to the geriatric private consultation."
+  },
+  "offers": []
+ }
+}

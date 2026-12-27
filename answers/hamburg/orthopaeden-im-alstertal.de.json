@@ -1,0 +1,23 @@
+{
+ "site": "orthopaeden-im-alstertal.de",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0519,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "orthopaeden-im-alstertal.de",
+  "dexa": {
+   "status": "no",
+   "reason": "The DXA scan only measures bone mineral density at the lumbar spine and hip for osteoporosis, with no mention of body fat, muscle or body composition."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Laboratory tests are only done to supplement the orthopaedic examination when medically required, and no sentence offers them to self-payers, although other services are marked as self-pay."
+  },
+  "offers": []
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "site": "medilys.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.4476,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "MEDILYS Laborgesellschaft mbH",
+  "dexa": {
+   "status": "no",
+   "reason": "MEDILYS is a medical laboratory and no text mentions a DEXA scan or a body composition measurement."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "Private customers can choose, book and pay for single blood tests themselves, but no sentence says at which of the several Hamburg sites the blood is taken."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Dieses Direktlabor wird im Rahmen einer Privatbehandlung, gegen Selbstzahlung, nach der Gebührenordnung für Ärzte, erbracht.",
+    "url": "https://www.medilys.de/direktlabor",
+    "words": [
+     "Direktlabor",
+     "gegen Selbstzahlung"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, an welchem Standort in Hamburg das Blut abgenommen wird.",
+     "en": "It is open at which location in Hamburg the blood is taken.",
+     "vi": "Chưa rõ máu được lấy tại địa điểm nào ở Hamburg."
+    },
+    "hint": {
+     "de": "Ein Termin ist nur nach telefonischer Anmeldung möglich. Dabei nach dem Ort der Blutabnahme und dem Preis fragen.",
+     "en": "An appointment must be made by phone first. Ask about the place of the blood draw and the price during the call.",
+     "vi": "Cần gọi điện đặt hẹn trước. Khi gọi nên hỏi địa điểm lấy máu và giá."
+    },
+    "locations": [
+     {
+      "name": "MEDILYS Laborgesellschaft mbH",
+      "street": "Paul-Ehrlich-Straße 1",
+      "postcode": "22763",
+      "city": "Hamburg",
+      "phone": "+49 40 1818 81 5900"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_sugar",
+      "quote": "Sie können sich jedoch auch über eine Urinprobe sowie eine Blutentnahme auf Diabetes testen lassen.",
+      "url": "https://www.medilys.de/direktlabor/diabetes-mellitus-testen",
+      "words": [
+       "Blutentnahme",
+       "Diabetes testen"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Sie möchten Ihren Cholesterinwert messen lassen? Dann buchen Sie jetzt einen Termin bei Medilys!",
+      "url": "https://www.medilys.de/direktlabor/cholesterinwert-test",
+      "words": [
+       "Cholesterinwert messen"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Bei einem Schilddrüsenfunktionstest wird der Blutspiegel des Botenstoffs TSH gemessen, welcher die Produktion und Freisetzung der Schilddrüsenhormone steuert.",
+      "url": "https://www.medilys.de/direktlabor/schilddruesenfunktionstest",
+      "words": [
+       "Schilddrüsenfunktionstest",
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Ein Vitamin D Test bei uns ist eine einfache und wichtige Möglichkeit, den aktuellen Vitamin D Spiegel im Körper zu bestimmen und mögliche Gesundheitsrisiken zu minimieren.",
+      "url": "https://www.medilys.de/direktlabor/vitamin-d-test",
+      "words": [
+       "Vitamin D Test"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Sie möchten sich auf eine Unverträglichkeit von Gluten testen lassen? Dann buchen Sie jetzt einen Termin bei Medilys!",
+      "url": "https://www.medilys.de/direktlabor/zoeliakie-test",
+      "words": [
+       "Unverträglichkeit von Gluten testen"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Vor Beginn der Behandlung sowie im Anschluss daran, können Sie, bei Bedarf und bei Unklarheiten, auf Wunsch ein persönliches Gespräch mit einem unserer Ärzte oder einer unserer Ärztinnen führen.",
+      "url": "https://www.medilys.de/direktlabor",
+      "words": [
+       "persönliches Gespräch mit einem unserer Ärzte"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

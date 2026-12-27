@@ -1,0 +1,23 @@
+{
+ "site": "stern.de",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0611,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "stern.de",
+  "dexa": {
+   "status": "no",
+   "reason": "stern.de is a news magazine that only mentions DEXA scans in a product test of body fat scales and does not examine people."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "stern.de is a news magazine, not a place where blood is taken, and no excerpt mentions a blood test."
+  },
+  "offers": []
+ }
+}

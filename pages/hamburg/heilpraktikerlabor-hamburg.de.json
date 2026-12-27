@@ -1,0 +1,8 @@
+{
+ "site": "heilpraktikerlabor-hamburg.de",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://www.heilpraktikerlabor-hamburg.de/: <urlopen error _ssl.c:1018: The handshake operation timed out>"
+ ]
+}

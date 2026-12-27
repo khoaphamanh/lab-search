@@ -1,0 +1,118 @@
+{
+ "site": "labor-heidrich.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.5913,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Labor Dr. Heidrich & Kollegen MVZ GmbH",
+  "dexa": {
+   "status": "no",
+   "reason": "This is a medical laboratory and no text mentions a DEXA scan or any body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The website says people can have their blood tested at their own wish without a referral, as a self-pay service, with the blood taken in the lab at Klinikweg 23 in Hamburg."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Ja, Sie können auch ohne eine Überweisung zu unseren Öffnungszeiten in unser Labor kommen und Ihr Blut untersuchen lassen (bis 17:30 Uhr, in Ausnahmefällen kann die Blutentnahme aus organisatorischen Gründen bereits vor 17:30 Uhr enden).",
+    "url": "https://www.labor-heidrich.de/fuer-patienten/faq/",
+    "words": [
+     "ohne eine Überweisung",
+     "Ihr Blut untersuchen lassen"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Ja, Sie können auch ohne eine Überweisung zu unseren Öffnungszeiten in unser Labor kommen und Ihr Blut untersuchen lassen (bis 17:30 Uhr, in Ausnahmefällen kann die Blutentnahme aus organisatorischen Gründen bereits vor 17:30 Uhr enden).",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Die Preise stehen auf dem IGeL-Anforderungsschein auf der Website. Am besten vor 17 Uhr kommen und einen Ausweis mitbringen.",
+     "en": "The prices are on the IGeL request form on the website. It is best to come before 5 pm and bring an ID.",
+     "vi": "Giá được ghi trên phiếu yêu cầu IGeL trên trang web. Nên đến trước 17 giờ và mang theo giấy tờ tùy thân."
+    },
+    "locations": [
+     {
+      "name": "Labor Dr. Heidrich & Kollegen MVZ GmbH",
+      "street": "Klinikweg 23",
+      "postcode": "22081",
+      "city": "Hamburg",
+      "phone": "040 97 07 999-0"
+     }
+    ],
+    "features": [
+     {
+      "id": "vitamins_minerals",
+      "quote": "Auch wir bieten verschiedene Laboranalysen oder -profile wie u.a. Gesundheits-Checks, Sportler-Profile, Unverträglichkeitsanalysen, Vitamin-Status, Untersuchungen auf Geschlechtskrankheiten oder HIV für Selbstzahler an.",
+      "url": "https://www.labor-heidrich.de/fuer-patienten/faq/",
+      "words": [
+       "Vitamin-Status"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Auch wir bieten verschiedene Laboranalysen oder -profile wie u.a. Gesundheits-Checks, Sportler-Profile, Unverträglichkeitsanalysen, Vitamin-Status, Untersuchungen auf Geschlechtskrankheiten oder HIV für Selbstzahler an.",
+      "url": "https://www.labor-heidrich.de/fuer-patienten/faq/",
+      "words": [
+       "Sportler-Profile"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "Auch wir bieten verschiedene Laboranalysen oder -profile wie u.a. Gesundheits-Checks, Sportler-Profile, Unverträglichkeitsanalysen, Vitamin-Status, Untersuchungen auf Geschlechtskrankheiten oder HIV für Selbstzahler an.",
+      "url": "https://www.labor-heidrich.de/fuer-patienten/faq/",
+      "words": [
+       "Geschlechtskrankheiten",
+       "HIV"
+      ]
+     },
+     {
+      "id": "no_appointment",
+      "quote": "Für eine Blutentnahme mit Überweisungsschein oder als Selbstzahlerleistung (ohne ärztliche Beratung) benötigen Sie keinen Termin.",
+      "url": "https://www.labor-heidrich.de/fuer-patienten/ihr-labortermin/",
+      "words": [
+       "Selbstzahlerleistung",
+       "keinen Termin"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Bei einer Blutentnahme für Selbstzahlende können Sie auf unseren IgeL Anforderungsscheinen (HIER klicken) Informationen zu den anfallenden Kosten der Analysen einsehen.",
+      "url": "https://www.labor-heidrich.de/fuer-patienten/ihr-labortermin/",
+      "words": [
+       "Informationen zu den anfallenden Kosten der Analysen"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Die Befundübermittlung erfolgt in der Regel entsprechend Ihrer Angabe bei Auftragserteilung per QR-Code zum Selbstabruf, per E-Mail oder Post.",
+      "url": "https://www.labor-heidrich.de/fuer-patienten/faq/",
+      "words": [
+       "per QR-Code zum Selbstabruf",
+       "per E-Mail"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

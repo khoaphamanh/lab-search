@@ -2,7 +2,7 @@
 
 This project is a prototype. I built it as the coding challenge for the second interview round at a health coaching company.
 
-It is a web app with a map. It shows where you can get a **DEXA body composition scan** or a **blood test that you pay for yourself** in seven cities: Berlin, Munich, Hanover, Vienna, Salzburg, Zurich and Bern.
+It is a web app with a map. It shows where you can get a **DEXA body composition scan** or a **blood test that you pay for yourself** in eight cities: Berlin, Hamburg, Munich, Hanover, Vienna, Salzburg, Zurich and Bern. You can add more cities, see [Add another city](#add-another-city).
 
 ## Installation
 
@@ -36,10 +36,12 @@ If port 8000 is taken, use `PORT=8001 uv run app.py` or `-p 8001:8000`.
 ```text
 lab-search/
 ├── app.py                  the web server: shows the page and answers the API calls
+├── add_city.py             the part of the server that adds a city from the app
 ├── static/                 the page in the browser
 │   ├── index.html          the basic page
 │   ├── style.css           colours, layout, dark mode, phone view
 │   ├── app.js              map, filters, list and details
+│   ├── add-city.js         the window for adding a city
 │   ├── quote.js            shows a quote and marks its words, also on the source website
 │   ├── panel.js            changes the width of the side panel
 │   ├── i18n.js             all texts in German, English and Vietnamese
@@ -50,13 +52,15 @@ lab-search/
 │   ├── catalog.json        cities, categories and services, the filters are built from it
 │   ├── queries.json        the search queries that are sent to Serper
 │   ├── skim.md, prompt.md  the two prompts for the AI that checks the websites
-│   └── *.csv, ...          the tables behind it, see "Collect the data again"
+│   └── *.csv, ...          the tables behind it, see "Run the pipeline"
 ├── pipeline/               collects the data, not needed to run the app
+│   ├── run.py              runs steps 1 to 5 for one city, also for a new one
 │   ├── search.py           1. finds websites with Serper
 │   ├── crawl.py            2. saves the text of these websites
 │   ├── third_party.py      3. saves booking portal profiles and Google reviews
 │   ├── verify.py           4. lets the AI read the texts and decide, checks its quotes
 │   ├── regex_filter.py     sorts out websites for verify.py with regular expressions
+│   ├── verify_regex.py     4. without the AI: decides with regular expressions
 │   ├── build_data.py       5. checks all quotes again, adds coordinates, writes providers.json
 │   └── test_pipeline.py    tests
 ├── search/<city>/          the unchanged answers from Serper, one file per request
@@ -110,7 +114,7 @@ I use [Serper](https://serper.dev/signup) to find possible providers. It is an A
 
 **What comes back?** The unchanged answers are in [`search/`](search/), one file per request. The Google reviews are in `search/<city>/reviews/`.
 
-**Which cities?** Berlin, Munich and Hanover (Germany), Vienna and Salzburg (Austria), Zurich and Bern (Switzerland), each with its surroundings.
+**Which cities?** Berlin, Hamburg, Munich and Hanover (Germany), Vienna and Salzburg (Austria), Zurich and Bern (Switzerland), each with its surroundings.
 
 **What is used from the results?** Only these three sources can prove an offer:
 
@@ -210,31 +214,31 @@ On the phone, the map is at the top and the filters and the list are below it. T
 
 ## Results
 
-**83 providers with 172 addresses**, of which 53 providers with 132 addresses are confirmed. The table shows providers / addresses. A chain counts as one provider.
+**109 providers with 213 addresses**, of which 63 providers with 157 addresses are confirmed. The table shows providers / addresses. A chain counts as one provider.
 
 | Region | DEXA confirmed | DEXA unconfirmed | Blood confirmed | Blood unconfirmed |
 |---|---|---|---|---|
 | Berlin with Potsdam | 1 / 1 | 4 / 4 | 15 / 39 | 5 / 5 |
+| Hamburg and surroundings | 0 | 6 / 6 | 15 / 25 | 10 / 10 |
 | Munich | 0 | 0 | 10 / 20 | 2 / 2 |
 | Hanover and surroundings | 1 / 1 | 0 | 3 / 3 | 2 / 3 |
 | Vienna with Baden and Tulln | 5 / 5 | 2 / 2 | 9 / 34 | 3 / 3 |
 | Salzburg with Koppl | 0 | 1 / 1 | 1 / 1 | 3 / 4 |
 | Zurich and surroundings | 2 / 2 | 8 / 8 | 13 / 24 | 4 / 5 |
 | Bern | 0 | 1 / 1 | 2 / 2 | 2 / 2 |
-| **total** | **9 / 9** | **15 / 16** | **44 / 123** | **19 / 24** |
+| **total** | **9 / 9** | **21 / 22** | **54 / 148** | **29 / 34** |
 
-## What I would do with more time
+## Run the pipeline
 
-- **Call the providers:** first the 9 confirmed DEXA addresses, then the unconfirmed ones. Questions: price, medical reason, referral. Nobody has been called so far.
-- **Read all websites with `verify.py`:** about 1,130 websites with an earlier decision are left. Five of them had an earlier "yes" or "unconfirmed" and are not in the app yet, for example Labor Becker and Labor Staber (Munich).
-- **Find more DEXA:** only 2 addresses in Germany are confirmed, and none in Munich, Salzburg and Bern. DEXA uses X-rays and needs a reason under radiation protection law, so few practices advertise it.
-- **Close gaps:** read PDF price lists and booking pages. For the 92 places without a website of their own, only Google reviews were read.
-- **Keep the data fresh:** check regularly whether each quote is still on the website.
-- **More cities:** the existing scripts can do that, see [Collect the data again](#collect-the-data-again). From a few thousand entries on, I would move to a database with radius search.
+The app already has its data. Run the pipeline only to add a city or to collect the data again.
 
-## Collect the data again
+### One command for everything
 
-Only the search and the Google reviews need a key from [Serper](https://serper.dev), as `SERPER_API_KEY=...` in the file `.env`. Create this file yourself in the folder `lab-search`. The app never reads this file, and neither the repository nor the Docker image contains it.
+```bash
+uv run pipeline/run.py wien
+```
+
+It runs these five steps one after another. Each of them also works on its own:
 
 ```bash
 uv run pipeline/search.py wien             # about 150 Serper credits per city, a second run is free
@@ -244,9 +248,44 @@ uv run pipeline/verify.py pages wien       # let the AI read and decide, only we
 uv run pipeline/build_data.py pages        # check everything and write data/providers.json, all cities
 ```
 
-To find branches of chains, run `search.py` and `crawl.py` a second time after all cities are saved.
+- **Serper key (required):** a free account on [serper.dev](https://serper.dev/signup) has enough credits for several cities. Write the key into the file `.env` in the folder `lab-search`, as `SERPER_API_KEY=...`. Git ignores this file.
+- **Claude Code (optional):** if it is installed and logged in, Claude Opus decides. Otherwise regular expressions decide, see [Without Claude Code](#without-claude-code). `--opus` or `--regex` at the end of the command chooses one of them.
+- **If a run stops:** start the same command again. It skips everything that is already saved. For fresh data, delete the folders of the city in `search/` and `pages/` first.
+- **Branches of chains:** a chain can have a branch in a city that was added earlier. Run the older city again to find it.
+- **Read one website again:** `uv run pipeline/verify.py pages wien dzmed22.at`. The new answer replaces the old one.
 
-`verify.py` needs Claude Code with a login. To read a website again, name it: `uv run pipeline/verify.py pages wien dzmed22.at`. The new answer replaces the old one. With `all` instead of a name, it reads every website of the city.
+### Add another city
+
+Any city in Germany, Austria or Switzerland works. There are two ways:
+
+- **In the terminal:** use the name of the new city, for example `uv run pipeline/run.py hamburg`. The script finds its position on OpenStreetMap and adds it to `data/catalog.json`.
+- **In the app:** click the **+** next to the city. The window asks for the Serper key if there is none yet, then for the city, and then whether Claude Opus or regular expressions check the websites. Without Claude Code, only regular expressions can be chosen. This works only on the computer that runs the app, and not with Docker.
+
+<p align="center">
+  <img src="docs/screenshots/add-city.jpg" width="640" alt="The window for adding a city: Serper key, name of the city, and the choice between Claude Opus and regular expressions">
+</p>
+
+### Without Claude Code
+
+`verify_regex.py` replaces step 4. It looks for phrases that Opus often used as a proof, such as "ohne Überweisung" (without a referral) next to "Blutabnahme" (blood draw). Each phrase gives points, and enough points mean that the provider is shown. The points are calculated from the decisions of Opus in `data/review.csv`.
+
+**How much does it differ from Opus?** For this test, each city was judged with points from the other seven cities only, as if it was new. The numbers count websites that are shown in the app, confirmed or unconfirmed:
+
+| | Opus shows | Regex shows | Both | Missed by regex | Only regex |
+|---|---|---|---|---|---|
+| Blood test | 103 | 131 | 71 | 32 | 60 |
+| DEXA | 32 | 38 | 12 | 20 | 26 |
+| **total** | **135** | **169** | **83** | **52** | **86** |
+| only Hamburg | 31 | 16 | 10 | 21 | 6 |
+
+So the regular expressions find **61%** of the providers that Opus shows, and Opus does not show **51%** of their results. For DEXA they are much worse than for blood tests. They count words and do not understand a sentence, so they also show magazines that only write about these tests. Use them for a first overview, and Opus for reliable data. The app marks each result of the regular expressions.
+
+```bash
+uv run pipeline/verify_regex.py test    # compare with Opus again
+uv run pipeline/verify_regex.py learn   # calculate the points again, for example after Opus has checked a new city
+```
+
+### Other data files
 
 The most important tables are explained under [Data verification](#where-the-results-are-saved). The other files:
 
@@ -254,11 +293,9 @@ The most important tables are explained under [Data verification](#where-the-res
 |---|---|
 | `candidates.csv` | websites from the search, with the query that found them |
 | `translations.csv` | prices, hints and reasons in English and Vietnamese, the base table is in German |
+| `regex_rules.json` | the points for `verify_regex.py` |
 | `third_parties.txt` | portals, magazines and shops that are not providers |
 | `geocache.json` | saved coordinates |
-
-- **New city:** add it to `data/catalog.json` with country, names and bounds, then run the steps above. All cities except Berlin were added this way.
-- **Already saved:** `search/` and `pages/` are in the repository, so `build_data.py` works right after a clone. The scripts skip what is already saved. For fresh data, delete the folder of the city first.
 
 ## Check the code
 

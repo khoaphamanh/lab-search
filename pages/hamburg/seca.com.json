@@ -1,0 +1,9 @@
+{
+ "site": "seca.com",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://www.seca.com/de_ch/unternehmen/stories/details/article/dxa-eine-geeignete-validierungsmethode-fuer-bia-geraete.html: <urlopen error timed out>",
+  "https://www.seca.com/: <urlopen error timed out>"
+ ]
+}

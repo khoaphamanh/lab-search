@@ -1,0 +1,23 @@
+{
+ "site": "eltern.de",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0614,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "eltern.de",
+  "dexa": {
+   "status": "no",
+   "reason": "Eltern.de is an online parenting magazine, not a place where people are examined, and no sentence mentions DEXA or body composition."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Eltern.de is a parenting magazine that only writes articles about prenatal blood tests done in doctors' practices and does not take blood itself."
+  },
+  "offers": []
+ }
+}

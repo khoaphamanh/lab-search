@@ -1,0 +1,23 @@
+{
+ "site": "conradia.de",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0347,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "conradia.de",
+  "dexa": {
+   "status": "no",
+   "reason": "The DEXA scan is described only as a bone density measurement for osteoporosis, offered in Munich Schwabing, with no mention of body fat, muscle or body composition."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Blood is only drawn as part of thyroid examinations, and lab values are otherwise expected from the referring doctor, with no sign of self-pay blood tests."
+  },
+  "offers": []
+ }
+}

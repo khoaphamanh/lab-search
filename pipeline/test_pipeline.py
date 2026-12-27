@@ -1,11 +1,14 @@
 """Test the steps that work without a decision of the reviewer: python test_pipeline.py"""
 
+import io
 import json
 import tempfile
 from pathlib import Path
 from unittest.mock import patch
 
+import run
 import verify
+import verify_regex
 from build_data import clean, has_quote, page_of, proof
 from crawl import SERVICE_LINK, Page, group, has_word, is_useless, names_city, own_links, page_key, rank
 from regex_filter import MAX_EXCERPT, excerpt
@@ -223,6 +226,83 @@ def test_provider_lines():
     # The same name in another city gets another id
     again = verify.provider_lines(saved, city, "https://www.labor.de/", used)
     assert again["features"][0]["locations"] == again["providers_base"][0]["id"] == "labor-sued-10115"
+
+
+BERLIN = {
+    **{
+        "id": "berlin",
+        "country": "DE",
+        "aliases": ["berlin"],
+        "label": {"de": "Berlin", "en": "Berlin", "vi": "Berlin"},
+    },
+    "bounds": {"lat": [52.3, 52.7], "lng": [12.9, 13.8]},
+}
+
+
+def test_regex_answer():
+    """The regular expressions fill in the same form as the AI, and the same check accepts it."""
+    text = "Labor Süd\nBluttest ohne Überweisung ab 49 €.\nTermin online buchen.\nWerte: Ferritin, TSH"
+    imprint = "Impressum\nLabor Süd\nWeg 1\n10115 Berlin\nLandesamt\nPlatz 9, 80331 München"
+    with tempfile.TemporaryDirectory() as name:
+        folder = Path(name)
+        for site, contact in (("labor.de", imprint), ("magazin.de", "Platz 9, 80331 München")):
+            pages = [{"url": f"https://{site}/", "title": "Start", "text": text}]
+            saved = {"pages": pages, "contact": [{"url": f"https://{site}/impressum", "text": contact}]}
+            (folder / f"{site}.json").write_text(json.dumps(saved), "utf-8")
+        looked = [
+            verify_regex.look(({"site": site, "names": "", "addresses": ""}, BERLIN, [], {}, folder))
+            for site in ("labor.de", "magazin.de")
+        ]
+    assert not looked[1]["signals"]  # no address in this city
+    rules = {name: {"start": -1, "points": {"no_referral near": 3}, "limit": 0.5} for name in ("blood", "dexa")}
+    answer = verify_regex.judge(looked, rules)["labor.de"]
+    assert (answer["blood"]["status"], answer["dexa"]["status"]) == ("yes", "no")
+    offer = answer["offers"][0]
+    assert (offer["locations"][0]["street"], offer["referral_needed"]) == ("Weg 1", "no")
+    assert {"iron", "thyroid", "price_public"} <= {feature["id"] for feature in offer["features"]}
+    known = {"https://labor.de/": {"text": clean(f"Start {text}")}}
+    assert not list(verify.mistakes(answer, known, verify_regex.feature_ids(), "DE"))
+    # Two websites with the same address: only the one with the higher chance is shown
+    twin = looked[0] | {"site": "labor-sued.de", "signals": {"blood": []}}
+    both = verify_regex.judge([twin, looked[0]], {**rules, "blood": rules["blood"] | {"start": 1}})
+    assert (both["labor.de"]["blood"]["status"], both["labor-sued.de"]["blood"]["status"]) == ("yes", "no")
+
+
+def test_regex_learns():
+    rows = [(["good"], 1), (["bad"], 0), (["good", "bad"], 0), ([], 0)] * 20
+    model = verify_regex.train(rows)
+    assert model["points"]["good"] > 0 > model["points"]["bad"]
+    assert verify_regex.chance(model, ["good"]) >= model["limit"] > verify_regex.chance(model, ["bad"])
+
+
+def test_ai_is_better():
+    """Opus reads what the regular expressions decided, but never the other way round."""
+    saved = {"site": "labor.de", "region": "berlin", "checked_on": "2026-12-27", "answer": answer_of_the_ai()}
+    by_regex = verify.review_line(saved | {"read": "regex"})
+    by_ai = verify.review_line(saved)
+    assert (by_regex["reviewer"], by_ai["reviewer"]) == (verify.REGEX, verify.MODEL_NAME)
+    with patch.object(verify_regex, "read_table", return_value=[by_regex, by_ai | {"site": "praxis.de"}]):
+        assert list(verify_regex.opus_decisions()) == [("berlin", "praxis.de")]
+
+
+def test_new_city():
+    hit = {
+        **{"lat": "50.938", "lon": "6.96", "name": "Cologne", "address": {"country_code": "de"}},
+        "namedetails": {"name": "Köln", "name:en": "Cologne"},
+    }
+    with patch("urllib.request.urlopen") as answer:
+        answer.return_value.__enter__.return_value = io.StringIO(json.dumps([hit]))
+        city = run.look_up("Köln")
+        assert run.look_up(" MUNICH ")["id"] == "muenchen"  # known cities need no request
+        assert answer.call_count == 1
+    assert (city["id"], city["country"], city["aliases"]) == ("koeln", "DE", ["köln", "koeln", "cologne"])
+    with tempfile.TemporaryDirectory() as name:
+        file = Path(name) / "catalog.json"
+        file.write_text(run.CATALOG.read_text("utf-8"), "utf-8")
+        with patch.object(run, "CATALOG", file):
+            before = run.cities()
+            run.add(city)
+            assert run.cities() == [*before, city]
 
 
 if __name__ == "__main__":

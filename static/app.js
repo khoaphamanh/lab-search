@@ -1,3 +1,4 @@
+import { initAddCity, translateAddCity } from "./add-city.js";
 import { $, el, getJson, hostOf, link } from "./dom.js";
 import { formatDate, language, pick, setLanguage, t, translatePage } from "./i18n.js";
 import { initPanelWidth } from "./panel.js";
@@ -38,6 +39,8 @@ const byName = (a, b) => a.name.localeCompare(b.name, language(), { numeric: tru
 const visible = () => providers.filter((p) => p.region === state.city.id && p.services.some(fits)).sort(byName);
 /** The service that decides colour and details: the one that fits the filter. */
 const mainService = (p) => p.services.find(fits) || p.services[0];
+/** Regular expressions found this provider: what they did not find can still be on the website. */
+const byRegex = (p) => p.checked_by === "regular expressions";
 
 function checkbox(feature, className = "chip") {
   return el("label", { className },
@@ -122,7 +125,7 @@ function card(p) {
     service.status === "unconfirmed" && ["open", t("unconfirmed")],
     service.referral_needed === "no" && ["ok", t("noReferral")],
     service.referral_needed === "yes" && ["open", t("withReferral")],
-    service.referral_needed === "not_mentioned" && ["unknown", t("referralNotMentioned")],
+    service.referral_needed === "not_mentioned" && !byRegex(p) && ["unknown", t("referralNotMentioned")],
   ].filter(Boolean).map(([kind, text]) => el("em", { className: `tag ${kind}`, textContent: text }));
   const open = () => {
     select(p.id);
@@ -218,9 +221,9 @@ function detail(p) {
   const labels = new Map(catalog.features.map((f) => [f.id, pick(f.label)]));
   const confirmed = service.status === "confirmed";
   const phone = p.contact.phone;
-  const referral = { yes: t("needed"), no: t("notNeeded") }[service.referral_needed] || t("notMentioned")[service.category];
+  const referral = { yes: t("needed"), no: t("notNeeded") }[service.referral_needed] || (byRegex(p) ? t("notRead") : t("notMentioned")[service.category]);
   const { source } = service.evidence;
-  const reason = { yes: t("needed"), personal: t("reasonPersonal"), no: t("notNeeded") }[service.medical_reason_needed] || t("reasonNotMentioned");
+  const reason = { yes: t("needed"), personal: t("reasonPersonal"), no: t("notNeeded") }[service.medical_reason_needed] || t(byRegex(p) ? "notRead" : "reasonNotMentioned");
   const reasonProof = service.medical_reason_proof && el("details", {}, el("summary", { textContent: t("showProof") }), quoteBlock(service.medical_reason_proof));
   // The most important question about DEXA: does it also measure fat and muscle, or only the bones?
   // For a blood test the sentence is only shown if it is not from the website of the provider.
@@ -242,11 +245,12 @@ function detail(p) {
       phone && el("a", { href: `tel:${[...phone].filter((character) => "+0123456789".includes(character)).join("")}` }, el("b", { textContent: t("call") }), el("small", { textContent: phone })),
       el("a", { href: p.contact.website, target: "_blank", rel: "noopener" },
         el("b", { textContent: t("openWebsite") }), el("small", { textContent: hostOf(p.contact.website) }))),
-    (p.hint || !confirmed) && el("div", { className: "hint" },
+    (p.hint || !confirmed || byRegex(p)) && el("div", { className: "hint" },
       el("b", { textContent: t(confirmed ? "goodToKnow" : "whyUnconfirmed") }),
-      ...[service.status_reason, p.hint].filter(Boolean).map((text) => el("p", { textContent: pick(text) }))),
+      ...[service.status_reason, p.hint].filter(Boolean).map((text) => el("p", { textContent: pick(text) })),
+      byRegex(p) && el("p", { textContent: t("byRegex") })),
     el("dl", {},
-      row(t("price"), pick(service.price.text) || t("noPrice")),
+      row(t("price"), pick(service.price.text) || t(byRegex(p) ? "notRead" : "noPrice")),
       row(t("selfPay"), t(service.self_pay)),
       row(t("referral"), referral),
       ...(service.medical_reason_needed ? [row(t("medicalReason"), reason, reasonProof)] : [])),
@@ -269,6 +273,7 @@ function drawThemeButton() {
 }
 function drawAll() {
   translatePage();
+  translateAddCity();
   drawThemeButton();
   drawFilters();
   update();
@@ -290,19 +295,32 @@ $("city").onchange = (event) => {
 $("unconfirmed").onchange = (event) => { state.unconfirmed = event.target.checked; update(); };
 $("reset").onclick = () => { state.category = ""; state.features.clear(); drawFilters(); update(); };
 
+/** A new city is ready: load the data again and show it. */
+async function showNewCity(id) {
+  await load();
+  closeDetail();
+  state.city = catalog.cities.find((city) => city.id === id) || state.city;
+  drawAll();
+  showCity();
+}
+
 // ---------- start ----------
+async function load() {
+  [catalog, { providers }] = await Promise.all([getJson("/api/catalog"), getJson("/api/providers")]);
+}
 async function start() {
   $("language").value = language();
   translatePage();
   drawThemeButton();
   try {
-    [catalog, { providers }] = await Promise.all([getJson("/api/catalog"), getJson("/api/providers")]);
+    await load();
   } catch (error) {
     $("count").textContent = t("loadError");
     console.error(error);
     return;
   }
   state.city = catalog.cities[0];
+  if (catalog.can_add_cities) initAddCity(showNewCity);
   showCity();
   drawAll();
 }

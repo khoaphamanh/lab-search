@@ -1,0 +1,561 @@
+{
+ "searchParameters": {
+  "q": "Medizinisches Labor",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@53.485,10.1105,12z",
+  "engine": "google"
+ },
+ "ll": "@53.4847558,10.1104973,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Labor Dr. Fenner und Kollegen",
+   "address": "Bergstraße 14, 20095 Hamburg, Deutschland",
+   "latitude": 53.5509029,
+   "longitude": 9.9957652,
+   "rating": 4.7,
+   "ratingCount": 73,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Diagnose-Center"
+   ],
+   "website": "https://www.fennerlabor.de/",
+   "phoneNumber": "+49 40 309550",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–16:00",
+    "Dienstag": "08:30–16:00",
+    "Mittwoch": "08:30–16:00",
+    "Donnerstag": "08:30–16:00",
+    "Freitag": "08:30–16:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/hamburg/labor-dr-fenner-und-kollegen-medizinisches-versorgungszentrum-fuer-labormedizin-und-humangenetik-gmbh?pid=practice-64019&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYboTAm9se_ervJ68OFqckTKfqIvhD96PxpBygkRoE4DiFTQIqh4N19nBfnHOcHa1R8gOaRD9wNHKpe_pkTv64WLOjRtUw%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhZoc6tuwz1-xfnr21Tn97Yft3WoA7UZWgOV2hK-bQUyRUMCVh0acoUr6rBnFg7QhY-ADLnvAPximoW7nwLcshMDPPebl1mlypjEjEoh0-9jhjYZR4EKnn7YpBULbNJBaoavi8",
+   "cid": "12829141283309970675",
+   "fid": "0x47b18f1c4b8a06ff:0xb20a440684fd64f3",
+   "placeId": "ChIJ_waKSxyPsUcR82T9hAZECrI"
+  },
+  {
+   "position": 2,
+   "title": "Mein Direktlabor - LADR Dr. Kramer & Kollegen",
+   "address": "Lauenburger Str. 67, 21502 Geesthacht, Deutschland",
+   "latitude": 53.434625399999994,
+   "longitude": 10.383576999999999,
+   "rating": 4.9,
+   "ratingCount": 15,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.meindirektlabor.de/",
+   "phoneNumber": "+49 4152 8030",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–16:00",
+    "Dienstag": "09:00–16:00",
+    "Mittwoch": "09:00–15:00",
+    "Donnerstag": "09:00–16:00",
+    "Freitag": "09:00–15:00",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhbXJZiDUbL1yB0S-3ze6GYXFQz2AEIt75B15EmS-lZFAR2qINdurO5ahOpKQbroZ6pLSQNE1DWFKitp9U7GqBIOFfNZRFyAfK3QXo2aN7FRbT4YUjJ_wgHRvpMJnW3o4zJTIszeZ7TrqIL",
+   "cid": "5840887431145207684",
+   "fid": "0x47b1e5cee92b79a7:0x510f002c1a743784",
+   "placeId": "ChIJp3kr6c7lsUcRhDd0GiwAD1E"
+  },
+  {
+   "position": 3,
+   "title": "LADR MVZ Dr. Kramer & Kollegen",
+   "address": "Lauenburger Str. 67, 21502 Geesthacht, Deutschland",
+   "latitude": 53.43459,
+   "longitude": 10.383619999999999,
+   "rating": 3.8,
+   "ratingCount": 87,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Labor"
+   ],
+   "website": "https://ladr.de/fachlabore/geesthacht/kontakt",
+   "phoneNumber": "+49 4152 8030",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–16:00",
+    "Dienstag": "08:30–16:00",
+    "Mittwoch": "08:30–15:00",
+    "Donnerstag": "08:30–16:00",
+    "Freitag": "08:30–15:00",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiEa2waN-K5J1fHGNVkvBr6M-Gs_t0PerEUrng7lUfSOVOjFHVWUuFZ2GvmkcvHR13zrPpbimxavCaIzLnqrtQ3xhfXYQSgUuzI31ya4-iBGcQyCXyC0vQTIyI9seh3ZHeKpgFE",
+   "cid": "5887444979218416804",
+   "fid": "0x47b1e56102774c5d:0x51b46803fcf884a4",
+   "placeId": "ChIJXUx3AmHlsUcRpIT4_ANotFE"
+  },
+  {
+   "position": 4,
+   "title": "CoronaTest&Go Glinde",
+   "address": "Möllner Landstraße 75, 21509 Glinde, Deutschland",
+   "latitude": 53.540600299999994,
+   "longitude": 10.2108406,
+   "rating": 4.8,
+   "ratingCount": 49,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "phoneNumber": "+49 15510 569413",
+   "openingHours": {
+    "Sonntag": "09:00–17:00",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00",
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "09:00–17:00"
+   },
+   "bookingLinks": [
+    "https://corona-testzentrum-glinde.probatix.de/de/pick-slot"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjRvItHEjtq60mjjWBA0ctsbBrG5BgZgQUUSJpiCMXSyiz6WqRzQh_tJ5W1lw7Tj6kvDmUJV1UeHjD7O3Qq68NQzJVF--xbAPLwPo8HUwlma0Qnp_S4zS-EEm_SfaNOCTLKNovx",
+   "cid": "5808268232630595792",
+   "fid": "0x47b1f33a7405d5f3:0x509b1d2f1e21f0d0",
+   "placeId": "ChIJ89UFdDrzsUcR0PAhHi8dm1A"
+  },
+  {
+   "position": 5,
+   "title": "MEDILYS Laborgesellschaft mbH - Labormedizin",
+   "address": "Geschäftsführung, Paul-Ehrlich-Straße 1, 22763 Altona, Deutschland",
+   "latitude": 53.5543081,
+   "longitude": 9.899413899999999,
+   "type": "Poliklinik",
+   "types": [
+    "Poliklinik"
+   ],
+   "website": "https://www.asklepios.com/",
+   "phoneNumber": "+49 40 1818815900",
+   "openingHours": {
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet",
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet"
+   },
+   "cid": "5656739382513988512",
+   "fid": "0x47b18522ff4be2d1:0x4e80c67f69b573a0",
+   "placeId": "ChIJ0eJL_yKFsUcRoHO1aX_GgE4"
+  },
+  {
+   "position": 6,
+   "title": "Heilpraktiker Labor Hamburg l Blutuntersuchung",
+   "address": "Jungfernstieg 44, 20354 Hamburg, Deutschland",
+   "latitude": 53.5547391,
+   "longitude": 9.9896125,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.heilpraktikerlabor-hamburg.de/",
+   "phoneNumber": "+49 40 35718023",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–12:30",
+    "Dienstag": "08:30–12:30",
+    "Mittwoch": "08:30–12:30",
+    "Donnerstag": "08:30–12:30",
+    "Freitag": "08:30–12:30",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgO9J_pgeHVEOO03iRnjBBUC2_k9rI-QqIU5MmBrjwI31ztG4YThkS9tzsIPw88XP9Uj52rFkAy-xnmNznu-xT77SBRrtuam2_dtUXtXtJILLhYUSlP8xAOWAPu-pkoyuN7X0H-RYisTAc",
+   "cid": "12329234002604531122",
+   "fid": "0x47b18fd5f4410a05:0xab1a3d0095e91db2",
+   "placeId": "ChIJBQpB9NWPsUcRsh3plQA9Gqs"
+  },
+  {
+   "position": 7,
+   "title": "Aware Lab Hamburg Neustadt",
+   "address": "Eterno Hamburg GmbH c/o Aware, Bleichenbrücke 10/Kaufmannshaus 2. OG, 20354 Hamburg, Deutschland",
+   "latitude": 53.5521092,
+   "longitude": 9.9886694,
+   "rating": 4.1,
+   "ratingCount": 9,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Bluttest-Service",
+    "Diagnose-Center"
+   ],
+   "website": "https://www.aware.app/",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "09:30–12:30",
+    "Dienstag": "08:00–12:30",
+    "Mittwoch": "08:00–12:30",
+    "Donnerstag": "08:00–12:30",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhkWSPb9q2qTQQtF89nOUC3A6V0qPyx03ImerU9Mo3AxzuVh1jv9NYaTNVhWog9Un8JhklBQ6Ya6YGRtjAJVGs_v5cih7hIJiltnIWzXnRIUlC47NQm-VJ9QuNJPa6jNFfWxpcD",
+   "cid": "4875539746416086286",
+   "fid": "0x47b18f6fc9802e1d:0x43a96591516dcd0e",
+   "placeId": "ChIJHS6AyW-PsUcRDs1tUZFlqUM"
+  },
+  {
+   "position": 8,
+   "title": "LADR Laborverbund Dr. Kramer & Kollegen",
+   "address": "Lauenburger Str. 64, 21502 Geesthacht, Deutschland",
+   "latitude": 53.4346269,
+   "longitude": 10.383633699999999,
+   "rating": 4.3,
+   "ratingCount": 6,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "https://www.ladr.de/ein-starker-verbund/wir-ueber-uns/historie",
+   "phoneNumber": "+49 4152 8030",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–16:00",
+    "Dienstag": "08:30–16:00",
+    "Mittwoch": "08:30–13:00",
+    "Donnerstag": "08:30–16:00",
+    "Freitag": "08:30–13:00",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bpL8KyCXNVhuObeHAMKCOQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=150.67535&pitch=0&thumbfov=100",
+   "cid": "1363489446765486095",
+   "fid": "0x47b1e561002988ff:0x12ec166d8173600f",
+   "placeId": "ChIJ_4gpAGHlsUcRD2BzgW0W7BI"
+  },
+  {
+   "position": 9,
+   "title": "Labor Dr. von Froreich GmbH",
+   "address": "Großmoorbogen 25, 21079 Harburg, Deutschland",
+   "latitude": 53.4539222,
+   "longitude": 10.0056279,
+   "rating": 3.5,
+   "ratingCount": 46,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.labor-froreich.de/",
+   "phoneNumber": "+49 40 766960",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–19:00",
+    "Dienstag": "07:00–19:00",
+    "Mittwoch": "07:00–19:00",
+    "Donnerstag": "07:00–12:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj9spjZv5vJtU7NaLhIUO9lVRi7SgKxG_zIIvj6c8lFahBhXxTkkYqPvUVDo3n15aYqZrqBmq7x7WifW0YJ5XyVlC0I2afjXTfgb66kEAzXv-gB4DUO6sihTzLFAKehwUoVoMPUig",
+   "cid": "13000667549606573316",
+   "fid": "0x47b1919b7f600589:0xb46ba641813f7504",
+   "placeId": "ChIJiQVgf5uRsUcRBHU_gUGma7Q"
+  },
+  {
+   "position": 10,
+   "title": "MEDIPLEX Kompetenz-Partner Labor Dr. Fenner & Kollegen",
+   "address": "Bergstraße 14, 20095 Hamburg, Deutschland",
+   "latitude": 53.5509029,
+   "longitude": 9.9957652,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.mediplex.de/de/home/praxen/laboratoriumsmedizin-und-mikrobiologie",
+   "phoneNumber": "+49 40 468989328",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–16:00",
+    "Dienstag": "08:30–16:00",
+    "Mittwoch": "08:30–16:00",
+    "Donnerstag": "08:30–16:00",
+    "Freitag": "08:30–16:00",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiWq25R8rLym7EnVvEIJUZ1mbzEKKAECy_T0BiQ_oaPeKOdv2dnZFKkuG7X_r4xylLAfFM_wMOeN6GxIcKjfMxcqYOehrNJ3ZigjhC16uN5516qITmWUn2EuNwMq4XiepiZrQnD",
+   "cid": "13829710344486499015",
+   "fid": "0x47b18f1c4b872357:0xbfed00490da9b2c7",
+   "placeId": "ChIJVyOHSxyPsUcRx7KpDUkA7b8"
+  },
+  {
+   "position": 11,
+   "title": "Asklepios Gesundheitszentrum Labor Altona MVZ",
+   "address": "Paul-Ehrlich-Straße 1, 22763 Altona, Deutschland",
+   "latitude": 53.5541504,
+   "longitude": 9.9027405,
+   "type": "Ärztehaus",
+   "types": [
+    "Ärztehaus"
+   ],
+   "website": "https://www.asklepios.com/hamburg/mvz-altona/",
+   "phoneNumber": "+49 40 1818815903",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–18:00",
+    "Dienstag": "09:00–18:00",
+    "Mittwoch": "09:00–18:00",
+    "Donnerstag": "09:00–18:00",
+    "Freitag": "09:00–18:00",
+    "Samstag": "Geschlossen"
+   },
+   "isUnclaimedListing": true,
+   "cid": "900767911939601602",
+   "fid": "0x47b185a4a67e892b:0xc802ba4b83af4c2",
+   "placeId": "ChIJK4l-pqSFsUcRwvQ6uKQrgAw"
+  },
+  {
+   "position": 12,
+   "title": "Labor der Onkologicum HOPA MVZ GmbH",
+   "address": "Mörkenstraße 47/1. OG, 22767 Altona, Deutschland",
+   "latitude": 53.549090799999995,
+   "longitude": 9.9435406,
+   "rating": 4,
+   "ratingCount": 2,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://labor.hopa.de/",
+   "phoneNumber": "+49 40 3802124100",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00",
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh0nVFmLJsxhhItC2jTjtVpWWgLb6viIBF0Vz1qCT-oqxPial6KkHyNB0q7-C-Fv3qHsZnhm9kTWOf1tsnoUPTFYm7HWJixbGahidEDs_eubUnB-dDmjQWU39NrqJjGxTNlPA",
+   "cid": "5276828228615831551",
+   "fid": "0x47b18f5be5f479e5:0x493b0f50eb667fff",
+   "placeId": "ChIJ5Xn05VuPsUcR_39m61APO0k"
+  },
+  {
+   "position": 13,
+   "title": "MVZ für Laboratoriumsmedizin und Humangenetik Hamburg GmbH",
+   "address": "Lornsenstraße 6, 22767 Altona, Deutschland",
+   "latitude": 53.5522834,
+   "longitude": 9.9422626,
+   "rating": 3.3,
+   "ratingCount": 9,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis"
+   ],
+   "website": "https://www.amedes-humangenetik-hamburg.de/",
+   "phoneNumber": "+49 40 30628600",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–17:00",
+    "Dienstag": "08:30–16:00",
+    "Mittwoch": "08:30–13:00",
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgyob27Rt3SzLJA9wf5sH1nMsZS5-RBeryCsa6W6k1rZK2V1Tzv2i2eDpK0JKVOKuQFzvNOKfv801b2BhAzjUnfZR-ztU9COPFRbnwUSOk_Lg9viMtnH0HmZc02JniuSbV8YYmc5TyfbMb_",
+   "cid": "17960260576997002411",
+   "fid": "0x47b18f62cf67c017:0xf93fa9d6555bccab",
+   "placeId": "ChIJF8Bnz2KPsUcRq8xbVdapP_k"
+  },
+  {
+   "position": 14,
+   "title": "MVZ ICH Stadtmitte",
+   "address": "Glockengießerwall 1, 20095 Hamburg, Deutschland",
+   "latitude": 53.55298,
+   "longitude": 10.0047553,
+   "rating": 4.2,
+   "ratingCount": 109,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis",
+    "Arzt"
+   ],
+   "website": "http://www.ich-hamburg.de/",
+   "phoneNumber": "+49 40 28004200",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:30–13:00",
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/praxis/hamburg/mvz-ich-glockengiesserwall?pid=practice-318583&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYbuRrhSIEJdHNgtEKMJDLJxpIkP_5ZqcsEEUmyoAAlbIC4je12UDnFnAHSwRECm-7CTtpigAdvtJz1AJZFTYGM2T1po_g%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhjjC3fnpRWSb0QAP3vGtUbOwFzCif5Fp0dcMt44xExaiQrR1RcWaIUGaR1AoMT-VXNdY5-wD0z2-5Cwnm5lLybtPdcDjsMUVeIKou-n1k47tkXcpz1MvTsq9Mk9Xm_bAsK3y43k982C8Hs",
+   "cid": "15540990293555718177",
+   "fid": "0x47b18ee17446198b:0xd7acb055112ea821",
+   "placeId": "ChIJixlGdOGOsUcRIaguEVWwrNc"
+  },
+  {
+   "position": 15,
+   "title": "Antech Lab Germany GmbH",
+   "address": "Schillerstraße 29, 21502 Geesthacht, Deutschland",
+   "latitude": 53.4329148,
+   "longitude": 10.3724799,
+   "rating": 3,
+   "ratingCount": 6,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.antechdiagnostics.de/",
+   "phoneNumber": "+49 6204 78900",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–19:00",
+    "Donnerstag": "08:00–19:00",
+    "Freitag": "08:00–19:00",
+    "Samstag": "08:00–13:00"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjbR7ezNmW5X0aNrNtKDL-bmVqYSwW8UQXIpJqheQSUFGLjSBX5dmGPxwvypwI0PEiPAFjtAgwi4gYkWJFh0yM0I3txOHqCwS6opWHbikNnAUegXew1YEhkHUCtOfq1b94WOtXKsvU2bpOk",
+   "cid": "15968952458774704145",
+   "fid": "0x47b1ef8be22232bf:0xdd9d1da7745df011",
+   "placeId": "ChIJvzIi4ovvsUcREfBddKcdnd0"
+  },
+  {
+   "position": 16,
+   "title": "LOD Medizinische Labore GmbH",
+   "address": "Spandauer Str. 24, 21502 Geesthacht, Deutschland",
+   "latitude": 53.43512,
+   "longitude": 10.34292,
+   "type": "Labor",
+   "types": [
+    "Labor"
+   ],
+   "phoneNumber": "+49 4152 848112",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=aWvxTG7H3mieohFmuWft-w&cb_client=search.gws-prod.grass&w=80&h=92&yaw=17.975517&pitch=0&thumbfov=100",
+   "cid": "6557135529031400739",
+   "fid": "0x47b1efbc1c094eb7:0x5affa005c0027d23",
+   "placeId": "ChIJt04JHLzvsUcRI30CwAWg_1o"
+  },
+  {
+   "position": 17,
+   "title": "MEDILYS Laborgesellschaft mbH - Immunhämatologie",
+   "address": "Geschäftsführung, Paul-Ehrlich-Straße 1, 22763 Altona, Deutschland",
+   "latitude": 53.5543081,
+   "longitude": 9.899413899999999,
+   "type": "Onkologe",
+   "types": [
+    "Onkologe"
+   ],
+   "website": "https://www.medilys.de/fachgebiete/spezial-immunhaematologie/",
+   "phoneNumber": "+49 40 1818815900",
+   "openingHours": {
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet",
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet"
+   },
+   "cid": "4991586130266294861",
+   "fid": "0x47b185fad8cc6f8b:0x4545ad23904a0a4d",
+   "placeId": "ChIJi2_M2PqFsUcRTQpKkCOtRUU"
+  },
+  {
+   "position": 18,
+   "title": "MVZ Medivision Altona GmbH",
+   "address": "Lornsenstraße 4-6, 22767 Altona, Deutschland",
+   "latitude": 53.552245199999994,
+   "longitude": 9.9422599,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor",
+    "Arzt",
+    "Labor"
+   ],
+   "website": "https://www.endokrinologikum-aesculabor.de/",
+   "phoneNumber": "+49 800 8343230",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00",
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "08:00–11:00"
+   },
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=xKfTD8N6hrRXU2IQsx95zw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=359.307&pitch=0&thumbfov=100",
+   "cid": "10391808262954653495",
+   "fid": "0x47b18f62c88fdf45:0x90371e8e97619737",
+   "placeId": "ChIJRd-PyGKPsUcRN5dhl44eN5A"
+  },
+  {
+   "position": 19,
+   "title": "MEDILYS Laborgesellschaft mbH - Hygiene / Krankenhaushygiene",
+   "address": "Geschäftsführung, Paul-Ehrlich-Straße 1, 22763 Altona, Deutschland",
+   "latitude": 53.5543081,
+   "longitude": 9.899413899999999,
+   "type": "Diagnose-Center",
+   "types": [
+    "Diagnose-Center"
+   ],
+   "website": "https://www.medilys.de/fachgebiete/hygiene/",
+   "phoneNumber": "+49 40 1818815900",
+   "openingHours": {
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet",
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet"
+   },
+   "cid": "10748603596434040145",
+   "fid": "0x47b185a4644b5251:0x952ab605bcefe551",
+   "placeId": "ChIJUVJLZKSFsUcRUeXvvAW2KpU"
+  },
+  {
+   "position": 20,
+   "title": "Schnelltest Service Mitte-HSBA",
+   "address": "Willy-Brandt-Straße 75, 20459 Hamburg, Deutschland",
+   "latitude": 53.5474232,
+   "longitude": 9.9870048,
+   "rating": 3,
+   "ratingCount": 2,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "07:30–12:00, 14:00–17:00",
+    "Dienstag": "07:30–12:00, 14:00–17:00",
+    "Mittwoch": "07:30–12:00, 14:00–17:00",
+    "Donnerstag": "07:30–12:30, 14:00–19:00",
+    "Freitag": "07:30–12:30, 14:00–19:00",
+    "Samstag": "Geschlossen"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPaaSsNQPQp87gz4L-tk_oW382_Wo6FvpUMs8vVg2LZRVYlfG640C38WpoIpTLHdrxSUSKV6E_rReoqybxCArVlD4vSoMcE0IZl250E0QMFtxPe8Lr1WHvvuxLue3oP5FaR0i2k9mjZTc",
+   "cid": "11750297348193785379",
+   "fid": "0x47b18f55ba3a3e19:0xa311712eb44e1623",
+   "placeId": "ChIJGT46ulWPsUcRIxZOtC5xEaM"
+  }
+ ],
+ "credits": 3
+}

@@ -1,0 +1,9 @@
+{
+ "site": "refubium.fu-berlin.de",
+ "pages": [],
+ "contact": [],
+ "errors": [
+  "https://refubium.fu-berlin.de/bitstream/handle/fub188/37669/Dissertation_AGilles.pdf?sequence=1&isAllowed=y: <urlopen error timed out>",
+  "https://refubium.fu-berlin.de/: <urlopen error timed out>"
+ ]
+}

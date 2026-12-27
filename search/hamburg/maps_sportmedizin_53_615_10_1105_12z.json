@@ -1,0 +1,591 @@
+{
+ "searchParameters": {
+  "q": "Sportmedizin",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@53.615,10.1105,12z",
+  "engine": "google"
+ },
+ "ll": "@53.6147561,10.1104973,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Institut für Sportmedizin und Prävention - Asklepios Klinik St. Georg",
+   "address": "Asklepios Klinik St. Georg, Lohmühlenstr. 5, Haus C, Lohmühlenstraße 5, 20099 Hamburg, Deutschland",
+   "latitude": 53.5585033,
+   "longitude": 10.0186905,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Krankenhaus",
+   "types": [
+    "Krankenhaus"
+   ],
+   "website": "https://www.asklepios.com/hamburg/sankt-georg/experten/sportmedizin-institut/",
+   "phoneNumber": "+49 40 1818850",
+   "openingHours": {
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet",
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgssubtVdRb-8InZmszLJxrMgxMml5xAcsZVaotp0eRoTZ9x-DIOjpueP9DLskn-v1GkxLI_GsiFMgPO2ywjHtwXLiQj9fv3RVeRVlUuAZwHXwB7Ewj3Kenrru859x0LhJvpMFMZQ",
+   "cid": "8789543139797534919",
+   "fid": "0x47b18ec2d0af9b21:0x79fabaeaa99a88c7",
+   "placeId": "ChIJIZuv0MKOsUcRx4iaqeq6-nk"
+  },
+  {
+   "position": 2,
+   "title": "Kaifu Leistungsdiagnostik Hamburg",
+   "address": "Bundesstraße 107 b, 20144 Eimsbüttel, Deutschland",
+   "latitude": 53.5727975,
+   "longitude": 9.964238499999999,
+   "rating": 4.9,
+   "ratingCount": 8,
+   "type": "Sportmediziner",
+   "types": [
+    "Sportmediziner",
+    "Berater",
+    "Diagnose-Center",
+    "Arzt",
+    "Orthopäde",
+    "Fitnessprogramm"
+   ],
+   "website": "https://www.hamburg-leistungsdiagnostik.de/",
+   "phoneNumber": "+49 176 22817047",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00",
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.hamburg-leistungsdiagnostik.de/kontakt/termine/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhxpCgcwLZ9HHqVby3itwWEJvqQvFoToyGmrKx8IogQafHJXZ3I3ddhwG6OlvhWfzuVCLG-hbYNCje8jkoR8Pnh4PCpGzDJPJkeBSbziEltoZXkwLTpBnqAFpbcy8xLZcS6DSjG5D6J6p5l",
+   "cid": "16865135243115437453",
+   "fid": "0x47b18f4fe97098af:0xea0cff25f6d11d8d",
+   "placeId": "ChIJr5hw6U-PsUcRjR3R9iX_DOo"
+  },
+  {
+   "position": 3,
+   "title": "LANS Medicum Hamburg - Prof. Catalá-Lehnen & Partner",
+   "address": "Kaufmannshaus, Bleichenbrücke 10, 20354 Hamburg, Deutschland",
+   "latitude": 53.5521092,
+   "longitude": 9.9886694,
+   "rating": 4.9,
+   "ratingCount": 51,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Arzt",
+    "Gesundheitsberater",
+    "Infusionstherapie-Service",
+    "Arztpraxis",
+    "Personal Trainer",
+    "Zentrum für ärztliche Untersuchungen",
+    "Zentrum für körperliche Rehabilitation",
+    "Sportmedizinische Klinik",
+    "Sportmediziner"
+   ],
+   "website": "https://lansmedicum.de/",
+   "phoneNumber": "+49 40 743250640",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–19:00",
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJbxgmBRiPsUcRarfiW6LvO04/mid/%2Fg%2F113dll5h4?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d75737.36726266555!2d10.1105!3d53.615!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiM196vqRX31N96dXL4oiLbYTpYd-cQn_1IBBTX0bhIAYjBMK9y1EKm6aVPHcFCI2s6RSHLZVG6pRITRCWSPwNcfay0LbMa8CKwI0fMVodR7M4V-KaC8eXisb7msedbqOlevEV2Xw",
+   "cid": "5637362839189632874",
+   "fid": "0x47b18f180526186f:0x4e3befa25be2b76a",
+   "placeId": "ChIJbxgmBRiPsUcRarfiW6LvO04"
+  },
+  {
+   "position": 4,
+   "title": "Sportarzt Eppendorf - Florian Friedrich",
+   "address": "Heilwigstraße 31A, 20249 Eimsbüttel, Deutschland",
+   "latitude": 53.583443599999995,
+   "longitude": 9.993216,
+   "rating": 5,
+   "ratingCount": 12,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "https://www.sportarzt-eppendorf.de/",
+   "bookingLinks": [
+    "https://www.doctolib.de/praktischer-arzt/hamburg/florian-friedrich?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjE-n9HtzkIPfV0__EZMpXUxIGeKaiUJ8vzJGGh2F6ACb8e7YMXxd_ycpd5PwU-QMvmfDE2M-1hvPJaeSCwGWj9RWRK3RtZb-ocDx6Jo3moDDvLX_TGFV3kJbp-Y16nUUVAizrC",
+   "cid": "2852185504072274825",
+   "fid": "0x47b189fde309cb4b:0x2794ff9abbbf1389",
+   "placeId": "ChIJS8sJ4_2JsUcRiRO_u5r_lCc"
+  },
+  {
+   "position": 5,
+   "title": "Sportorthopädie Hohe Bleichen",
+   "address": "Hohe Bleichen 10, 20354 Hamburg, Deutschland",
+   "latitude": 53.5530377,
+   "longitude": 9.987547099999999,
+   "rating": 4.9,
+   "ratingCount": 47,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Chiropraktiker",
+    "Ärztehaus",
+    "Arztpraxis",
+    "Sportmediziner"
+   ],
+   "phoneNumber": "+49 40 35718535",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "Geschlossen",
+    "Mittwoch": "Geschlossen",
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJI0w6HxqPsUcREnQu2C27E8I/mid/%2Fg%2F1hc209v0k?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d75737.36726266555!2d10.1105!3d53.615!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjfYrcRK3P7-CwFfITQ6Dx87d52uHviFUzowba3XWz9jNFu7QjzPyZ92gqaZh6Lu-YSSciTCvlMrWVA7k_Su_Fq-Y7Cnyp_Wl5enIrfz2b5vpt_9BcPZoxuf0BCbqSp6PvtC6_XTQ",
+   "cid": "13984727073490367506",
+   "fid": "0x47b18f1a1f3a4c23:0xc213bb2dd82e7412",
+   "placeId": "ChIJI0w6HxqPsUcREnQu2C27E8I"
+  },
+  {
+   "position": 6,
+   "title": "Kardiologe Dr. Mark Dubiel, FESC - FA Innere Medizin, Kardiologie & Sportmedizin - Sportkardiologie",
+   "address": "Mönckebergstraße 18, 20095 Hamburg, Deutschland",
+   "latitude": 53.5508531,
+   "longitude": 9.996378499999999,
+   "rating": 4.9,
+   "ratingCount": 77,
+   "type": "Kardiologe",
+   "types": [
+    "Kardiologe",
+    "Notarzt",
+    "Herzklinik",
+    "Internist",
+    "Sportmediziner"
+   ],
+   "website": "http://www.med-hh.de/",
+   "phoneNumber": "+49 40 324515",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00, 15:00–17:00",
+    "Dienstag": "08:00–13:00, 15:00–17:00",
+    "Mittwoch": "08:00–13:00",
+    "Donnerstag": "08:00–13:00, 15:00–17:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/kardiologie/hamburg/mark-dubiel?pid=practice-877364&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYWer-XHmf6WXQKnYgm0w7MmgA_ekV28dQ-XdpYiRZlHgdScwvzJeI1NfdQx_0phTFHzu3wEKvZiH6g8Rf_p5pD6VnfVw%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiAqEIsuAREPzCsHB_udfnM9fjqfF9cZZzfNXm-6VVr2EuVgZoU94g9Yf-GjkpFYxO8pqfuxRVRK9BEO02QH_Dspr5vBY3SfhLikZASN6tXL7CHnirhGl2WttNeE8jxJtaoLpgi",
+   "cid": "12386344403757437897",
+   "fid": "0x47b18f1c4d1e9caf:0xabe5229c0b9c13c9",
+   "placeId": "ChIJr5weTRyPsUcRyROcC5wi5as"
+  },
+  {
+   "position": 7,
+   "title": "Orthopädie & Sportmedizin Hamburg - Eppendorf Dr. med. S. Aoukal",
+   "address": "Straßenbahnring 7, 20251 Hamburg-Nord, Deutschland",
+   "latitude": 53.5810873,
+   "longitude": 9.9774516,
+   "rating": 4.3,
+   "ratingCount": 24,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Sportmediziner"
+   ],
+   "website": "http://www.orthopaede-eppendorf.de/",
+   "phoneNumber": "+49 40 4908182",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "08:00–13:00",
+    "Mittwoch": "08:00–13:00",
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/orthopadie/hamburg/samir-aoukal?pid=practice-703743&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYaimDV8-TSxCe7qx2kqq0LUABaDDowY6io7MZ87nI8vyu-cVFoCpEpOneytwGWhOwgpNEf_pSJ46HqcOcKiJhqhEcp06w%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhYtZsbEmnLS0SOrLsgQtO914Kxfl5ublikUbhPQwN-C45t-ihGjOwauAy1WjAGCvV6lEhBfK7AU-pItQrUsmpLTOuSC4iDBJXlcMb6AjA0D-uep2-suTKL4aTvSWXJTxbZ_v5YriecBezQ",
+   "cid": "8611306910086367519",
+   "fid": "0x47b18900002bc887:0x778182029390891f",
+   "placeId": "ChIJh8grAACJsUcRH4mQkwKCgXc"
+  },
+  {
+   "position": 8,
+   "title": "Sporthopaedic Hamburg Privatpraxis Orthopädie",
+   "address": "Vogt-Wells-Straße 12, 22529 Eimsbüttel, Deutschland",
+   "latitude": 53.5998607,
+   "longitude": 9.9616145,
+   "rating": 4.9,
+   "ratingCount": 57,
+   "type": "Orthopädische Klinik",
+   "types": [
+    "Orthopädische Klinik",
+    "Sportmedizinische Klinik",
+    "Sportmediziner"
+   ],
+   "website": "http://sporthopaedic-hamburg.de/",
+   "phoneNumber": "+49 40 696327210",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00",
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJG08wiRuJsUcR0Oho20x6HdE/mid/%2Fg%2F11gmyz56pc?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DSportmedizin%26pb%3D!4m9!1m3!1d75737.36726266555!2d10.1105!3d53.615!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjI52HUZBpIXrW170Yc7aNutowe1EP0SZs7RvnsNLT81lqU6cI9YKg2E2wxLI1NswnV-Hg8lRI_zL9sSxkbWHDhJgwtZfgkB42prSZ--eXxRk2QgzASUw2ilwH_SxuvzOuGy3M",
+   "cid": "15068334398768736464",
+   "fid": "0x47b1891b89304f1b:0xd11d7a4cdb68e8d0",
+   "placeId": "ChIJG08wiRuJsUcR0Oho20x6HdE"
+  },
+  {
+   "position": 9,
+   "title": "Herr Dr. med. Dr. sportwiss. Thomas Stiller",
+   "address": "Lerchenfeld 14, 22081 Hamburg-Nord, Deutschland",
+   "latitude": 53.5694684,
+   "longitude": 10.0288077,
+   "rating": 5,
+   "ratingCount": 5,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "https://arztfinder.net/16688-herr-dr-med-dr-sportwiss-thomas-stiller",
+   "phoneNumber": "+49 40 22748005",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "10:00–17:00",
+    "Dienstag": "09:00–15:00",
+    "Mittwoch": "09:00–12:00",
+    "Donnerstag": "09:00–17:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=GE8vbvjuHff3xuVOLlo1lw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=49.10185&pitch=0&thumbfov=100",
+   "cid": "18152038527178927144",
+   "fid": "0x47b18eced0d801fb:0xfbe8fedde9b46c28",
+   "placeId": "ChIJ-wHY0M6OsUcRKGy06d3-6Ps"
+  },
+  {
+   "position": 10,
+   "title": "Privatpraxis für manuelle Medizin und Sportmedizin Ernst Dürkopp",
+   "address": "Neuer Wall 71, 20354 Hamburg, Deutschland",
+   "latitude": 53.5502033,
+   "longitude": 9.9877051,
+   "rating": 5,
+   "ratingCount": 1,
+   "type": "Poliklinik",
+   "types": [
+    "Poliklinik"
+   ],
+   "phoneNumber": "+49 40 36091107",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–18:00",
+    "Dienstag": "09:00–18:00",
+    "Mittwoch": "09:00–18:00",
+    "Donnerstag": "09:00–18:00",
+    "Freitag": "09:00–13:00",
+    "Samstag": "Geschlossen"
+   },
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=odsqDPx0_rMuyvba6qe6Cg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=166.34067&pitch=0&thumbfov=100",
+   "cid": "5463873811641866121",
+   "fid": "0x47b18f1af9f2000f:0x4bd3944868791789",
+   "placeId": "ChIJDwDy-RqPsUcRiRd5aEiU00s"
+  },
+  {
+   "position": 11,
+   "title": "Bartels Ulf Facharzt für Orthopädie Sportmedizin Chirotherapie",
+   "address": "Berner Weg 13, 22393 Wandsbek, Deutschland",
+   "latitude": 53.6521258,
+   "longitude": 10.1153215,
+   "rating": 3.8,
+   "ratingCount": 72,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://www.ortho-team-bartels.de/",
+   "phoneNumber": "+49 40 6014977",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–12:30, 14:30–18:00",
+    "Dienstag": "08:30–12:30",
+    "Mittwoch": "08:30–12:30, 14:30–18:30",
+    "Donnerstag": "08:30–12:30, 14:30–18:30",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj06Pj6ijVUMvstMFgcMp12O5-XFH1pGIh4WpuRsuRhO4lZi5MC-ulZZmM1LcN-ObQ1XAwfZ5r-7ICxmUlrhlHRuKQmLO50JyBrJjv2cxp_CSEZbA3AN5l7hqvLrwpDG2oOhq24",
+   "cid": "13965046153849046876",
+   "fid": "0x47b18a08cbc81293:0xc1cdcf7ca81b875c",
+   "placeId": "ChIJkxLIywiKsUcRXIcbqHzPzcE"
+  },
+  {
+   "position": 12,
+   "title": "Dr. med. Julia Schmidt – Privatpraxis Orthopädie & Sportmedizin",
+   "address": "Sierichstraße 6, 22301 Hamburg-Nord, Deutschland",
+   "latitude": 53.5786233,
+   "longitude": 10.009523,
+   "rating": 5,
+   "ratingCount": 40,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Chiropraktiker",
+    "Arztpraxis",
+    "Sportmediziner"
+   ],
+   "website": "https://www.sport-med.one/",
+   "phoneNumber": "+49 1512 9096893",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "Geschlossen",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "Geschlossen",
+    "Donnerstag": "Geschlossen",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.jameda.de/z/tSEh9G"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh363cYKHbW5HqzUAQ6hIfFEpgCOgn4mHnfgUlVhDOwQhK6VQW6Ec8KjwP_J8w8ofME48F6xsUR_cslqKiPcmjUT44gYK6jugFI2zBBtDqKOj-WWxWmDxIZz1gK0QFwtFm_5hA5nKw8w-Q",
+   "cid": "16790175839107849410",
+   "fid": "0x47b18fc41eae31d5:0xe902aff7ae5e9cc2",
+   "placeId": "ChIJ1TGuHsSPsUcRwpxervevAuk"
+  },
+  {
+   "position": 13,
+   "title": "Athleticum am Volkspark",
+   "address": "August-Kirch-Straße 101, 22525 Altona, Deutschland",
+   "latitude": 53.586622299999995,
+   "longitude": 9.903749699999999,
+   "rating": 4.8,
+   "ratingCount": 26,
+   "type": "Sportmedizinische Klinik",
+   "types": [
+    "Sportmedizinische Klinik",
+    "Privates Krankenhaus"
+   ],
+   "website": "https://www.athleticum.de/",
+   "phoneNumber": "+49 40 35980140",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–20:00",
+    "Dienstag": "08:00–20:00",
+    "Mittwoch": "08:00–20:00",
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whu32PHJR4cSrTGX4Aisx68qSY-6-4MkJmE4V1TrbyFxCQ0dxq9l7_oT41w3wI5f6gWqjGLNiGFdjjwdgFoPgs_qM7XjPxaBS11SmCETXtZEOJlRfSLSj1IVmLES2Bu8mLGw6J3yai3Mm4",
+   "cid": "5874753502868634607",
+   "fid": "0x47b18538186b70c7:0x5187512f61777bef",
+   "placeId": "ChIJx3BrGDiFsUcR73t3YS9Rh1E"
+  },
+  {
+   "position": 14,
+   "title": "SPORTSANDMEDICINE",
+   "address": "Eppendorfer Weg 78, 20259 Eimsbüttel, Deutschland",
+   "latitude": 53.5734809,
+   "longitude": 9.9611027,
+   "type": "Poliklinik",
+   "types": [
+    "Poliklinik"
+   ],
+   "website": "http://sportsandmedicine.com/",
+   "phoneNumber": "+49 1514 0352164",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=5D4vqDrgIzamsS830ArKEA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=113.354805&pitch=0&thumbfov=100",
+   "cid": "10930189725633177421",
+   "fid": "0x47b18f503f7c0001:0x97afd5a513fd674d",
+   "placeId": "ChIJAQB8P1CPsUcRTWf9E6XVr5c"
+  },
+  {
+   "position": 15,
+   "title": "Leistungsmedizin Hamburg",
+   "address": "Bahrenfelder Str. 244, 22765 Altona, Deutschland",
+   "latitude": 53.5569008,
+   "longitude": 9.928401899999999,
+   "type": "Arztpraxis",
+   "types": [
+    "Arztpraxis"
+   ],
+   "website": "https://leistungsmedizinhamburg.de/",
+   "phoneNumber": "+49 15565 291073",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=EjINVbEsYRC6-6d__-L0KQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=93.442444&pitch=0&thumbfov=100",
+   "cid": "17145571336476073710",
+   "fid": "0x47b1854aa158e0e3:0xedf14e4a15c69eee",
+   "placeId": "ChIJ4-BYoUqFsUcR7p7GFUpO8e0"
+  },
+  {
+   "position": 16,
+   "title": "Orthopädie Hamburg Zentrum Rolf E. Stolz",
+   "address": "Poststraße 36, 20354 Hamburg, Deutschland",
+   "latitude": 53.5543256,
+   "longitude": 9.988030199999999,
+   "rating": 4.6,
+   "ratingCount": 61,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde",
+    "Sportmediziner"
+   ],
+   "website": "http://www.orthopaedie-stolz.de/",
+   "phoneNumber": "+49 40 35600060",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–13:00, 14:00–16:00",
+    "Dienstag": "08:00–13:00, 14:00–18:00",
+    "Mittwoch": "08:00–13:00, 14:00–16:00",
+    "Donnerstag": "08:00–13:00, 14:00–16:00",
+    "Freitag": "08:00–13:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/orthopadie/hamburg/rolf-e-stolz?utm_source=google-maps&utm_campaign=google-maps"
+   ],
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgy-Giuo9n29CVL2C6twnH-4AwklkbVwd3RqhFW7POMGBYDk2yB_3FYHDEZmYLjVUbQ6FNaMXZX7cnXRK3h2gvDiYE8gtGN2g8IMPfHB-3S0k3GG08BUJLRMqcVJsg8DPwtzPkzV_tsr14",
+   "cid": "252456837155925127",
+   "fid": "0x47b18f1994a5ad0b:0x380e827e3cc2c87",
+   "placeId": "ChIJC62llBmPsUcRhyzM4yfogAM"
+  },
+  {
+   "position": 17,
+   "title": "Hamburger Sportärztebund e.V.",
+   "address": "Turmweg 2, 20148 Eimsbüttel, Deutschland",
+   "latitude": 53.5706767,
+   "longitude": 9.9911696,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "http://www.hamburger-sportaerztebund.de/",
+   "phoneNumber": "+49 4283 86339",
+   "isUnclaimedListing": true,
+   "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_iIwNW7N_wiiZ-pRuPreTw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=188.64897&pitch=0&thumbfov=100",
+   "cid": "12057281470788857129",
+   "fid": "0x4163bb57b66f9e73:0xa754119d8f44ed29",
+   "placeId": "ChIJc55vtle7Y0ERKe1Ej50RVKc"
+  },
+  {
+   "position": 18,
+   "title": "Ambulante Allgemeinmedizin, Sportmedizin",
+   "address": "Martinistraße 52, 20251 Hamburg-Nord, Deutschland",
+   "latitude": 53.5924463,
+   "longitude": 9.9787134,
+   "rating": 2.6,
+   "ratingCount": 5,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "https://www.uke.de/kliniken-institute/zentren/ambulanzzentrum-medizinisches-versorgungszentrum-(mvz)/fachbereiche/allgemeinmedizin/index.html",
+   "phoneNumber": "+49 40 741058559",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–12:30, 14:00–16:00",
+    "Dienstag": "08:00–12:30, 14:00–16:00",
+    "Mittwoch": "08:00–12:30, 14:00–16:00",
+    "Donnerstag": "08:00–12:30, 14:00–16:00",
+    "Freitag": "08:00–14:00",
+    "Samstag": "Geschlossen"
+   },
+   "isUnclaimedListing": true,
+   "cid": "13074395401171888105",
+   "fid": "0x47b188b9e397e1cd:0xb5719558a3d9e7e9",
+   "placeId": "ChIJzeGX47mIsUcR6efZo1iVcbU"
+  },
+  {
+   "position": 19,
+   "title": "Orthopädische Praxis",
+   "address": "1, Sierichstraße 102, 22299 Hamburg-Nord, Deutschland",
+   "latitude": 53.5883329,
+   "longitude": 10.0022606,
+   "rating": 3.3,
+   "ratingCount": 51,
+   "type": "Orthopäde",
+   "types": [
+    "Orthopäde"
+   ],
+   "website": "http://www.orthopaedie-winterhude.de/",
+   "phoneNumber": "+49 40 485957",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–13:00, 15:00–18:00",
+    "Dienstag": "09:00–13:00",
+    "Mittwoch": "09:00–13:00",
+    "Donnerstag": "09:00–13:00, 15:00–18:00",
+    "Freitag": "09:00–13:00",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgKomFXo1qrOUGEwHJ4rKqyUhT-6w1CaQxuyK4n4U-LyJ-F5kZeO1hu9NN74-I0DYZ4P9OUf8gznd0eWyfOYm9zm23irGBSuTU7XM7oO_FU6s8ziFxJXcgYLHDl28AX_4FmwLpkmA",
+   "cid": "14540435037035833550",
+   "fid": "0x47b188d058326283:0xc9ca00a0ae2a28ce",
+   "placeId": "ChIJg2IyWNCIsUcRzigqrqAAysk"
+  },
+  {
+   "position": 20,
+   "title": "Asklepios MVZ St. Georg - Institut für Sportmedizin und Prävention",
+   "address": "Lohmühlenstraße 5, 20099 Hamburg, Deutschland",
+   "latitude": 53.559222,
+   "longitude": 10.017470999999999,
+   "type": "Oralchirurg",
+   "types": [
+    "Oralchirurg"
+   ],
+   "website": "https://www.asklepios.com/institut-fuer-sportmedizin",
+   "phoneNumber": "+49 40 1818853200",
+   "openingHours": {
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "08:00–15:30",
+    "Dienstag": "08:00–14:00",
+    "Mittwoch": "08:00–15:30",
+    "Donnerstag": "08:00–14:00",
+    "Freitag": "08:00–15:30",
+    "Samstag": "24 Stunden geöffnet"
+   },
+   "cid": "12693652828081627964",
+   "fid": "0x47b18fc77f8ef0f9:0xb028e9fe47f0233c",
+   "placeId": "ChIJ-fCOf8ePsUcRPCPwR_7pKLA"
+  }
+ ],
+ "credits": 3
+}

@@ -1,0 +1,45 @@
+{
+ "searchParameters": {
+  "hl": "de",
+  "type": "reviews",
+  "num": 10,
+  "page": 1,
+  "cid": "11750297348193785379",
+  "engine": "google"
+ },
+ "reviews": [
+  {
+   "rating": 1,
+   "date": "vor 5 Jahren",
+   "isoDate": "2021-10-06T20:55:46.753Z",
+   "snippet": "Geschlossen",
+   "likes": 0,
+   "user": {
+    "name": "Felix",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIphuyvyaW-xON1v60srh76jmEhQV9wiA7BASQMoAPVIcGzpQ=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/114062559520537526644/reviews?hl=de",
+    "reviews": 39,
+    "photos": 23
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUQ2dFpQQmdRRRAB!2m1!1s0x0:0xa311712eb44e1623!3m1!1s2@1:CIHM0ogKEICAgID6tZPBgQE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUQ2dFpQQmdRRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 4 Monaten",
+   "isoDate": "2026-08-10T07:59:32.315Z",
+   "likes": 0,
+   "user": {
+    "name": "OB E",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJaaneeRnFPwSi8eiYsF-tOHsxFxseNE-rMk-jYPpwOpV4lMMY=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/107513624583897904518/reviews?hl=de",
+    "reviews": 0,
+    "photos": 2
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25ORmNHb3pORUpUUjBaRmMydDNjMFJOWlUxWVNGRRAB!2m1!1s0x0:0xa311712eb44e1623!3m1!1s2@1:CAIQACodChtycF9oOnNFcGozNEJTR0ZFc2t3c0RNZU1YSFE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25ORmNHb3pORUpUUjBaRmMydDNjMFJOWlUxWVNGRRAB"
+  }
+ ],
+ "nextPageToken": "",
+ "credits": 1
+}

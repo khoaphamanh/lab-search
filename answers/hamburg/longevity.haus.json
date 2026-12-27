@@ -1,0 +1,23 @@
+{
+ "site": "longevity.haus",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0511,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "longevity.haus",
+  "dexa": {
+   "status": "no",
+   "reason": "Longevity.haus is a worldwide directory that compares and lists other clinics' DEXA scans, not a place where people are examined."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Longevity.haus is a comparison and booking directory for other providers' blood tests and does not take blood itself."
+  },
+  "offers": []
+ }
+}

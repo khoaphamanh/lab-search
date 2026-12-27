@@ -1,0 +1,23 @@
+{
+ "site": "alavet.de",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.016,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "alavet.de",
+  "dexa": {
+   "status": "no",
+   "reason": "This is a veterinary diagnostics laboratory, and no sentence mentions DEXA or any body composition measurement."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "The laboratory tests animal samples sent in by vets and horse owners, so it does not offer blood tests for people."
+  },
+  "offers": []
+ }
+}

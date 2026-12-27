@@ -1,0 +1,78 @@
+{
+ "site": "schulterschmerzen.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.9113,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Dr. med. Georg P. Dahmen – Orthopädie Langenhorn",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The practice's older website describes a whole-body DXA scan that measures fat and lean tissue, but no sentence says that this scan can be paid for privately; only the preventive bone density scan is named as self-pay."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Lab tests are only described as part of the doctor's osteological or rheumatological examination, and no sentence offers a blood test that people can order on their own."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Knochendichtemessung DXA … Die Ganzkörperuntersuchung liefert präzise Resultate für Knochendichte und Körperzusammensetzung (Fett, mageres Gewebe, Knochengewebe) in einem Scan.",
+    "url": "https://orthopaedie-langenhorn.de/knochendichtemessung-dxa-2/",
+    "words": [
+     "DXA",
+     "Ganzkörperuntersuchung",
+     "Körperzusammensetzung",
+     "Fett",
+     "mageres Gewebe"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob die Messung von Fett und Muskeln auch für Selbstzahler angeboten wird.",
+     "en": "It is open whether the measurement of fat and muscle is also offered to people who pay themselves.",
+     "vi": "Chưa rõ việc đo mỡ và cơ có dành cho người tự trả tiền hay không."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob der Ganzkörper-Scan mit Fett und Muskeln ohne Krankheit möglich ist und was er kostet. Die neue Website nennt nur die Messung der Knochendichte.",
+     "en": "Ask first whether the whole-body scan with fat and muscle is possible without an illness and what it costs. The new website only names the bone density scan.",
+     "vi": "Nên hỏi trước xem có thể quét toàn thân đo mỡ và cơ khi không có bệnh hay không và giá bao nhiêu. Trang web mới chỉ nói đến đo mật độ xương."
+    },
+    "locations": [
+     {
+      "name": "Dr. med. Georg P. Dahmen – Orthopädie Langenhorn",
+      "street": "Tangstedter Landstraße 77",
+      "postcode": "22415",
+      "city": "Hamburg",
+      "phone": "040 53300637"
+     }
+    ],
+    "features": [
+     {
+      "id": "bone_density",
+      "quote": "Die Ganzkörperuntersuchung liefert präzise Resultate für Knochendichte und Körperzusammensetzung (Fett, mageres Gewebe, Knochengewebe) in einem Scan.",
+      "url": "https://orthopaedie-langenhorn.de/knochendichtemessung-dxa-2/",
+      "words": [
+       "Knochendichte"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

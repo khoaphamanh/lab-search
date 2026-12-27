@@ -6,7 +6,8 @@
     {"id": "bern", "country": "CH", "aliases": ["bern", "berne"], "label": {"de": "Bern", "en": "Bern", "vi": "Bern"}, "center": [46.948, 7.447], "zoom": 11, "bounds": {"lat": [46.82, 47.08], "lng": [7.18, 7.67]}, "search_box": {"lat": [46.87, 47.03], "lng": [7.3, 7.6]}},
     {"id": "muenchen", "country": "DE", "aliases": ["münchen", "muenchen", "munich"], "label": {"de": "München", "en": "Munich", "vi": "München"}, "center": [48.137, 11.575], "zoom": 11, "bounds": {"lat": [47.95, 48.35], "lng": [11.25, 11.9]}, "search_box": {"lat": [48.02, 48.28], "lng": [11.35, 11.8]}},
     {"id": "hannover", "country": "DE", "aliases": ["hannover", "hanover"], "label": {"de": "Hannover", "en": "Hanover", "vi": "Hannover"}, "center": [52.375, 9.735], "zoom": 11, "bounds": {"lat": [52.05, 52.55], "lng": [9.3, 10.05]}, "search_box": {"lat": [52.28, 52.48], "lng": [9.55, 9.95]}},
-    {"id": "salzburg", "country": "AT", "aliases": ["salzburg"], "label": {"de": "Salzburg", "en": "Salzburg", "vi": "Salzburg"}, "center": [47.8, 13.045], "zoom": 11, "bounds": {"lat": [47.65, 47.98], "lng": [12.9, 13.3]}, "search_box": {"lat": [47.7, 47.9], "lng": [12.95, 13.15]}}
+    {"id": "salzburg", "country": "AT", "aliases": ["salzburg"], "label": {"de": "Salzburg", "en": "Salzburg", "vi": "Salzburg"}, "center": [47.8, 13.045], "zoom": 11, "bounds": {"lat": [47.65, 47.98], "lng": [12.9, 13.3]}, "search_box": {"lat": [47.7, 47.9], "lng": [12.95, 13.15]}},
+    {"id": "hamburg", "country": "DE", "aliases": ["hamburg"], "label": {"de": "Hamburg", "en": "Hamburg", "vi": "Hamburg"}, "center": [53.55, 10.001], "zoom": 11, "bounds": {"lat": [53.35, 53.75], "lng": [9.664, 10.338]}, "search_box": {"lat": [53.42, 53.68], "lng": [9.782, 10.22]}}
   ],
   "categories": [
     {"id": "dexa", "service": "body_composition", "label": {"de": "DEXA", "en": "DEXA", "vi": "DEXA"},

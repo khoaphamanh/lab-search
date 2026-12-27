@@ -1,0 +1,176 @@
+{
+ "site": "impfzentrum-hamburgcity.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.2543,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Impfzentrum Hamburg City",
+  "dexa": {
+   "status": "no",
+   "reason": "No text mentions a DEXA scan or any body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Blood tests can be booked directly online as a separate appointment, are billed directly to the customer with listed prices, and are done at the practice at Hoheluftchaussee 56."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Zusammen mit unserem Partnerlabor, dem Labor Dr. Heidrich und Kollegen führen wir alle gängigen Blutuntersuchungen durch. Dabei rechnen wir konform nach der GOÄ mit ihnen direkt ab.",
+    "url": "https://www.impfzentrum-hamburgcity.de/blut",
+    "words": [
+     "Blutuntersuchungen",
+     "rechnen wir konform nach der GOÄ mit ihnen direkt ab"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Kleines Blutbild mit Leber und Niere 38 €, Vitamin D 60,17 €, Schilddrüse 78,28 €. In der Preisliste steht auch eine Gebühr für die Blutabnahme von 28 €.",
+     "en": "Small blood count with liver and kidney €38, vitamin D €60.17, thyroid €78.28. The price list also shows a fee of €28 for taking the blood.",
+     "vi": "Công thức máu cơ bản kèm gan và thận 38 €, vitamin D 60,17 €, tuyến giáp 78,28 €. Bảng giá cũng ghi phí lấy máu 28 €."
+    },
+    "price_from": 38,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Vorher fragen, ob die Gebühr für die Blutabnahme von 28 € noch dazukommt. Der Preis hängt von der Zahl der Werte ab.",
+     "en": "Ask first whether the €28 fee for taking the blood is added. The price depends on the number of values.",
+     "vi": "Nên hỏi trước xem có phải trả thêm phí lấy máu 28 € không. Giá tùy theo số lượng chỉ số xét nghiệm."
+    },
+    "locations": [
+     {
+      "name": "Impfzentrum Hamburg City",
+      "street": "Hoheluftchaussee 56",
+      "postcode": "20253",
+      "city": "Hamburg",
+      "phone": "040 2985 0665"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Kleines Blutbild (Leber, Niere, Blutzellen)",
+      "url": "https://www.impfzentrum-hamburgcity.de/preise",
+      "words": [
+       "Kleines Blutbild"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Blutbild, Leberwerte, Nierenwerte, ggf. Schilddrüse und Zuckerstoffwechsel",
+      "url": "https://www.impfzentrum-hamburgcity.de/blut",
+      "words": [
+       "Leberwerte"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Blutbild, Leberwerte, Nierenwerte, ggf. Schilddrüse und Zuckerstoffwechsel",
+      "url": "https://www.impfzentrum-hamburgcity.de/blut",
+      "words": [
+       "Nierenwerte"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Schilddrüse? Blutfette? Blutzucker? Eisen? Entzündungswerte? CRP? PSA-Wert?",
+      "url": "https://www.impfzentrum-hamburgcity.de/blutbild",
+      "words": [
+       "Blutzucker"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "LDL und HDL Cholesterin",
+      "url": "https://www.impfzentrum-hamburgcity.de/blutbild",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüsenwerte (TSH, T3, T4)",
+      "url": "https://www.impfzentrum-hamburgcity.de/preise",
+      "words": [
+       "Schilddrüsenwerte",
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Wir checken Ihren Vitaminstatus im Blut, z.B. Vitamin D, Folsäure, B12 u.v.m.",
+      "url": "https://www.impfzentrum-hamburgcity.de/blut",
+      "words": [
+       "Vitaminstatus",
+       "Vitamin D"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Schilddrüse? Blutfette? Blutzucker? Eisen? Entzündungswerte? CRP? PSA-Wert?",
+      "url": "https://www.impfzentrum-hamburgcity.de/blutbild",
+      "words": [
+       "Eisen"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Bluttest, großes Blutbild, Vitamine, Hormone, Antikörpertest, Stoffwechseltests, Blutfette, Titerkontrollen, Schwermetalle, Tuberkulosetests, STI, Geschlechtskrankheiten",
+      "url": "https://www.impfzentrum-hamburgcity.de/",
+      "words": [
+       "Hormone"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "STD bzw. STI können Sie bei uns diskret checken lassen, z.B. HIV, Hepatitis C.",
+      "url": "https://www.impfzentrum-hamburgcity.de/blut",
+      "words": [
+       "STI",
+       "HIV"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "Schilddrüse? Blutfette? Blutzucker? Eisen? Entzündungswerte? CRP? PSA-Wert?",
+      "url": "https://www.impfzentrum-hamburgcity.de/blutbild",
+      "words": [
+       "PSA-Wert"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Preis (n. GOÄ): 36,19 €",
+      "url": "https://www.impfzentrum-hamburgcity.de/std-check",
+      "words": [
+       "Preis",
+       "36,19 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Ergebnis einfach selber über das Smartphone nach 24-48 Std. abrufen.",
+      "url": "https://www.impfzentrum-hamburgcity.de/std-check",
+      "words": [
+       "Ergebnis",
+       "über das Smartphone"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

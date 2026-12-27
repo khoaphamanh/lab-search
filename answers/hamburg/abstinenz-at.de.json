@@ -1,0 +1,66 @@
+{
+ "site": "abstinenz-at.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.2693,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Abnahmestelle für medizinische Tests AT GmbH",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts only offer abstinence tests with urine, hair and capillary blood; no DEXA scan is mentioned."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "Capillary blood tests (PEth, EtG) for proof of alcohol abstinence are offered on site in Hamburg and arranged directly, but no sentence mentions self-payment, a price or whether a referral is needed."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Entnahme aus der Fingerbeere oder dem Ohrläppchen – keine venöse Blutentnahme nötig.",
+    "url": "https://www.abstinenz-at.de/hamburg/",
+    "words": [
+     "Entnahme aus der Fingerbeere",
+     "Blutentnahme"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Offen ist, ob der Bluttest ohne Überweisung einzeln bestellt und selbst bezahlt werden kann.",
+     "en": "It is open whether the blood test can be ordered on its own without a referral and paid for privately.",
+     "vi": "Chưa rõ có thể đặt riêng xét nghiệm máu mà không cần giấy chuyển của bác sĩ và tự trả tiền hay không."
+    },
+    "hint": {
+     "de": "Der Bluttest dient nur dem Nachweis von Alkoholabstinenz, zum Beispiel für die MPU, nicht der allgemeinen Gesundheit. Vorher nach dem Preis fragen.",
+     "en": "The blood test is only for proof of alcohol abstinence, for example for the MPU (German driving fitness assessment), not for general health. Ask about the price first.",
+     "vi": "Xét nghiệm máu này chỉ để chứng minh không uống rượu bia, ví dụ cho MPU (kiểm tra khả năng lái xe ở Đức), không phải để kiểm tra sức khỏe chung. Nên hỏi giá trước."
+    },
+    "locations": [
+     {
+      "name": "Abnahmestelle für medizinische Tests AT GmbH – Hamburg",
+      "street": "Neuer Wall 71",
+      "postcode": "20354",
+      "city": "Hamburg",
+      "phone": "0172 768 19 59"
+     }
+    ],
+    "features": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "site": "de.bookimed.com",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0435,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "de.bookimed.com",
+  "dexa": {
+   "status": "no",
+   "reason": "Bookimed is a medical travel directory that lists other clinics, and no sentence mentions a DEXA scan or body composition measurement."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Bookimed is a directory that arranges treatment at other clinics and does not take blood itself; the listed blood test prices belong to those clinics."
+  },
+  "offers": []
+ }
+}

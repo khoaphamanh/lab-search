@@ -1,0 +1,47 @@
+{
+ "searchParameters": {
+  "q": "Direktlabor",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@53.55,10.001,12z",
+  "engine": "google"
+ },
+ "ll": "@53.5578544,9.9859064,18.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Mein Direktlabor - Labor Stephansplatz",
+   "address": "Stephanspl. 3, 20354 Hamburg, Deutschland",
+   "latitude": 53.5578544,
+   "longitude": 9.9884813,
+   "rating": 4.8,
+   "ratingCount": 180,
+   "type": "Medizinisches Labor",
+   "types": [
+    "Medizinisches Labor"
+   ],
+   "website": "https://www.meindirektlabor.de/standorte/standort/labor-stephansplatz/",
+   "phoneNumber": "+49 40 76696700",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:30–16:30",
+    "Dienstag": "08:30–16:30",
+    "Mittwoch": "08:30–16:30",
+    "Donnerstag": "08:30–16:30",
+    "Freitag": "08:30–12:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.meindirektlabor.de/termine/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg58EP-PFI68HbBVlg1vW6dDW7TLuFuAIwN1M41W728iiHzVkeT1b10Yd19_K3TkPckEqRGSFD7UZZjaG5cAjyYifrfsMNUFZBYbwnrSz9xGjRRk41nTF0_9RLmQAcyTLF9NYzE",
+   "cid": "10653965330278304641",
+   "fid": "0x47b18f181bab647f:0x93da7d055090cb81",
+   "placeId": "ChIJf2SrGxiPsUcRgcuQUAV92pM"
+  }
+ ],
+ "credits": 3
+}

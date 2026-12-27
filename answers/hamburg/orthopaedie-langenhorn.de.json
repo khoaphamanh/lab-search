@@ -1,0 +1,78 @@
+{
+ "site": "orthopaedie-langenhorn.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.2388,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Dr. med. Georg P. Dahmen",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The practice describes a whole-body DXA scan measuring fat and lean tissue, but no sentence mentions self-payment or a price for this scan."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "No sentence offers a blood test that people can order and pay for themselves; blood tests are also not on the list of self-paid services."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Knochendichtemessung DXA … Die Ganzkörperuntersuchung liefert präzise Resultate für Knochendichte und Körperzusammensetzung (Fett, mageres Gewebe, Knochengewebe) in einem Scan.",
+    "url": "https://orthopaedie-langenhorn.de/knochendichtemessung-dxa-2/",
+    "words": [
+     "DXA",
+     "Ganzkörperuntersuchung",
+     "Körperzusammensetzung",
+     "Fett",
+     "mageres Gewebe"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob man die Messung von Fett und Muskeln selbst bezahlen kann.",
+     "en": "It is not clear whether people can pay for the fat and muscle scan themselves.",
+     "vi": "Chưa rõ có thể tự trả tiền để đo mỡ và cơ hay không."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob die Ganzkörpermessung auch ohne Krankheit möglich ist und was sie kostet. Die Webseite nennt vor allem medizinische Zwecke.",
+     "en": "Ask first whether the whole-body scan is possible without an illness and what it costs. The website mainly names medical purposes.",
+     "vi": "Nên hỏi trước xem có thể đo toàn thân khi không có bệnh hay không và giá bao nhiêu. Trang web chủ yếu nêu các mục đích y tế."
+    },
+    "locations": [
+     {
+      "name": "Dr. med. Georg P. Dahmen",
+      "street": "Tangstedter Landstraße 77",
+      "postcode": "22415",
+      "city": "Hamburg",
+      "phone": "040 53300630"
+     }
+    ],
+    "features": [
+     {
+      "id": "bone_density",
+      "quote": "Die Ganzkörperuntersuchung liefert präzise Resultate für Knochendichte und Körperzusammensetzung (Fett, mageres Gewebe, Knochengewebe) in einem Scan.",
+      "url": "https://orthopaedie-langenhorn.de/knochendichtemessung-dxa-2/",
+      "words": [
+       "Knochendichte"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

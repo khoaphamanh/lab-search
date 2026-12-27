@@ -1,0 +1,23 @@
+{
+ "site": "mrt-am-alten-wall.de",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0229,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "mrt-am-alten-wall.de",
+  "dexa": {
+   "status": "no",
+   "reason": "The practice only offers MRI examinations, and no sentence mentions a DEXA scan or a measurement of body fat, muscle or body composition."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Blood values are only mentioned as a creatinine result that patients must bring for a contrast MRI, and self-payer offers refer to MRI only."
+  },
+  "offers": []
+ }
+}

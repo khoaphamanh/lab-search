@@ -1,0 +1,83 @@
+{
+ "site": "blutabnahmehamburg.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.107,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Privatpraxis Dr. Naderi – Mobile Blutabnahme Hamburg",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts do not mention any DEXA scan or body composition measurement."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "A mobile blood draw for self-payers can be booked in all of Hamburg, but the practice advises first and selects the lab values, so it is open whether people can order the values they want themselves."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Im Rahmen der hausärztlichen und internistischen Versorgung bieten wir Privatpatienten und Selbstzahlern einen mobilen Blutabnahmeservice direkt bei Ihnen zu Hause oder im Büro an – zuverlässig, diskret und zeitsparend.",
+    "url": "https://blutabnahmehamburg.de/",
+    "words": [
+     "Selbstzahlern",
+     "mobilen Blutabnahmeservice"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Ab 250 Euro, je nach Umfang der Leistung. Abrechnung nach der Gebührenordnung für Ärzte (GOÄ).",
+     "en": "From 250 euros, depending on the scope of the service. Billed by the German fee schedule for doctors (GOÄ).",
+     "vi": "Từ 250 euro, tùy theo phạm vi dịch vụ. Tính theo bảng giá dành cho bác sĩ của Đức (GOÄ)."
+    },
+    "price_from": 250,
+    "status_reason": {
+     "de": "Die Praxis berät vorher und wählt die Laborwerte aus. Es ist offen, ob eigene Wunschwerte ohne Entscheidung des Arztes möglich sind.",
+     "en": "The practice gives advice first and selects the lab values. It is open whether people can choose their own values without a doctor's decision.",
+     "vi": "Phòng khám tư vấn trước và chọn các chỉ số xét nghiệm. Chưa rõ có thể tự chọn chỉ số mà không cần bác sĩ quyết định hay không."
+    },
+    "hint": {
+     "de": "Das Blut wird zu Hause oder im Büro abgenommen. Vorher nach eigenen Wunschwerten und dem Gesamtpreis mit Labor fragen.",
+     "en": "The blood is taken at home or at the office. Ask first about choosing the values and about the total price including the lab.",
+     "vi": "Máu được lấy tại nhà hoặc tại văn phòng. Nên hỏi trước về việc tự chọn chỉ số và tổng giá gồm cả phí xét nghiệm."
+    },
+    "locations": [
+     {
+      "name": "Privatpraxis Dr. Naderi – Mobile Blutabnahme Hamburg",
+      "street": "Elbchaussee 398",
+      "postcode": "22609",
+      "city": "Hamburg",
+      "phone": "040 88293793"
+     }
+    ],
+    "features": [
+     {
+      "id": "price_public",
+      "quote": "Sie richten sich nach dem Umfang der erbrachten Leistung und betragen mindestens 250 Euro.",
+      "url": "https://blutabnahmehamburg.de/",
+      "words": [
+       "mindestens 250 Euro"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Rasche Befundübermittlung und ggf. persönliche Besprechung",
+      "url": "https://blutabnahmehamburg.de/",
+      "words": [
+       "persönliche Besprechung"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

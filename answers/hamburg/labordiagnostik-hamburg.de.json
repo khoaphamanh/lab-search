@@ -1,0 +1,163 @@
+{
+ "site": "labordiagnostik-hamburg.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 2,
+ "cost_usd": 0.1635,
+ "pages_left_out": [],
+ "mistakes": [
+  "blood: no address"
+ ],
+ "answer": {
+  "provider": "Labordiagnostik Hamburg (Praxis Gadow)",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts only describe laboratory tests of blood, stool, urine and saliva; no DEXA scan is mentioned."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "Self-payers can book an appointment only for the blood draw in the direct laboratory in Hamburg, but the texts give no street address or postcode for it."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "► Blutuntersuchung Hamburg | nur Termin zur Blutabnahme im Direktlabor",
+    "url": "https://labordiagnostik-hamburg.de/",
+    "words": [
+     "Blutuntersuchung",
+     "nur Termin zur Blutabnahme",
+     "Direktlabor"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Die genaue Adresse der Blutabnahme in Hamburg ist nicht angegeben.",
+     "en": "The exact address of the blood draw in Hamburg is not given.",
+     "vi": "Địa chỉ chính xác của nơi lấy máu ở Hamburg không được nêu."
+    },
+    "hint": {
+     "de": "Vorher unter 040 / 35 71 84 50 nach der Adresse und dem Preis fragen. Es gibt Termine nur für die Blutabnahme.",
+     "en": "Ask about the address and the price first by calling 040 / 35 71 84 50. Appointments for the blood draw only are available.",
+     "vi": "Nên gọi trước số 040 / 35 71 84 50 để hỏi địa chỉ và giá. Có thể đặt lịch chỉ để lấy máu."
+    },
+    "locations": [],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "großes Blutbild (Hämoglobin, Erythrozyten, Thrombozyten, Leukozyten, etc.)",
+      "url": "https://labordiagnostik-hamburg.de/",
+      "words": [
+       "großes Blutbild"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Eisen-Stoffwechsel (Eisen, Transferrin, Ferritin, etc.)",
+      "url": "https://labordiagnostik-hamburg.de/",
+      "words": [
+       "Eisen",
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamine (Vitamin D, Vitamin A, B12, B6, B1, B2, Folsäure, Coenzym Q10, Vitamin C)",
+      "url": "https://labordiagnostik-hamburg.de/",
+      "words": [
+       "Vitamine",
+       "Vitamin D"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leber (GOT, GPT, Gamma-GT, etc.)",
+      "url": "https://labordiagnostik-hamburg.de/",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Niere (Harnstoff, Kreatinin, etc.)",
+      "url": "https://labordiagnostik-hamburg.de/",
+      "words": [
+       "Niere"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüse (TSH, fT3, fT4, etc.)",
+      "url": "https://labordiagnostik-hamburg.de/",
+      "words": [
+       "Schilddrüse",
+       "TSH"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Zuckerhaushalt (HbA1c, Glucose, Insulin, etc.)",
+      "url": "https://labordiagnostik-hamburg.de/",
+      "words": [
+       "Zuckerhaushalt",
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Fettstoffwechsel (Triglyceride, Cholesterin, etc.)",
+      "url": "https://labordiagnostik-hamburg.de/",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Geschlechtshormone (Progesteron, Östrogen, Testosteron, etc.)",
+      "url": "https://labordiagnostik-hamburg.de/",
+      "words": [
+       "Geschlechtshormone"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Nahrungsmittelunverträglichkeiten (Histaminunverträglichkeit, Glutenunverträglichkeit, etc.)",
+      "url": "https://labordiagnostik-hamburg.de/",
+      "words": [
+       "Glutenunverträglichkeit"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Allergien (Pollen, Hausstaub, Schimmmelpilze, etc.)",
+      "url": "https://labordiagnostik-hamburg.de/",
+      "words": [
+       "Allergien"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Genetische Risikofaktoren (Herz-Kreislauf, Parodontitis, Osteoporose- und Thromboserisiko)",
+      "url": "https://labordiagnostik-hamburg.de/",
+      "words": [
+       "Risikofaktoren",
+       "Herz-Kreislauf"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

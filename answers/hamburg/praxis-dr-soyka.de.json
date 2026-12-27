@@ -1,0 +1,23 @@
+{
+ "site": "praxis-dr-soyka.de",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0191,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "praxis-dr-soyka.de",
+  "dexa": {
+   "status": "no",
+   "reason": "The DEXA scan is described only as a bone density measurement for osteoporosis, with no mention of fat, muscle or body composition."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "No sentence in the excerpts mentions blood tests, blood draws or laboratory services for self-payers."
+  },
+  "offers": []
+ }
+}

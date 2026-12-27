@@ -1,0 +1,188 @@
+{
+ "site": "praxis-keller-plinke.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.5443,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Praxis Dr. Carlos Keller",
+  "dexa": {
+   "status": "no",
+   "reason": "No DEXA scan is offered; body fat is only measured by bioimpedance."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Self-payers can order single values at listed prices, and a lab-only test without any consultation is offered at the practice in Hamburg."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Alternativ: nur Bestimmung des Laborstatus ohne jede Beratung",
+    "url": "https://praxis-keller-plinke.de/selbstzahlerleistungen-igel/risikotest-herzinfarkt-schlaganfall-m-blutfettbestimmung/",
+    "words": [
+     "nur Bestimmung des Laborstatus",
+     "ohne jede Beratung"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Blutfette und Blutzucker ohne Besprechung 12 bis 15 €, Laborprofile 25 bis 60 €, einzelne Vitamine ab 16,76 €. Oft kommen bis zu 14,92 € für Beratung und Blutentnahme dazu.",
+     "en": "Blood fats and blood sugar without a consultation 12 to 15 €, lab profiles 25 to 60 €, single vitamins from 16.76 €. Often up to 14.92 € is added for advice and the blood draw.",
+     "vi": "Mỡ máu và đường huyết không kèm tư vấn 12 đến 15 €, gói xét nghiệm 25 đến 60 €, từng loại vitamin từ 16,76 €. Thường cộng thêm tối đa 14,92 € cho tư vấn và lấy máu."
+    },
+    "price_from": 12,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Nur mit Termin kommen. Vorher nach dem aktuellen Gesamtpreis fragen, denn die Preislisten sind teils älter.",
+     "en": "Come only with an appointment. Ask for the current total price first, as some price lists are older.",
+     "vi": "Chỉ đến khi đã có lịch hẹn. Nên hỏi trước tổng giá hiện tại vì một số bảng giá đã cũ."
+    },
+    "locations": [
+     {
+      "name": "Praxis Dr. Carlos Keller",
+      "street": "Hermann-Balk-Str. 111",
+      "postcode": "22147",
+      "city": "Hamburg",
+      "phone": "040 644 09 88"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "umfasst: kleines Blutbild, Cholesterin, HDL-/LDL-Cholesterin, Gamma-GT (Leber), Harnsäure (Gicht), Kreatinin (Niere)",
+      "url": "https://praxis-keller-plinke.de/selbstzahlerleistungen-igel/komplettubersicht-labor-als-zusatzleistung/",
+      "words": [
+       "kleines Blutbild"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "umfasst: kleines Blutbild, Cholesterin, HDL-/LDL-Cholesterin, Gamma-GT (Leber), Harnsäure (Gicht), Kreatinin (Niere)",
+      "url": "https://praxis-keller-plinke.de/selbstzahlerleistungen-igel/komplettubersicht-labor-als-zusatzleistung/",
+      "words": [
+       "HDL-/LDL-Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "umfasst: kleines Blutbild, Cholesterin, HDL-/LDL-Cholesterin, Gamma-GT (Leber), Harnsäure (Gicht), Kreatinin (Niere)",
+      "url": "https://praxis-keller-plinke.de/selbstzahlerleistungen-igel/komplettubersicht-labor-als-zusatzleistung/",
+      "words": [
+       "Gamma-GT (Leber)"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "umfasst: kleines Blutbild, Cholesterin, HDL-/LDL-Cholesterin, Gamma-GT (Leber), Harnsäure (Gicht), Kreatinin (Niere)",
+      "url": "https://praxis-keller-plinke.de/selbstzahlerleistungen-igel/komplettubersicht-labor-als-zusatzleistung/",
+      "words": [
+       "Kreatinin (Niere)"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "mit Blutzuckerlangzeitwert (HbA1c) und TSH",
+      "url": "https://praxis-keller-plinke.de/selbstzahlerleistungen-igel/komplettubersicht-labor-als-zusatzleistung/",
+      "words": [
+       "Blutzuckerlangzeitwert (HbA1c)"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "TSH Schilddrüsenwert € 20,- (Laborarztrechnung)",
+      "url": "https://praxis-keller-plinke.de/selbstzahlerleistungen-igel/komplettubersicht-labor-als-zusatzleistung/",
+      "words": [
+       "TSH Schilddrüsenwert"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Auf Wunsch führen wir eine Bestimmung einzelner Vitaminspiegel durch – in der Regel keine Kassenleistung.",
+      "url": "https://praxis-keller-plinke.de/selbstzahlerleistungen-igel/vitamin-check-n/",
+      "words": [
+       "Bestimmung einzelner Vitaminspiegel"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Gr. Blutbild – CRPq.- TSH – Cortisol – Ferritin – Vit. B12 – Folsäure – Selen – Zink",
+      "url": "https://praxis-keller-plinke.de/selbstzahlerleistungen-igel/speziallabor/",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Hormone (alle einzeln bestellbar) *1",
+      "url": "https://praxis-keller-plinke.de/selbstzahlerleistungen-igel/komplettubersicht-labor-als-zusatzleistung/",
+      "words": [
+       "Hormone",
+       "einzeln bestellbar"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Risikoparameter für Herzinfarkt und Schlaganfall:",
+      "url": "https://praxis-keller-plinke.de/selbstzahlerleistungen-igel/risikotest-herzinfarkt-schlaganfall-m-blutfettbestimmung/",
+      "words": [
+       "Risikoparameter für Herzinfarkt und Schlaganfall"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Immunglobulin E (Allergieparameter) € 32,87 *1",
+      "url": "https://praxis-keller-plinke.de/selbstzahlerleistungen-igel/komplettubersicht-labor-als-zusatzleistung/",
+      "words": [
+       "Allergieparameter"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "HIV (Aids-)Test* € 35,03 *1",
+      "url": "https://praxis-keller-plinke.de/selbstzahlerleistungen-igel/komplettubersicht-labor-als-zusatzleistung/",
+      "words": [
+       "HIV (Aids-)Test"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "PSA quantitativ beim Laborarzt: € 35,03",
+      "url": "https://praxis-keller-plinke.de/selbstzahlerleistungen-igel/komplettubersicht-labor-als-zusatzleistung/",
+      "words": [
+       "PSA quantitativ"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Fettstatus (komplett) und Blutzucker ohne Befunddiskussion € 12,-",
+      "url": "https://praxis-keller-plinke.de/selbstzahlerleistungen-igel/komplettubersicht-labor-als-zusatzleistung/",
+      "words": [
+       "€ 12,-"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "mit ärztlicher Befundbesprechung € 21,-",
+      "url": "https://praxis-keller-plinke.de/selbstzahlerleistungen-igel/komplettubersicht-labor-als-zusatzleistung/",
+      "words": [
+       "ärztlicher Befundbesprechung"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

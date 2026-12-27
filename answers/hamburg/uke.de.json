@@ -1,0 +1,67 @@
+{
+ "site": "uke.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 1.1323,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Universitätsklinikum Hamburg-Eppendorf (UKE)",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The UKE Institute of Osteology lists a whole-body Body-DXA with muscle-fat distribution, but only says that some of the listed examinations are billed privately, not that this scan is."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Blood tests are only mentioned as part of GP care or osteology diagnostics; no sentence offers a self-ordered, self-paid blood test."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Gesamtkörper-Komposition (Body-DXA): … Muskel-Fett-Verteilung",
+    "url": "https://www.uke.de/kliniken-institute/institute/osteologie-und-biomechanik/dienstleistungen/iobm-diagnostische-technik.html",
+    "words": [
+     "Gesamtkörper-Komposition",
+     "Body-DXA",
+     "Muskel-Fett-Verteilung"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob Selbstzahler den Body-DXA-Scan bekommen: Laut Website werden nur einige der Untersuchungen privat abgerechnet, ohne zu sagen, welche.",
+     "en": "It is open whether self-payers can get the Body-DXA scan: the website says that only some of the examinations are billed privately, without saying which ones.",
+     "vi": "Chưa rõ người tự trả tiền có được chụp Body-DXA hay không: trang web chỉ ghi rằng một số xét nghiệm phải trả tiền riêng, không nói rõ là xét nghiệm nào."
+    },
+    "hint": {
+     "de": "Der Scan gehört zu einer Spezialambulanz für Knochen und Muskeln. Vorher telefonisch fragen, ob er einzeln und ohne Erkrankung möglich ist und was er kostet.",
+     "en": "The scan belongs to a special clinic for bones and muscles. Ask by phone first whether it is possible on its own and without an illness, and what it costs.",
+     "vi": "Dịch vụ chụp này thuộc phòng khám chuyên khoa về xương và cơ. Nên gọi điện hỏi trước xem có thể chụp riêng khi không có bệnh hay không và giá bao nhiêu."
+    },
+    "locations": [
+     {
+      "name": "UKE – Institut für Osteologie und Biomechanik",
+      "street": "Lottestraße 59",
+      "postcode": "22529",
+      "city": "Hamburg",
+      "phone": "040 - 7410 - 56242"
+     }
+    ],
+    "features": []
+   }
+  ]
+ }
+}

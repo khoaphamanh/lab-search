@@ -1,0 +1,23 @@
+{
+ "site": "scanglean.com",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0482,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "scanglean.com",
+  "dexa": {
+   "status": "no",
+   "reason": "ScanGlean is an independent comparison guide and blog that states it does not sell scans, so it performs no DEXA scans itself."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "ScanGlean is an online magazine that only compares blood tests from other providers and is not a place where blood is taken."
+  },
+  "offers": []
+ }
+}

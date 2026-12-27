@@ -1,0 +1,30 @@
+{
+ "searchParameters": {
+  "hl": "de",
+  "type": "reviews",
+  "num": 10,
+  "page": 1,
+  "cid": "5463873811641866121",
+  "engine": "google"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 9 Jahren",
+   "isoDate": "2017-12-06T14:59:35.779Z",
+   "snippet": "Unbeschreiblich gut! Hohe Kompetenz und Zielorientierte Behandlung! Jeder Zeit wieder",
+   "likes": 0,
+   "user": {
+    "name": "Gunnar Mau",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjW8nqBepWXm7_NqRpWuHQFAUfO8rYlBkHaQZSTqF-I36Gxp2dmy=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/107376197410254810279/reviews?hl=de",
+    "reviews": 44,
+    "photos": 63
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURReHNUS3RBRRAB!2m1!1s0x0:0x4bd3944868791789!3m1!1s2@1:CIHM0ogKEICAgIDQxsTKtAE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURReHNUS3RBRRAB"
+  }
+ ],
+ "nextPageToken": "",
+ "credits": 1
+}

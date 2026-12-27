@@ -1,0 +1,29 @@
+{
+ "searchParameters": {
+  "hl": "de",
+  "type": "reviews",
+  "num": 10,
+  "page": 1,
+  "cid": "4270118772416617620",
+  "engine": "google"
+ },
+ "reviews": [
+  {
+   "rating": 4,
+   "date": "vor 3 Monaten",
+   "isoDate": "2026-09-08T16:55:03.751Z",
+   "likes": 0,
+   "user": {
+    "name": "Sebastian Schlippe",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKAUdUDNfIM4IRYkn7OxOo580f6ppZa3XY0wv7OTANyYPJD=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/106584210196016156049/reviews?hl=de",
+    "reviews": 0,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tKME0wcEhValpKUVc1clJ6bGhWMDV6UnpFeFRsRRAB!2m1!1s0x0:0x3b428266429e9c94!3m1!1s2@1:CAIQACodChtycF9oOkJ0M0pHUjZJQW5rRzlhV05zRzExTlE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKME0wcEhValpKUVc1clJ6bGhWMDV6UnpFeFRsRRAB"
+  }
+ ],
+ "nextPageToken": "",
+ "credits": 1
+}

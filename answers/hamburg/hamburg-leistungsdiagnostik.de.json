@@ -1,0 +1,25 @@
+{
+ "site": "hamburg-leistungsdiagnostik.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.4055,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Kaifu Leistungsdiagnostik Hamburg",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts never mention DEXA/DXA or any body fat or body composition measurement, only spiroergometry, lactate tests and training advice."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "The laboratory health check is only listed as part of the sports performance diagnostics, and only performance check packages can be booked, not a blood test on its own."
+  },
+  "offers": []
+ }
+}

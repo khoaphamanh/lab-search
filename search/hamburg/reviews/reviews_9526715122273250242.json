@@ -1,0 +1,45 @@
+{
+ "searchParameters": {
+  "hl": "de",
+  "type": "reviews",
+  "num": 10,
+  "page": 1,
+  "cid": "9526715122273250242",
+  "engine": "google"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 8 Jahren",
+   "isoDate": "2018-01-16T10:11:05.739Z",
+   "snippet": "Besser geht es nicht",
+   "likes": 0,
+   "user": {
+    "name": "thknetz Tag",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocI41zP-sVTJLdc5D1IrMV5XlznyknCpW2dToRsgu0OLfEvhCg=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/104249235513230530990/reviews?hl=de",
+    "reviews": 95,
+    "photos": 9
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNBcXNMNHBBRRAB!2m1!1s0x0:0x8435b0edd3706bc2!3m1!1s2@1:CIHM0ogKEICAgICAqsL4pAE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUNBcXNMNHBBRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 9 Jahren",
+   "isoDate": "2017-12-09T14:09:10.142Z",
+   "likes": 0,
+   "user": {
+    "name": "Bernd Gaberle",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXi2zd1nz5e7HQLbIAvaD5zrkEk4i2e-a4RBhRifzUkB_tpFD9Q_A=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/117293481350230973573/reviews?hl=de",
+    "reviews": 30,
+    "photos": 31
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURnbVBHcHR3RRAB!2m1!1s0x0:0x8435b0edd3706bc2!3m1!1s2@1:CIHM0ogKEICAgIDgmPGptwE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURnbVBHcHR3RRAB"
+  }
+ ],
+ "nextPageToken": "",
+ "credits": 1
+}

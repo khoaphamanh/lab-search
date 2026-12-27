@@ -1,0 +1,23 @@
+{
+ "site": "dexascans.com",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0488,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "dexascans.com",
+  "dexa": {
+   "status": "no",
+   "reason": "The website is a directory of DEXA clinics in the United States only, and its Hamburg page is about Hamburg, New York, not Hamburg in Germany."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "It is a US directory of DEXA scan locations, and no sentence mentions a blood test."
+  },
+  "offers": []
+ }
+}

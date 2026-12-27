@@ -1,0 +1,86 @@
+{
+ "site": "hausarzt-iserbrook.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.3924,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Hausarztpraxis Iserbrook Dres. Eipper & Dr. Schramm",
+  "dexa": {
+   "status": "no",
+   "reason": "No text mentions a DEXA/DXA scan or any body composition measurement."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "Lab values at the patient's own wish and cost are offered, but as an addition to a planned blood draw and after talking to a doctor, so it is open whether the blood test can be bought on its own."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Wenn Sie bei einer hier geplanten Blutentnahme zusätzliche Laborwerte auf eigenen Wunsch und eigene Kosten bestimmen lassen wollen,",
+    "url": "https://www.hausarzt-iserbrook.de/aktuelles/aktuelles/laborwerte-auf-eigenen-wunsch",
+    "words": [
+     "Blutentnahme",
+     "Laborwerte auf eigenen Wunsch",
+     "eigene Kosten"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob der Bluttest auch allein möglich ist, ohne eine schon geplante Blutentnahme in der Praxis.",
+     "en": "It is open whether the blood test is also possible on its own, without a blood draw already planned at the practice.",
+     "vi": "Chưa rõ có thể chỉ làm riêng xét nghiệm máu hay không, khi chưa có lịch lấy máu sẵn tại phòng khám."
+    },
+    "hint": {
+     "de": "Die Werte müssen mindestens zwei Tage vor der Blutabnahme mit einem Arzt besprochen werden. Die Praxis behandelt nur Patienten im Hausarztprogramm, deshalb vorher fragen, ob Selbstzahler kommen können.",
+     "en": "The values must be discussed with a doctor at least two days before the blood draw. The practice only treats patients in the family doctor programme (Hausarztprogramm), so ask first whether self-payers can come.",
+     "vi": "Phải trao đổi với bác sĩ về các chỉ số ít nhất hai ngày trước khi lấy máu. Phòng khám chỉ nhận bệnh nhân trong chương trình bác sĩ gia đình (Hausarztprogramm), nên cần hỏi trước xem người tự trả tiền có được nhận không."
+    },
+    "locations": [
+     {
+      "name": "Hausarztpraxis Iserbrook Dres. Eipper & Dr. Schramm",
+      "street": "Heidrehmen 10",
+      "postcode": "22589",
+      "city": "Hamburg",
+      "phone": "+49 40 8669340"
+     }
+    ],
+    "features": [
+     {
+      "id": "vitamins_minerals",
+      "quote": "Erweiterte Laboruntersuchungen ermöglichen die Bestimmung von Vitaminen, Spurenelementen, Aminosäuren sowie ausgewählten Stoffwechsel- oder Umweltparametern.",
+      "url": "https://www.hausarzt-iserbrook.de/leistungen-integrative-medizin",
+      "words": [
+       "Vitaminen",
+       "Spurenelementen"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Spezifische Laborwerte können Hinweise auf stoffwechselbedingte Auffälligkeiten liefern und ärztlich eingeordnet werden.",
+      "url": "https://www.hausarzt-iserbrook.de/leistungen-integrative-medizin",
+      "words": [
+       "Laborwerte",
+       "ärztlich eingeordnet"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

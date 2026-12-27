@@ -1,0 +1,203 @@
+{
+ "site": "anivahealth.com",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 1.1372,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Aniva Health",
+  "dexa": {
+   "status": "no",
+   "reason": "The website only offers blood and genetic tests and never mentions a DEXA scan."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "People book the blood test online without a referral, pay 199 € a year themselves, and the blood is drawn at two named Hamburg addresses."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Dein jährlicher Bluttest mit dem Core Panel ist in deiner Mitgliedschaft für 199 €/Jahr enthalten.",
+    "url": "https://anivahealth.com/de/faq",
+    "words": [
+     "Bluttest",
+     "Core Panel",
+     "199 €/Jahr"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "You don't need a prescription or a doctor's visit.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "199 € pro Jahr als Mitgliedschaft, mit einem Bluttest (über 100 Werte), Blutabnahme und Gesundheitsplan. Zusatztests kosten extra.",
+     "en": "€199 per year as a membership, with one blood test (over 100 values), the blood draw and a health plan. Extra tests cost more.",
+     "vi": "199 € mỗi năm theo gói thành viên, gồm một lần xét nghiệm máu (hơn 100 chỉ số), lấy máu và kế hoạch sức khỏe. Xét nghiệm thêm phải trả thêm tiền."
+    },
+    "price_from": 199,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Der Test ist Teil einer Mitgliedschaft, die sich jedes Jahr verlängert. Für das Core Panel 10–12 Stunden vorher nichts essen.",
+     "en": "The test is part of a membership that renews every year. For the Core Panel, no food for 10–12 hours before.",
+     "vi": "Xét nghiệm nằm trong gói thành viên tự động gia hạn mỗi năm. Với gói Core Panel, cần nhịn ăn 10–12 tiếng trước khi lấy máu."
+    },
+    "locations": [
+     {
+      "name": "Aniva Hamburg Jungfernstieg",
+      "street": "Ballindamm 11",
+      "postcode": "20095",
+      "city": "Hamburg",
+      "phone": ""
+     },
+     {
+      "name": "Aniva Hamburg",
+      "street": "Colonnaden 18",
+      "postcode": "20354",
+      "city": "Hamburg",
+      "phone": ""
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Auch dein großes Blutbild liefert Hinweise",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "großes Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Das Core Panel enthält Nüchternblutzucker, Insulin und HbA1c",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Nüchternblutzucker",
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Neben Gesamtcholesterin, HDL und LDL testen wir ApoB (Apolipoprotein B), Lp(a) (Lipoprotein(a)), Triglyceride und hs-CRP (hochsensitives C-reaktives Protein).",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Gesamtcholesterin",
+       "HDL",
+       "LDL"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leber, Niere & Entzündung",
+      "url": "https://anivahealth.com/de/membership",
+      "words": [
+       "Leber"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Leber, Niere & Entzündung",
+      "url": "https://anivahealth.com/de/membership",
+      "words": [
+       "Niere"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Das Core Panel enthält die wichtigsten Schilddrüsenmarker freies T4 und TSH (Thyreoidea-stimulierendes Hormon).",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Schilddrüsenmarker",
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Das Core Panel enthält wichtige Vitamine und Mineralstoffe wie Vitamin D, Ferritin (Eisenspeicher), Zink und mehr.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Vitamine und Mineralstoffe",
+       "Vitamin D",
+       "Zink"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Das Core Panel enthält wichtige Vitamine und Mineralstoffe wie Vitamin D, Ferritin (Eisenspeicher), Zink und mehr.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Ferritin (Eisenspeicher)"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Gesamttestosteron ist im Core Panel enthalten.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Gesamttestosteron"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Diese erweiterten Marker gelten als Goldstandard zur Einschätzung des Herz-Kreislauf-Risikos und werden bei Routine-Check-ups selten getestet.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Herz-Kreislauf-Risikos"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Über dein Core Panel als Basis hinaus kannst du zusätzliche Diagnostik dazubuchen, etwa erweiterte Hormon-Panels, Omega-Fettsäure-Profile sowie Tests auf Umweltgifte, Geschlechtskrankheiten, Allergien und mehr.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Allergien"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "Außerdem bieten wir optionale Zusatzpanels für sexuell übertragbare Infektionen, Schwermetalle, Genetik, Aminosäuren und Omega-3/6-Profile an.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "sexuell übertragbare Infektionen"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Ein zweites Core Panel kostet 239,20 € (ohne Rabatt: 299 €).",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "239,20 €",
+       "299 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "About 10 days later you receive your first Core panel results in our app, while a few add-on panels take longer.",
+      "url": "https://anivahealth.com/locations/hamburg-jungfernstieg",
+      "words": [
+       "results in our app"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Wenn du eine tiefere, strukturierte Besprechung möchtest, kannst du optional gegen eine zusätzliche Gebühr ein Beratungsgespräch mit einer Ärztin oder einem Arzt vereinbaren.",
+      "url": "https://anivahealth.com/de/faq",
+      "words": [
+       "Beratungsgespräch",
+       "Ärztin oder einem Arzt"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

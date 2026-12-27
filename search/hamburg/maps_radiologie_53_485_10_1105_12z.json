@@ -1,0 +1,651 @@
+{
+ "searchParameters": {
+  "q": "Radiologie",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@53.485,10.1105,12z",
+  "engine": "google"
+ },
+ "ll": "@53.4847558,10.1104973,12z",
+ "places": [
+  {
+   "position": 1,
+   "title": "Radiologische Allianz, Speersort",
+   "address": "Speersort 8, 20095 Hamburg, Deutschland",
+   "latitude": 53.5516855,
+   "longitude": 9.9859396,
+   "rating": 4,
+   "ratingCount": 257,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Radiologe"
+   ],
+   "website": "https://www.radiologische-allianz.de/praxen/speersort-8-zentrum/",
+   "phoneNumber": "+49 40 325552100",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00",
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–17:30",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/hamburg/radiologische-allianz?pid=practice-183369&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYbHtzAyyy8oJrpi8dSGMtDfbMTSDKf-0LVwDMhgIA3N533W9UvgpuXi507W_cO9v6uhbag059xieEi1PKFr-pIhjBEpMg%3D%3D",
+    "https://www.radiologische-allianz.de/termin-machen/",
+    "https://www.doctolib.de/radiologie-zentrum/hamburg/radiologische-allianz?pid=practice-183369%20%20https://www.radiologische-allianz.de/termin-machen/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WitqmmrBLMlx9pCCrghdXi0_VQQNrrfVlyDHFk7VxPt74Ld_HQk6djAIEt7Ob6eevgT0PN6Jk0PSvqUSMBxRphzA_c8CseclR5nDinAeVgfWauedl8T0fORgN0WKbhg0MNSY73IGg",
+   "cid": "7599559837617421601",
+   "fid": "0x47b18f1d9b43a65f:0x69770f687a82fd21",
+   "placeId": "ChIJX6ZDmx2PsUcRIf2CemgPd2k"
+  },
+  {
+   "position": 2,
+   "title": "Conradia Radiologie Hamburg | Alte Holstenstraße Bergedorf",
+   "address": "Alte Holstenstraße 16, 21031 Bergedorf, Deutschland",
+   "latitude": 53.4934668,
+   "longitude": 10.206579099999999,
+   "rating": 4.3,
+   "ratingCount": 234,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.conradia.de/radiologie-hamburg-bergedorf/",
+   "phoneNumber": "+49 40 2533010",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00",
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/hamburg/conradia-radiologie-hamburg?pid=practice-196296&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYaUxUuoxgQesGF8L9D8t18ryZlqtomYLeLjhQZHnuoOWw92O9V3QfASfEYOiBpj2gulAx1LFqZNu6iKR8dbaIeXjsaLRw%3D%3D",
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/hamburg/conradia-radiologie-hamburg/booking/places?profile_skipped=true&specialityId=1291&telehealth=false"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhQvdaRZ3iuzRim_sJonDcC-VoIXjyXiro_AHU90OzR4s5nCqNZ1tjnUq9UMp0y_qu4Ig2UsaOZ6xqq2MmuNu4xQPD4DEFBLLpYv6ndhs9-Gg74BfubDxkZgCr32ns7PJDcdTYrNg",
+   "cid": "14168930271377784015",
+   "fid": "0x47b1f3a987351f9f:0xc4a22702f8c07ccf",
+   "placeId": "ChIJnx81h6nzsUcRz3zA-AInosQ"
+  },
+  {
+   "position": 3,
+   "title": "Conradia Radiologie im Johanniter-Krankenhaus Geesthacht",
+   "address": "Am Runden Berge 3, 21502 Geesthacht, Deutschland",
+   "latitude": 53.431668099999996,
+   "longitude": 10.3854755,
+   "rating": 4,
+   "ratingCount": 13,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Diagnose-Center",
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://www.conradia.de/radiologie-krankenhaus-geesthacht/",
+   "phoneNumber": "+49 40 2533010",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–16:00",
+    "Dienstag": "08:00–16:00",
+    "Mittwoch": "08:00–16:00",
+    "Donnerstag": "08:00–16:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/hamburg/conradia-radiologie-hamburg?pid=practice-196444"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgfqN5k3GmoZSWUJNSMZmd9nq_t22vyLkbT5OxCuYFs-5UaRXKpjRD5HkxmPQISaEbuTqPXdrxuuLzrJpi55scFTK73n3WwP9Gv5siE3rRutXSeeWdP03eauXqr65QfOuq9SK86Lg",
+   "cid": "10076160245213513431",
+   "fid": "0x47b1e563ffc51dfb:0x8bd5b65b73dd46d7",
+   "placeId": "ChIJ-x3F_2PlsUcR10bdc1u21Ys"
+  },
+  {
+   "position": 4,
+   "title": "Kernspinzentrum Hamburg-Süd - MRT Privatpraxis in Harburg",
+   "address": "Harburger Rathausstraße 29, 21073 Harburg, Deutschland",
+   "latitude": 53.459843199999995,
+   "longitude": 9.9810211,
+   "rating": 4.7,
+   "ratingCount": 425,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://kernspinzentrum-hamburg-sued.de/",
+   "phoneNumber": "+49 40 770429",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–21:00",
+    "Dienstag": "07:00–21:00",
+    "Mittwoch": "07:00–21:00",
+    "Donnerstag": "07:00–21:00",
+    "Freitag": "07:00–18:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/hamburg/kernspinzentrum-sued?pid=practice-79388&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYL4dH_Ceb2_c8DSog8LT7NUWz8TxBrDo28q5W3FUfeHtC7dxJkPYEiO4GN4bu_lY7Gr9xs-wBc4wuUzt7L_rAI6Bk4Qg%3D%3D",
+    "https://kernspinzentrum-hamburg-sued.de/online-terminanfrage-fuer-privatpatienten"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhkteIJNGQ1EZMqOi2LDdmWOhe7shEr650KP7fXDnM-HZt_ULaMUQehnrI0EmCUZ6jTWxOXpw2ndrrwVL54i58-BEIFOpAP5ehr5cXDnyL6HsKtMw_5bDe0ZAS4523n0gnTL1xV_Q",
+   "cid": "10823062455494858876",
+   "fid": "0x47b191aff37cbc2f:0x96333df5d1a3587c",
+   "placeId": "ChIJL7x886-RsUcRfFij0fU9M5Y"
+  },
+  {
+   "position": 5,
+   "title": "Radiologische Allianz, Im Phoenix-Center, Moorstraße",
+   "address": "Im Phoenix-Center, Moorstraße 6, 21073 Harburg, Deutschland",
+   "latitude": 53.4568095,
+   "longitude": 9.987302399999999,
+   "rating": 4.1,
+   "ratingCount": 141,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt"
+   ],
+   "website": "https://www.radiologische-allianz.de/praxen/phoenixcenter-harburg/",
+   "phoneNumber": "+49 40 325552100",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00",
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/hamburg/radiologische-allianz?pid=practice-221124&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYZNEPA6eKsXsx_lUuwTCQSqXGsLn5YhcFAkN_gJNOHDzBNE1h4psuKMn2JqJmuq2r7fisZM-ZkthhZwW0XcwyrX7ikJeQ%3D%3D",
+    "https://www.radiologische-allianz.de/termin-machen/",
+    "https://www.doctolib.de/radiologie-zentrum/hamburg/radiologische-allianz?pid=practice-221124"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj71h-_4taTZfWWgyDcYgrHiEF6sXhIrwCY2P9ksrhNfVRhCSZds2P-JF0fgANHc68_IiA4ASLLSid0uR9gsKqjgpH7k5Hkp7rCdLjMUDjJeEshsXMCv9vZ7IEANt_4F89ZryxYxg",
+   "cid": "1474294031606516409",
+   "fid": "0x47b18612dd30e0bb:0x1475be9c50628ab9",
+   "placeId": "ChIJu-Aw3RKGsUcRuYpiUJy-dRQ"
+  },
+  {
+   "position": 6,
+   "title": "Radiologische Allianz, Mörkenstraße",
+   "address": "Mörkenstraße 47, 22767 Altona, Deutschland",
+   "latitude": 53.5494541,
+   "longitude": 9.943827599999999,
+   "rating": 4.3,
+   "ratingCount": 161,
+   "type": "Arzt",
+   "types": [
+    "Arzt",
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "http://www.radiologische-allianz.de/praxen/moerkenstrasse-47/",
+   "phoneNumber": "+49 40 325552100",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–19:00",
+    "Dienstag": "08:00–19:00",
+    "Mittwoch": "08:00–19:00",
+    "Donnerstag": "08:00–19:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.google.com/maps/reserve/appt/place/ChIJ__CZ8HyPsUcRvFpoyK7ltGg/mid/%2Fg%2F1tyyw553?sourceurl=https://www.google.com/search?tbm%3Dmap%26q%3DRadiologie%26pb%3D!4m9!1m3!1d75970.38159386456!2d10.1105!3d53.485!2m0!3m2!1i1728!2i370!4f13.1!7i20!8i0!10b1!12m35!1m2!18b1!30b1!2m3!5m1!6e2!20e3!6m13!4b1!49b1!63m0!66b1!74i150000!75b1!85b1!89b1!91b1!114b1!149b1!196b1!206b1!10b1!12b1!13b1!14b1!16b1!17m1!3e1!20m3!5e2!6b1!14b1!46m1!1b0!94b1!19m4!2m3!1i360!2i120!4i8!20m57!2m2!1i203!2i100!3m2!2i4!5b1!6m6!1m2!1i86!2i86!1m2!1i408!2i240!7m42!1m3!1e1!2b0!3e3!1m3!1e2!2b1!3e2!1m3!1e2!2b0!3e3!1m3!1e8!2b0!3e3!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e9!2b1!3e2!1m3!1e10!2b0!3e3!1m3!1e10!2b1!3e2!1m3!1e10!2b0!3e4!2b1!4b1!9b0!22m6!1s9OAWZ6buJea7hbIP8M6GyAk:440!2s1i:0,t:20588,p:9OAWZ6buJea7hbIP8M6GyAk:440!4m1!2i20588!7e81!12e3!24m107!1m28!13m9!2b1!3b1!4b1!6i1!8b1!9b1!14b1!20b1!25b1!18m17!3b1!4b1!5b1!6b1!13b1!14b1!17b1!21b1!22b1!25b1!27m1!1b0!28b0!31b0!32b0!33m1!1b0!5m5!2b1!5b1!6b1!7b1!10b1!10m1!8e3!11m1!3e1!14m1!3b1!17b1!20m2!1e3!1e6!24b1!25b1!26b1!29b1!30m1!2b1!36b1!39m3!2m2!2i1!3i1!43b1!52b1!54m1!1b1!55b1!56m1!1b1!65m5!3m4!1m3!1m2!1i224!2i298!71b1!72m19!1m5!1b1!2b1!3b1!5b1!7b1!4b1!8m10!1m6!4m1!1e1!4m1!1e3!4m1!1e4!3sother_user_reviews!6m1!1e1!9b1!89b1!98m3!1b1!2b1!3b1!103b1!113b1!114m3!1b1!2m1!1b1!117b1!122m1!1b1!125b0!126b1!127b1!26m4!2m3!1i80!2i92!4i8!30m28!1m6!1m2!1i0!2i0!2m2!1i530!2i370!1m6!1m2!1i1678!2i0!2m2!1i1728!2i370!1m6!1m2!1i0!2i0!2m2!1i1728!2i20!1m6!1m2!1i0!2i350!2m2!1i1728!2i370!31b1!34m19!2b1!3b1!4b1!6b1!7b1!8m6!1b1!3b1!4b1!5b1!6b1!7b1!9b1!12b1!14b1!20b1!23b1!25b1!26b1!37m1!1e81!42b1!46m1!1e2!47m0!49m9!3b1!6m2!1b1!2b1!7m2!1e3!2b1!8b1!9b1!50m5!1m1!4BIAE!2e2!3m1!3b1!59BQ2dBd0Fn!61b1!67m3!7b1!10b1!14b0!69i709%26hl%3Dde"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiwmNM9_bwZwpPXbUVZhCWvYpSbLW3M4hL7HpJa5doxvgccb4UhCG2FnNcVfrqsInbjkiNDZTLJ-8RyjUEqqMumHvJbvfgCv8Z_bwTvxxowRh3-BdEp7hUHAsB273l3r5W4LvAIdKoDn-rZ",
+   "cid": "7544907814601775804",
+   "fid": "0x47b18f7cf099f0ff:0x68b4e5aec8685abc",
+   "placeId": "ChIJ__CZ8HyPsUcRvFpoyK7ltGg"
+  },
+  {
+   "position": 7,
+   "title": "Radiologische Allianz, Nuklearmedizin Spitalerhof",
+   "address": "Spitalerstraße 8, 20095 Hamburg, Deutschland",
+   "latitude": 53.5523804,
+   "longitude": 10.003617,
+   "rating": 4.6,
+   "ratingCount": 73,
+   "type": "Arzt",
+   "types": [
+    "Arzt"
+   ],
+   "website": "https://petct-zentrum-hamburg.de/",
+   "phoneNumber": "+49 40 325552120",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00",
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–16:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/hamburg/radiologische-allianz?pid=practice-268914&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYWFE64DZznzc8wrFClm484QMZ-ZUV8xOy-xhcLaZAtBnHI-AS5qt40G-L35yIXHtp0TrA4VcjpfOXvf_8o4hFGkf3n6A%3D%3D",
+    "https://www.radiologische-allianz.de/termin-machen/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whi4shL2-w0a8n5XkOInLqfWLSbkgK-YDQZxqSCdp2d_wHkwT0YJdpQXRf94gIAU9-gxPLz9xMIu9fxe9_hk6h83uY8fRkrWIM0AwLrzo6kbEaEZRIz93_Zf1HbJkrWjd36AD1x",
+   "cid": "4935655056820456549",
+   "fid": "0x47b18f20bff2e907:0x447ef81fbba4cc65",
+   "placeId": "ChIJB-nyvyCPsUcRZcykux_4fkQ"
+  },
+  {
+   "position": 8,
+   "title": "Beyond Imaging MRT Diagnostikzentrum Hamburg",
+   "address": "Alter Wall 55, 20457 Hamburg, Deutschland",
+   "latitude": 53.5495534,
+   "longitude": 9.989086,
+   "rating": 4.4,
+   "ratingCount": 53,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://beyond-imaging.com/standorte/beyond-imaging-hamburg/?utm_source=google&utm_medium=gmb&utm_campaign=profile",
+   "phoneNumber": "+49 40 696326000",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00",
+    "Donnerstag": "Geschlossen",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://beyond-imaging.com/online-termin/?utm_source=google&utm_medium=gmb&utm_campaign=termin"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhNRAwm-xOU9Ct1KuJlNNxucOcXXfk8COjSt8GHrxC-0NCXS8sXkxATacjQdleKSsLHuBu9MfwA4lQiBp6PGg7jQHKWU34FROdOoPTvCIWfuPpO5cKSY1MjLMUKd4nsITjZgPsK1g",
+   "cid": "4225679254994374989",
+   "fid": "0x47b18f506f83205f:0x3aa4a0e4d0ad514d",
+   "placeId": "ChIJXyCDb1CPsUcRTVGt0OSgpDo"
+  },
+  {
+   "position": 9,
+   "title": "Kernspinzentrum Europa Passage - MRT Privatpraxis in Hamburg",
+   "address": "Hermannstraße 22, 20095 Hamburg, Deutschland",
+   "latitude": 53.5515416,
+   "longitude": 9.9955331,
+   "rating": 4.8,
+   "ratingCount": 312,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik"
+   ],
+   "website": "https://kernspinzentrum-europapassage.de/",
+   "phoneNumber": "+49 40 30208000",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–21:00",
+    "Dienstag": "07:00–21:00",
+    "Mittwoch": "07:00–21:00",
+    "Donnerstag": "07:00–21:00",
+    "Freitag": "07:00–18:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/hamburg/kernspinzentrum-europapassage?pid=practice-79389&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYa_owshiCVV09qclPo05txuMpmV-g8Go3pwFoNvzIQ9kwW6Te4pdxyjjhQNwoqWb4Bjf7IrCYH5Ktzd7-Q_Cgd4mhDR1Q%3D%3D",
+    "https://kernspinzentrum-europapassage.de/online-terminanfrage-fuer-privatpatienten"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whj50xbYE7yGX14S_l-4KtHNQGx2LAWH2SFagLYBeOSrPTEm7qoVaeX6lQUM9R9ga-BkKiWtovrKqzdN_c5eGe9YPLatixnV-spKUDytj5pgig0TKn3RJBY7moeqIsyzvOYyi3haw",
+   "cid": "1064837496377447625",
+   "fid": "0x47b18f1dc6346d17:0xec7100fab1814c9",
+   "placeId": "ChIJF200xh2PsUcRyRQYqw8Qxw4"
+  },
+  {
+   "position": 10,
+   "title": "MRT Am Alten Wall | Dr. Thomsen & Kollegen | MRT-Praxis für Privat- und BG-Patienten sowie Selbstzahler",
+   "address": "Alter Wall 55, 20457 Hamburg, Deutschland",
+   "latitude": 53.5495534,
+   "longitude": 9.989086,
+   "rating": 4.9,
+   "ratingCount": 89,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arztpraxis",
+    "Kernspintomografiezentrum"
+   ],
+   "website": "http://www.mrt-am-alten-wall.de/",
+   "phoneNumber": "+49 40 37415105",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00",
+    "Donnerstag": "09:00–14:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/privatpraxis/hamburg/mrt-am-alten-wall-dr-thomsen-kollegen?pid=practice-692486&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYbNWP3v8OHTQB7Jp1v5i_XBn_kS39VnkzDjcA6JVHEa3u9bjXqJagg87U8FiAvhK1FJwRGFS0Tt2rUC_44qcMQbIiFuKA%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh7lIbPHOKuoM6lALA9y20l1QKl4RbdFdIy3hPfqt5PJFgouM407hLk79QsU4nwKT_tJMKw2-ClGxmp2xsyXf-VI8urMZSY8PrQURb6PK7oSvW5gKh3bhAzfGqpOJgTW3zAkKKb",
+   "cid": "11432231290015761636",
+   "fid": "0x47b18fad2cd9ed11:0x9ea771c9a77ec4e4",
+   "placeId": "ChIJEe3ZLK2PsUcR5MR-p8lxp54"
+  },
+  {
+   "position": 11,
+   "title": "Radiologie Hamburg - Privatpraxis Radiologie-Raboisen 38",
+   "address": "Raboisen 38, 20095 Hamburg, Deutschland",
+   "latitude": 53.5533438,
+   "longitude": 10.0000042,
+   "rating": 4.9,
+   "ratingCount": 69,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arztpraxis"
+   ],
+   "website": "https://www.radiologie-raboisen38.de/",
+   "phoneNumber": "+49 40 30382804",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–20:00",
+    "Dienstag": "08:00–20:00",
+    "Mittwoch": "08:00–20:00",
+    "Donnerstag": "08:00–20:00",
+    "Freitag": "08:00–20:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/hamburg/radiologie-raboisen-38?pid=practice-462287&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYbr7cSoLaEWMkK_r8g-QR6whwssHaozJ0JCFktsTHSpT5vrE_tebDB4uz4RBl0WTT0JL4qDo9pQ01LBMy8NIbVg0vQYvg%3D%3D",
+    "http://www.radiologie-raboisen38.de/online-termine/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh8uoaZYvZ5FmHtByU-_CIxuEi1qMjq96HB9PwixIyER0BdLdXHq1EtYTwPuXUfRYvld7h-nl_IQbtBwfLElEiN3Xa8mzrOzv3qQTIByTQGdHblLAOtb7ZolJZEMV5qnXZwc23dMQ",
+   "cid": "18140630174663827927",
+   "fid": "0x47b18f1e106558f5:0xfbc07707da91e1d7",
+   "placeId": "ChIJ9VhlEB6PsUcR1-GR2gd3wPs"
+  },
+  {
+   "position": 12,
+   "title": "Radiologische Allianz, Holstenstraße",
+   "address": "Holstenstraße 2, An der ENDO-Klinik, Holstenstraße 2, 22767 Hamburg-Altona, Deutschland",
+   "latitude": 53.55083,
+   "longitude": 9.9545829,
+   "rating": 4.8,
+   "ratingCount": 38,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt"
+   ],
+   "website": "http://www.radiologische-allianz.de/praxen/holstenstrasse-2/",
+   "phoneNumber": "+49 40 325552100",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–12:00",
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–12:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/hamburg/radiologische-allianz?pid=practice-541270&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYb1ndNYvyGS9Zn1Dn33vHw5G5_xayQAYbpqvB8rzy1l_BckpzxLpu3nIG86aPpLnKKsRxHXHpO_gDdW4Kq2wZWhiCXSyQ%3D%3D",
+    "https://www.radiologische-allianz.de/termin-machen/"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgAO6QJQaozzOUUa7QKK93ay60yflXISfvbErBV3cBUzi15QQCDxcSkQXYVLH_2eYSnbrD_VuEsjYuaR20cjPOe57j8PA8O24yThT6Yot7JxpfJDSCXuQBXo0jdrHL2E1NWIGbA",
+   "cid": "5907206240809026097",
+   "fid": "0x47b18f6ffa78f887:0x51fa9cc73e648231",
+   "placeId": "ChIJh_h4-m-PsUcRMYJkPsec-lE"
+  },
+  {
+   "position": 13,
+   "title": "Radiologie am Rathausmarkt, Eine Privatpraxis der Radiologischen Allianz",
+   "address": "Mönckebergstraße 31, 20095 Hamburg, Deutschland",
+   "latitude": 53.5502918,
+   "longitude": 9.994400599999999,
+   "rating": 4.4,
+   "ratingCount": 41,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe",
+    "Arzt"
+   ],
+   "website": "http://www.radiologische-allianz.de/praxen/radiologie-am-rathausmarkt-privatpraxis/",
+   "phoneNumber": "+49 40 325552200",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00",
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/hamburg/radiologische-allianz?pid=practice-183368&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYatp1hbl4GYd_xukXy1fwvuhMkGMjPU_b5VlqtIHhTKWCOfpFWeA1wmtxjM0VQKogEs7I0g34ewUIy_tNjFLcoOAQPXEQ%3D%3D",
+    "https://www.radiologische-allianz.de/termin-machen/",
+    "https://www.doctolib.de/privatpraxis/hamburg/radiologische-allianz?pid=practice-136753"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjSpMbkzj5sm6ksS98_h8-QAvzL6aJJFt9O7bVDVsgkwNoqcN6TGfEg0-AzdHAcSnMvya6NWuJEVMe-FqaMpcntDnrBUpwONWwXFzc4dm-8uCVRiNwr16UIOrremhLPWZd2q-7rlw",
+   "cid": "8814164545757988515",
+   "fid": "0x47b18f1c5ea1db77:0x7a5233f475bf46a3",
+   "placeId": "ChIJd9uhXhyPsUcRo0a_dfQzUno"
+  },
+  {
+   "position": 14,
+   "title": "Radiologische Praxis Altona Dres. med. C. Müller-Ruchholtz u. F. Rajput",
+   "address": "Othmarscher Kirchenweg 166, 22763 Altona, Deutschland",
+   "latitude": 53.553709999999995,
+   "longitude": 9.89998,
+   "rating": 4.9,
+   "ratingCount": 97,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.mrt-hamburg.de/",
+   "phoneNumber": "+49 40 8804011",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00",
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiKaESNRsig_EcdyBg6zrC5rWTvkRn8Nt4nfUbOSeBRjtqCFRjKw65Gktc6trI8Idl1ys7JWS_aSfo61oUyfPbKrHrQuTRtxSLxCjczD5ubqwkaOh8tmT_6BvwYRHMG-M3Bagvy",
+   "cid": "10569347549586631599",
+   "fid": "0x4163a34b2305dc17:0x92addd98f8c1abaf",
+   "placeId": "ChIJF9wFI0ujY0ERr6vB-JjdrZI"
+  },
+  {
+   "position": 15,
+   "title": "Asklepios MVZ Harburg - Praxis für Radiologie",
+   "address": "Eißendorfer Pferdeweg 52, 21075 Harburg, Deutschland",
+   "latitude": 53.459599499999996,
+   "longitude": 9.950192099999999,
+   "rating": 4.8,
+   "ratingCount": 4,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.asklepios.com/mvz-harburg/praxen/radiologie",
+   "phoneNumber": "+49 40 1818863458",
+   "openingHours": {
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "08:00–17:00",
+    "Dienstag": "08:00–17:00",
+    "Mittwoch": "08:00–17:00",
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–15:30",
+    "Samstag": "24 Stunden geöffnet"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhknxAolTKSSJJDtjlhot3_hBcZIonwUVijHL1RUezry6xjIJOVUrQJbgLRehqpM-Nhrf_Qg2ARr1-x3n0zku3ZWCcTc8_uS8cSEu1V2sD1yLV22Z1V9xQjEPwGSIUfNwVX8Efj",
+   "cid": "9574719971820059605",
+   "fid": "0x47b1905aed3b086f:0x84e03d15d82c3bd5",
+   "placeId": "ChIJbwg77VqQsUcR1Tss2BU94IQ"
+  },
+  {
+   "position": 16,
+   "title": "Kernspinzentrum Am Neuen Wall - MRT Privatpraxis",
+   "address": "Stadthausbrücke 3, 20355 Hamburg, Deutschland",
+   "latitude": 53.5503332,
+   "longitude": 9.9856929,
+   "rating": 4.6,
+   "ratingCount": 53,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Radiologe"
+   ],
+   "website": "https://kernspinzentrum-am-neuen-wall.de/",
+   "phoneNumber": "+49 40 30208820",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–21:00",
+    "Dienstag": "07:00–21:00",
+    "Mittwoch": "07:00–21:00",
+    "Donnerstag": "07:00–21:00",
+    "Freitag": "07:00–18:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/hamburg/radiologie-am-fleet?pid=practice-116727&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYdOxIQzcdO34QPGU-w47BMv_2yaoF_2NlHLS-PtrVMnpjlZqYoQnZbS9pSt05pjHwWSKprkyRhGCP4hEA0h3-jbJFqQg%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiaOlpTlAeXv91RDut-zZHD9xbrUBM6drFauxH-9sXJgksi4Sc_v0IDDhAdzMIcRSJLCF1qqw6v6BJhvTW1ol292btgulF2J48iNQDwnBz71jc1Ykqx0_IJNo1Xz9TIPGMnUzmPXNGqX0E",
+   "cid": "9072133511696877502",
+   "fid": "0x47b18f1887ee775d:0x7de6b15cd79c07be",
+   "placeId": "ChIJXXfuhxiPsUcRvgec11yx5n0"
+  },
+  {
+   "position": 17,
+   "title": "Radiologische Allianz am Bethesda Krankenhaus Bergedorf",
+   "address": "Glindersweg 80, 21029 Bergedorf, Deutschland",
+   "latitude": 53.4854394,
+   "longitude": 10.235313999999999,
+   "rating": 4.4,
+   "ratingCount": 17,
+   "type": "Medizinisches Zentrum für bildgebende Diagnostik",
+   "types": [
+    "Medizinisches Zentrum für bildgebende Diagnostik",
+    "Krankenhaus"
+   ],
+   "website": "https://www.radiologische-allianz.de/standorte/bethesda-krankenhaus-bergedorf",
+   "phoneNumber": "+49 40 325552114",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "17:00–00:00",
+    "Dienstag": "00:00–17:00",
+    "Mittwoch": "08:00–17:00",
+    "Donnerstag": "08:00–17:00",
+    "Freitag": "08:00–17:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/radiologie-zentrum/hamburg/radiologische-allianz?pid=practice-547238&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYZ152O7KhWFa8oy_i-HvQNQ_zZVoHyrBFxGM1CqkJWzd28QvjqL-v3kR-ZFNFxlpi8xfbk5x3CdkdmeVqgD4_G6T1lkg%3D%3D"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgTHyqYHmqVkCWtT2E7_6BhBmWL8lO4ulDUWRnBuJn54RRUpLw3-o83dCOkvw_TnC6vtDijHNm9ZRazI4mbMGZOu5tRbdsDorfpz046EgMDqUM-SwIrcb9WGFhmoe3j5I7jD6Kz",
+   "cid": "5787425682079640464",
+   "fid": "0x47b1f26f01b280b9:0x505110fea8546b90",
+   "placeId": "ChIJuYCyAW_ysUcRkGtUqP4QUVA"
+  },
+  {
+   "position": 18,
+   "title": "Conradia Radiologie | Privat-Standort Weidenbaumsweg in Bergedorf",
+   "address": "Weidenbaumsweg 6, 21029 Bergedorf, Deutschland",
+   "latitude": 53.489573199999995,
+   "longitude": 10.207696799999999,
+   "rating": 3.9,
+   "ratingCount": 32,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.conradia.de/radiologie-hamburg-weidenbaumsweg/",
+   "phoneNumber": "+49 40 2533010",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "08:00–18:00",
+    "Dienstag": "08:00–18:00",
+    "Mittwoch": "08:00–18:00",
+    "Donnerstag": "08:00–18:00",
+    "Freitag": "08:00–18:00",
+    "Samstag": "Geschlossen"
+   },
+   "bookingLinks": [
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/hamburg/conradia-radiologie-hamburg?pid=practice-196441&utm_source=google_appointment_redirect&utm_campaign=gmb&utm_medium=organic&rwg_token=ALcMQYYWrdhKvr0QSTVtF2r88UvAybhLS0Euj5CzageWyIEVC60UF7F5bEF47d03KlCm1vmkHzBqEOdhe1WiZdxZafgSCZg7YQ%3D%3D",
+    "https://www.doctolib.de/medizinisches-versorgungszentrum-mvz/hamburg/conradia-radiologie-hamburg/booking?profile_skipped=true"
+   ],
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiGjQIYBVX8tmFCgTUoeUZpAVUbGOPMERJNWt9N5Tkkum5YNjbw_dSInXWkHLYxyF9bKjViSKSNJ6zg3e1wTolrbHPbilIoVFR2TMT_Ae43biIz1-xuCxDornT4svLSkZQWi3Go",
+   "cid": "17352389956178361192",
+   "fid": "0x47b1f28e8c386791:0xf0d012ba6e113b68",
+   "placeId": "ChIJkWc4jI7ysUcRaDsRbroS0PA"
+  },
+  {
+   "position": 19,
+   "title": "Privatpraxis für Radiologie und Neuroradiologie Hamburg",
+   "address": "Raboisen 40, 20095 Hamburg, Deutschland",
+   "latitude": 53.5532806,
+   "longitude": 9.9997914,
+   "rating": 4.9,
+   "ratingCount": 18,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "http://www.radiologiehamburg.de/",
+   "phoneNumber": "+49 40 32526006",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "07:00–21:00",
+    "Dienstag": "07:00–21:00",
+    "Mittwoch": "07:00–21:00",
+    "Donnerstag": "07:00–21:00",
+    "Freitag": "07:00–21:00",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjsg6yDIMRSZidhk9Xl8B9cadrWFscdsLUzIRWPKHnfsohZ6q-1VuHVl3hQ53yPHN79fLF9iQYL_Lb7RJigQtJu9LgSynz4yAQ4ERHXI2fldNN8TxZCr_v_MStgoZ38nU5WAUWs",
+   "cid": "127955910413669432",
+   "fid": "0x4163a34b202cecd5:0x1c69738fb1e5438",
+   "placeId": "ChIJ1ewsIEujY0EROFQe-ziXxgE"
+  },
+  {
+   "position": 20,
+   "title": "Asklepios Klinik Altona - Radiologie",
+   "address": "Paul-Ehrlich-Straße 1, 22763 Altona, Deutschland",
+   "latitude": 53.5545532,
+   "longitude": 9.902420399999999,
+   "rating": 3.5,
+   "ratingCount": 8,
+   "type": "Radiologe",
+   "types": [
+    "Radiologe"
+   ],
+   "website": "https://www.asklepios.com/altona/abteilungen-spezialistinnen/abteilungen/radiologie",
+   "phoneNumber": "+49 40 1818811811",
+   "openingHours": {
+    "Sonntag": "24 Stunden geöffnet",
+    "Montag": "24 Stunden geöffnet",
+    "Dienstag": "24 Stunden geöffnet",
+    "Mittwoch": "24 Stunden geöffnet",
+    "Donnerstag": "24 Stunden geöffnet",
+    "Freitag": "24 Stunden geöffnet",
+    "Samstag": "24 Stunden geöffnet"
+   },
+   "bookingLinks": [
+    "https://www.asklepios.com/altona/abteilungen-spezialistinnen/abteilungen/radiologie/termine-sprechstunden"
+   ],
+   "cid": "1378542044608454006",
+   "fid": "0x47b185a4a4e3d94d:0x132190af8cd3dd76",
+   "placeId": "ChIJTdnjpKSFsUcRdt3TjK-QIRM"
+  }
+ ],
+ "credits": 3
+}

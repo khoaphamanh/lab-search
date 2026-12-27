@@ -1,0 +1,150 @@
+{
+ "site": "naturheilpraxis-heilpraktikerin.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.5684,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Carmen Hercegfi – Praxis für Funktionelle Medizin",
+  "dexa": {
+   "status": "no",
+   "reason": "Body composition is measured only with bioimpedance (BIA, seca mBCA Alpha), not with DEXA."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "People can book a lab-only appointment without treatment or prior anamnesis, pay 50 € for the consultation plus the lab costs themselves, and the blood is taken at the practice in Hamburg."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Wenn du „nur“ ein Labor machen möchtest, zum Beispiel, weil du wissen möchtest, wie deine Versorgung mit Nährstoffen ist. Ob eine Blutentnahme direkt möglich ist, hängt von der Uhrzeit ab, melde dich dafür gern vorab.",
+    "url": "https://naturheilpraxis-heilpraktikerin.de/kosten/",
+    "words": [
+     "„nur“ ein Labor machen möchtest",
+     "Blutentnahme"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Beratungsgespräch Labor (30 Minuten): 50 €. Die Laborkosten kommen dazu und hängen von den Werten ab.",
+     "en": "Lab consultation (30 minutes): €50. The lab costs are extra and depend on the values tested.",
+     "vi": "Buổi tư vấn xét nghiệm (30 phút): 50 €. Chi phí xét nghiệm tính thêm, tùy theo các chỉ số được chọn."
+    },
+    "price_from": 50,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Vor dem Test gibt es ein Beratungsgespräch mit der Heilpraktikerin, keiner Ärztin. Vorher nach den Laborkosten fragen und ob die Blutabnahme am selben Termin möglich ist.",
+     "en": "Before the test there is a consultation with a naturopath, who is not a doctor. Ask beforehand about the lab costs and whether the blood can be taken at the same appointment.",
+     "vi": "Trước khi xét nghiệm có buổi tư vấn với chuyên viên trị liệu tự nhiên, không phải bác sĩ. Nên hỏi trước về chi phí xét nghiệm và việc có thể lấy máu ngay trong buổi hẹn đó không."
+    },
+    "locations": [
+     {
+      "name": "Carmen Hercegfi – Praxis für Funktionelle Medizin",
+      "street": "Humboldtstraße 102",
+      "postcode": "22083",
+      "city": "Hamburg",
+      "phone": "+49 151 29 703 659"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Blutbild, Schilddrüse (TSH, freies T3 und T4, reverses T3), Leber- und Nierenwerte, Homocystein, Eisenstoffwechsel sowie Blutzucker: Langzeitblutzucker (HbA1c), Insulin und HOMA-Index zur Insulinresistenz.",
+      "url": "https://naturheilpraxis-heilpraktikerin.de/labor/",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "Blutbild, Schilddrüse (TSH, freies T3 und T4, reverses T3), Leber- und Nierenwerte, Homocystein, Eisenstoffwechsel sowie Blutzucker: Langzeitblutzucker (HbA1c), Insulin und HOMA-Index zur Insulinresistenz.",
+      "url": "https://naturheilpraxis-heilpraktikerin.de/labor/",
+      "words": [
+       "Langzeitblutzucker (HbA1c)"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Blutbild, Schilddrüse (TSH, freies T3 und T4, reverses T3), Leber- und Nierenwerte, Homocystein, Eisenstoffwechsel sowie Blutzucker: Langzeitblutzucker (HbA1c), Insulin und HOMA-Index zur Insulinresistenz.",
+      "url": "https://naturheilpraxis-heilpraktikerin.de/labor/",
+      "words": [
+       "Schilddrüse (TSH"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Blutbild, Schilddrüse (TSH, freies T3 und T4, reverses T3), Leber- und Nierenwerte, Homocystein, Eisenstoffwechsel sowie Blutzucker: Langzeitblutzucker (HbA1c), Insulin und HOMA-Index zur Insulinresistenz.",
+      "url": "https://naturheilpraxis-heilpraktikerin.de/labor/",
+      "words": [
+       "Leber- und Nierenwerte"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Blutbild, Schilddrüse (TSH, freies T3 und T4, reverses T3), Leber- und Nierenwerte, Homocystein, Eisenstoffwechsel sowie Blutzucker: Langzeitblutzucker (HbA1c), Insulin und HOMA-Index zur Insulinresistenz.",
+      "url": "https://naturheilpraxis-heilpraktikerin.de/labor/",
+      "words": [
+       "Nierenwerte"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Blutbild, Schilddrüse (TSH, freies T3 und T4, reverses T3), Leber- und Nierenwerte, Homocystein, Eisenstoffwechsel sowie Blutzucker: Langzeitblutzucker (HbA1c), Insulin und HOMA-Index zur Insulinresistenz.",
+      "url": "https://naturheilpraxis-heilpraktikerin.de/labor/",
+      "words": [
+       "Eisenstoffwechsel"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Cholesterin, LDL und Non-HDL-Cholesterin, LDL-Subklassen (kleine, dichte und große LDL-Partikel), ergänzt um Spezialwerte wie Lipoprotein(a) und Lp-PLA2.",
+      "url": "https://naturheilpraxis-heilpraktikerin.de/labor/",
+      "words": [
+       "Cholesterin",
+       "LDL"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamine bioaktiv gemessen (zum Beispiel B-Vitamine), freies Vitamin D, Vitamin-K2-Status, Vollblutmineralanalyse mit Spurenelementen wie Selen und Lithium, Aminosäuren und das Fettsäureprofil.",
+      "url": "https://naturheilpraxis-heilpraktikerin.de/labor/",
+      "words": [
+       "Vitamine",
+       "Vollblutmineralanalyse"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Hormone untersuche ich i.d.R. im Speichel, seltener im Blut.",
+      "url": "https://naturheilpraxis-heilpraktikerin.de/labor/",
+      "words": [
+       "Hormone",
+       "im Blut"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Dazu Ursachendiagnostik bei erhöhtem Histamin, Laktose- und Fruktoseintoleranz, Nahrungsmittelzusatzstoffe, Nahrungsmittelreaktionen vom Typ IV und ein IgE-Allergenprofil.",
+      "url": "https://naturheilpraxis-heilpraktikerin.de/labor/",
+      "words": [
+       "IgE-Allergenprofil"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "site": "orthopaedie-stolz.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.3085,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Orthopädie Stolz",
+  "dexa": {
+   "status": "unconfirmed",
+   "reason": "The practice offers a body composition measurement (body fat, muscle mass) within its health consultation, but does not say which method is used and never names DEXA."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Laboratory diagnostics are only mentioned as part of the health consultation and orthopaedic examination, not as a separate blood test people can order themselves."
+  },
+  "offers": [
+   {
+    "category": "dexa",
+    "quote": "Körperzusammensetzung – Körperfettgewicht, Muskel- und Organmasse, Blut- und Gewebeflüssigkeit und Körperwasser",
+    "url": "https://www.orthopaedie-stolz.de/leistungsspektrum/gesundheitsleistungen/gesundheitsberatung",
+    "words": [
+     "Körperzusammensetzung",
+     "Körperfettgewicht",
+     "Muskel- und Organmasse"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "not_mentioned",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Die Praxis misst Körperfett und Muskelmasse, nennt aber das Messverfahren nicht. DEXA wird nicht erwähnt.",
+     "en": "The practice measures body fat and muscle mass but does not name the method. DEXA is not mentioned.",
+     "vi": "Phòng khám có đo mỡ và khối cơ nhưng không nêu phương pháp đo. DEXA không được nhắc đến."
+    },
+    "hint": {
+     "de": "Vorher fragen, ob mit DEXA oder mit einem anderen Gerät gemessen wird. Auch nach dem Preis fragen und ob die Messung ohne Gesundheitsberatung möglich ist.",
+     "en": "Ask first whether DEXA or another device is used. Also ask about the price and whether the measurement is possible without the health consultation.",
+     "vi": "Nên hỏi trước xem phép đo dùng DEXA hay thiết bị khác. Cũng nên hỏi giá và liệu có thể đo mà không cần buổi tư vấn sức khỏe không."
+    },
+    "locations": [
+     {
+      "name": "Orthopädie Stolz",
+      "street": "Poststraße 36",
+      "postcode": "20354",
+      "city": "Hamburg",
+      "phone": "040 - 35 60 00 60"
+     }
+    ],
+    "features": []
+   }
+  ]
+ }
+}

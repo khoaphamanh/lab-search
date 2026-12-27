@@ -1,0 +1,166 @@
+{
+ "site": "aheadhealth.com",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.4751,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Ahead Health",
+  "dexa": {
+   "status": "no",
+   "reason": "The DEXA scan is only offered on the Swiss pages and measures only bone density; nothing is offered in Hamburg."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The blood test can be booked online on its own for 199 EUR, without a referral, with the blood drawn at the partner centre at Colonnaden 18 in Hamburg."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Ihr Bluttest im Partnerzentrum, die ärztliche Einordnung und Ihr Aktionsplan für 199 EUR.",
+    "url": "https://www.aheadhealth.com/de/de/pricing",
+    "words": [
+     "Bluttest im Partnerzentrum",
+     "199 EUR"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Keine Überweisung nötig.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Ab 199 EUR für den Bluttest mit 66 Werten, ärztlichem Bericht und Aktionsplan. Zusatztests kosten 19 bis 149 EUR extra.",
+     "en": "From 199 EUR for the blood test with 66 values, a doctor's report and an action plan. Add-on tests cost 19 to 149 EUR extra.",
+     "vi": "Từ 199 EUR cho xét nghiệm máu với 66 chỉ số, báo cáo của bác sĩ và kế hoạch hành động. Xét nghiệm bổ sung thêm 19 đến 149 EUR."
+    },
+    "price_from": 199,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Blutabnahme in Hamburg nur dienstags und mittwochs von 08:30 bis 09:00 Uhr. Termine werden direkt bei Ahead gebucht, nicht im Partnerzentrum.",
+     "en": "Blood is taken in Hamburg only on Tuesdays and Wednesdays from 08:30 to 09:00. Appointments are booked directly with Ahead, not with the partner centre.",
+     "vi": "Tại Hamburg chỉ lấy máu vào thứ Ba và thứ Tư, từ 08:30 đến 09:00. Đặt lịch trực tiếp với Ahead, không phải với trung tâm đối tác."
+    },
+    "locations": [
+     {
+      "name": "Ahead Health – Partnerzentrum Hamburg",
+      "street": "Colonnaden 18",
+      "postcode": "20354",
+      "city": "Hamburg",
+      "phone": "+49 800 3453434"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_sugar",
+      "quote": "ApoB, hs-CRP und HbA1c",
+      "url": "https://www.aheadhealth.com/de/de",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Ihr Bericht ordnet den Wert zusammen mit Ihren anderen Blutfettwerten ärztlich ein.",
+      "url": "https://www.aheadhealth.com/de/de/pricing",
+      "words": [
+       "Blutfettwerten"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leberwerte im Normbereich",
+      "url": "https://www.aheadhealth.com/de/de",
+      "words": [
+       "Leberwerte"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Das Partnerlabor misst unter anderem Schilddrüsen-, Eisen-, Vitamin-D-",
+      "url": "https://www.aheadhealth.com/de/de",
+      "words": [
+       "Schilddrüsen-"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Ferritin und Transferrin, zusammen mit hs-CRP beurteilt",
+      "url": "https://www.aheadhealth.com/de/de",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Prüft Ihre Werte von Vitamin B12 und Folsäure (B9)",
+      "url": "https://www.aheadhealth.com/de/de/pricing",
+      "words": [
+       "Vitamin B12",
+       "Folsäure"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Enthält Gesamt- und freies Testosteron, SHBG, DHEAS und Östradiol.",
+      "url": "https://www.aheadhealth.com/de/de/pricing",
+      "words": [
+       "Testosteron",
+       "Östradiol"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Measures your omega-3 and omega-6 fatty acid balance, a key indicator of inflammation and cardiovascular risk.",
+      "url": "https://www.aheadhealth.com/de/en/pricing",
+      "words": [
+       "cardiovascular risk"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "Das prostataspezifische Antigen (PSA) ist ein Protein, das von der Prostata produziert wird.",
+      "url": "https://www.aheadhealth.com/de/de/pricing",
+      "words": [
+       "PSA",
+       "Prostata"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Ihr Bluttest im Partnerzentrum, die ärztliche Einordnung und Ihr Aktionsplan für 199 EUR.",
+      "url": "https://www.aheadhealth.com/de/de/pricing",
+      "words": [
+       "199 EUR"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Online-Bericht mit Verlauf",
+      "url": "https://www.aheadhealth.com/de/de",
+      "words": [
+       "Online-Bericht"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Schweizer Ärzte ordnen Ihre Ergebnisse ein und zeigen Ihnen konkrete nächste Schritte.",
+      "url": "https://www.aheadhealth.com/de/de",
+      "words": [
+       "Schweizer Ärzte ordnen Ihre Ergebnisse ein"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

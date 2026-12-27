@@ -1,0 +1,92 @@
+{
+ "site": "mln.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.4939,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "MVZ Medizinisches Labor Nord MLN GmbH",
+  "dexa": {
+   "status": "no",
+   "reason": "This is a medical laboratory and no text offers a DEXA scan; the only similar word is the dexamethasone test."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The Direktlabor in Hamburg-Ochsenzoll takes blood on site for people who want lab values for themselves, and customers describe choosing, booking and paying for single tests without a doctor's order."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Seit vielen Jahren nutzen Menschen unseren direkten Laborservice um schnell und unkompliziert relevante Laborwerte für sich selbst zu erhalten.",
+    "url": "https://www.mln.de/fuer-patienten/direktlabor/",
+    "words": [
+     "direkten Laborservice",
+     "Laborwerte für sich selbst"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Nicht beim Hausarzt betteln, sondern selbst alles in die Hand nehmen.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Blutabnahme erst ab 14 Jahren. Termin vorher online buchen und den Preis der gewünschten Werte prüfen.",
+     "en": "Blood is only taken from the age of 14. Book an appointment online first and check the price of the chosen values.",
+     "vi": "Chỉ lấy máu cho người từ 14 tuổi trở lên. Nên đặt lịch hẹn trực tuyến trước và xem giá của các chỉ số muốn xét nghiệm."
+    },
+    "locations": [
+     {
+      "name": "MVZ Medizinisches Labor Nord MLN GmbH",
+      "street": "Essener Str. 108",
+      "postcode": "22419",
+      "city": "Hamburg",
+      "phone": "(040) 53805 0"
+     }
+    ],
+    "features": [
+     {
+      "id": "medical_advice",
+      "quote": "Auf Wunsch auch anonym und mit ärztlicher Beratung.",
+      "url": "https://www.mln.de/fuer-patienten/direktlabor/",
+      "words": [
+       "ärztlicher Beratung"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Das Ergebnis stand bereits ein paar Stunden später online zur Verfügung und war super aufbereitet.",
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT201WFpEbDRhWHB4VlRSYU1rMHlYMlppT0hOR1gxRRAB!2m1!1s0x0:0x53650f7f3d5e6579!3m1!1s2@1:CAIQACodChtycF9oOm5XZDl4aXpxVTRaMk0yX2ZiOHNGX1E%7C%7C?hl=de",
+      "words": [
+       "Ergebnis",
+       "online zur Verfügung"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Das Angebot ist transparent, der Preis je Untersuchung wird klar aufgeführt und es gibt keine versteckten Kosten.",
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT201WFpEbDRhWHB4VlRSYU1rMHlYMlppT0hOR1gxRRAB!2m1!1s0x0:0x53650f7f3d5e6579!3m1!1s2@1:CAIQACodChtycF9oOm5XZDl4aXpxVTRaMk0yX2ZiOHNGX1E%7C%7C?hl=de",
+      "words": [
+       "Preis je Untersuchung wird klar aufgeführt"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

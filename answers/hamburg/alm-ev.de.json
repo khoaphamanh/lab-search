@@ -1,0 +1,23 @@
+{
+ "site": "alm-ev.de",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0593,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "alm-ev.de",
+  "dexa": {
+   "status": "no",
+   "reason": "This is the professional association of accredited medical laboratories, not a place where people are examined, and nothing mentions DEXA or body composition."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "This is a lobbying association for laboratories that does not take or test blood itself; direct access without referral is only a political demand."
+  },
+  "offers": []
+ }
+}

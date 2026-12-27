@@ -1,0 +1,150 @@
+{
+ "site": "hausarztelmshorn.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 1.1363,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Hausarzt Schulstraße 50 – K. Krumbiegel, M. A. Lieberei & Kollegen",
+  "dexa": {
+   "status": "no",
+   "reason": "Nothing in the texts mentions a DEXA scan or any body composition measurement."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "The practice in Elmshorn offers a self-pay blood test of the patient's choice without a doctor's indication, bookable online on its own, with a price and a known address."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Unsere Praxis kann Ihnen in festen Grenzen anbieten, ein Wunschlabor als Selbstzahlerleistung anzufertigen.",
+    "url": "https://www.hausarztelmshorn.de/wunschlabor-als-selbstzahlerleistung/",
+    "words": [
+     "Wunschlabor",
+     "Selbstzahlerleistung"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "no",
+    "referral_quote": "Dies sind Labore, die ein Patient wünscht, jedoch kein Arzt unserer Praxis eine Indikation dafür gestellt hat und es somit nicht auf Kassenkosten möglich ist.",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Ca. 14,92 € für Beratung, Auswertung, Blutabnahme und Material. Die einzelnen Laborwerte kosten extra, die Rechnung kommt vom Labor.",
+     "en": "About €14.92 for advice, interpretation, blood draw and materials. The single lab values cost extra and are billed by the lab.",
+     "vi": "Khoảng 14,92 € cho tư vấn, giải thích kết quả, lấy máu và vật tư. Từng chỉ số xét nghiệm tính tiền riêng, phòng xét nghiệm sẽ gửi hóa đơn."
+    },
+    "price_from": 14.92,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Es gibt nur bestimmte Werte, die meisten Hormone zum Beispiel nicht. Vorher nach den Laborkosten fragen und ob der Termin auch für neue Patienten möglich ist.",
+     "en": "Only certain values are offered, most hormones for example are not. Ask first about the lab costs and whether new patients can book too.",
+     "vi": "Chỉ có một số chỉ số nhất định, ví dụ hầu hết các hormone không được xét nghiệm. Nên hỏi trước về chi phí xét nghiệm và liệu bệnh nhân mới có đặt hẹn được không."
+    },
+    "locations": [
+     {
+      "name": "Hausarzt Schulstraße 50 – K. Krumbiegel, M. A. Lieberei & Kollegen",
+      "street": "Schulstraße 46-50",
+      "postcode": "25335",
+      "city": "Elmshorn",
+      "phone": "04121 21332"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Grob zusammengefasst bieten wir Ihnen internistische Standardparameter an: Differential Blutbild",
+      "url": "https://www.hausarztelmshorn.de/wunschlabor-als-selbstzahlerleistung/",
+      "words": [
+       "Differential Blutbild"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Nierenwerte (Krea, Harnstoff, Kalium, LDH)",
+      "url": "https://www.hausarztelmshorn.de/wunschlabor-als-selbstzahlerleistung/",
+      "words": [
+       "Nierenwerte"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leberwerte und Lebersyntheseparameter (GOT, GPT, GGT, AP, Bili, Albumin, Eiweiß, INR)",
+      "url": "https://www.hausarztelmshorn.de/wunschlabor-als-selbstzahlerleistung/",
+      "words": [
+       "Leberwerte"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Schilddrüsenwerte (TSH, fT3, fT4)",
+      "url": "https://www.hausarztelmshorn.de/wunschlabor-als-selbstzahlerleistung/",
+      "words": [
+       "Schilddrüsenwerte",
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamine (25-OH-Chol für Vit. D, HoloTc für B12, Ferritin, Folsäure)",
+      "url": "https://www.hausarztelmshorn.de/wunschlabor-als-selbstzahlerleistung/",
+      "words": [
+       "Vitamine"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Vitamine (25-OH-Chol für Vit. D, HoloTc für B12, Ferritin, Folsäure)",
+      "url": "https://www.hausarztelmshorn.de/wunschlabor-als-selbstzahlerleistung/",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "nüchtern und Langzeitblutzucker",
+      "url": "https://www.hausarztelmshorn.de/wunschlabor-als-selbstzahlerleistung/",
+      "words": [
+       "Langzeitblutzucker"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "als einziger Tumormarker beim Mann PSA",
+      "url": "https://www.hausarztelmshorn.de/wunschlabor-als-selbstzahlerleistung/",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Blutfettwerte (TG, LDL, HDL, ges. Cholesterin)",
+      "url": "https://www.hausarztelmshorn.de/wunschlabor-als-selbstzahlerleistung/",
+      "words": [
+       "Blutfettwerte",
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Die Kosten werden unsererseits für Beratung, Interpretation, Blutabnahme und den dafür nötigen Materialien ca. € 14,92 betragen.",
+      "url": "https://www.hausarztelmshorn.de/wunschlabor-als-selbstzahlerleistung/",
+      "words": [
+       "Kosten",
+       "€ 14,92"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

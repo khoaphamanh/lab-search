@@ -1,0 +1,412 @@
+{
+ "searchParameters": {
+  "hl": "de",
+  "type": "reviews",
+  "num": 10,
+  "page": 1,
+  "cid": "13984727073490367506",
+  "engine": "google"
+ },
+ "reviews": [
+  {
+   "rating": 5,
+   "date": "vor 3 Monaten",
+   "isoDate": "2026-09-01T12:22:08.673Z",
+   "snippet": "Eine super Praxis. Sehr nettes Personal. Dr.Mazoochian ein sehr einfühlsamen Orthopäde,erklärte alles sehr genau. Er hat meine Hüfte operiert. Besser hätte es nicht sein können. Vielen Dank auch an das Personal. Die Praxis ist nur zu empfehlen.",
+   "likes": 1,
+   "user": {
+    "name": "Hanna Wicke-Splettstößer",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJ428gksDmrZXP3xwDRb0dp5VBJDVR65GfYrCbNOhzZqxVa=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/110577546195308781067/reviews?hl=de",
+    "reviews": 4,
+    "photos": 0
+   },
+   "response": {
+    "date": "vor 3 Monaten",
+    "snippet": "Haben Sie vielen Dank für Ihr Vertrauen"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xScFdFTjFlVk5sVWpJemJFSnlObWwyY0dKRVRtYxAB!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CAIQACodChtycF9oOlRpWEN1eVNlUjIzbEJyNml2cGJETmc%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xScFdFTjFlVk5sVWpJemJFSnlObWwyY0dKRVRtYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 6 Monaten",
+   "isoDate": "2026-06-26T07:19:44.628Z",
+   "snippet": "Das ist mein dritter Orthopäde den ich aufsuche und jetzt habe ich endlich Hoffnung auf Heilung! Frau Dr. Lorenzen hat ein anderes Auge auf deine Probleme und hilft mit einem besseren (sportorthopädischen) Ansatz. Das ganze Team ist sehr sympathisch und die Praxis sieht sehr schön aus. Nur empfehlenswert!!",
+   "likes": 0,
+   "user": {
+    "name": "Elen Tausch",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocL744tlRysIKE2lrmao0iRq7zUCIGcru_AyD2ETeyt4NezD8-I=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/110131731777525933751/reviews?hl=de",
+    "reviews": 4,
+    "photos": 0
+   },
+   "response": {
+    "date": "vor 5 Monaten",
+    "snippet": "Haben Sie vielen Dank für Ihr Vertrauen"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214RFRucFFiVFpOVEU1bmNqUmlSRTVHWVVGTlNWRRAB!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CAIQACodChtycF9oOmxDTnpQbTZNTE5ncjRiRE5GYUFNSVE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT214RFRucFFiVFpOVEU1bmNqUmlSRTVHWVVGTlNWRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor einem Jahr",
+   "isoDate": "2025-10-16T17:22:29.204Z",
+   "snippet": "Ich bin positiv überrascht !\nDie Frau Dr. Lorenzen st sehr herzlich, zuvorkommend und freundlich. Mir wurde alles erklärt, eine Therapie verordnet.",
+   "likes": 3,
+   "user": {
+    "name": "Eva Cukan",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUwSUtU9tUO_d3TMyHk9IXeBQ4T7n4ACfmURoMeevGXVRXFrjUG=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/107792260634478728808/reviews?hl=de",
+    "reviews": 9,
+    "photos": 3
+   },
+   "media": [
+    {
+     "type": "image",
+     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjz_RHaO4qQonPQS1tn3rbO0HWNd7KIOuMzfMomSNU-3KtjGuPir2nrgrg7vPTQCBV6_mWW3UZ1fQ_SrYBAs57pHz2v8Vg3OgKPpge6BpUocbo-xQ7vfLORTKQRI87qUuPGgPH7SGwRuWPx=k-no"
+    }
+   ],
+   "response": {
+    "date": "vor einem Jahr",
+    "snippet": "Haben Sie vielen Dank für Ihr Vertrauen und Ihre Rückmeldung"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25Kd2VtRTJjbTVSUkdSU2Iwc3hkMDl0VW01MlUwRRAB!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CAIQACodChtycF9oOnJwemE2cm5RRGRSb0sxd09tUm52U0E%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25Kd2VtRTJjbTVSUkdSU2Iwc3hkMDl0VW01MlUwRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 10 Monaten",
+   "isoDate": "2026-02-23T15:42:41.450Z",
+   "snippet": "⭐⭐⭐⭐⭐ 5 Sterne – Fachlich exzellent und menschlich außergewöhnlich\n\nIch befinde mich bei Dr. Lorenzen in orthopädischer Behandlung und kann die Praxis uneingeschränkt weiterempfehlen.\n\nIn einer medizinisch und auch sozialrechtlich anspruchsvollen Situation wurde ich äußerst kompetent, sorgfältig und verantwortungsbewusst betreut. Dr. Lorenzen nimmt sich Zeit, hört aufmerksam zu und bewertet komplexe orthopädische Befunde differenziert und fachlich präzise. Besonders hervorzuheben ist die strukturierte und gewissenhafte Dokumentation meiner Erkrankungen – ein entscheidender Punkt in schwierigen Verfahren.\n\nMan merkt deutlich, dass hier nicht oberflächlich gearbeitet wird, sondern mit medizinischer Substanz und Erfahrung.\n\nAuch das gesamte Praxisteam ist ausgesprochen freundlich, organisiert und respektvoll. Vom Empfang bis zur Behandlung fühlt man sich professionell begleitet.\n\nIn Zeiten, in denen gründliche und engagierte ärztliche Betreuung nicht selbstverständlich ist, möchte ich diese Praxis ausdrücklich loben und danken.\n\nEine klare 5-Sterne-Empfehlung.",
+   "likes": 2,
+   "user": {
+    "name": "Pringles",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocK9x0dcKGjz6qNm2JsFofmAODU_vBCU-0dCkVY8lYVJknbNU05q=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/109113139845675599124/reviews?hl=de",
+    "reviews": 218,
+    "photos": 254
+   },
+   "response": {
+    "date": "vor 7 Monaten",
+    "snippet": "Haben Sie vielen Dank für Ihr Vertrauen"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214SWVESkthbTA1UWtGR1IxQnBaa0pKUmxkRk1YYxAB!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CAIQACodChtycF9oOmxIeDJKam05QkFGR1BpZkJJRldFMXc%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT214SWVESkthbTA1UWtGR1IxQnBaa0pKUmxkRk1YYxAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor einem Jahr",
+   "isoDate": "2025-11-26T21:37:03.862Z",
+   "snippet": "Ich bin positiv sehr überrascht, wie freundlich der Umgang miteinander und gegenüber den Patienten in dieser Praxis ist. Besonders Dr. Lorenzen hört wirklich zu, was für Schmerzen man hat, und geht sehr freundlich mit den Patienten um. Ich kann diese Praxis zu 100 % empfehlen.",
+   "likes": 1,
+   "user": {
+    "name": "Mustafa Rasikh",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXClJkn1WtrA41Dho-q4pdqSGK1qMMKd3NmvB8dskiNieUgl1UB=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/107235211175088291713/reviews?hl=de",
+    "reviews": 7,
+    "photos": 0
+   },
+   "response": {
+    "date": "vor einem Jahr",
+    "snippet": "Haben Sie vielen Dank für Ihre Rückmeldung und Vertrauen an uns"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25kUlRraE5PVGRqTUcxdlVGUnRhR3N6YWpZdFVVRRAB!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CAIQACodChtycF9oOndRTkhNOTdjMG1vUFRtaGszajYtUUE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25kUlRraE5PVGRqTUcxdlVGUnRhR3N6YWpZdFVVRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor einem Jahr",
+   "isoDate": "2025-04-09T14:51:06.139Z",
+   "snippet": "Ich war heute das erste Mal da. Ich war begeistert wie Frau Doktor mich untersucht hat. Sie hat sich lange Zeit genommen und so freundlich. Auch an der Rezeption waren alle sehr nett. Eine hübsche und saubere Praxis die man nur weiterempfehlen kann.",
+   "likes": 2,
+   "user": {
+    "name": "Else El Kenawi",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIvUM84jraYLMvOQWKPb2GAPY99MheuJyjwN5zt67KK2jZm2H8y=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/102031114831085327189/reviews?hl=de",
+    "reviews": 118,
+    "photos": 59
+   },
+   "response": {
+    "date": "vor einem Jahr",
+    "snippet": "Haben Sie vielen Dank für Ihr Vertrauen"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnTURJMXYzRk1REAE!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CIHM0ogKEICAgMDI1v3FMQ%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnTURJMXYzRk1REAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor einem Jahr",
+   "isoDate": "2025-03-27T08:29:27.291Z",
+   "snippet": "Ich war in der Sportorthopädie Praxis wegen seit langem anhaltenden, orthopädischen Beschwerden im Bereich der Hüfte und das Gesäßes in Behandlung. Ich habe problemlos und unkompliziert einen Termin vereinbaren können, die wartezeit auf den Termin war absolut in Ordnung , die Praxis ist gut organisiert und man kommt schnell dran. Frau Dr. Lorenzen und Frau Niemeyer sind sehr kompetent und haben sich sehr viel Zeit genommen. Nach einigen Anwendungen zeigt die Behandlung Erfolge.\nVielen Dank und eine klare Empfehlung für diese tolle Praxis.",
+   "likes": 2,
+   "user": {
+    "name": "Blub Blubbi",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLwMOJ8jQarmXn_AZxkbyezyOCTcbfVT3tQp6mccjGWMzILhA=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/103593709132533239175/reviews?hl=de",
+    "reviews": 18,
+    "photos": 1
+   },
+   "response": {
+    "date": "vor einem Jahr",
+    "snippet": "Haben Sie vielen Dank für Ihre Rückmeldung und Vertrauen"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnTUR3bGJyaGZnEAE!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CIHM0ogKEICAgMDwlbrhfg%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnTUR3bGJyaGZnEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor einem Jahr",
+   "isoDate": "2025-06-05T10:38:59.788Z",
+   "snippet": "Bin schon seit einigen Jahren Patient, damals noch bei Herr Dr. Dilger, dann bei Herr Dr. Mazoochian & nun heute auch zum ersten mal bei Frau Dr. Lorenzen und bin wie immer mehr als nur zufrieden, nicht nur auf Bezug der Behandlung sondern mit dem gesamten Ablauf und Organisation der Praxis! Genauso stellt man sich einen Arztbesuch vor! :)\nDie Damen an der Rezeption sind ebenfalls mehr als freundlich und sympathisch.\nFrau Dr. Lorenzen hat sich wirklich intensiv Zeit genommen alles zu erklären und war bei der Behandlung auch sehr vorsichtig und gut gelaunt, hat die Anspannung gleich rausgenommen.\n\nAlles in allem super Arbeit, vielen Dank! :)\n\nGibt nicht mehr viele Arztpraxen auf solchem Niveau! :)",
+   "likes": 2,
+   "user": {
+    "name": "Maikel Junior",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjX2d0ojBm3HL0qMrjOyo7U5VCBkZ9XuIlitum6cf_kJJAj7h_w=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/115193288783611158345/reviews?hl=de",
+    "reviews": 11,
+    "photos": 0
+   },
+   "response": {
+    "date": "vor einem Jahr",
+    "snippet": "Haben Sie vielen Dank für Ihr Vertrauen"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VOdktrTkxTNUpyeUt3EAE!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CIHM0ogKENvKkNLS5JryKw%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VOdktrTkxTNUpyeUt3EAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 2 Jahren",
+   "isoDate": "2024-07-25T09:40:58.679Z",
+   "snippet": "Ich war mittlerweile bei allen Ärzten und fühlte mich jedes mal kompetent beraten und behandelt. Probleme, die in anderen Praxen erst spät erkannt und mittels Operation behandelt werden sollten, wurden hier bereits beim ersten Termin erkannt und es konnte umgehend mit der (nicht operativen!!!) Therapie angefangen werden. Nun bin ich so gut wie beschwerdefrei.\nDie Wartezeiten halten sich in Grenzen. Insgesamt ist die Praxis nicht so überlaufen, was sicherlich daran liegt, dass die Organisation insgesamt reibungslos funktioniert. Jederzeit gerne wieder!",
+   "likes": 2,
+   "user": {
+    "name": "Petra Kohlstädt",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjX1RTWDQiuUEuWGMn-7G7mhSkM5zLbMSuzlIlBTmF6qk1Z6bE0=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/110269040973981454776/reviews?hl=de",
+    "reviews": 4,
+    "photos": 0
+   },
+   "response": {
+    "date": "vor 2 Jahren",
+    "snippet": "Haben Sie vielen Dank für Ihre Rückmeldung"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNiMHBLQlR3EAE!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CIHM0ogKEICAgICb0pKBTw%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUNiMHBLQlR3EAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 10 Monaten",
+   "isoDate": "2026-02-12T10:17:58.251Z",
+   "snippet": "Freundlicher Empfang, fachliche Beratung und sehr gute Versorgung. Ich habe mich gut aufgehoben und kompetent betreut gefühlt. Vielen Dank an das gesamte Team!",
+   "likes": 1,
+   "user": {
+    "name": "Alexander Haag",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocK1BNTqvQUJowWUGBs9axyWfX9i-wPm-jV_cZTXkGt-Nt6m-A=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/103416893097002384618/reviews?hl=de",
+    "reviews": 3,
+    "photos": 0
+   },
+   "response": {
+    "date": "vor 10 Monaten",
+    "snippet": "Haben Sie vielen Dank für Ihre Rückmeldung und Vertrauen an uns"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT20xeE9FaHlaVGxsVVVSVlZXRTJWRVkxVUhGbldGRRAB!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CAIQACodChtycF9oOm1xOEhyZTllUURVVWE2VEY1UHFnWFE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT20xeE9FaHlaVGxsVVVSVlZXRTJWRVkxVUhGbldGRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 2 Jahren",
+   "isoDate": "2024-09-26T18:52:00.172Z",
+   "snippet": "Ich habe mit akuten Schmerzen glücklicherweise noch einen Termin bei Dr. Mazoochian erhalten und eine sehr positive Erfahrung gemacht. Dr. Mazoochian hat sich die Zeit genommen und meine Schmerzen sofort erfolgreich behandelt. Ein sehr aufgeweckter und fürsorglicher Arzt, den ich mit gutem Gewissen empfehlen kann. Auch die Arzthelferinnen waren sehr nett und hilfsbereit. Die Praxis ist sehr modern und einladend.\n\nEin großes Danke schön an Dr. Mazoochian und das Team.",
+   "likes": 1,
+   "user": {
+    "name": "Farshad Forouzan",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIRhkoIjHkGyXr0kQWwXbC7iAGQZfEwQvBMDn0971MWfYkCBg=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/102454238343255971776/reviews?hl=de",
+    "reviews": 4,
+    "photos": 0
+   },
+   "response": {
+    "date": "vor 2 Jahren",
+    "snippet": "Haben Sie vielen Dank für Ihr Vertrauen und Ihre Rückmeldung"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNub2VIbTlBRRAB!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CIHM0ogKEICAgICnoeHm9AE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUNub2VIbTlBRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 2 Jahren",
+   "isoDate": "2024-09-12T11:21:21.821Z",
+   "snippet": "Mein Besuch bei Herr Dr. Andreas Gerhardt war sehr angenehm. Beide Damen am Empfang waren super lieb und auch Herr Dr. Hat sich Zeit genommen. Es ist super schwer eine guten Orthopäden zu finden und wenn man sich dann auch noch wohl fühlt ist es ein tolles Gefühl. Danke lieben Gruß Anita.",
+   "likes": 1,
+   "user": {
+    "name": "Anita",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocK-2yIjGu-x7fdYZtR8jPCLTikvqdjw3H2A_59apgLfeK8JlA=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/107680877179443605901/reviews?hl=de",
+    "reviews": 8,
+    "photos": 1
+   },
+   "response": {
+    "date": "vor 2 Jahren",
+    "snippet": "Haben Sie vielen Dank für Ihr Vertrauen und Ihre Rückmeldung"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURILVBiZzFnRRAB!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CIHM0ogKEICAgIDH-Pbg1gE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURILVBiZzFnRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor einem Jahr",
+   "isoDate": "2025-09-18T10:33:09.607Z",
+   "snippet": "Diese Praxis ist sehr zu empfehlen. Dr. Mazoochian ist ein sehr guter Orthopäde, er geht auf seine Patienten ein. Ich habe selten einen so empatischen Arzt erlebt. Vielen Dank",
+   "likes": 2,
+   "user": {
+    "name": "Barbara P",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVOO4QmIc12CeavzyvF2bLgvUbFbbg-Ht3sJYI7NWQZgzkZLbc=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/115896169619901771853/reviews?hl=de",
+    "reviews": 300,
+    "photos": 240
+   },
+   "response": {
+    "date": "vor einem Jahr",
+    "snippet": "Haben Sie vielen Dank für Ihr Vertrauen an uns."
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2sxTE1HZFJPSFJ5YW10UWNHUjBhR0ZrTVcxSFprRRAB!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CAIQACodChtycF9oOk1LMGdROHRyamtQcGR0aGFkMW1HZkE%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxTE1HZFJPSFJ5YW10UWNHUjBhR0ZrTVcxSFprRRAB"
+  },
+  {
+   "rating": 3,
+   "date": "vor 10 Monaten",
+   "isoDate": "2026-02-25T09:02:27.495Z",
+   "snippet": "Ich habe diese Praxis besucht,der Arzt war sehr nett und alle andren waren freundlich,aber ich habe keine Lösung für Problem und meine koörperschmerzen gefunden vielen Dank für alles.",
+   "likes": 0,
+   "user": {
+    "name": "nidal momika",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJMMhg4utNSlgCk24SiiGO-0GPI9ObwnIGDQJujJgAdtKO5uQ=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/103346047682237802952/reviews?hl=de",
+    "reviews": 3,
+    "photos": 0
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2twSE9VbDBSRjlHUm5KdlNGWmpZMjloWmpKNE0zYxAB!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CAIQACodChtycF9oOkpHOUl0RF9GRnJvSFZjY29hZjJ4M3c%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2twSE9VbDBSRjlHUm5KdlNGWmpZMjloWmpKNE0zYxAB"
+  },
+  {
+   "rating": 3,
+   "date": "vor 9 Jahren",
+   "isoDate": "2017-02-03T17:28:06.792Z",
+   "snippet": "Der Arzt ist kompetent, die Praxis ansprechend gestaltet und das Personal recht freundlich. Leider ist die Wartezeit nicht angemessen. Trotz Termin muss man 45 min im Wartezimmer einplanen und nachdem man aufgerufen wird, verbringt man auch nochmal 15 min im Sprechzimmer des Arztes, bevor dieser überhaupt den Raum betritt. Dies ist mir bei jedem meiner drei Besuche passiert. Und vielleicht wäre es auch besser das Personal darauf hinzuweisen, dass es keinen guten Eindruck macht sein Smartphone sichtbar liegen zulassen bzw. vor den Patienten daran zu arbeiten.",
+   "likes": 4,
+   "user": {
+    "name": "Ralph L",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKzioj7BFLTtrYNuLcCCdolhsRhrnpOWzSYLVN17LFfCUPYHg=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/118342311726616315525/reviews?hl=de",
+    "reviews": 51,
+    "photos": 191
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUN3ODlTTFR3EAE!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CIHM0ogKEICAgICw89SLTw%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUN3ODlTTFR3EAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 7 Monaten",
+   "isoDate": "2026-05-21T14:42:26.229Z",
+   "snippet": "Super organisierte Praxis!\nNettes Personal, kompetenter Arzt! Sehr zu empfehlen!!!",
+   "likes": 1,
+   "user": {
+    "name": "Inga Castens",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKDJVSHrt64MNt7pIx21s_C3-fWF6tsQyTv7ku4qgy6sdphpQ=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/107060616061717770237/reviews?hl=de",
+    "reviews": 4,
+    "photos": 0
+   },
+   "response": {
+    "date": "vor 7 Monaten",
+    "snippet": "Haben Sie vielen Dank für Ihr Vertrauen"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25kMFRtczFNMk5HY2xOaFNUazNUMVJPY1ZZM04xRRAB!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CAIQACodChtycF9oOnd0Tms1M2NGclNhSTk3T1ROcVY3N1E%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25kMFRtczFNMk5HY2xOaFNUazNUMVJPY1ZZM04xRRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 2 Jahren",
+   "isoDate": "2024-03-06T20:06:13.356Z",
+   "snippet": "Ich bin seit mehreren Jahren Patientin in der Praxis Sportorthopädie Hohe Bleichen und werde von allen Ärzten durchweg hervorragend betreut bzw. untersucht. Ich möchte Frau Dr. med. Mägerlein und Frau Niemeyer meinen herzlichsten Dank für ihre außerordentliche Kompetenz und Freundlichkeit aussprechen. Durch ihre Fürsorge habe ich mich bei jedem meiner Besuche wohl und sehr gut betreut gefühlt. 🥰\n\nIch bin Ausländer und spreche manchmal in bestimmten Themen ein gebrochenes Deutsch, aber das war nie ein Problem. Sie achteten immer darauf, was ich sagen wollte, und gaben sich nicht nur Mühe, mich zu verstehen aber Sie haben meine Schmerzen immer ernst genommen und mir aufmerksam und einfühlsam zugehört. 🫶\n\nVielen Dank für diesen hervorragenden Service. 🌷",
+   "likes": 2,
+   "user": {
+    "name": "S L",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUxkSSa9sh5ZdrT00zkS9l1q0PSdAlqEznYVtoMfr9psBw0oohDnA=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/109703532742524297043/reviews?hl=de",
+    "reviews": 6,
+    "photos": 1
+   },
+   "response": {
+    "date": "vor 2 Jahren",
+    "snippet": "Haben Sie vielen Dank für Ihre Rückmeldung"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUM5aWZ5dVd3EAE!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CIHM0ogKEICAgIC9ifyuWw%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUM5aWZ5dVd3EAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor 5 Jahren",
+   "isoDate": "2021-03-02T08:28:52.139Z",
+   "snippet": "Wegen starker Schulterschmerzen habe ich Sonntag online einen Termin gebucht und gleich für Montag erhalten. Die Wartezeit betrug 5-10 Minuten, völlig in Ordnung. Doktor Dilger ist sympathisch, freundlich aufgeschlossen und sehr kompetent. Nach dem Röntgen hat Dr. Dilger eine genaue Diagnose erstellt und mir die weiteren Behandlungsschritte erläutert. Die in die Schulter gesetzte Spritze war perfekt gesetzt und für mein Empfinden schmerzfrei. Auch die Arzthelferinnen waren alle freundlich, hilfsbereit und aufgeschlossen. Ich kann Herrn Dr. Dilger und Team besten Gewissens nur weiterempfehlen.",
+   "likes": 8,
+   "user": {
+    "name": "Harro Hasebein",
+    "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjW3xSmPXqW0BBz3I4XqPEjhj4nRuzQMrDZf4vyK94s9eTAuWAt4=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/108941101229589149652/reviews?hl=de",
+    "reviews": 2,
+    "photos": 0
+   },
+   "response": {
+    "date": "vor 7 Monaten",
+    "snippet": "Haben Sie vielen Dank für Ihr Vertrauen"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUR5MHBfYV93RRAB!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CIHM0ogKEICAgIDy0p_a_wE%7C%7C?hl=de",
+   "id": "ChdDSUhNMG9nS0VJQ0FnSUR5MHBfYV93RRAB"
+  },
+  {
+   "rating": 5,
+   "date": "vor 2 Jahren",
+   "isoDate": "2024-04-06T20:20:24.328Z",
+   "snippet": "Ich war vor einigen Wochen bei Frau Dr. Mägerlein in Behandlung - und war vollends zufrieden.\n\nDie Praxis selbst ist zentral gelegen, sauber und schick eingerichtet - die Sprechstundenassistenz ist auch sehr entgegenkommend. Frau Dr. Mägerlein selbst hat sich viel Zeit für die Untersuchung genommen, die richtige Diagnose gestellt und somit meinen Beschwerden zügig abgeholfen. In Zukunft werde ich mich bei orthopädischen Beschwerden gerne in die Hände von Frau Dr. Mägerlein und ihrem Team begeben. Vielen Dank! :)",
+   "likes": 2,
+   "user": {
+    "name": "Fabian Wegener",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLMpZaQkPrea4gHWfEfnzjfOEl0jMhs_374ZhqaV2WxBAh60g=s64-c-rp-mo-ba12-br100",
+    "link": "https://www.google.com/maps/contrib/108454509678022835793/reviews?hl=de",
+    "reviews": 9,
+    "photos": 6
+   },
+   "response": {
+    "date": "vor 2 Jahren",
+    "snippet": "Haben Sie vielen Dank für Ihre Rückmeldung"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUREM0pUaU1nEAE!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CIHM0ogKEICAgIDD3JTiMg%7C%7C?hl=de",
+   "id": "ChZDSUhNMG9nS0VJQ0FnSUREM0pUaU1nEAE"
+  },
+  {
+   "rating": 5,
+   "date": "vor einem Jahr",
+   "isoDate": "2025-08-30T20:55:05.795Z",
+   "snippet": "Es war die beste Entscheidung. Ich bin sehr gut behandelt worden, vielen Dank dafür. Ich würde mich jederzeit wieder für diese Praxis entscheiden.",
+   "likes": 2,
+   "user": {
+    "name": "Anja Kockert",
+    "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocILpQxel82twGk91gclNpG3kPVv-87pccTGnx8kBrG-rNmfig=s64-c-rp-mo-br100",
+    "link": "https://www.google.com/maps/contrib/113588864693964165305/reviews?hl=de",
+    "reviews": 2,
+    "photos": 0
+   },
+   "response": {
+    "date": "vor 7 Monaten",
+    "snippet": "Haben Sie vielen Dank für Ihr Vertrauen"
+   },
+   "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pOTlJsVlBRME0zVjNGZlpWZHlVMWRKV1hoSGIxRRAB!2m1!1s0x0:0xc213bb2dd82e7412!3m1!1s2@1:CAIQACodChtycF9oOjNNRlVPQ0M3V3FfZVdyU1dJWXhHb1E%7C%7C?hl=de",
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOTlJsVlBRME0zVjNGZlpWZHlVMWRKV1hoSGIxRRAB"
+  }
+ ],
+ "nextPageToken": "CjEIARIpCgoAP7_LGpEO____EhBA_U84W7AoAfAZ1SgAAAAAGgn93P0CZwM81LwYACIA",
+ "credits": 1
+}

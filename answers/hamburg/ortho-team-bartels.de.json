@@ -1,0 +1,23 @@
+{
+ "site": "ortho-team-bartels.de",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0153,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "ortho-team-bartels.de",
+  "dexa": {
+   "status": "no",
+   "reason": "No sentence mentions a DEXA scan or any measurement of body fat, muscle mass or body composition."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Laboratory values are only mentioned as an optional supplement to an orthopaedic check-up, not as a blood test that people can order themselves."
+  },
+  "offers": []
+ }
+}

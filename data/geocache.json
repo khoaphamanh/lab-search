@@ -1097,5 +1097,276 @@
   "lng": 11.559605,
   "postcode": "80337",
   "house_number": "71"
+ },
+ "Alter Wall 55, 20457 Hamburg": {
+  "lat": 53.549606,
+  "lng": 9.989172,
+  "postcode": "20457",
+  "house_number": "55"
+ },
+ "Colonnaden 18, 20354 Hamburg": {
+  "lat": 53.555397,
+  "lng": 9.990819,
+  "postcode": "20354",
+  "house_number": "18"
+ },
+ "Jungfernstieg 44, 20354 Hamburg": {
+  "lat": 53.554735,
+  "lng": 9.989649,
+  "postcode": "20354",
+  "house_number": "44"
+ },
+ "Ballindamm 11, 20095 Hamburg": {
+  "lat": 53.554413,
+  "lng": 9.999425,
+  "postcode": "20095",
+  "house_number": "11"
+ },
+ "Alfredstraße 11, 20535 Hamburg": {
+  "lat": 53.558408,
+  "lng": 10.032076,
+  "postcode": "20535",
+  "house_number": "11"
+ },
+ "Holzdamm 22, 20099 Hamburg": {
+  "lat": 53.556341,
+  "lng": 10.005183,
+  "postcode": "20099",
+  "house_number": "22"
+ },
+ "Heidrehmen 10, 22589 Hamburg": {
+  "lat": 53.575556,
+  "lng": 9.815247,
+  "postcode": "22589",
+  "house_number": "10"
+ },
+ "Bergstraße 14, 20095 Hamburg": {
+  "lat": 53.550896,
+  "lng": 9.99565,
+  "postcode": "20095",
+  "house_number": "14"
+ },
+ "Großmoorbogen 25, 21079 Harburg": {
+  "lat": 53.453385,
+  "lng": 10.006371,
+  "postcode": "21079",
+  "house_number": "25"
+ },
+ "Klinikweg 23, 22081 Hamburg-Nord": {
+  "lat": 53.5735,
+  "lng": 10.036074,
+  "postcode": "22081",
+  "house_number": "23"
+ },
+ "Stephansplatz 3, 20354 Hamburg": {
+  "lat": 53.557866,
+  "lng": 9.98853,
+  "postcode": "20354",
+  "house_number": "3"
+ },
+ "Geschäftsführung, 22763 Altona": null,
+ "Stephanspl. 3, 20354 Hamburg": {
+  "lat": 53.557864,
+  "lng": 9.988383,
+  "postcode": "20354",
+  "house_number": "3"
+ },
+ "Essener Str. 110, 22419 Hamburg-Nord": {
+  "lat": 53.675406,
+  "lng": 10.000764,
+  "postcode": "22419",
+  "house_number": "110"
+ },
+ "Essener Str. 108, 22419 Hamburg-Nord": {
+  "lat": 53.675245,
+  "lng": 10.000147,
+  "postcode": "22419",
+  "house_number": "108"
+ },
+ "Raamstieg 9, 22397 Hamburg": {
+  "lat": 53.689826,
+  "lng": 10.080952,
+  "postcode": "22397",
+  "house_number": "9"
+ },
+ "Weidestr. 122B, 22083 Hamburg-Nord": {
+  "lat": 53.582655,
+  "lng": 10.028071,
+  "postcode": "22083",
+  "house_number": "122b"
+ },
+ "Osterbekstraße 90C, 22083 Hamburg-Nord": {
+  "lat": 53.583275,
+  "lng": 10.028422,
+  "postcode": "22083",
+  "house_number": "90c"
+ },
+ "Rahlstedter Bahnhofstraße 25, 22143 Wandsbek": {
+  "lat": 53.603685,
+  "lng": 10.155509,
+  "postcode": "22143",
+  "house_number": "25"
+ },
+ "Neuer Wall 71, 20354 Hamburg": {
+  "lat": 53.550233,
+  "lng": 9.987751,
+  "postcode": "20354",
+  "house_number": "71"
+ },
+ "Bleichenbrücke 10, 20354 Hamburg": {
+  "lat": 53.551956,
+  "lng": 9.988269,
+  "postcode": "20354",
+  "house_number": "10"
+ },
+ "Sierichstraße 6, 22301 Hamburg": {
+  "lat": 53.578644,
+  "lng": 10.009613,
+  "postcode": "22301",
+  "house_number": "6"
+ },
+ "Neue Große Bergstraße 9, 22767 Hamburg": {
+  "lat": 53.551856,
+  "lng": 9.938732,
+  "postcode": "22767",
+  "house_number": "9"
+ },
+ "Fuhlsbüttlerstraße 145, 22305 Hamburg": {
+  "lat": 53.591155,
+  "lng": 10.044178,
+  "postcode": "22305",
+  "house_number": "145"
+ },
+ "Eppendorfer Weg 180, 20253 Hamburg": {
+  "lat": 53.580645,
+  "lng": 9.969488,
+  "postcode": "20253",
+  "house_number": "180"
+ },
+ "Humboldtstraße 57, 22083 Hamburg": {
+  "lat": 53.574445,
+  "lng": 10.024451,
+  "postcode": "22083",
+  "house_number": "57-59"
+ },
+ "Holstenhofweg 2, 22041 Hamburg": {
+  "lat": 53.579738,
+  "lng": 10.102051,
+  "postcode": "22041",
+  "house_number": "2"
+ },
+ "Ulmenstraße 29, 22299 Hamburg": {
+  "lat": 53.594798,
+  "lng": 10.002414,
+  "postcode": "22299",
+  "house_number": "29"
+ },
+ "Elbchaussee 398, 22609 Hamburg": {
+  "lat": 53.550676,
+  "lng": 9.845795,
+  "postcode": "22609",
+  "house_number": "398"
+ },
+ "Schulstraße 46-50, 25335 Elmshorn": {
+  "lat": 53.754652,
+  "lng": 9.65251,
+  "postcode": "25335",
+  "house_number": "46-50"
+ },
+ "Hoheluftchaussee 56, 20253 Hamburg": {
+  "lat": 53.58123,
+  "lng": 9.973261,
+  "postcode": "20253",
+  "house_number": "56"
+ },
+ "Böttgerstraße 13, 20148 Hamburg": {
+  "lat": 53.568987,
+  "lng": 9.996744,
+  "postcode": "20148",
+  "house_number": "13"
+ },
+ "Ludwig-Erhard-Straße 18, 20459 Hamburg": {
+  "lat": 53.54941,
+  "lng": 9.979995,
+  "postcode": "20459",
+  "house_number": "18"
+ },
+ "Klinikweg 23, 22081 Hamburg": {
+  "lat": 53.5735,
+  "lng": 10.036074,
+  "postcode": "22081",
+  "house_number": "23"
+ },
+ "Paul-Ehrlich-Straße 1, 22763 Hamburg": {
+  "lat": 53.554924,
+  "lng": 9.902339,
+  "postcode": "22763",
+  "house_number": "1"
+ },
+ "Essener Straße 110, 22419 Hamburg": {
+  "lat": 53.675406,
+  "lng": 10.000764,
+  "postcode": "22419",
+  "house_number": "110"
+ },
+ "Lauenburger Straße 67, 21502 Geesthacht": {
+  "lat": 53.434724,
+  "lng": 10.383456,
+  "postcode": "21502",
+  "house_number": "67"
+ },
+ "Essener Str. 108, 22419 Hamburg": {
+  "lat": 53.675245,
+  "lng": 10.000147,
+  "postcode": "22419",
+  "house_number": "108"
+ },
+ "Humboldtstraße 102, 22083 Hamburg": {
+  "lat": 53.577193,
+  "lng": 10.021928,
+  "postcode": "22083",
+  "house_number": "102"
+ },
+ "Tangstedter Landstraße 77, 22415 Hamburg": {
+  "lat": 53.651458,
+  "lng": 10.018018,
+  "postcode": "22415",
+  "house_number": "77-79"
+ },
+ "Poststraße 36, 20354 Hamburg": {
+  "lat": 53.554323,
+  "lng": 9.988024,
+  "postcode": "20354",
+  "house_number": "36"
+ },
+ "Paul-Nevermann-Platz 5, 22765 Hamburg": {
+  "lat": 53.551344,
+  "lng": 9.935655,
+  "postcode": "22765",
+  "house_number": "5"
+ },
+ "Reetwerder 23a, 21029 Hamburg": {
+  "lat": 53.491081,
+  "lng": 10.21072,
+  "postcode": "21029",
+  "house_number": "23a"
+ },
+ "Hermann-Balk-Str. 111, 22147 Hamburg": {
+  "lat": 53.624144,
+  "lng": 10.139238,
+  "postcode": "22147",
+  "house_number": "111"
+ },
+ "Osterbekstraße 90c, 22083 Hamburg": {
+  "lat": 53.583275,
+  "lng": 10.028422,
+  "postcode": "22083",
+  "house_number": "90c"
+ },
+ "Lottestraße 59, 22529 Hamburg": {
+  "lat": 53.598098,
+  "lng": 9.973765,
+  "postcode": "22529",
+  "house_number": "59"
  }
 }

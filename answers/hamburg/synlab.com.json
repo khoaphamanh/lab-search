@@ -1,0 +1,66 @@
+{
+ "site": "synlab.com",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.6964,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "SYNLAB",
+  "dexa": {
+   "status": "no",
+   "reason": "SYNLAB is a laboratory group and no text mentions a DEXA scan or any body composition measurement."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "The group advertises direct-to-consumer panels, online ordering and blood collection points and has a laboratory in Hamburg, but it says not all locations offer all services and does not confirm self-pay tests or a blood draw in Hamburg."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Direct-to-consumer services and panels",
+    "url": "https://www.synlab.com/lablocator",
+    "words": [
+     "Direct-to-consumer",
+     "panels"
+    ],
+    "self_pay": "unclear",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob das Labor in Hamburg selbst Blut abnimmt und Tests für Selbstzahler ohne Überweisung anbietet.",
+     "en": "It is open whether the laboratory in Hamburg takes blood itself and offers tests for self-payers without a referral.",
+     "vi": "Chưa rõ phòng xét nghiệm ở Hamburg có tự lấy máu và có xét nghiệm tự trả tiền, không cần giấy chuyển của bác sĩ hay không."
+    },
+    "hint": {
+     "de": "Nicht jeder Standort bietet alle Leistungen an. Vorher in Hamburg nach Blutabnahme, Selbstzahler-Tests und Preisen fragen.",
+     "en": "Not every location offers all services. Ask the Hamburg location first about blood draws, self-pay tests and prices.",
+     "vi": "Không phải địa điểm nào cũng có đủ mọi dịch vụ. Nên hỏi trước địa điểm ở Hamburg về việc lấy máu, xét nghiệm tự trả tiền và giá."
+    },
+    "locations": [
+     {
+      "name": "SYNLAB MVZ Hamburg",
+      "street": "Osterbekstraße 90c",
+      "postcode": "22083",
+      "city": "Hamburg",
+      "phone": "+49 40 650 604-0"
+     }
+    ],
+    "features": []
+   }
+  ]
+ }
+}

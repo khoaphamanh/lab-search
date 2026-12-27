@@ -120,7 +120,7 @@ def features_of(row, table, pages):
     return found
 
 
-def build(row, features, pages, position, translations):
+def build(row, features, pages, position, translations, reviewer):
     """One entry of providers.json."""
     category, reason = row["category"], row["medical_reason_quote"]
     return {
@@ -160,6 +160,7 @@ def build(row, features, pages, position, translations):
         "hint": translated(row["hint"], translations),
         "source_url": row["source_url"],
         "checked_on": row["checked_on"],
+        "checked_by": reviewer,  # the AI or "regular expressions"
     }
 
 
@@ -215,6 +216,7 @@ def main():
     catalog = json.loads((DATA / "catalog.json").read_text("utf-8"))
     translations = {row["de"]: row for row in read_table("translations.csv")}
     base, table, providers = read_table("providers_base.csv"), read_table("features.csv"), []
+    reviewers = {(row["region"], row["site"]): row["reviewer"] for row in read_table("review.csv")}
     for row in base:
         pages = read_pages(crawled, row["site"], row["region"])
         if not has_quote(pages.get(row["source_url"]), row["quote"]):
@@ -234,7 +236,7 @@ def main():
             print(f"look: {row['id']}: postcode {row['postcode']}, map says {position['postcode']}")
         if position and not position["house_number"]:
             print(f"look: {row['id']}: house number not found, position is only the street")
-        providers.append(build(row, features, pages, position, translations))
+        providers.append(build(row, features, pages, position, translations, reviewers[row["region"], row["site"]]))
     for line in table:
         ids = {row["id"] for row in base if (row["site"], row["category"]) == (line["site"], line["category"])}
         if not ids or not ids.issuperset(line["locations"].split(" | ") if line["locations"] else []):
@@ -245,7 +247,9 @@ def main():
     }
     for problem in problems(providers, features, {c["id"]: c for c in catalog["cities"]}, translations):
         print("look:", problem)
-    text = json.dumps({"review": REVIEW, "providers": providers}, ensure_ascii=False, indent=1)
+    # Cities with at least one decision: the app does not show a city whose first run is not finished
+    finished = sorted({region for region, _ in reviewers})
+    text = json.dumps({"review": REVIEW, "cities": finished, "providers": providers}, ensure_ascii=False, indent=1)
     (DATA / "providers.json").write_text(text, "utf-8")
     print(len(providers), "providers written")
 

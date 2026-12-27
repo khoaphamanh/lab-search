@@ -1,0 +1,23 @@
+{
+ "site": "marienkrankenhaus.org",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0183,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "marienkrankenhaus.org",
+  "dexa": {
+   "status": "no",
+   "reason": "No excerpt mentions a DEXA scan or any measurement of body fat, muscle or body composition."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Blood is only taken as preparation for a prostate artery embolisation, and the self-payer note concerns only the pain clinic, not blood tests."
+  },
+  "offers": []
+ }
+}

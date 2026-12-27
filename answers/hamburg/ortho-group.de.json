@@ -1,0 +1,23 @@
+{
+ "site": "ortho-group.de",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0215,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "ortho-group.de",
+  "dexa": {
+   "status": "no",
+   "reason": "The DXA scan is described only as a bone density measurement for osteoporosis, with no mention of body fat, muscle or body composition."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Laboratory results are only evaluated as part of the osteoporosis assessment with a doctor, and nothing points to self-ordered or self-paid blood tests."
+  },
+  "offers": []
+ }
+}

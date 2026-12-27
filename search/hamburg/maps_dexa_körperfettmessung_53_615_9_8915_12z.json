@@ -1,0 +1,74 @@
+{
+ "searchParameters": {
+  "q": "DEXA Körperfettmessung",
+  "gl": "de",
+  "hl": "de",
+  "type": "maps",
+  "num": 10,
+  "page": 1,
+  "ll": "@53.615,9.8915,12z",
+  "engine": "google"
+ },
+ "ll": "@53.5563737,10.0026231,18.0536z",
+ "places": [
+  {
+   "position": 1,
+   "title": "gesund abnehmen in hamburg | kai stefan haschke",
+   "address": "Holzdamm 22, 20099 Hamburg, Deutschland",
+   "latitude": 53.5563736,
+   "longitude": 10.0051981,
+   "rating": 5,
+   "ratingCount": 4,
+   "type": "Ernährungsberater",
+   "types": [
+    "Ernährungsberater",
+    "Naturheilpraktiker"
+   ],
+   "website": "http://gesund-abnehmen-hamburg.de/",
+   "phoneNumber": "+49 40 20933810",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–13:00",
+    "Dienstag": "09:00–13:00",
+    "Mittwoch": "09:00–13:00",
+    "Donnerstag": "09:00–13:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgZGbGGG32K1etWca8lxIXv-dmlyePDJuc-PTUd5sDWFGERpNtrz923CzytyQp-b4pxC7KuZO5LPr8uh4N18Nz60uoj27O2zysQQU0BzY0MqrS14MvNzEziyHrHfeve-UBvS3yb7g",
+   "cid": "15952633184166012691",
+   "fid": "0x47b18f6c3899f241:0xdd63235c3e52e713",
+   "placeId": "ChIJQfKZOGyPsUcRE-dSPlwjY90"
+  },
+  {
+   "position": 2,
+   "title": "Kai Stefan Haschke | Heilpraktiker",
+   "address": "Holzdamm 22, 20099 Hamburg, Deutschland",
+   "latitude": 53.556373799999996,
+   "longitude": 10.005197899999999,
+   "rating": 5,
+   "ratingCount": 23,
+   "type": "Ernährungsberater",
+   "types": [
+    "Ernährungsberater",
+    "Naturheilpraktiker"
+   ],
+   "website": "https://derheilpraktiker.de/",
+   "phoneNumber": "+49 40 20933810",
+   "openingHours": {
+    "Sonntag": "Geschlossen",
+    "Montag": "09:00–13:00",
+    "Dienstag": "09:00–13:00",
+    "Mittwoch": "09:00–13:00",
+    "Donnerstag": "09:00–13:00",
+    "Freitag": "Geschlossen",
+    "Samstag": "Geschlossen"
+   },
+   "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgfR5n_UAwJUPMdmR9rCTjUYoSeNslLX3HAckv5383yOWTRTPz6TPWl3eNthxlG6UxJqKf1tRvaM2TUdqjXs2TiYSzR2JVVtG0ElGzzWEjmL931PrkMxZ7CJmGxCu-5V-7FE5E",
+   "cid": "14846564055526024250",
+   "fid": "0x47b188d0c3ca2c93:0xce09975918b6243a",
+   "placeId": "ChIJkyzKw9CIsUcROiS2GFmXCc4"
+  }
+ ],
+ "credits": 3
+}

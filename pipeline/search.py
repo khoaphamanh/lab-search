@@ -14,6 +14,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -34,12 +35,30 @@ def is_third_party(site):
     return name in THIRD_PARTIES and ending in ENDINGS
 
 
-def api_key():
+def saved_key():
+    """The key from the environment or from .env, or None."""
     env = ROOT / ".env"
     lines = env.read_text("utf-8").splitlines() if env.exists() else []
     saved = [line.partition("=")[2].strip() for line in lines if line.startswith("SERPER_API_KEY=")]
-    key = os.environ.get("SERPER_API_KEY") or (saved and saved[0])
-    return key or sys.exit("SERPER_API_KEY is missing: put it into .env")
+    return os.environ.get("SERPER_API_KEY") or (saved[0] if saved else None)
+
+
+def api_key():
+    return saved_key() or sys.exit("SERPER_API_KEY is missing: put it into .env, a free key is on https://serper.dev")
+
+
+def credits_left(key):
+    """How many credits this key still has, or None if Serper does not know it. This question is free."""
+    headers = {"X-API-KEY": key, "User-Agent": "lab-search/0.1"}
+    try:
+        with urllib.request.urlopen(
+            urllib.request.Request("https://google.serper.dev/account", headers=headers), timeout=15
+        ) as response:
+            return json.load(response)["balance"]
+    except urllib.error.HTTPError as error:
+        if error.code in (401, 403):
+            return None
+        raise
 
 
 def ask(kind, body, folder):

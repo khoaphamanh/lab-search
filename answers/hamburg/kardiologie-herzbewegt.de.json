@@ -1,0 +1,25 @@
+{
+ "site": "kardiologie-herzbewegt.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.4869,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Kardiologie herz:bewegt",
+  "dexa": {
+   "status": "no",
+   "reason": "The practice measures body composition with BIA, not DEXA, and its locations are in Straubing and Regensburg, not in the Hamburg area."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Blood tests are only part of check-ups or sports medical examinations, and the practice is in Straubing and Regensburg, not in the Hamburg area."
+  },
+  "offers": []
+ }
+}

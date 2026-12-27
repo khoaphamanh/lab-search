@@ -1,0 +1,23 @@
+{
+ "site": "petct-zentrum-hamburg.de",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0127,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "petct-zentrum-hamburg.de",
+  "dexa": {
+   "status": "no",
+   "reason": "No sentence mentions a DEXA scan or any measurement of body fat, muscle or body composition."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Lab values such as TSH are only requested as existing information for a nuclear medicine appointment, and 'Selbstzahler' is just an insurance option in the form, not an offer of blood tests."
+  },
+  "offers": []
+ }
+}

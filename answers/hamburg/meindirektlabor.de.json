@@ -1,0 +1,227 @@
+{
+ "site": "meindirektlabor.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 1.3127,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Mein Direktlabor",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts only describe laboratory tests; no DEXA or body composition scan is mentioned."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Customers book a blood draw without a doctor's consultation, choose the values themselves, pay by a public price list, and the Hamburg addresses are known."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Sie haben zwei Termine zur Auswahl: Labortest/Blutentnahme und Ärztliche Beratung plus Labortest/Blutentnahme.",
+    "url": "https://www.meindirektlabor.de/faq/",
+    "words": [
+     "Labortest/Blutentnahme",
+     "zur Auswahl"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Einzelne Werte ab 2,01 €, großes Blutbild 5,38 €. Dazu kommen die Blutentnahme (ab 4,20 €) und eventuell Auslagen.",
+     "en": "Single values from €2.01, full blood count €5.38. The blood draw (from €4.20) and possibly expenses are added.",
+     "vi": "Từng chỉ số từ 2,01 €, công thức máu đầy đủ 5,38 €. Cộng thêm phí lấy máu (từ 4,20 €) và có thể có phụ phí."
+    },
+    "price_from": 2.01,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "In Hamburg nur mit Termin. Vorher klären, ob die Blutentnahme nüchtern sein muss.",
+     "en": "In Hamburg by appointment only. Check beforehand whether fasting is needed for the blood draw.",
+     "vi": "Tại Hamburg chỉ nhận khi có hẹn trước. Nên hỏi trước xem có cần nhịn ăn khi lấy máu không."
+    },
+    "locations": [
+     {
+      "name": "Mein Direktlabor - Labor Stephansplatz",
+      "street": "Stephansplatz 3",
+      "postcode": "20354",
+      "city": "Hamburg",
+      "phone": "+49 (40) 766 96 - 700"
+     },
+     {
+      "name": "Mein Direktlabor Nord",
+      "street": "Essener Straße 110",
+      "postcode": "22419",
+      "city": "Hamburg",
+      "phone": "+49 (40) 538 05 - 888"
+     },
+     {
+      "name": "Mein Direktlabor - LADR Dr. Kramer & Kollegen",
+      "street": "Lauenburger Straße 67",
+      "postcode": "21502",
+      "city": "Geesthacht",
+      "phone": "+49 (4152) 80 30"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Blutbild (groß)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Blutbild"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "HbA1c",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Cholesterin, gesamt",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leberwerte (GOT, GPT, Gamma-GT, Bilirubin)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Leberwerte"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Nierenwerte (Natrium, Kalium, Calcium, Kreatinin, Harnsäure - zur Abschätzung des Gicht-Risikos)",
+      "url": "https://www.meindirektlabor.de/labortests/basis-check/",
+      "words": [
+       "Nierenwerte",
+       "Kreatinin"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Thyreotropin (TSH)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamin D3 (25-OH)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Vitamin D3"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Ferritin",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Hormonstatus bei der Frau",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Hormonstatus"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Herz-Kreislauf-Check",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Herz-Kreislauf-Check"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Sport-Check-Up",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Sport-Check-Up"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Allergie-Bluttest",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Allergie-Bluttest"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Glutenunverträglichkeit Test",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Glutenunverträglichkeit"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "HIV (Screening)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "HIV"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "PSA",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Auf den einzelnen Standortseiten finden Sie die Preisliste für das jeweilige Labor.",
+      "url": "https://www.meindirektlabor.de/faq/",
+      "words": [
+       "Preisliste"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Sie können das Ergebnis in den meisten Fällen über unseren Online-Befundabruf einfach und bequem von zu Hause aus abrufen.",
+      "url": "https://www.meindirektlabor.de/labortests/hiv-test/",
+      "words": [
+       "Online-Befundabruf"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Wenn Sie sich unsicher mit den Tests sind, können Sie sich auch gerne bei uns im Labor von unseren Ärzten kostenpflichtig beraten lassen.",
+      "url": "https://www.meindirektlabor.de/faq/",
+      "words": [
+       "von unseren Ärzten",
+       "beraten"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

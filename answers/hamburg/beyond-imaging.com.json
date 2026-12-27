@@ -1,0 +1,23 @@
+{
+ "site": "beyond-imaging.com",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.034,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "beyond-imaging.com",
+  "dexa": {
+   "status": "no",
+   "reason": "The provider is an MRI diagnostic centre and no sentence mentions a DEXA scan or a measurement of body fat, muscle or body composition."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "Blood tests are only mentioned as general background before an abdominal MRI, and the self-payer offers are only for MRI examinations."
+  },
+  "offers": []
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "site": "labor.hopa.de",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0168,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "labor.hopa.de",
+  "dexa": {
+   "status": "no",
+   "reason": "No sentence mentions a DEXA scan or any measurement of body fat, muscle or body composition."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "The laboratory works for its own practice and for referring doctors, and no sentence points to self-payers or tests without a referral."
+  },
+  "offers": []
+ }
+}

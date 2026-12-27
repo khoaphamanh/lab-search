@@ -1,0 +1,23 @@
+{
+ "site": "orthopedikum-hamburg.de",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0137,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "orthopedikum-hamburg.de",
+  "dexa": {
+   "status": "no",
+   "reason": "The DXA examination is described only as a bone density measurement for diagnosing osteoporosis, with no mention of fat, muscle or body composition."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "No sentence mentions blood or laboratory tests; the self-pay services mentioned are only general orthopaedic treatment methods."
+  },
+  "offers": []
+ }
+}

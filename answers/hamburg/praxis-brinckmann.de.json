@@ -1,0 +1,65 @@
+{
+ "site": "praxis-brinckmann.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 0.1256,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Praxis Brinckmann",
+  "dexa": {
+   "status": "no",
+   "reason": "The texts never mention a DEXA scan or any body composition measurement."
+  },
+  "blood": {
+   "status": "unconfirmed",
+   "reason": "The practice lists special laboratory tests as a self-paid service, but does not say whether they can be ordered without seeing a doctor first or which blood values are included."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Spezielle Laboruntersuchung",
+    "url": "https://www.praxis-brinckmann.de/",
+    "words": [
+     "Laboruntersuchung"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "price_from": null,
+    "status_reason": {
+     "de": "Es ist offen, ob ein Bluttest auf eigenen Wunsch ohne Arztgespräch möglich ist und welche Werte getestet werden.",
+     "en": "It is not clear whether a blood test is possible on request without seeing a doctor first, and which values are tested.",
+     "vi": "Chưa rõ có thể tự yêu cầu xét nghiệm máu mà không cần gặp bác sĩ trước hay không, và những chỉ số nào được xét nghiệm."
+    },
+    "hint": {
+     "de": "Vorher nach den möglichen Blutwerten, dem Preis und einem Termin nur für die Blutabnahme fragen.",
+     "en": "Ask first about the available blood values, the price and an appointment for the blood draw only.",
+     "vi": "Nên hỏi trước về các chỉ số máu có thể xét nghiệm, giá và lịch hẹn chỉ để lấy máu."
+    },
+    "locations": [
+     {
+      "name": "Praxis Brinckmann",
+      "street": "Reetwerder 23a",
+      "postcode": "21029",
+      "city": "Hamburg",
+      "phone": "040 - 739 24 69-0"
+     }
+    ],
+    "features": []
+   }
+  ]
+ }
+}

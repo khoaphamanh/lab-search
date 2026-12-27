@@ -1,0 +1,214 @@
+{
+ "site": "labor-froreich.de",
+ "region": "hamburg",
+ "read": "pages",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "12c73cc1ce88",
+ "checked_on": "2026-12-27",
+ "tries": 1,
+ "cost_usd": 1.1677,
+ "pages_left_out": [],
+ "mistakes": [],
+ "answer": {
+  "provider": "Labor Dr. von Froreich",
+  "dexa": {
+   "status": "no",
+   "reason": "The provider is a medical laboratory and no text mentions a DEXA or body composition scan."
+  },
+  "blood": {
+   "status": "yes",
+   "reason": "Its branch Labor Stephansplatz lets anyone book a blood draw directly, choose the values themselves and pay by a public price list, with optional medical advice."
+  },
+  "offers": [
+   {
+    "category": "blood",
+    "quote": "Für alle, die Labordiagnostik problemlos direkt in Anspruch nehmen wollen, bietet das Medizinische Labor am Stephansplatz das komplette Portfolio labormedizinischer Analytik sowie eine individuelle ärztliche Beratung (optional).",
+    "url": "https://www.meindirektlabor.de/standorte/standort/labor-stephansplatz/",
+    "words": [
+     "Labordiagnostik",
+     "direkt in Anspruch nehmen",
+     "ärztliche Beratung (optional)"
+    ],
+    "self_pay": "yes",
+    "referral_needed": "not_mentioned",
+    "referral_quote": "",
+    "medical_reason": "",
+    "medical_reason_quote": "",
+    "price_text": {
+     "de": "Einzelne Werte ab 2,01 €, z. B. großes Blutbild 5,38 €, TSH 16,76 €. Dazu 9,55 € für Blutabnahme und Auslagen.",
+     "en": "Single values from €2.01, e.g. full blood count €5.38, TSH €16.76. Plus €9.55 for the blood draw and expenses.",
+     "vi": "Từng chỉ số từ 2,01 €, ví dụ công thức máu đầy đủ 5,38 €, TSH 16,76 €. Cộng thêm 9,55 € cho việc lấy máu và chi phí phụ."
+    },
+    "price_from": 2.01,
+    "status_reason": {
+     "de": "",
+     "en": "",
+     "vi": ""
+    },
+    "hint": {
+     "de": "Nur mit Termin und ab 16 Jahren. Vorher fragen, ob man nüchtern kommen muss.",
+     "en": "By appointment only and from the age of 16. Ask first whether fasting is needed.",
+     "vi": "Chỉ nhận khi có hẹn và từ 16 tuổi. Nên hỏi trước xem có cần nhịn ăn không."
+    },
+    "locations": [
+     {
+      "name": "Labor Dr. von Froreich – Labor Stephansplatz",
+      "street": "Stephansplatz 3",
+      "postcode": "20354",
+      "city": "Hamburg",
+      "phone": "+49 (40) 766 96 - 700"
+     }
+    ],
+    "features": [
+     {
+      "id": "blood_count",
+      "quote": "Blutbild (groß)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Blutbild (groß)"
+      ]
+     },
+     {
+      "id": "blood_sugar",
+      "quote": "HbA1c",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "HbA1c"
+      ]
+     },
+     {
+      "id": "cholesterol",
+      "quote": "Cholesterin, gesamt",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Cholesterin"
+      ]
+     },
+     {
+      "id": "liver",
+      "quote": "Leberwerte (GOT, GPT, Gamma-GT, Bilirubin)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Leberwerte"
+      ]
+     },
+     {
+      "id": "kidney",
+      "quote": "Unser Basis-Check gibt an, ob Blutbild, Funktion von Leber und Nieren, sowie Stoffwechsel in Ordnung sind.",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Nieren"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "quote": "Thyreotropin (TSH)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "TSH"
+      ]
+     },
+     {
+      "id": "vitamins_minerals",
+      "quote": "Vitamin D3 (25-OH)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Vitamin D3"
+      ]
+     },
+     {
+      "id": "iron",
+      "quote": "Ferritin",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Ferritin"
+      ]
+     },
+     {
+      "id": "hormones",
+      "quote": "Testosteron, gesamt",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Testosteron"
+      ]
+     },
+     {
+      "id": "heart_risk",
+      "quote": "Herz-Kreislauf-Check",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Herz-Kreislauf-Check"
+      ]
+     },
+     {
+      "id": "sport_check",
+      "quote": "Sport-Check-Up",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Sport-Check-Up"
+      ]
+     },
+     {
+      "id": "allergy",
+      "quote": "Allergie-Bluttest",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Allergie-Bluttest"
+      ]
+     },
+     {
+      "id": "gluten",
+      "quote": "Glutenunverträglichkeit Test",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "Glutenunverträglichkeit"
+      ]
+     },
+     {
+      "id": "sti",
+      "quote": "HIV (Screening)",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "HIV"
+      ]
+     },
+     {
+      "id": "prostate",
+      "quote": "freies PSA",
+      "url": "https://www.meindirektlabor.de/ueber-uns/preisliste/",
+      "words": [
+       "PSA"
+      ]
+     },
+     {
+      "id": "price_public",
+      "quote": "Für die Blutabnahme und Auslagen, fallen 9,55 € an.",
+      "url": "https://www.meindirektlabor.de/faq/",
+      "words": [
+       "Blutabnahme",
+       "9,55 €"
+      ]
+     },
+     {
+      "id": "result_online",
+      "quote": "Sobald Ihre Ergebnisse fertig sind, können Sie diese über den sicheren Patienten-Login auf unserer Website abrufen.",
+      "url": "https://www.meindirektlabor.de/standorte/standort/labor-stephansplatz/",
+      "words": [
+       "Ergebnisse",
+       "Patienten-Login auf unserer Website abrufen"
+      ]
+     },
+     {
+      "id": "medical_advice",
+      "quote": "Info: Dienstags und in Ausnahmefällen findet die ärztliche Beratung im Direktlabor telefonisch statt.",
+      "url": "https://www.meindirektlabor.de/standorte/standort/labor-stephansplatz/",
+      "words": [
+       "ärztliche Beratung"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

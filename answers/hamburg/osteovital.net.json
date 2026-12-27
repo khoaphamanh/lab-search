@@ -1,0 +1,23 @@
+{
+ "site": "osteovital.net",
+ "region": "hamburg",
+ "read": "excerpt",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "prompt": "1a65a68f3302",
+ "cost_usd": 0.0545,
+ "checked_on": "2026-12-27",
+ "mistakes": [],
+ "answer": {
+  "provider": "osteovital.net",
+  "dexa": {
+   "status": "no",
+   "reason": "Body composition is measured only with a named other method, BIA (seca mBCA 515), and no DEXA scan is mentioned."
+  },
+  "blood": {
+   "status": "no",
+   "reason": "No excerpt mentions blood tests, blood draws or laboratory services; the provider offers osteopathy, personal training, BIA and metabolic analysis."
+  },
+  "offers": []
+ }
+}
