@@ -99,6 +99,12 @@ The goal is to find practices and labs in Germany, Austria and Switzerland (DACH
 - Filter: all, only DEXA, only blood labs.
 - It works on a computer and on a phone.
 
+### Data format
+
+- It holds all the information above.
+- It can be extended with new fields and new categories.
+- It works for an API.
+
 ## Solution
 
 The hardest part is the data: there is no central list of such providers. So the work has two main steps:
@@ -190,6 +196,71 @@ These files help with the work:
 | `third_parties.txt` | portals, magazines and shops that are not providers |
 | `geocache.json` | coordinates that `build_data.py` has already looked up |
 | `regex_rules.json` | the points for `verify_regex.py`, see [Without Claude Code](#without-claude-code) |
+
+### Data structure
+
+The finished data is in two JSON files. A database is not needed for this amount of data, and in Git you can see every change.
+
+- [`data/providers.json`](data/providers.json) has one entry for each address. An address with a DEXA scan and a blood test has two entries.
+- [`data/catalog.json`](data/catalog.json) has the cities, categories and services, with their names in three languages.
+
+This is one entry of `providers.json`. It is shortened, `…` stands for left out text:
+
+```jsonc
+{
+  "id": "vault-personal-training-zuerich",
+  "name": "VAULT Personal Training Zürich",
+  "provider": "VAULT Personal Training Zürich",  // the same for all addresses of a chain
+  "region": "zuerich",                           // id of a city in catalog.json
+  "address": {"street": "Brandschenkestrasse 150", "postcode": "8002", "city": "Zürich", "country": "CH"},
+  "location": {"lat": 47.364738, "lng": 8.525059},
+  "contact": {"phone": "+41 78 337 73 77", "website": "https://vaulttraining.ch/"},
+  "services": [
+    {
+      "category": "dexa",                        // dexa or blood, id of a category in catalog.json
+      "type": "body_composition",                // body_composition or blood_test_self_pay
+      "status": "confirmed",                     // confirmed or unconfirmed, then with a status_reason
+      "self_pay": "yes",                         // yes or unclear
+      "referral_needed": "not_mentioned",        // yes, no or not_mentioned
+      "medical_reason_needed": "personal",       // only for DEXA; personal: a reason such as training is enough
+      "price": {"text": {"en": "CHF 235 per scan, …", "de": "…", "vi": "…"}, "from": 235.0, "currency": "CHF"},
+      "features": [                              // the single services, each with its quote
+        {"id": "bone_density", "quote": "Bone density … Measured, whole body", "url": "https://vaulttraining.ch/…"}
+      ],
+      "evidence": {                              // the quote that proves the offer
+        "quote": "It is a dual-energy X-ray absorptiometry scan. … the software separates fat from lean tissue …",
+        "url": "https://vaulttraining.ch/…",
+        "words": ["dual-energy X-ray absorptiometry", "fat", "lean tissue"],  // marked in the app
+        "source": "website"                      // website, profile (booking portal) or review
+      }
+    }
+  ],
+  "hint": {"en": "A short form with a personal reason is needed before the scan, …", "de": "…", "vi": "…"},
+  "checked_on": "2026-12-26",
+  "checked_by": "Claude Opus 5.6"                // or regular expressions
+}
+```
+
+**Why is it built like this?**
+
+- **Unknown is not "no".** If a website says nothing about a referral, the value is `not_mentioned`.
+- **Every offer has its proof.** The quote and its address are saved next to the offer, so everybody can check it.
+- **`services` is a list.** Today each entry has one service, but the format and the API also allow several.
+
+**How can it be extended?**
+
+- **New service**, for example another blood value: add one line to `catalog.json`. The filter in the app and the prompt for the AI use this list. Then the AI must read the websites again.
+- **New category**, for example an ECG: add it to `catalog.json`, `queries.json` and the two prompts. The format stays the same, but `regex_filter.py`, `verify.py`, `build_data.py` and the colours in the app need small changes, because they name the two categories.
+- **New field**, for example opening hours: add it to the entry. The app ignores fields that it does not know.
+
+**API:** the app gets its data from these addresses, and other programs can use them too:
+
+| Address | Answer |
+|---|---|
+| `/api/catalog` | cities, categories and services |
+| `/api/providers` | all entries |
+| `/api/providers?region=wien&category=dexa&status=confirmed` | only the entries that fit. `feature=thyroid` also works, more than once if needed. |
+| `/api/providers/<id>` | one entry |
 
 ## Features
 
@@ -314,3 +385,20 @@ If Claude Opus is not used, regular expressions decide which providers are shown
 | only Hamburg | 31 | 16 | 10 | 21 | 6 |
 
 So the regular expressions find **61%** of the providers that Opus shows, and Opus does not show **51%** of their results. For DEXA they are much worse than for blood tests. They count words and do not understand a sentence, so they also show magazines that only write about these tests. Use them for a first overview, and Opus for reliable data. The app marks each result of the regular expressions.
+
+## With more time
+
+**Ask the providers.** All information comes from the internet. Only the providers themselves can say whether it is 100% correct. I would send each of them an email with its entry and ask for a correction, first the unconfirmed ones. For this, the data needs two new fields: the email address and the date of the answer.
+
+**Measure how often the AI is right.** So far I only compared the regular expressions with Claude Opus, not Claude Opus with the truth. I would check about 50 websites by hand, some of each decision (yes, unconfirmed, no), and count how many decisions of the AI are correct.
+
+**Keep the data up to date.** Prices and offers change. I would save the pages again regularly, for example once a month, and let the AI read only the websites that have changed.
+
+**Use a database for all of Germany, Austria and Switzerland.** Now the server reads the whole `providers.json` for each request. This is fine for 213 entries, but not for many thousands. With a database such as PostgreSQL, the server would only load the entries it needs, for example those in the visible part of the map. The format of the entries can stay the same.
+
+## Contact
+
+**Anh Khoa Pham**
+
+- Email: [pham.anhkhoa1215@gmail.com](mailto:pham.anhkhoa1215@gmail.com)
+- LinkedIn: [linkedin.com/in/khoa-pham-anh](https://www.linkedin.com/in/khoa-pham-anh/)
